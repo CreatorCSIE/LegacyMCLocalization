@@ -1,44 +1,131 @@
-# LegacyMCLocalization
+# LegacyMCLocalization - 远古 Minecraft 运行期本地化 Java Agent (Legacy Minecraft Localization Agent)
 
-面向 Minecraft Java 版历史版本（Classic → Beta/RC 带）的**运行期本地化 javaagent**：绘制期查表翻译 + 官方 lang 资产派生词典 + 覆盖遥测。独立 agent jar，独立 premain，与 `MCWorldAgent` 零代码依赖。
+`LegacyMCLocalization` 是一个**面向 Minecraft Java 版历史版本（Classic → Beta/RC 带）的运行期本地化 javaagent**——绘制期查表翻译 + 官方 lang 资产派生词典 + 覆盖遥测。独立 agent jar、独立 premain，与姊妹项目 `MCWorldAgent` 零代码依赖。
 
-## 立项判决（为什么是独立 agent）
+它的核心理念是**不重写引擎文案、不写版本 jar，只在绘制瞬间换字**：词典不靠人工键表白名单，而是从官方 Java 1.1 的 56 语言资产里机械派生——只有实见串过表，可见性过滤天然成立。
+
+```text
+词典侧                              运行时侧
+官方 1.1 lang 资产（56 语快照）      绘制入口钩（行为指纹，含调用关系）
+├── Z1 派生层：逐 lang 用 en_US     ├── 绘制时查词典替换，miss=原样通过
+│   值→目标值机械派生 en→XX         ├── 字形层：QCL 官方中文点阵 + unicode 页
+├── Z2/Z3a 自译层：miss-log         └── appendToSystemClassLoaderSearch 挂载
+│   逐版点名，只翻实见串               （零写版本 jar）
+└── Z3b DNT 层：splash/%s/URL 不译
+            ↓
+   只做三件事：派生 · 查表 · 遥测——覆盖率以实见串为准，不以键表为准
+```
+
+> **戒律**：词典 miss=原样通过，**绝不崩渲染**（任何异常=永久惰性停用，回退纯英文，MCWorldAgent `GUI_HIJACK_DISABLED` 先例）；行为必须来自源码取证、字节码扫描或可复现实跑，未登记即不支持；不分发任何官方 jar 与 Mojang 资产（glyph/lang 由本地 Attic/Betacraft 数据链或官方 assets 落位，1.1 jar 直借本地取证工作台件，本仓只存派生词典与工具）。
+
+> [!IMPORTANT]
+> **当前状态：Phase 0 骨架已立（2026-12-05），取证待启动。** 目录骨架与案卷索引已落盘（[plan.md](./plan.md) 为挂账卷·未冻结，Phase 0 出证后起草正式路线）；agent 代码与构建脚本待取证批判决后落地。
+
+> **免责声明**：本项目是独立开发的第三方开源工具，并非 Minecraft 官方产品，未获 Microsoft、Mojang Studios 或任何第三方平台的赞助、认可或背书。
+> *Independently developed third-party open-source toolkit. Not an official Minecraft product; not approved or endorsed by Microsoft or Mojang Studios.*
+
+---
+
+## 🌟 核心能力特性（设计已判决，待 Phase 0 验证）
+
+### 架构（三层词典 + 绘制期查表）
+
+- **钩子层**：行为指纹定位各代绘制入口——**入口判据=最早能稳定拿到完整可见串的位置，而非名为 drawString 的方法**（drawString/drawStringWithShadow/renderString/字符级绘制各代流程不一，进字符级即失完整串上下文）；指纹含**调用关系**不只方法签名（含字宽表 + 读字体资源特征的类/方法）。绘制时查词典替换——只有实见串过表，可见性过滤天然成立，无需键白名单。
+- **词典层**：
+  - **派生层（Z1）**：Java 1.1 = 56 语言快照（zh_CN/zh_TW/ru_RU/ja_JP/ko_KR/ar/he/th 全在其中），逐 lang 用 en_US 值 → 目标语值机械派生 en→XX 词典。键迁移（`item.23.name`→`tile.tnt.name`）不杀覆盖，值匹配天然绕开。匹配结果三分类入档：**Exact**（英文值全等）/ **Normalized**（空白·格式符归一后等）/ **Ambiguous**（同英文值映射多键且目标译文不一致）——Ambiguous **不自动取第一条**，挂 Z2 人工裁决队列；防"命中但翻错"这类比 miss 更难发现的问题。
+  - **自译层（Z2/Z3a）**：值漂移串（beta "Game Menu" vs 1.1 "Pause Menu"）与 era 独有功能文案（"Generate new level..."）人工补译；术语沿用派生层官方译名（撞概念先查 glossary）。miss-log 逐版点名，只翻实见串。
+  - **DNT 层（Z3b）**：splash 全族、彩蛋串、格式串（%s）、纹理路径、URL——不译且不进 backlog（官方惯例 splash 不翻；legacy_cn 把 splash 塞进词典系画蛇添足，本件以 DNT 名单治理）。
+- **字形层**：QCL 官方中文点阵（glyph_XX.png + glyph_sizes.bin，字模上限 256→4096 补丁）+ 各文字 unicode 页；双向文字（ar/he）不承诺。字体手术走规则化字节码（按语义定位 256 常量及使用点），非逐版预编译补丁。
+- **资源注入**：`Instrumentation.appendToSystemClassLoaderSearch()` 挂载，零写版本 jar。**资源可见性不作默认假设**：agent 类与游戏字体资源各走哪个 ClassLoader、追加搜索后 `getResourceAsStream()`/`getResource()` 能否发现新增 unicode 页——单列 Phase 0 ⑥ 探针验证。
+- **幂等共存**：QCL 补丁检测分三态，不合并：**Present**（`sj.class` 在场）/ **Compatible**（补丁语义与本件字形层兼容）/ **Verified**（活体确认字体路径实际走了补丁）——Present≠已打生效（存在只改字模上限、不同字形加载路径、二次修改版等边界）。Android 端 QCL 照旧，桌面端 + QCL 未覆盖版本全吃本件。
+
+### 待验证核心假设（To Verify——架构成立的前提，Phase 0 判决，不许 README 先行钉死）
+
+| # | 假设 | 若证伪的后果 | 验证项 |
+|---|---|---|---|
+| H1 | 各代存在跨代指纹可命中的"完整可见串最早观测点" | 钩子层选型重做（可能退到资源层或多点钩） | Phase 0 ① |
+| H2 | Z1 派生词典对 era 文案实际命中率足够高 | 自译工作量失控，Z2/Z3a 预算重排 | Phase 0 ② |
+| H3 | 替换后宽度可全链生效——**含调用方先算 `getStringWidth` 再居中的场景**（按钮/标题居中偏移即此风险，只钩绘制参数修不了布局期宽度） | 需连宽度入口一起接管，钩面扩大 | Phase 0 ③ |
+| H4 | 追加 ClassLoader 搜索后游戏字体加载可见新资源 | 资源注入通路重做 | Phase 0 ⑥ |
+| H5 | QCL 已覆盖版本与本件共存零干扰 | 幂等策略重做 | Phase 0 ④ |
+
+> 状态标记沿用 MCWorldAgent 纪律：**Confirmed**（源码/实跑已证）/ **To Verify**（已提出未验证）/ **Proposed**（设计未实现）/ **Deferred**（暂缓）。本文档所有架构条目默认 To Verify/Proposed，Phase 0 结论落案卷后逐项转正。双文档体系：README=立项卷，[plan.md](./plan.md)=挂账卷（**未冻结**，章节骨架已立、内容待 Phase 0 出证后起草，避免把未验证设计写成不可改路线）。
+
+### 姊妹仓索引（取证必须）
+
+本仓取证**必须**引用以下姊妹仓；断代/形状/活测结论凡与下表冲突，以实 jar javap + 活体双证为准，案卷格式续用 MCWorldAgent verscan 纪律。
+
+| 仓 | 远端 | 本仓用途（取证必须项） |
+|---|---|---|
+| **MCWorldAgent** | [CreatorCSIE/MCWorldAgent](https://github.com/CreatorCSIE/MCWorldAgent) | ① **契约 C1 上游**：`java/agent/registry/fingerprints/*.json`（68 锚/转正 54 版，jarSha1+版本清单）——本仓字体槽指纹挂同一 SHA 键，版本带零重建；② **契约 C2**：注入串 manifest `mca-injected-strings.tsv`（MCWorldAgent 台架导出腿，规划中）——词条+字集双守卫防联动露馅；**C2 为长期契约，不作 Phase 0 前置**；③ HUD 案卷的字体面类字母（`hudFontF`、c.j/c.l 系）为 Phase 0 形状矩阵**续卷**非开卷；④ 结构发现/行为指纹/fake-class 台架方法论与 verscan 案卷格式（`docs/compatibility/verscan/`）原样移植 |
+| **Seashore-Launcher** | [CreatorCSIE/Seashore-Launcher](https://github.com/CreatorCSIE/Seashore-Launcher) | QCL 移动端 `LegacyChinesePack`（1031 行装机写 jar 机制）=本仓的移动端对应物与幂等共存检测对象；`legacy_cn` 工具（`extract_keys.py`/`en2zh3.tsv`）=既有词典资产（Z3a 人工词条可回收，splash 词条剔除进 DNT）；白名单键集的两头缺陷（该翻的漏、不该翻的翻）为本仓反面教材 |
+| **Attic-Corner-Launcher / legacyfix-attic** | [CreatorCSIE/Attic-Corner-Launcher](https://github.com/CreatorCSIE/Attic-Corner-Launcher)、[CreatorCSIE/legacyfix-attic](https://github.com/CreatorCSIE/legacyfix-attic) | 活测窗启动链（`%APPDATA%\.attic` 数据根、版本 jar 落位、legacyfix 挂载）——本件活测实例与 MCWorldAgent 共用同一数据根 |
+
+> **本地取证工作台（非 git 仓，不入索引、对外文档不写其路径）**：① 0327+ 可读源码树与字节码取证工作台——drawString/FontRenderer 语义基准（可读名对照混淆件）由此供给；② 官方 Java 1.1 client jar 本地已落位（实测 `lang/*` 57 条 + `font/glyph_XX.png` 原生 unicode 页）——Z1 派生层 lang 资产源、字体槽/字形层原生基准取证件（中文点阵页仍由 QCL 供给），免走下载链。两者均为**本机取证通路**：取证结论对外一律以实 jar 字节码 + 公开版本标识（version id / SHA1）为准，工作台缺席不影响结论可复现（jar 可由 Attic/Betacraft 下载链重建）。
+
+---
+
+## 🧭 开发状态
+
+| 阶段 | 内容 | 状态 |
+|---|---|---|
+| Phase 0 | 取证批（立项验证）：① 绘制入口形状矩阵（Classic/Infdev/b1.0/b1.5/b1.7.3/b1.9-pre×5/1.0_17 + 1~2 个 QCL 排除清单变体，证"完整可见串最早观测点"钩特征集跨代全命中，指纹含调用关系）；② 派生层命中率分代实测（拉 1.1 jar lang 56 语派生词典，挂原型钩跑 Classic/Infdev/b1.0/b1.7.3/b1.9-pre，miss-log 出 Z1/Z2/Z3 占比表 + Exact/Normalized/Ambiguous 三分类账=自译工作量真实预算+代际转正排序依据）；③ 字宽回算预研（替换后中文串宽度走 glyph_sizes，防裁字/错位；**含 H3 布局期宽度风险**：调用方先 `getStringWidth` 再居中的场景实测）；④ 验证面（桌面 JDK 跑 b1.7.3/1.0_17/b1.9-pre 各一发→中文渲染截图→未收录变体验证自动命中红利→Android 侧确认 QCL 已覆盖版本零变化）；⑤ **字符串管线与格式码保真验证**（测试矩阵：普通文本/空串/`§a` 单格式码/`§l§n` 多格式码/`%s`·`%1$s`·`%d` 占位符/中英混排/非 BMP/超屏宽长文本/多行换行/阴影+普通重复绘制——§ 格式码行为零破坏是替换点选位的核心判据）；⑥ **资源可见性探针**（agent ClassLoader vs 游戏资源搜索路径，`getResourceAsStream()`/`getResource()` 双路，验证 H4） | ⏳ 待启动（骨架已立 2026-12-05，案卷索引见 [docs/research/phase0/](./docs/research/phase0/README.md)） |
+| Phase 1+ | 钩子层/词典层/字形层实现与代际转正（排序依据=Phase 0 miss-log 占比表） | 📋 判决后展开 |
+
+---
+
+## 💻 运行环境要求（预定）
+
+- **JDK/JRE 8**：远古版本运行时与 agent 编译目标（与 MCWorldAgent 同带）。
+- **启动链**：Attic Corner Launcher / legacyfix-attic（`%APPDATA%\.attic` 数据根，与 MCWorldAgent 共用）。
+- **上游数据**：MCWorldAgent 锚 registry 指纹 JSON（契约 C1）、Java 1.1 官方 jar（lang 资产源，本地取证工作台已落位，缺席时走 Attic/Betacraft 下载链重建）、QCL 点阵字形资产——均由本地数据链落位，本仓不分发。
+- 构建方式与运行命令待原型钩落地后补录（预期沿用 MCWorldAgent 的 javac+jar 无 Maven/Gradle 纪律）。
+
+### 仓库结构（Phase 0 骨架，2026-12-05）
+
+```text
+LegacyMCLocalization
+├── README.md               立项卷（本文件）：判决、架构、假设表 H1-H5、姊妹仓索引
+├── plan.md                 挂账卷（未冻结）：章节骨架 + 各章依赖的 Phase 0 判决项
+├── docs/
+│   ├── research/phase0/    Phase 0 ①-⑥ 案卷索引（四段式：现象/证据行/判决/置信级）
+│   └── compatibility/verscan/  逐版绘制入口形状详表（一版一卷，续 MCWorldAgent 格式）
+├── java/agent/             原型钩→agent 主体（Phase 0 ② 起用，现占位）
+├── scripts/                取证/派生工具（Z1 派生器、miss-log 分析，Python）
+├── dicts/                  派生词典产物（Z1 输出，文本入库；官方资产一律不入库）
+├── data/raw/               本地落位资产（1.1 jar/lang/glyph——.gitignore，不分发）
+├── out/                    实跑归档与证据链（.gitignore，本地留档）
+└── LICENSE                 GPL v3
+```
+
+---
+
+## ❓ 常见问题（FAQ）
+
+### Q1：为什么是独立 agent，不并进 MCWorldAgent？
 
 1. **主旨纯度**：MCWorldAgent 定义为"世界探索、分析、编辑与运行时控制"，本地化不碰世界数据面——不共仓不共 jar。
 2. **戒律与故障域**：MCWorldAgent 守"渲染面零注入"戒律；本件的腿恰好打在 FontRenderer 绘制路径上。两者失效半径不同（世界腿坏=响亮降级；绘制腿坏=全屏黑），故障域必须分离。
 3. **版本带同源但数据面零共享**：本件消费 MCWorldAgent 的锚 registry 作为上游数据（契约 C1），不复制其指纹 JSON。
 
-## 架构（三层词典 + 绘制期查表）
+### Q2：和 QCL（Seashore 的 LegacyChinesePack）什么关系？
 
-- **钩子层**：行为指纹定位各代 drawString 入口（含字宽表 + 读字体资源特征的类/方法），绘制时查词典替换——只有实见串过表，可见性过滤天然成立，无需键白名单。
-- **词典层**：
-  - **派生层（Z1）**：Java 1.1 = 56 语言快照（zh_CN/zh_TW/ru_RU/ja_JP/ko_KR/ar/he/th 全在其中），逐 lang 用 en_US 值 → 目标语值机械派生 en→XX 词典。键迁移（`item.23.name`→`tile.tnt.name`）不杀覆盖，值匹配天然绕开。
-  - **自译层（Z2/Z3a）**：值漂移串（beta "Game Menu" vs 1.1 "Pause Menu"）与 era 独有功能文案（"Generate new level..."）人工补译；术语沿用派生层官方译名（撞概念先查 glossary）。miss-log 逐版点名，只翻实见串。
-  - **DNT 层（Z3b）**：splash 全族、彩蛋串、格式串（%s）、纹理路径、URL——不译且不进 backlog（官方惯例 splash 不翻；legacy_cn 把 splash 塞进词典系画蛇添足，本件以 DNT 名单治理）。
-- **字形层**：QCL 官方中文点阵（glyph_XX.png + glyph_sizes.bin，字模上限 256→4096 补丁）+ 各文字 unicode 页；双向文字（ar/he）不承诺。字体手术走规则化字节码（按语义定位 256 常量及使用点），非逐版预编译补丁。
-- **资源注入**：`Instrumentation.appendToSystemClassLoaderSearch()` 挂载，零写版本 jar。
-- **幂等共存**：transform 前检测版本 jar 是否已有 QCL 补丁（sj.class 在场=已打）→ 跳过；Android 端 QCL 照旧，桌面端 + QCL 未覆盖版本全吃本件。
+共存不竞争：QCL 补丁检测三态化（Present/Compatible/Verified，见架构节），Present 不自动等于跳过合法——`sj.class` 在场但补丁只改了字模上限、或字形加载路径与本件预期不符时，仍需本件接管字形面。Android 端 QCL 照旧，桌面端 + QCL 未覆盖版本全吃本件。其 `legacy_cn` 既有词典资产可回收进 Z3a 人工词条（splash 词条剔除进 DNT）；其白名单键集的两头缺陷（该翻的漏、不该翻的翻）是本仓的反面教材——本件以绘制期查表替代键表准入。
 
-## 姊妹仓索引（取证必须）
+### Q3：为什么"绘制期查表"而不是"资源替换/键白名单"？
 
-本仓取证**必须**引用以下姊妹仓；断代/形状/活测结论凡与下表冲突，以实 jar javap + 活体双证为准，案卷格式续用 MCWorldAgent verscan 纪律。
+远古版本的可见文案与官方 lang 键存在代际漂移（键迁移、值漂移、era 独有文案），任何静态键表都会两头漏。绘制期查表让**只有实见串过表**：可见性过滤天然成立，miss-log 又天然成为覆盖率遥测与自译工作量的真实预算来源——词典质量由实际渲染面说话，不由键表行数说话。
 
-| 仓 | 路径 | 本仓用途（取证必须项） |
-|---|---|---|
-| **MCWorldAgent** | `e:\4k\github-projects\MCWorldAgent` | ① **契约 C1 上游**：`java\agent\registry\fingerprints\*.json`（68 锚/转正 54 版，jarSha1+版本清单）——本仓字体槽指纹挂同一 SHA 键，版本带零重建；② **契约 C2**：注入串 manifest `mca-injected-strings.tsv`（MCWorldAgent 台架导出腿，规划中）——词条+字集双守卫防联动露馅；③ HUD 案卷的字体面类字母（`hudFontF`、c.j/c.l 系）为 Phase 0 形状矩阵**续卷**非开卷；④ 结构发现/行为指纹/fake-class 台架方法论与 verscan 案卷格式（`docs\compatibility\verscan\`）原样移植 |
-| **minecraft-verification-analysis** | `e:\4k\github-projects\minecraft-verification-analysis` | 0327+ 可读源码树与字节码取证工作台——drawString/FontRenderer 语义基准（可读名对照混淆件）由此供给 |
-| **Seashore-Launcher** | `e:\4k\github-projects\Seashore-Launcher` | QCL 移动端 `LegacyChinesePack`（1031 行装机写 jar 机制）=本仓的移动端对应物与幂等共存检测对象；`legacy_cn` 工具（`extract_keys.py`/`en2zh3.tsv`）=既有词典资产（Z3a 人工词条可回收，splash 词条剔除进 DNT）；白名单键集的两头缺陷（该翻的漏、不该翻的翻）为本仓反面教材 |
-| **Attic-Minecraft-Launcher / legacyfix-attic** | `e:\4k\github-projects\Attic-Minecraft-Launcher`、`legacyfix-attic` | 活测窗启动链（`%APPDATA%\.attic` 数据根、版本 jar 落位、legacyfix 挂载）——本件活测实例与 MCWorldAgent 共用同一数据根 |
+### Q4：支持哪些语言？
 
-## Phase 0（取证批，立项验证）
+以 Java 1.1 官方 56 语言快照为派生上限，逐 lang 派生 en→XX 词典；中文为主攻带（QCL 点阵字形供给），双向文字（ar/he）不承诺。实际覆盖以 Phase 0 miss-log 占比表为准。
 
-1. **drawString 形状矩阵**：Classic/Infdev/b1.0/b1.5/b1.7.3/b1.9-pre×5/1.0_17 + 1~2 个 QCL 排除清单变体——证绘制入口钩特征集跨代全命中。
-2. **派生层命中率分代实测**：拉 1.1 assets lang（56 语）派生词典，挂原型钩跑 Classic/Infdev/b1.0/b1.7.3/b1.9-pre，miss-log 出 Z1/Z2/Z3 占比表=自译工作量真实预算+代际转正排序依据。
-3. **字宽回算预研**：绘制期替换后中文串宽度走 glyph_sizes，防裁字/错位。
-4. **验证面**：桌面 JDK 跑 b1.7.3/1.0_17/b1.9-pre 各一发（agent 日志看指纹命中）→ 中文渲染截图 → 未收录变体验证自动命中红利 → Android 侧确认 QCL 已覆盖版本零变化。
+---
 
-## 戒律
+## 📄 许可证与版权声明 (License & Copyright)
 
-- 词典 miss=原样通过，**绝不崩渲染**（任何异常=永久惰性停用，回退纯英文，MCWorldAgent GUI_HIJACK_DISABLED 先例）。
-- 行为必须来自源码取证/字节码扫描/可复现实跑；未登记即不支持。
-- 不分发任何官方 jar 与 Mojang 资产（glyph/lang 由本地 Attic/Betacraft 数据链或官方 assets 落位，本仓只存派生词典与工具）。
+- 本项目仅供 Minecraft 历史版本研究、怀旧与技术交流使用。
+- 源码采用 **[GNU General Public License v3 (GPL v3)](LICENSE)** 进行强制开源（与姊妹仓 MCWorldAgent 同口径，2026-12-05 骨架批落定）。
+- **第三方内容免责声明**：
+  - 本仓库**不包含、不分发任何官方 Minecraft 游戏 `.jar` 客户端包与 Mojang 官方资产**；版本 jar 由 Attic/Betacraft 数据链落位本地数据目录，glyph/lang 资产由本地数据链或官方 assets 落位，本仓只存派生词典与工具。
+  - 本项目所涉及的 Minecraft 游戏资产、商标与品牌版权均归 **Mojang Studios / Microsoft** 所有。
