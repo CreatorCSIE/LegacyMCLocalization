@@ -114,7 +114,7 @@ def derive(zf, target_name):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--jar', default=r'E:\4k\github-projects\minecraft-release-bug-analysis\minecraft-client\1.1.jar')
+    ap.add_argument('--jar', default=os.path.expandvars(r'%APPDATA%\.betacraft\versions\1.1.jar'))
     ap.add_argument('--out', default=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'dicts'))
     args = ap.parse_args()
 

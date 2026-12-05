@@ -247,7 +247,7 @@ def extract_package_gui(zf, era, tmpdir, pkg_prefix):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--versions', default=r'C:\Users\GAME\AppData\Roaming\.betacraft\versions')
+    ap.add_argument('--versions', default=os.path.expandvars(r'%APPDATA%\.betacraft\versions'))
     ap.add_argument('--out', default=None)
     args = ap.parse_args()
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
