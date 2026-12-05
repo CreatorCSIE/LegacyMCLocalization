@@ -29,6 +29,9 @@ import org.objectweb.asm.Opcodes;
  *   uploader=ctor 内 invokevirtual (BufferedImage)I 的 owner.name，
  *   ji 形参槽位由 ctor desc 定位，ctor 在 super() 后注入 GlyphEngine.bind。
  *   任一判据缺失 → 只织词典腿（fail-open，原版渲染核原样保留）。
+ * QCL 共存（plan §8.3/§8.4 三态）：字节含 /font/glyph_* 字面量=Present（QCL 字体腿已在，
+ *   注册序=后注册者先织，我们看到补丁字节）→ 强制只织词典腿（Compatible，禁重复字体手术）；
+ *   首调用转正 Verified 在 L10n.hook；premain 字表探针兜另一注册序侧（L10nAgent）。
  */
 public final class FrTransformer implements ClassFileTransformer {
 
@@ -69,11 +72,17 @@ public final class FrTransformer implements ClassFileTransformer {
             // 兼容 profile（plan §4.2/§6.7，Phase 1 MVP=仅 §-带）：渲染核引导符探测定带
             if (shape.fmtAmp && !shape.fmtSection) {
                 L10n.banner("PROFILE|" + name.replace('/', '.')
-                        + "|band=amp(Classic/Infdev)|action=gated");
+                        + "|band=amp(Classic/Infdev)|action=gated"
+                        + (shape.qcl ? "|qcl=present" : ""));
                 return null;
             }
-            String profile = shape.fmtSection ? "beta-§" : "unknown";
-            boolean glyph = GlyphEngine.isEnabled() && shape.fmtSection && shape.glyphReady();
+            // QCL 三态（plan §8.3）Present+Compatible：字节含 QCL 字体字面量（或 premain 字表探针
+            // 疑有第三方字体补丁）且 FR 形状照常命中（案卷④ 双钩×QCL 正交实锤）→ 只织词典腿，
+            // 字形腿抑制（§8.4 禁重复字体手术/禁无谓替换 QCL 件）；首调用时转正 Verified（L10n.hook）。
+            boolean qcl = shape.qcl || L10n.fontPatchSuspected();
+            if (qcl) L10n.qclCompatible(name, shape.qcl ? "bytes" : "premain-probe");
+            String profile = (shape.fmtSection ? "beta-§" : "unknown") + (qcl ? "+qcl" : "");
+            boolean glyph = GlyphEngine.isEnabled() && shape.fmtSection && shape.glyphReady() && !qcl;
             ClassWriter cw = new ClassWriter(null, ClassWriter.COMPUTE_MAXS);
             HookWeaver hw = new HookWeaver(cw, name, shape, glyph);
             new ClassReader(buf).accept(hw, 0);
@@ -111,6 +120,7 @@ public final class FrTransformer implements ClassFileTransformer {
         boolean woven;
         boolean fmtSection; // 核内 SIPUSH 167（§-带：Beta/RC）
         boolean fmtAmp;     // 核内 BIPUSH 38（&-带：Classic/Infdev）
+        boolean qcl;        // QCL Present：字节含 /font/glyph_* 资源字面量（案卷④ C2 反汇编实锤，混淆无关）
 
         Shape() { super(Opcodes.ASM9); }
 
@@ -140,6 +150,7 @@ public final class FrTransformer implements ClassFileTransformer {
 
             public void visitLdcInsn(Object cst) {
                 if (FMT_TABLE.equals(cst)) fmtTable = true;
+                else if (cst instanceof String && ((String) cst).startsWith("/font/glyph_")) qcl = true;
             }
 
             public void visitMethodInsn(int op, String owner, String name, String desc, boolean itf) {

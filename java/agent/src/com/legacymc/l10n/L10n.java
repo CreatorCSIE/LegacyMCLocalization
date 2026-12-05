@@ -40,12 +40,17 @@ public final class L10n {
     private static final List<String> BANNER = Collections.synchronizedList(new ArrayList<String>());
     private static volatile File logFile;
     private static volatile String mode = "?";
+    // QCL 三态（plan §8.3）：premain 字表探针疑值 + Compatible→Verified 转正臂
+    private static volatile boolean fontPatchSuspected;
+    private static volatile boolean qclPendingVerify;
+    private static volatile long qclVerifyDeadline;
 
     /** 绘制入口回调：命中→译文；miss/停用/null→原样。 */
     public static String hook(String s) {
         if (disabled || s == null || s.isEmpty()) return s;
         try {
             CALLS.incrementAndGet();
+            if (qclPendingVerify) verifyQcl(); // QCL Verified（plan §8.3）：补丁版 FR 实跑过本钩=共存运行时确认
             String t = dict.get(s);
             if (t != null) {
                 bump(HITS, s);
@@ -97,6 +102,7 @@ public final class L10n {
                     while (!disabled) {
                         sleep(1500);
                         try { snapshot(f); } catch (Throwable e) { /* 遥测失败不崩游戏 */ }
+                        try { qclVerifyTimeout(); } catch (Throwable e) { }
                     }
                     try { snapshot(f); } catch (Throwable e) { }
                 }
@@ -122,6 +128,35 @@ public final class L10n {
                         : "|glyph=off");
         BANNER.add(line);
         System.out.println(line);
+    }
+
+    /** premain 字表探针判得第三方 CJK 字体补丁在场（注册序"补丁件后跑"侧的 Present 兜底）。 */
+    static void setFontPatchSuspected(int cjkChars) {
+        fontPatchSuspected = true;
+        banner("QCL|PRESENT@premain(font.txt cjk=" + cjkChars + ")|action=glyph-suppress");
+    }
+
+    static boolean fontPatchSuspected() { return fontPatchSuspected; }
+
+    /** Present+Compatible：QCL 字体腿在场且 FR 形状命中→本件只织词典腿；武装首调用转正。 */
+    static void qclCompatible(String cls, String via) {
+        qclPendingVerify = true;
+        qclVerifyDeadline = System.currentTimeMillis() + 30000;
+        banner("QCL|PRESENT@" + cls.replace('/', '.') + "|" + via + "|COMPATIBLE|action=dict-only");
+    }
+
+    /** 注册序危害自证（Q2 负对照钉）：Compatible 织成但 30s 无调用=钩被后跑的全量替换件吞了。 */
+    private static void qclVerifyTimeout() {
+        if (!qclPendingVerify || System.currentTimeMillis() < qclVerifyDeadline) return;
+        qclPendingVerify = false;
+        banner("QCL|UNVERIFIED|dict-calls=0@30s|suspect=hooks-overwritten-by-later-transformer"
+                + "|fix=list-this-agent-AFTER-font-agent-on-cmdline");
+    }
+
+    private static synchronized void verifyQcl() {
+        if (!qclPendingVerify) return;
+        qclPendingVerify = false;
+        banner("QCL|VERIFIED|dict-leg-live-on-patched-FR|calls=" + CALLS.get());
     }
 
     static void banner(String msg) {

@@ -44,6 +44,24 @@ public final class L10nAgent {
                 inst.appendToSystemClassLoaderSearch(new JarFile(res));
                 L10n.banner("res-appended=" + res);
             }
+            // QCL 三态 · Present（plan §8.3/§10.7"既有字体补丁已供给字形资源"）：
+            // 注册序兜底——若第三方补丁件先注册（其 transformer 后跑吃我们的输出），
+            // 字节侧字面量探测不到，改在 premain 探 font.txt 字表：原版 ~152 字符纯拉丁，
+            // QCL=4064（案卷④ C2）；CJK(>255) 字符 >100 即判补丁在场→字形腿全程抑制。
+            try {
+                java.io.InputStream fin = ClassLoader.getSystemResourceAsStream("font.txt");
+                if (fin != null) {
+                    java.io.ByteArrayOutputStream bo = new java.io.ByteArrayOutputStream();
+                    byte[] tmp = new byte[8192];
+                    int r;
+                    while ((r = fin.read(tmp)) > 0) bo.write(tmp, 0, r);
+                    fin.close();
+                    String t = new String(bo.toByteArray(), java.nio.charset.Charset.forName("UTF-8"));
+                    int cjk = 0;
+                    for (int i = 0; i < t.length(); i++) if (t.charAt(i) > 255) cjk++;
+                    if (cjk > 100) L10n.setFontPatchSuspected(cjk);
+                }
+            } catch (Throwable f) { /* 探针失败不致命：transform 侧 /font/glyph_* 字面量仍是主判据 */ }
             // 字形腿门控（plan §7.2/§7.5）：配置可关；资源（boot/a 或 res 注入）在场才替换渲染核
             String g = cfg.get("glyph");
             if (g != null && g.equals("off")) {
