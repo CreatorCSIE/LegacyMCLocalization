@@ -110,9 +110,15 @@ public final class L10n {
         System.out.println("L10N|premain|mode=" + mode + "|entries=" + m.size());
     }
 
-    static void recordFr(String cls, String drawA, String drawB, String width, String split) {
+    static void recordFr(String cls, String drawA, String drawB, String width, String split,
+            boolean glyph, FrTransformer.Shape shape) {
         String line = "L10N|FR|" + cls.replace('/', '.') + "|draw=" + drawA + "/" + drawB
-                + "|width=" + width + (split == null ? "" : "|split=" + split);
+                + "|width=" + width + (split == null ? "" : "|split=" + split)
+                + (glyph ? "|glyph=tex:" + shape.coreTex + ",buf:" + shape.bufName
+                        + ",base:" + shape.coreBase() + ",widths:" + shape.intTableName
+                        + ",charset:" + shape.charsetOwner + "." + shape.charsetName
+                        + ",uploader:" + shape.uploaderOwner + "." + shape.uploaderName
+                        : "|glyph=off");
         BANNER.add(line);
         System.out.println(line);
     }

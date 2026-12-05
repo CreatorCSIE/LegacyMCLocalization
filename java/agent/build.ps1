@@ -1,4 +1,4 @@
-# LegacyMCLocalization 原型 agent 构建（JDK8 javac+jar，无 Maven/Gradle，续 MCWorldAgent 纪律）
+﻿# LegacyMCLocalization 原型 agent 构建（JDK8 javac+jar，无 Maven/Gradle，续 MCWorldAgent 纪律）
 # 产物：out/agent/l10n-agent.jar（out/ 为 gitignore 区）。可复跑。
 $ErrorActionPreference = "Stop"
 $AgentDir = $PSScriptRoot
@@ -7,11 +7,14 @@ $Jdk8 = if ($env:JDK8_HOME) { $env:JDK8_HOME } else { "C:\Program Files\Java\jdk
 $Javac = "$Jdk8\bin\javac.exe"; $Jar = "$Jdk8\bin\jar.exe"
 $Asm = "$AgentDir\libs\asm-9.7.jar"
 if (-not (Test-Path $Asm)) { throw "ASM missing: $Asm" }
+# LWJGL 仅供 GlyphEngine 编译期引用（运行期与游戏同 system CL），jar 不入库
+$Lwjgl = Join-Path ([Environment]::GetFolderPath('ApplicationData')) ".attic\bin\lwjgl.jar"
+if (-not (Test-Path $Lwjgl)) { throw "LWJGL missing: $Lwjgl" }
 $Src = Get-ChildItem "$AgentDir\src\com\legacymc\l10n\*.java" | ForEach-Object { $_.FullName }
 $Out = "$RepoRoot\out\agent"
 New-Item -ItemType Directory -Force "$Out\classes" | Out-Null
 
-& $Javac -encoding UTF-8 -source 8 -target 8 -cp $Asm -d "$Out\classes" $Src
+& $Javac -encoding UTF-8 -source 8 -target 8 -cp "$Asm;$Lwjgl" -d "$Out\classes" $Src
 if ($LASTEXITCODE -ne 0) { throw "javac failed" }
 
 # ASM 不拷副本：manifest Boot-Class-Path 按 agent jar 位置相对解析直指 java/agent/libs/

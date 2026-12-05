@@ -40,6 +40,8 @@ def main():
     ap.add_argument('--dicts', default='dicts')
     ap.add_argument('--out', default=os.path.join('out', 'phase0', 'live', 'm2c'))
     ap.add_argument('--qcl-sj', default=None, help='QCL cn_b173 资产目录（sj.class 渲染器暂借）')
+    ap.add_argument('--native', action='store_true',
+                    help='Phase 1 原生路线：res jar 只含 glyph 页+sizes（不写 font.txt、不借 sj.class）')
     a = ap.parse_args()
     if not os.path.exists(a.jar):
         sys.exit('1.1 jar not found: %s' % a.jar)
@@ -47,6 +49,23 @@ def main():
     zf = zipfile.ZipFile(a.jar)
     pages = [n for n in zf.namelist() if n.startswith('font/glyph_') and n.endswith('.png')]
     sizes = zf.read('font/glyph_sizes.bin')
+    if a.native:
+        # Phase 1 原生路线（plan §7.2/§7.4）：直码点索引，无 font.txt 槽位层、无 QCL sj 借道
+        os.makedirs(os.path.join(a.out, 'font'), exist_ok=True)
+        with open(os.path.join(a.out, 'font', 'glyph_sizes.bin'), 'wb') as f:
+            f.write(sizes)
+        for n in pages:
+            with open(os.path.join(a.out, n), 'wb') as f:
+                f.write(zipfile.ZipFile(a.jar).read(n))
+        resjar = os.path.join(a.out, 'l10n-glyph-res.jar')
+        with zipfile.ZipFile(resjar, 'w', zipfile.ZIP_DEFLATED) as j:
+            j.write(os.path.join(a.out, 'font', 'glyph_sizes.bin'), 'font/glyph_sizes.bin')
+            for n in pages:
+                j.write(os.path.join(a.out, n), n)
+        print('native res jar: %d pages + sizes -> %s (%dKB)' %
+              (len(pages), resjar, os.path.getsize(resjar) // 1024))
+        zf.close()
+        return
     keep, orig_body = read_font_txt(zf)
     zf.close()
 

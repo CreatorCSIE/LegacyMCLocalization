@@ -22,6 +22,16 @@ public final class L10nAgent {
                 inst.appendToSystemClassLoaderSearch(new JarFile(res));
                 L10n.banner("res-appended=" + res);
             }
+            // 字形腿门控（plan §7.2/§7.5）：配置可关；资源（boot/a 或 res 注入）在场才替换渲染核
+            String g = cfg.get("glyph");
+            if (g != null && g.equals("off")) {
+                L10n.banner("glyph=off(config)");
+            } else if (GlyphEngine.class.getResource("/font/glyph_sizes.bin") != null) {
+                GlyphEngine.setEnabled(true);
+                L10n.banner("glyph=on");
+            } else {
+                L10n.banner("glyph=off(glyph_sizes.bin absent)");
+            }
             inst.addTransformer(new FrTransformer());
             L10n.banner("agent-attached transformers=1 jvm=" + System.getProperty("java.version")
                     + " lf.version=" + System.getProperty("lf.version", "?"));
