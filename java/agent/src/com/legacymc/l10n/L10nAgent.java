@@ -8,7 +8,10 @@ import java.util.jar.JarFile;
 /**
  * LegacyMCLocalization 原型 agent（Phase 0 案卷④ M1）。
  * 硬约束（案卷⑥ §3.3）：全部类具名包——默认包撞 Mojang 签名件 = SecurityException。
- * 用法：-javaagent:l10n-agent.jar=dict=<词典tsv绝对路径>,log=<misslog绝对路径>,mode=shadow|zh[,res=<注入jar>]
+ * 用法：-javaagent:l10n-agent.jar=[config=<properties文件绝对路径>,]dict=<词典tsv>,log=<misslog>,
+ *       mode=shadow|zh[,res=<注入jar>][,glyph=off]
+ * 配置化（plan §5.2 AgentConfig，Phase 1）：config= 指向 UTF-8 key=value 行文件（键同名，# 注释），
+ * 命令行键优先覆盖文件键；值不做转义语义（Windows 路径原样）；文件缺失/损坏=fail-open 停用。
  * 戒律：任何异常 = 永久 fail-open 停用（回退纯英文），绝不崩渲染。
  */
 public final class L10nAgent {
@@ -16,6 +19,25 @@ public final class L10nAgent {
     public static void premain(String args, Instrumentation inst) {
         try {
             Map<String, String> cfg = parse(args);
+            String cfgPath = cfg.get("config");
+            if (cfgPath != null && !cfgPath.isEmpty()) {
+                // 自研行解析（禁 java.util.Properties——其反斜杠转义会吃掉 Windows 路径）
+                java.io.BufferedReader r = new java.io.BufferedReader(new java.io.InputStreamReader(
+                        java.nio.file.Files.newInputStream(new java.io.File(cfgPath).toPath()),
+                        java.nio.charset.Charset.forName("UTF-8")));
+                try {
+                    String line;
+                    while ((line = r.readLine()) != null) {
+                        line = line.trim();
+                        if (line.isEmpty() || line.startsWith("#") || line.startsWith("!")) continue;
+                        int eq = line.indexOf('=');
+                        if (eq <= 0) continue;
+                        String key = line.substring(0, eq).trim();
+                        if (!cfg.containsKey(key)) cfg.put(key, line.substring(eq + 1).trim());
+                    }
+                } finally { r.close(); }
+                L10n.banner("config-file=" + cfgPath);
+            }
             L10n.init(cfg);
             String res = cfg.get("res");
             if (res != null && !res.isEmpty()) {

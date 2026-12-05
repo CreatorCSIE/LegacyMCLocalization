@@ -111,8 +111,9 @@ public final class L10n {
     }
 
     static void recordFr(String cls, String drawA, String drawB, String width, String split,
-            boolean glyph, FrTransformer.Shape shape) {
-        String line = "L10N|FR|" + cls.replace('/', '.') + "|draw=" + drawA + "/" + drawB
+            boolean glyph, FrTransformer.Shape shape, String profile) {
+        String line = "L10N|FR|" + cls.replace('/', '.') + "|profile=" + profile
+                + "|draw=" + drawA + "/" + drawB
                 + "|width=" + width + (split == null ? "" : "|split=" + split)
                 + (glyph ? "|glyph=tex:" + shape.coreTex + ",buf:" + shape.bufName
                         + ",base:" + shape.coreBase() + ",widths:" + shape.intTableName

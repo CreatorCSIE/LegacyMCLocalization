@@ -61,12 +61,24 @@ public final class FrTransformer implements ClassFileTransformer {
             Shape shape = new Shape();
             new ClassReader(buf).accept(shape, 0);
             if (!shape.isFr()) return null;
-            boolean glyph = GlyphEngine.isEnabled() && shape.glyphReady();
+            // 幂等（plan §8.4）：字节已引用本件门面=已织入过（重转换/双注册场景）→ 跳过防双钩双译
+            if (shape.woven) {
+                L10n.banner("already-woven skip=" + name.replace('/', '.'));
+                return null;
+            }
+            // 兼容 profile（plan §4.2/§6.7，Phase 1 MVP=仅 §-带）：渲染核引导符探测定带
+            if (shape.fmtAmp && !shape.fmtSection) {
+                L10n.banner("PROFILE|" + name.replace('/', '.')
+                        + "|band=amp(Classic/Infdev)|action=gated");
+                return null;
+            }
+            String profile = shape.fmtSection ? "beta-§" : "unknown";
+            boolean glyph = GlyphEngine.isEnabled() && shape.fmtSection && shape.glyphReady();
             ClassWriter cw = new ClassWriter(null, ClassWriter.COMPUTE_MAXS);
             HookWeaver hw = new HookWeaver(cw, name, shape, glyph);
             new ClassReader(buf).accept(hw, 0);
             if (glyph) FR_INFO.put(name, shape.frInfo());
-            L10n.recordFr(name, hw.drawA, hw.drawB, hw.width, hw.split, glyph, shape);
+            L10n.recordFr(name, hw.drawA, hw.drawB, hw.width, hw.split, glyph, shape, profile);
             return cw.toByteArray();
         } catch (Throwable t) {
             L10n.fatal("transform:" + name, t);
@@ -95,6 +107,10 @@ public final class FrTransformer implements ClassFileTransformer {
         String ctorDesc;
         private String lastGetfieldI;
         private String lastGetstaticStrOwner, lastGetstaticStrName;
+        // profile/幂等探测
+        boolean woven;
+        boolean fmtSection; // 核内 SIPUSH 167（§-带：Beta/RC）
+        boolean fmtAmp;     // 核内 BIPUSH 38（&-带：Classic/Infdev）
 
         Shape() { super(Opcodes.ASM9); }
 
@@ -110,12 +126,25 @@ public final class FrTransformer implements ClassFileTransformer {
             if (pub && "(Ljava/lang/String;)I".equals(desc)) width = true;
             if ("(Ljava/lang/String;IIIZ)V".equals(desc)) { core = true; coreName = name; return new CoreScan(); }
             if ("<init>".equals(name)) { ctorDesc = desc; return new CtorScan(); }
-            if (fmtTable) return null;
-            return new MethodVisitor(Opcodes.ASM9) {
-                public void visitLdcInsn(Object cst) {
-                    if (FMT_TABLE.equals(cst)) fmtTable = true;
-                }
-            };
+            return new Scan();
+        }
+
+        /** 通用面：幂等标记 + 格式码表 ldc。 */
+        class Scan extends MethodVisitor {
+            Scan() { super(Opcodes.ASM9); }
+
+            void noteInvoke(int op, String owner) {
+                if (op == Opcodes.INVOKESTATIC
+                        && (owner.equals(FACADE) || owner.equals(ENGINE))) woven = true;
+            }
+
+            public void visitLdcInsn(Object cst) {
+                if (FMT_TABLE.equals(cst)) fmtTable = true;
+            }
+
+            public void visitMethodInsn(int op, String owner, String name, String desc, boolean itf) {
+                noteInvoke(op, owner);
+            }
         }
 
         boolean isFr() { return intTable && drawPair >= 2 && width && core && fmtTable; }
@@ -178,12 +207,12 @@ public final class FrTransformer implements ClassFileTransformer {
                     uploaderOwner, uploaderName);
         }
 
-        /** 渲染核扫描：tex/buf/charset 钉位 + 格式码表 ldc（核内唯一 ldc 面）。 */
-        final class CoreScan extends MethodVisitor {
-            CoreScan() { super(Opcodes.ASM9); }
+        /** 渲染核扫描：tex/buf/charset 钉位 + 格式码表 ldc + §/& 引导符定带。 */
+        final class CoreScan extends Scan {
 
-            public void visitLdcInsn(Object cst) {
-                if (FMT_TABLE.equals(cst)) fmtTable = true;
+            public void visitIntInsn(int op, int val) {
+                if (op == Opcodes.SIPUSH && val == 167) fmtSection = true;
+                if (op == Opcodes.BIPUSH && val == 38) fmtAmp = true;
             }
 
             public void visitFieldInsn(int op, String owner, String name, String desc) {
@@ -197,6 +226,7 @@ public final class FrTransformer implements ClassFileTransformer {
             }
 
             public void visitMethodInsn(int op, String owner, String name, String desc, boolean itf) {
+                super.visitMethodInsn(op, owner, name, desc, itf);
                 if (op == Opcodes.INVOKESTATIC && "org/lwjgl/opengl/GL11".equals(owner)
                         && "glBindTexture".equals(name) && "(II)V".equals(desc)) {
                     if (coreTex == null && lastGetfieldI != null) coreTex = lastGetfieldI;
@@ -215,10 +245,10 @@ public final class FrTransformer implements ClassFileTransformer {
         String ownerName;
 
         /** ctor 扫描：纹理上传器方法钉位。 */
-        final class CtorScan extends MethodVisitor {
-            CtorScan() { super(Opcodes.ASM9); }
+        final class CtorScan extends Scan {
 
             public void visitMethodInsn(int op, String owner, String name, String desc, boolean itf) {
+                super.visitMethodInsn(op, owner, name, desc, itf);
                 if (op == Opcodes.INVOKEVIRTUAL && "(Ljava/awt/image/BufferedImage;)I".equals(desc)
                         && uploaderName == null) {
                     uploaderOwner = owner; uploaderName = name;
