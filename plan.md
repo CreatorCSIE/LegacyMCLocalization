@@ -3,7 +3,7 @@
 > **Project:** LegacyMCLocalization  
 > **Full Name:** Legacy Minecraft Localization Agent  
 > **Status:** Early Development  
-> **Plan Version:** Draft 0.1  
+> **Plan Version:** Draft 0.2  
 > **Last Updated:** 2026-12-05  
 > **License:** GNU General Public License v3.0
 
@@ -132,7 +132,7 @@ Where practical, the affected localization subsystem should enter a permanently 
 
 ### 2.4 Atomic Hook Activation
 
-The proposed rendering architecture requires two cooperating operations:
+The rendering architecture requires two cooperating operations:
 
 - Text replacement.
 - String-width calculation.
@@ -140,6 +140,8 @@ The proposed rendering architecture requires two cooperating operations:
 They must not be activated independently when doing so could produce inconsistent layouts.
 
 The agent should validate both hook installations before enabling the complete localization path.
+
+Phase 0 live verification confirmed the importance of the width leg: localized width handling must follow the translated string rather than continue using the original English width.
 
 If either hook cannot be installed or verified, the compatibility profile should remain disabled or fall back to a safe rendering-only mode only when that mode has been explicitly proven not to cause layout inconsistencies.
 
@@ -179,9 +181,11 @@ Original JAR files and their SHA-1 values form the primary evidence baseline for
 
 Readable source trees may be used for structural comparison, but they must not replace the original JAR as the authoritative source for bytecode claims.
 
+Detailed Phase 0 evidence is maintained in the corresponding case files under `docs/research/phase0/`. This plan records conclusions and decisions rather than duplicating the complete investigation records.
+
 ### 3.2 Initial Static Investigation
 
-The first rendering-entry investigation covers 13 representative versions:
+The initial rendering-entry investigation covered 13 representative versions:
 
 - Classic c0.27_st
 - Classic c0.30-c
@@ -197,17 +201,21 @@ The first rendering-entry investigation covers 13 representative versions:
 - Beta 1.9-pre6
 - Release 1.1
 
-The initial static investigation identified a common rendering shape across all 13 samples.
+The static investigation identified a common rendering shape across all 13 samples.
 
 The relevant public rendering methods receive a complete `String` before entering the character-processing loop.
 
-This supports the proposed rendering-entry interception strategy.
+Live verification subsequently confirmed the rendering-entry strategy in:
 
-However, static compatibility does not establish runtime compatibility. Live verification remains mandatory.
+- Beta b1.7.3
+- Beta 1.9-pre6
+- Release 1.0.0-rc1
+
+This establishes live evidence for the representative versions listed above. It does not imply that all 13 statically investigated versions have completed live verification.
 
 ### 3.3 Important Findings
 
-The first investigation established several important facts:
+The investigations established the following findings:
 
 - Classic and Infdev use `&` as the formatting-code introducer.
 - Beta and later samples use `§`.
@@ -217,28 +225,40 @@ The first investigation established several important facts:
 - Infdev 20100327 has a display-list implementation limited to the original 0–255 character range.
 - GUI centering and button rendering may calculate string width before calling the actual drawing method.
 - A drawing-only hook is therefore insufficient to guarantee correct localized alignment.
+- The injection face has different language-resource characteristics across the investigated generations:
+  - Classic c0.30-c and Infdev: 0 language files; visible strings are hardcoded through `ldc` strings.
+  - Beta b1.7.3: 2 language files (`en_US` and `stats_US`), English-only.
+  - Release 1.1: 56 language files.
+- The Java 1.1 language data is used as a dictionary bridge and control anchor for Z1 derivation. It is not a runtime language-resource dependency of early versions. The dictionary hook and glyph path do not need to load `lang/` resources from the injection face.
 
-### 3.4 Current Hypotheses
+The language-file distinction is important to the multilingual architecture: the availability of additional Java 1.1 language data is independent of QCL's runtime language or font-resource mechanism.
+
+### 3.4 Current Hypotheses and Evidence Status
 
 | ID | Hypothesis | Current status |
 |---|---|---|
-| H1 | A stable complete-string rendering observation point exists across supported generations | Static side provisionally supported; live verification pending |
-| H2 | Java 1.1-derived dictionaries provide useful coverage for older-era strings | To Verify |
-| H3 | Localized string width can be made consistent throughout the rendering pipeline | Risk confirmed; proposed dual-hook solution pending |
-| H4 | Dynamically appended resources can be discovered through the game's resource-loading path | To Verify |
-| H5 | LegacyMCLocalization can coexist with QCL without interference | To Verify |
+| H1 | A stable complete-string rendering observation point exists across supported generations | Confirmed live in b1.7.3, b1.9-pre6, and 1.0.0-rc1 |
+| H2 | Java 1.1-derived dictionaries provide useful coverage for older-era strings | Z1 hit-rate investigation completed; measured coverage is recorded in the case file. No broader coverage claim is made here |
+| H3 | Localized string width can be made consistent throughout the rendering pipeline | Confirmed live: the width leg follows the translated width |
+| H4 | Dynamically supplied resources can be discovered through the game's resource-loading path | Confirmed on desktop for boot/a shadowing and appended-resource visibility; Applet launch form remains open |
+| H5 | LegacyMCLocalization can coexist with QCL and other agents without interference | Three-version co-run observed with zero interference; medium confidence, not a controlled test |
+
+H4 is specifically a desktop result. It must not be generalized to the Applet launch form until that form is tested.
+
+H5 is an observation, not a universal coexistence guarantee. Transformer ordering and version-specific interactions remain relevant.
 
 ### 3.5 Evidence Status Terminology
 
 All technical claims should use explicit status labels:
 
 - **Confirmed:** Supported by reproducible source inspection or runtime evidence.
+- **Observed:** Seen during a test or co-run, but not established as a controlled or universal result.
 - **To Verify:** A hypothesis that has not yet been sufficiently tested.
 - **Proposed:** A planned implementation without sufficient validation.
 - **Deferred:** Intentionally postponed.
 - **Rejected:** Investigated and determined unsuitable.
 
-The project must not silently convert a proposed solution into a confirmed capability.
+The project must not silently convert a proposed solution or limited observation into a confirmed general capability.
 
 ---
 
@@ -248,7 +268,7 @@ The project must not silently convert a proposed solution into a confirmed capab
 
 Compatibility detection must not rely on obfuscated class names or method names.
 
-The proposed fingerprint combines:
+The fingerprint combines:
 
 - Class structure.
 - Field types.
@@ -291,7 +311,7 @@ Where appropriate, fingerprint data may be associated with the version registry 
 
 ### 4.3 Support Levels
 
-The project should use the following compatibility levels:
+The project uses the following compatibility levels:
 
 | Level | Meaning |
 |---|---|
@@ -334,7 +354,7 @@ Both projects may share research methods and compatible external metadata format
 
 ### 5.2 Proposed Runtime Components
 
-The initial architecture is divided into the following modules:
+The logical architecture is divided into the following modules:
 
 ```text
 LegacyMCLocalization
@@ -374,13 +394,13 @@ LegacyMCLocalization
     └── font metadata
 ```
 
-This is a logical module layout. The final package structure may change after the Phase 0 implementation findings.
+This is a logical module layout. The final package structure may change after implementation findings.
 
 ### 5.3 Rendering Hook
 
-The proposed primary hook is located at the earliest stable point where the complete visible string is available.
+The primary hook is located at the earliest stable point where the complete visible string is available.
 
-The current preferred candidates are the public drawing wrappers for:
+The preferred candidates are the public drawing wrappers for:
 
 - `drawStringWithShadow`
 - `drawString`
@@ -412,7 +432,9 @@ drawString("Options", X, Y)
 
 If only the drawing method is intercepted, the text may be translated while retaining the original English width.
 
-The proposed solution is to apply the same localization decision to both drawing and width calculation.
+The implementation therefore applies the same localization decision to both drawing and width calculation.
+
+Live verification confirmed that the width leg must follow the translated string's width.
 
 The width method must also preserve the game's original formatting-code handling.
 
@@ -427,7 +449,7 @@ The implementation should avoid:
 - Applying different formatting-code rules between the two paths.
 - Enabling one hook while the other is known to be incompatible.
 
-The exact mechanism for sharing translation results remains an implementation decision to be validated.
+The exact mechanism for sharing translation results remains an implementation decision.
 
 ### 5.6 Runtime Diagnostics
 
@@ -450,7 +472,7 @@ Diagnostics should remain lightweight and should not significantly affect render
 
 ### 6.1 Dictionary Sources
 
-The initial dictionary system uses three logical layers:
+The dictionary system uses three logical layers:
 
 - Z1: Automatically derived language entries.
 - Z2: Manually translated entries for ambiguous or version-drifted text.
@@ -460,7 +482,7 @@ This structure separates mechanically reusable translations from manually mainta
 
 ### 6.2 Z1: Java 1.1 Language Snapshot
 
-The Java 1.1 official language resources serve as the initial dictionary baseline.
+The official Java 1.1 language resources serve as the initial dictionary baseline.
 
 The generation process should:
 
@@ -474,15 +496,17 @@ The generation process should:
 
 The dictionary is based on text values rather than resource keys.
 
-### 6.3 Matching Categories
+The Java 1.1 language snapshot is a derivation source and control anchor. It is not a runtime `lang/` dependency for early versions.
+
+### 6.3 Matching Categories and Runtime Gating
 
 Z1 entries are classified into three categories.
 
 **Exact**
 
-The observed era string is byte-identical to the `en_US` value of a Java 1.1 key.
+The English source values are identical.
 
-The target-language value of that key can then be used automatically — provided no other key shares the same `en_US` value with a different target value (otherwise the entry falls into Ambiguous).
+The target-language value can be used automatically when the mapping is unambiguous.
 
 **Normalized**
 
@@ -499,6 +523,14 @@ Multiple source entries share the same English value but produce different targe
 Ambiguous entries must not automatically select the first matching value.
 
 They should be placed into a manual Z2 review queue.
+
+The runtime dictionary loader applies an explicit classification gate:
+
+- `OK` and `SHADOW` rows may enter the runtime dictionary.
+- `AMBIGUOUS` rows are excluded.
+- `PLACEHOLDER-MISMATCH` rows are excluded.
+
+This prevents unresolved or invalid mappings from leaking into runtime localization.
 
 ### 6.4 Z2: Manual Corrections
 
@@ -528,7 +560,7 @@ Entries should be collected through actual runtime observations rather than an u
 
 Certain strings must remain unchanged.
 
-The initial exclusion categories include:
+The exclusion categories include:
 
 - Splash text and its variants.
 - Easter-egg strings.
@@ -537,7 +569,10 @@ The initial exclusion categories include:
 - URLs.
 - Placeholder-only content.
 - Randomized formatting sequences.
+- Editable `GuiTextField` initial values where editing-state rendering produces composite strings.
 - Other strings explicitly designated as non-localizable.
+
+The editable-field exclusion is implemented through key-based removal using `DNT_KEYS` in the Z1 derivation pipeline. It is intended to prevent inconsistent translation of editable initial values and their focused-state composite renderings.
 
 Formatting placeholders such as `%s`, `%1$s`, and `%d` must remain intact.
 
@@ -562,7 +597,21 @@ Additional behavior:
 - Multiple formatting codes must retain their original order and behavior.
 - Width calculation must ignore formatting codes in the same manner as the original game.
 
-### 6.8 Miss Logging
+The Classic / Infdev `&`-band implementation must account for the selected Unicode width architecture: direct indexing into the 65536-entry width table, rather than a QCL-style 256-to-4096 slot expansion.
+
+### 6.8 Composite-String Countermeasures
+
+Composite strings can be produced by GUI code before reaching the rendering hook.
+
+The current investigation defines four countermeasure approaches, A/B/C/D.
+
+D is a longest-key segment-replacement fallback for static concatenation surfaces, such as slider labels and hint lines.
+
+The editable-field flicker case is handled separately through Z3b key exclusion. D is not a replacement for that DNT decision.
+
+The broader use of D for static concatenation surfaces remains an open Phase 1 coverage decision. It must not be treated as a universally enabled translation rule without further validation.
+
+### 6.9 Miss Logging
 
 Dictionary misses are important research data.
 
@@ -579,7 +628,7 @@ Repeated strings should be aggregated rather than producing an unbounded log for
 
 Miss logs become the primary input for Z2 and Z3a expansion.
 
-### 6.9 Dictionary Reproducibility
+### 6.10 Dictionary Reproducibility
 
 Dictionary generation should be reproducible.
 
@@ -590,7 +639,10 @@ The project should retain:
 - Normalization rules.
 - Matching classifications.
 - Manual overrides.
+- DNT key definitions and audit information.
 - Generated dictionary version.
+
+The prototype dictionary pipeline is reproducible through the project scripts. The current Z1 derivation applies DNT key removal, and the generated dictionary is regenerated with that exclusion applied.
 
 The project must not redistribute official Minecraft JAR files or extracted proprietary assets as part of its release.
 
@@ -613,65 +665,82 @@ Historical Minecraft font implementations have different limitations in:
 
 Font integration is therefore a separate subsystem from dictionary replacement.
 
-### 7.2 Initial Reference
+### 7.2 Architecture Decision: Native Java 1.1 Unicode Path
 
-The initial research baseline includes:
+The selected implementation route is to backport the native Java 1.1 Unicode rendering path into the injection face.
 
-- Official Java 1.1 font resources.
-- `glyph_XX.png` Unicode pages.
-- `glyph_sizes.bin`.
-- Existing QCL Chinese glyph resources.
-- Historical font implementation differences.
+QCL is retained as a research reference, particularly for its full-16px rendering correction, and as a coexistence detection target. Its virtual slot-table mechanism is not the selected glyph architecture.
 
-The initial QCL-related reference is useful for research, but its implementation details must not be assumed to be compatible with every target version.
+The chosen target shape is:
 
-### 7.3 Glyph Resource Integration
+- Direct code-point indexing into `glyph_sizes.bin[65536]`, following Java 1.1's `e[char]` model.
+- On-demand Unicode page loading keyed by `char >> 8`.
+- Page resource naming in the form `/font/glyph_%02X.png`.
+- Each page is 256×256 pixels, containing a 16×16 grid of 16×16-pixel glyph cells.
+- Full 16-pixel glyph rendering rather than the official 1.0/1.1 half-scale display behavior.
 
-The proposed font integration path is:
+The full-16px rendering correction is informed by the QCL reference implementation. The selected implementation uses the native Java 1.1 page and width model rather than adopting QCL's slot-table mechanism.
 
-1. Identify the active font implementation.
-2. Determine its character-range limitations.
-3. Determine how glyph widths are obtained.
-4. Determine how glyph textures are loaded.
-5. Provide the required glyph resources.
-6. Ensure the game's actual rendering path can discover those resources.
-7. Verify that width calculation and glyph rendering agree.
+### 7.3 Glyph Resource and Coverage Model
 
-The existence of a Unicode texture page alone does not prove that the game can use it.
+The native Java 1.1 path uses direct indexing across a 65536-entry width table and does not impose QCL's 4096-slot budget.
+
+The official Java 1.1 font asset set contains 222 Unicode glyph pages and its corresponding `glyph_sizes.bin`.
+
+The page set covers the BMP scripts represented by the official Java 1.1 language resources. This does not mean that every Unicode code point or every script is supported.
+
+Glyph pages are loaded on demand using the high byte of the character value:
+
+```text
+page = char >> 8
+resource = /font/glyph_%02X.png
+```
+
+The implementation must ensure that the game's actual font rendering path can discover the required resources and that width lookup agrees with rendered glyphs.
+
+If a required page is absent from the official 222-page set, a self-authored bitmap page may be supplied. Missing pages must be skipped safely without crashing the game.
 
 ### 7.4 Width Resolution
 
-The width system must account for:
+The chosen width model is the 65536-entry direct-index table following Java 1.1's `e[char]` model.
+
+The implementation must account for:
 
 - Existing ASCII widths.
-- Newly introduced glyph widths.
+- Width values for newly available glyphs.
 - Formatting-code skipping.
 - Version-specific width behavior.
-- Existing width-table initialization.
+- Width-table initialization.
 - Character ranges beyond the original 256-entry table.
+- Consistency between the width calculation and the actual glyph rendering path.
 
-The proposed 256-to-4096 width-table expansion is a research direction, not a universal implementation guarantee.
+The previously investigated 256-to-4096 width-table expansion belongs to QCL's slot-table approach and is no longer the project's implementation direction.
 
-The correct solution may differ between early Infdev and later font implementations.
+The selected architecture does not use a `font.txt` slot budget.
 
 ### 7.5 Resource Loading
 
-The project proposes using:
+Phase 0 established that resource visibility and resource shadowing are different behaviors.
 
-`Instrumentation.appendToSystemClassLoaderSearch()`
+`Instrumentation.appendToSystemClassLoaderSearch()` makes appended resources visible, but does not shadow same-named resources already present in the game JAR. The game JAR remains earlier in the classpath.
 
-to make additional resources available through an appended JAR.
+The selected desktop resource channel for shadowing existing game resources is:
 
-However, the following must be verified independently:
+`-Xbootclasspath/a`
 
-- The class loader used by the agent.
-- The class loader used by the game.
-- The resource lookup path used by the game.
-- Whether `getResourceAsStream()` can discover appended resources.
-- Whether `getResource()` can discover appended resources.
-- Whether the game uses cached or preloaded resource references.
+The relevant behavior is:
 
-These questions are covered by Phase 0 investigation ⑥.
+- Appended system-class-loader resources are additive.
+- Existing game resources require a shadowing path.
+- Boot classpath append provides the required parent-first resource delegation for the tested desktop launch form.
+- Multiple boot/a entries can be stacked without conflict in the tested configuration.
+- Class shadowing through boot/a is not a substitute for transforming a game class.
+
+A boot-defined class cannot see game-domain classes across the relevant class-loader boundary. Replacing a game class's bytes must therefore use an ASM transformer.
+
+Transformer hooks remain the appropriate fallback when a read-point or game-class behavior must be changed.
+
+The Applet launch form remains unverified and is tracked as Phase 1 debt.
 
 ### 7.6 Font Compatibility Profiles
 
@@ -685,15 +754,19 @@ A font profile may contain:
 - Texture-page layout.
 - Formatting-code behavior.
 - Known limitations.
-- QCL compatibility information.
+- QCL detection and coexistence information.
 
-### 7.7 Text Direction Limitations
+### 7.7 Text Direction and Unicode Limitations
 
 Initial development focuses on left-to-right scripts.
 
-Full bidirectional layout and complex script shaping are not guaranteed.
+The current per-character rendering pipeline does not support surrogate-pair composition. Non-BMP characters are therefore unreachable through the selected path.
 
-Arabic, Hebrew, and similar scripts may require a substantially different text-layout solution.
+The implementation does not provide E0–F8 private-use glyph pages.
+
+Arabic and Hebrew page availability does not imply that shaping, joining, or bidirectional layout works. Full bidirectional layout and complex script shaping remain non-goals.
+
+The supported glyph range is consequently bounded by the selected per-character path and the available page set. Missing pages require self-authored bitmap resources; their absence must not crash rendering.
 
 ---
 
@@ -721,11 +794,11 @@ The project should support a configurable location for:
 
 The implementation must not assume that the game is always launched from a particular working directory.
 
-### 8.3 QCL Coexistence
+### 8.3 QCL Coexistence Detection
 
-QCL is an important existing reference implementation and coexistence target.
+QCL remains an important reference implementation and coexistence target, but it is no longer the selected glyph implementation route.
 
-The project should distinguish three states:
+The project should distinguish three detection states:
 
 **Present**
 
@@ -741,7 +814,9 @@ Runtime testing confirms that the expected font path actually uses the compatibl
 
 The presence of `sj.class` alone must not be interpreted as proof that the QCL patch is active or compatible.
 
-### 8.4 Coexistence Requirements
+Phase 0 obtained the Present-state detection material. Compatible and Verified detection logic remain unimplemented.
+
+### 8.4 Coexistence Requirements and Transformer Ordering
 
 The project should avoid:
 
@@ -751,9 +826,17 @@ The project should avoid:
 - Assuming that all QCL versions use identical implementation details.
 - Treating the absence of an obvious conflict as proof of compatibility.
 
-When a compatible QCL implementation is detected, LegacyMCLocalization should reuse the available glyph functionality where possible.
+When a compatible QCL implementation is detected, LegacyMCLocalization should reuse available functionality only where that reuse is supported by evidence. The selected native Java 1.1 Unicode path does not depend on QCL's slot-table mechanism.
 
 When compatibility cannot be established, the agent should prefer a safe disabled state over speculative modification.
+
+For multiple Java Agents, transformer registration order is semantically relevant:
+
+- Registration order determines weaving order.
+- The last registered transformer runs first for a given class.
+- Phase 1 idempotency and transformer coordination must account for this ordering.
+
+LegacyMCLocalization and MCWorldAgent prototypes co-ran on three versions with no observed interference. This remains a medium-confidence observation rather than a controlled compatibility result.
 
 ### 8.5 Relationship with MCWorldAgent
 
@@ -799,72 +882,95 @@ Phase completion means that its exit criteria have been satisfied, not merely th
 
 Investigations:
 
-| Investigation | Objective | Hypothesis |
+| Investigation | Objective | Result |
 |---|---|---|
-| ① Rendering Entry Shape Matrix | Identify stable complete-string rendering points | H1 |
-| ② Z1 Dictionary Hit Rate | Measure automatic dictionary coverage | H2 |
-| ③ Glyph Width Recalculation | Verify localized width behavior | H3 |
-| ④ Live Verification | Validate actual rendering and coexistence | H1 / H5 |
-| ⑤ String Pipeline Fidelity | Verify formatting and placeholder preservation | Supporting validation |
-| ⑥ ClassLoader Visibility | Verify appended resource discovery | H4 |
+| ① Rendering Entry Shape Matrix | Identify stable complete-string rendering points | Static 13-version investigation completed; live verification completed for b1.7.3, b1.9-pre6, and 1.0.0-rc1 |
+| ② Z1 Dictionary Hit Rate | Measure automatic dictionary coverage | Completed; measurement and detailed result are in the case file |
+| ③ Glyph Width Recalculation | Verify localized width behavior | Completed |
+| ④ Live Verification | Validate actual rendering and coexistence | Completed 2026-12-05, including M2b rework batch |
+| ⑤ String Pipeline Fidelity | Verify formatting and placeholder preservation | Static side completed; live matrix executed in ④: 6 PASS / 10 SKIP / 0 FAIL |
+| ⑥ ClassLoader Visibility | Verify appended resource discovery | Completed; resource shadowing behavior and selected desktop channel clarified |
 
-**Current status:**
+**Hypothesis results:**
 
-- Investigation ①: Static 13-version matrix completed.
-- H1: Static side provisionally supported; live verification pending.
-- H3: Layout-width risk confirmed; dual-hook solution proposed.
-- Investigations ②–⑥: Pending or incomplete.
+- H1: Confirmed live.
+- H2: Z1 hit-rate measurement completed; the measured result remains documented in the case file.
+- H3: Confirmed live; the width leg follows translated width.
+- H4: Confirmed on desktop for boot/a shadowing and appended-resource visibility. Applet launch form remains open.
+- H5: Three-version co-run observed without interference; medium confidence, not a controlled test.
+
+**Phase status:** Closed on 2026-12-05.
 
 **Exit criteria:**
 
 - The rendering observation point is verified in representative live versions.
 - Width handling has a validated implementation strategy.
 - Dictionary coverage has been measured.
-- Resource visibility has been tested.
-- QCL coexistence has a documented result.
-- Known limitations and unsupported versions are explicitly recorded.
+- Resource visibility and shadowing behavior have been tested.
+- QCL and multi-agent coexistence findings have been documented with appropriate confidence.
+- Known limitations and unsupported cases are explicitly recorded.
 
-Phase 0 does not require every hypothesis to succeed.
+Phase 0 does not require every hypothesis to succeed or every matrix row to pass.
 
-A failed hypothesis should produce an architectural adjustment rather than being concealed.
+A skipped test remains an explicit limitation or follow-up item. It must not be silently treated as a pass.
 
 ### Phase 1 — Minimum Viable Agent
 
-**Objective:** Implement the smallest functional runtime localization agent.
+**Objective:** Implement the smallest functional runtime localization agent using the Phase 0 architecture decisions.
 
 Planned work:
 
 - Establish project build structure.
+- Maintain reproducible builds through `java/agent/build.ps1`.
 - Implement `premain`.
 - Implement agent configuration.
 - Implement compatibility-profile selection.
 - Implement behavioral fingerprint matching.
-- Implement a minimal rendering hook.
-- Implement a minimal dictionary loader.
+- Implement rendering and width hooks as a coordinated activation unit.
+- Implement the native Java 1.1 Unicode rendering path backport.
+- Implement the 65536-entry direct-index width model.
+- Implement boot/a resource integration for the tested desktop launch form.
+- Implement the dictionary loader and its runtime classification gate.
+- Apply the Z3b DNT key exclusions.
 - Implement safe fallback behavior.
 - Produce runtime diagnostics.
+- Account for transformer registration and weaving order.
+- Resolve or explicitly gate the outstanding Classic / Infdev `&`-band and character-range behavior.
+- Continue Applet launch-form investigation.
+- Decide whether and where static composite-string fallback D should be applied.
+
+The current prototype agent build is reproducible through `java/agent/build.ps1`, producing `out/agent/l10n-agent.jar`. Its manifest resolves ASM through a relative Boot-Class-Path entry.
+
+Fail-open behavior has been live-verified: when ASM is missing, the agent emits one stderr line and the game continues with untouched English rendering.
+
+The current glyph page-strip compiler is production-line-verified. Its original `font.txt` layer must remain byte-order immutable; new layers may only be appended at the tail. The current QCL-oriented CJK append layer and slot guard are transitional and are to be removed when Phase 1 switches fully to the selected native Java 1.1 route.
 
 **Exit criteria:**
 
-At least one representative historical version can load the agent and demonstrate a translated string without modifying the original game JAR.
+At least one representative historical version can load the agent and demonstrate translated text with the selected glyph architecture, without modifying the original game JAR.
+
+The agent must preserve safe fallback behavior when required dependencies or compatibility conditions are missing.
 
 ### Phase 2 — Rendering and Font Integration
 
-**Objective:** Establish consistent translated rendering.
+**Objective:** Establish consistent translated rendering across the selected compatibility profiles.
 
 Planned work:
 
-- Implement the width hook.
+- Complete the coordinated drawing and width hooks.
 - Establish atomic hook activation.
-- Implement formatting-code handling.
-- Integrate the required glyph resources.
-- Implement width resolution for added glyphs.
+- Implement generation-aware formatting-code handling.
+- Complete the native Java 1.1 Unicode page-loading path.
+- Complete 65536-entry direct-index width handling.
+- Validate full-16px glyph rendering.
 - Validate centered text and GUI buttons.
-- Verify resource discovery.
+- Verify boot/a resource behavior on supported desktop launch forms.
+- Test missing-page handling and safe glyph fallback.
+- Validate transformer coexistence and idempotency.
 
 **Exit criteria:**
 
-Localized text displays correctly, and its calculated width agrees with the actual rendering behavior.
+Localized text displays correctly, and its calculated width agrees with the actual rendering behavior for the verified profiles.
 
 ### Phase 3 — Dictionary Pipeline
 
@@ -872,18 +978,21 @@ Localized text displays correctly, and its calculated width agrees with the actu
 
 Planned work:
 
-- Implement Java 1.1 language extraction.
-- Implement Exact / Normalized / Ambiguous classification.
+- Maintain Java 1.1 language extraction.
+- Maintain Exact / Normalized / Ambiguous classification.
+- Enforce runtime admission of only `OK` and `SHADOW` rows.
+- Keep `AMBIGUOUS` and `PLACEHOLDER-MISMATCH` rows out of the runtime dictionary.
 - Generate Z1 dictionaries.
-- Establish Z2 manual overrides.
-- Establish Z3a supplements.
-- Implement Z3b exclusions.
+- Maintain Z2 manual overrides.
+- Maintain Z3a supplements.
+- Maintain Z3b exclusions and DNT key audit.
 - Implement miss aggregation and export.
 - Record dictionary provenance.
+- Evaluate static composite-string fallback coverage.
 
 **Exit criteria:**
 
-A dictionary can be regenerated from documented source inputs and rules, with manual corrections applied deterministically.
+A dictionary can be regenerated from documented source inputs and rules, with manual corrections and exclusions applied deterministically.
 
 ### Phase 4 — Version Expansion
 
@@ -942,6 +1051,7 @@ The following should be tested:
 - Multiple rendering calls in the same frame.
 - Long text exceeding screen width.
 - Multiline text where supported.
+- Editable text fields and their focused-state rendering.
 
 ### 10.2 Formatting Tests
 
@@ -967,6 +1077,7 @@ Test cases should include:
 - Multiple placeholders.
 - Placeholders embedded in translated sentences.
 - Literal percent signs.
+- Placeholder-mismatch dictionary rows.
 
 The translation pipeline must not alter placeholder identity, ordering, or formatting semantics.
 
@@ -976,12 +1087,15 @@ Test cases should include:
 
 - ASCII.
 - Common Chinese characters.
-- Extended Unicode characters.
+- Extended Unicode characters within the supported BMP path.
 - Characters outside the original 256-entry range.
 - Mixed English and Chinese strings.
-- Non-BMP characters where the font implementation supports them.
+- Missing glyph pages.
+- Non-BMP input as an explicitly unsupported case.
 
-Unsupported characters should fail safely.
+The current per-character path does not support surrogate-pair composition. Non-BMP characters must not be treated as a supported rendering target.
+
+Unsupported characters or absent pages should fail safely.
 
 ### 10.5 Width Tests
 
@@ -993,6 +1107,7 @@ Compare:
 - Centered text positioning.
 - Button label positioning.
 - Formatting-code width behavior.
+- Width lookup through the 65536-entry direct-index table.
 
 The test must establish that the width calculation corresponds to the text actually drawn.
 
@@ -1001,13 +1116,17 @@ The test must establish that the width calculation corresponds to the text actua
 Verify:
 
 - Agent loading.
+- Reproducible agent build.
 - Fingerprint matching.
 - Hook installation.
+- Atomic activation of drawing and width paths.
 - Dictionary loading.
-- Resource loading.
+- Runtime dictionary classification gating.
+- Resource loading and shadowing.
 - Runtime miss logging.
 - Failure handling.
 - Subsystem disable behavior.
+- Missing-ASM fail-open behavior.
 - Normal game operation after localization failure.
 
 ### 10.7 Coexistence Tests
@@ -1019,6 +1138,11 @@ Test at least:
 - QCL detected as compatible.
 - QCL compatibility verified at runtime.
 - Existing font patch already supplying the required glyph resources.
+- Multiple Java Agents registered in different orders.
+- Transformer idempotency under repeated or overlapping transformation paths.
+- Co-run with MCWorldAgent on representative versions.
+
+The three-version co-run result is an existing observation with medium confidence. Future controlled tests are required before making a stronger general compatibility claim.
 
 ### 10.8 Regression Baseline
 
@@ -1031,6 +1155,8 @@ Every newly supported version should have a reproducible record containing:
 - Hook verification result.
 - Dictionary version.
 - Font configuration.
+- Resource-loading channel.
+- Transformer ordering where multiple agents are present.
 - Test results.
 - Known limitations.
 
@@ -1048,37 +1174,47 @@ Obfuscation, method restructuring, and font implementation changes may prevent a
 
 Localized text may be drawn using a width calculated from the original string.
 
-**Mitigation:** Implement and validate coordinated drawing and width hooks.
+**Mitigation:** Implement and validate coordinated drawing and width hooks. Phase 0 confirmed the width leg must follow translated width.
 
 ### 11.3 Incomplete Dictionary Coverage
 
 The Java 1.1 language snapshot may not cover historical strings or changed wording.
 
-**Mitigation:** Use miss logs and manually maintained Z2/Z3a supplements.
+**Mitigation:** Use miss logs and manually maintained Z2/Z3a supplements. The actual Z1 measurement remains documented in the Phase 0 case file; completion of the measurement must not be confused with universal dictionary coverage.
 
 ### 11.4 Ambiguous Translations
 
 Identical English strings may map to different target-language values.
 
-**Mitigation:** Do not automatically choose an arbitrary candidate.
+**Mitigation:** Do not automatically choose an arbitrary candidate. Exclude ambiguous rows from the runtime dictionary until manually resolved.
 
-### 11.5 Glyph Availability
+### 11.5 Glyph Availability and Unicode Boundaries
 
-A translated string may contain characters unsupported by the original font.
+A translated string may contain characters unsupported by the original font or absent from the available glyph-page set.
 
-**Mitigation:** Integrate additional glyph resources where technically feasible and maintain version-specific font profiles.
+The selected native Java 1.1 path has the following boundaries:
 
-### 11.6 ClassLoader Differences
+- The current per-character pipeline does not support surrogate-pair composition.
+- Non-BMP characters are unreachable through this path.
+- E0–F8 private-use pages are not provided.
+- Arabic and Hebrew page existence does not establish shaping or bidirectional layout support.
+- Missing pages outside the official 222-page set require self-authored bitmap resources.
 
-The agent and game may use different resource-loading paths.
+**Mitigation:** Use the native 65536-entry width model, load pages on demand, supply missing BMP pages where required, and skip unavailable pages safely without crashing. Do not claim universal Unicode support.
 
-**Mitigation:** Validate resource visibility before relying on dynamically appended font resources.
+### 11.6 ClassLoader and Resource Shadowing
 
-### 11.7 QCL Conflicts
+The agent and game may use different resource-loading paths. Appending a JAR to the system class loader makes resources visible but does not shadow same-named game resources.
 
-Existing font patches may already modify the same rendering or resource-loading paths.
+**Mitigation:** Use boot/a for tested desktop resource shadowing. Use transformers when game-class bytecode must be changed. Keep the Applet launch form open until independently verified.
 
-**Mitigation:** Use explicit detection, compatibility checks, and runtime verification.
+### 11.7 QCL and Multi-Agent Conflicts
+
+Existing font patches and other Java Agents may modify overlapping classes or resource paths. Transformer registration order affects weaving order.
+
+The existing three-version co-run had no observed interference, but it was not a controlled test.
+
+**Mitigation:** Maintain explicit QCL detection states, test transformer ordering, make transformations idempotent, and retain medium confidence for the current co-run observation.
 
 ### 11.8 Performance Overhead
 
@@ -1096,7 +1232,7 @@ Repeated dictionary lookups and miss logging may affect rendering performance.
 
 Historical font renderers were not designed for modern complex text shaping.
 
-**Mitigation:** Clearly document unsupported scripts and avoid claiming universal Unicode support.
+**Mitigation:** Clearly document unsupported scripts and avoid claiming universal Unicode support. Arabic and Hebrew glyph-page availability alone does not imply correct shaping or bidirectional layout.
 
 ### 11.10 Unsupported or Unknown Versions
 
@@ -1106,6 +1242,22 @@ An unrecognized version may superficially resemble a known implementation.
 
 Unknown versions should remain untouched until a compatible profile is established.
 
+### 11.11 Outstanding Phase 0 Follow-up Debt
+
+Phase 0 is closed, but closure does not mean every investigation row or launch form is fully verified.
+
+The following remain open:
+
+- The ten skipped rows in the live string-pipeline matrix: R5–R9, R11–R13, R15, and R16.
+- Classic / Infdev `&`-band live testing and character-range crash gating for characters at or above 256.
+- Applet launch-form resource loading.
+- QCL three-state detection logic beyond the Present-state material; Compatible and Verified remain unimplemented.
+- The volume and completeness of the `verscan` `1.0.0-rc1.md` case.
+- Font-set supply for the 16 characters missing from the official page set.
+- The Phase 1 decision on A/B/C/D composite-string handling, especially the scope of fallback D.
+
+These items must not be silently marked complete as part of Phase 0 closure.
+
 ---
 
 ## 12. Future Extensions
@@ -1114,20 +1266,27 @@ The following possibilities are intentionally deferred until the core localizati
 
 ### 12.1 Additional Languages
 
-The dictionary architecture should allow additional target languages to be derived from the Java 1.1 language snapshot where suitable source data exists.
+Additional-language derivation from the Java 1.1 snapshot is a native capability of the selected glyph architecture.
 
-### 12.2 Coverage Expansion: In-Scope Debt vs. Future Extension
+The 65536-entry direct-index width model does not impose QCL's 4096-slot budget, and the official Java 1.1 language and glyph-page sets provide a multilingual baseline across the scripts represented in those resources.
 
-**Scope clarification:** the founding version range is Classic → Beta/RC. The following are therefore **Phase 0 sampling debt, not future extensions**:
+This capability remains subject to the documented glyph and text-layout limitations:
 
-- Alpha band (skipped by the 13-version static matrix; case-file ① §6).
-- RC band (1.0.0-rc1/rc2) and the 1.0.0 rebuilds (unsampled; the "1.0_17" item was judged noise and closed — version-index has no such row).
-- Additional Classic/Indev/Infdev builds, and the QCL-excluded variants needed for coexistence detection.
+- The available official page set is finite.
+- Missing BMP pages require self-authored bitmaps.
+- Non-BMP characters remain unsupported by the current per-character path.
+- Arabic and Hebrew shaping and bidirectional layout are not guaranteed.
 
-**Future extension (beyond the founding range)** — only where demand and evidence justify:
+### 12.2 Expanded Historical Coverage
 
-- Early Release versions beyond the 1.1 baseline (1.2+).
-- Non-official rebuilds (high-fidelity reconstructions), reference-only, never factual basis.
+Potential future targets include:
+
+- Additional Classic releases.
+- Additional Indev and Infdev snapshots.
+- Alpha versions.
+- Beta versions.
+- Release Candidates.
+- Early Release versions beyond the initial baseline.
 
 Each extension requires independent evidence.
 
@@ -1147,10 +1306,12 @@ Potential tools:
 Future research may investigate:
 
 - More efficient Unicode page loading.
-- Alternative glyph resource layouts.
+- Additional self-authored glyph pages.
 - More comprehensive width-table handling.
 - Compatibility with additional historical font patches.
-- Better handling of mixed-script text.
+- Better handling of mixed-script text within the supported character model.
+
+Complex script shaping and non-BMP support are not implied by these extensions and would require a separate architectural decision.
 
 ### 12.5 Launcher Integration
 
@@ -1170,16 +1331,18 @@ Such integrations should remain optional and must not compromise the standalone 
 
 | ID | Document | Current status |
 |---|---|---|
-| ① | `draw-entry-shape-matrix.md` | Static 13-version investigation completed; live verification pending |
-| ② | `z1-hitrate.md` | Pending |
-| ③ | `glyph-width-recompute.md` | Pending |
-| ④ | `live-verify.md` | Pending |
-| ⑤ | `string-pipeline-fidelity.md` | Pending |
-| ⑥ | `classloader-visibility.md` | Pending |
+| ① | `draw-entry-shape-matrix.md` | Static 13-version investigation completed; live verification completed for b1.7.3 / b1.9-pre6 / 1.0.0-rc1 |
+| ② | `z1-hitrate.md` | Completed |
+| ③ | `glyph-width-recompute.md` | Completed |
+| ④ | `live-verify.md` | Completed 2026-12-05, including M2b rework batch |
+| ⑤ | `string-pipeline-fidelity.md` | Static side completed; live matrix executed in ④: 6 PASS / 10 SKIP / 0 FAIL |
+| ⑥ | `classloader-visibility.md` | Completed; append visibility and resource shadowing distinction corrected |
 
 Detailed findings belong in their corresponding investigation documents.
 
 This plan should summarize conclusions rather than duplicate the complete evidence records.
+
+Phase 0 is closed. The remaining SKIP rows and other follow-up items are tracked as open debt rather than being treated as failures or silently promoted to PASS.
 
 ## Appendix B — Related Projects
 
@@ -1196,23 +1359,25 @@ This document is a development plan, not a claim that all proposed technical sol
 
 Changes should be made when:
 
-- New Phase 0 evidence contradicts an assumption.
+- New evidence contradicts an assumption.
 - A proposed hook fails live verification.
 - A font implementation requires a different integration strategy.
 - A compatibility issue changes the supported version range.
 - A new test reveals an unanticipated failure mode.
+- A previously selected architecture is superseded by stronger evidence.
 
 Every substantial change should distinguish:
 
 1. Previously established facts.
 2. Newly verified findings.
-3. Revised implementation proposals.
+3. Revised implementation decisions.
 4. Deferred or rejected approaches.
+5. Remaining open debt and confidence limitations.
 
-The plan remains in Draft status until Phase 0 has been reviewed and the core architecture has received an explicit technical decision.
+The plan remains in Draft status while implementation and compatibility expansion continue. Phase 0 closure establishes the research baseline and selected architecture; it does not mean Phase 1 or the complete project is finished.
 
 ---
 
-**Current project status:** Early Development — Phase 0 research and feasibility investigation.
+**Current project status:** Early Development — Phase 0 closed; Phase 1 implementation readiness.
 
-**Current plan status:** Draft 0.1 — suitable for guiding implementation planning; technical decisions remain subject to evidence-based revision.
+**Current plan status:** Draft 0.2 — Phase 0 conclusions and architecture decisions incorporated; implementation and outstanding compatibility debt remain subject to evidence-based revision.
