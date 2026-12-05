@@ -4,10 +4,10 @@
 
 | 项 | 案卷 | 判决对象 | 状态 |
 |---|---|---|---|
-| ① | `draw-entry-shape-matrix.md` | 绘制入口形状矩阵（Classic/Infdev/b1.0/b1.5/b1.7.3/b1.9-pre×5/1.0_17 + QCL 排除清单变体×1~2，指纹含调用关系） | **H1** | ⏳ |
+| ① | [draw-entry-shape-matrix.md](./draw-entry-shape-matrix.md) | 绘制入口形状矩阵（静态批 13 版完成 2026-12-05：c0.27_st/c0.30-c/inf-0327/b1.0/b1.5_01/b1.7.3/b1.9-pre1~6/1.1；QCL 变体与 1.0 带、活体复核欠账见案卷 §6） | **H1** | 🔶 静态侧暂立，待活体 |
 | ② | `z1-hitrate.md` | 派生层命中率分代实测（1.1 jar lang 56 语派生，miss-log 出 Z1/Z2/Z3 占比 + Exact/Normalized/Ambiguous 三分类账） | **H2** | ⏳ |
-| ③ | `glyph-width-recompute.md` | 字宽回算预研（替换后宽度走 glyph_sizes；含调用方先算 getStringWidth 再居中的布局期风险实测） | **H3** | ⏳ |
-| ④ | `live-verify.md` | 验证面（b1.7.3/1.0_17/b1.9-pre 实跑→中文渲染截图→未收录变体自动命中→Android 侧 QCL 已覆盖版本零变化） | **H5** | ⏳ |
+| ③ | `glyph-width-recompute.md` | 字宽回算预研（替换后宽度走 glyph_sizes；**H3 布局期风险已由案卷① §3 坐实**=13/13 先算宽后绘制，本卷专攻对策宽度回算） | **H3** | ⏳ |
+| ④ | `live-verify.md` | 验证面（b1.7.3/1.1/b1.9-pre 实跑→中文渲染截图→未收录变体自动命中→Android 侧 QCL 已覆盖版本零变化） | **H5** | ⏳ |
 | ⑤ | `string-pipeline-fidelity.md` | 字符串管线与格式码保真（测试矩阵：空串/§单·多格式码/%s·%1$s·%d/中英混排/非 BMP/超屏宽/多行/阴影重复绘制） | 替换点选位判据 | ⏳ |
 | ⑥ | `classloader-visibility.md` | 资源可见性探针（agent ClassLoader vs 游戏资源搜索路径，getResourceAsStream/getResource 双路） | **H4** | ⏳ |
 

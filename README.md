@@ -34,7 +34,7 @@
 - **词典层**：
   - **派生层（Z1）**：Java 1.1 = 56 语言快照（zh_CN/zh_TW/ru_RU/ja_JP/ko_KR/ar/he/th 全在其中），逐 lang 用 en_US 值 → 目标语值机械派生 en→XX 词典。键迁移（`item.23.name`→`tile.tnt.name`）不杀覆盖，值匹配天然绕开。匹配结果三分类入档：**Exact**（英文值全等）/ **Normalized**（空白·格式符归一后等）/ **Ambiguous**（同英文值映射多键且目标译文不一致）——Ambiguous **不自动取第一条**，挂 Z2 人工裁决队列；防"命中但翻错"这类比 miss 更难发现的问题。
   - **自译层（Z2/Z3a）**：值漂移串（beta "Game Menu" vs 1.1 "Pause Menu"）与 era 独有功能文案（"Generate new level..."）人工补译；术语沿用派生层官方译名（撞概念先查 glossary）。miss-log 逐版点名，只翻实见串。
-  - **DNT 层（Z3b）**：splash 全族、彩蛋串、格式串（%s）、纹理路径、URL——不译且不进 backlog（官方惯例 splash 不翻；legacy_cn 把 splash 塞进词典系画蛇添足，本件以 DNT 名单治理）。
+  - **DNT 层（Z3b）**：splash 全族、彩蛋串、格式串（%s）、纹理路径、URL——不译且不进 backlog（官方惯例 splash 不翻；legacy_cn 把 splash 塞进词典系画蛇添足，本件以 DNT 名单治理）。格式码按代分族：**`&`(38)=Classic/Infdev 带、§(167)=Beta+ 带**（案卷① 断代实锤，单一 § 判据在早期带全盲）；§k 随机码段（pre6 起）不译。
 - **字形层**：QCL 官方中文点阵（glyph_XX.png + glyph_sizes.bin，字模上限 256→4096 补丁）+ 各文字 unicode 页；双向文字（ar/he）不承诺。字体手术走规则化字节码（按语义定位 256 常量及使用点），非逐版预编译补丁。
 - **资源注入**：`Instrumentation.appendToSystemClassLoaderSearch()` 挂载，零写版本 jar。**资源可见性不作默认假设**：agent 类与游戏字体资源各走哪个 ClassLoader、追加搜索后 `getResourceAsStream()`/`getResource()` 能否发现新增 unicode 页——单列 Phase 0 ⑥ 探针验证。
 - **幂等共存**：QCL 补丁检测分三态，不合并：**Present**（`sj.class` 在场）/ **Compatible**（补丁语义与本件字形层兼容）/ **Verified**（活体确认字体路径实际走了补丁）——Present≠已打生效（存在只改字模上限、不同字形加载路径、二次修改版等边界）。Android 端 QCL 照旧，桌面端 + QCL 未覆盖版本全吃本件。
@@ -43,9 +43,9 @@
 
 | # | 假设 | 若证伪的后果 | 验证项 |
 |---|---|---|---|
-| H1 | 各代存在跨代指纹可命中的"完整可见串最早观测点" | 钩子层选型重做（可能退到资源层或多点钩） | Phase 0 ① |
+| H1 | 各代存在跨代指纹可命中的"完整可见串最早观测点" | 钩子层选型重做（可能退到资源层或多点钩） | Phase 0 ①——**🔶 静态侧暂立**（[案卷①](./docs/research/phase0/draw-entry-shape-matrix.md)：13/13 版入口拿完整串，指纹=类型+模式禁字母锚；活体欠账） |
 | H2 | Z1 派生词典对 era 文案实际命中率足够高 | 自译工作量失控，Z2/Z3a 预算重排 | Phase 0 ② |
-| H3 | 替换后宽度可全链生效——**含调用方先算 `getStringWidth` 再居中的场景**（按钮/标题居中偏移即此风险，只钩绘制参数修不了布局期宽度） | 需连宽度入口一起接管，钩面扩大 | Phase 0 ③ |
+| H3 | 替换后宽度可全链生效——**含调用方先算 `getStringWidth` 再居中的场景**（按钮/标题居中偏移即此风险，只钩绘制参数修不了布局期宽度） | 需连宽度入口一起接管，钩面扩大 | Phase 0 ③——**✅ 风险坐实**（案卷① §3：13/13 布局期先算宽；双钩对策 Proposed 待活体） |
 | H4 | 追加 ClassLoader 搜索后游戏字体加载可见新资源 | 资源注入通路重做 | Phase 0 ⑥ |
 | H5 | QCL 已覆盖版本与本件共存零干扰 | 幂等策略重做 | Phase 0 ④ |
 
@@ -69,7 +69,7 @@
 
 | 阶段 | 内容 | 状态 |
 |---|---|---|
-| Phase 0 | 取证批（立项验证）：① 绘制入口形状矩阵（Classic/Infdev/b1.0/b1.5/b1.7.3/b1.9-pre×5/1.0_17 + 1~2 个 QCL 排除清单变体，证"完整可见串最早观测点"钩特征集跨代全命中，指纹含调用关系）；② 派生层命中率分代实测（拉 1.1 jar lang 56 语派生词典，挂原型钩跑 Classic/Infdev/b1.0/b1.7.3/b1.9-pre，miss-log 出 Z1/Z2/Z3 占比表 + Exact/Normalized/Ambiguous 三分类账=自译工作量真实预算+代际转正排序依据）；③ 字宽回算预研（替换后中文串宽度走 glyph_sizes，防裁字/错位；**含 H3 布局期宽度风险**：调用方先 `getStringWidth` 再居中的场景实测）；④ 验证面（桌面 JDK 跑 b1.7.3/1.0_17/b1.9-pre 各一发→中文渲染截图→未收录变体验证自动命中红利→Android 侧确认 QCL 已覆盖版本零变化）；⑤ **字符串管线与格式码保真验证**（测试矩阵：普通文本/空串/`§a` 单格式码/`§l§n` 多格式码/`%s`·`%1$s`·`%d` 占位符/中英混排/非 BMP/超屏宽长文本/多行换行/阴影+普通重复绘制——§ 格式码行为零破坏是替换点选位的核心判据）；⑥ **资源可见性探针**（agent ClassLoader vs 游戏资源搜索路径，`getResourceAsStream()`/`getResource()` 双路，验证 H4） | ⏳ 待启动（骨架已立 2026-12-05，案卷索引见 [docs/research/phase0/](./docs/research/phase0/README.md)） |
+| Phase 0 | 取证批（立项验证）：① 绘制入口形状矩阵（Classic/Infdev/b1.0/b1.5/b1.7.3/b1.9-pre×5/1.1（"1.0_17"系早期立项噪声，索引无此行判不存在，release 代表=1.1） + 1~2 个 QCL 排除清单变体，证"完整可见串最早观测点"钩特征集跨代全命中，指纹含调用关系）；② 派生层命中率分代实测（拉 1.1 jar lang 56 语派生词典，挂原型钩跑 Classic/Infdev/b1.0/b1.7.3/b1.9-pre，miss-log 出 Z1/Z2/Z3 占比表 + Exact/Normalized/Ambiguous 三分类账=自译工作量真实预算+代际转正排序依据）；③ 字宽回算预研（替换后中文串宽度走 glyph_sizes，防裁字/错位；**含 H3 布局期宽度风险**：调用方先 `getStringWidth` 再居中的场景实测）；④ 验证面（桌面 JDK 跑 b1.7.3/1.1/b1.9-pre 各一发→中文渲染截图→未收录变体验证自动命中红利→Android 侧确认 QCL 已覆盖版本零变化）；⑤ **字符串管线与格式码保真验证**（测试矩阵：普通文本/空串/`§a` 单格式码/`§l§n` 多格式码/`%s`·`%1$s`·`%d` 占位符/中英混排/非 BMP/超屏宽长文本/多行换行/阴影+普通重复绘制——§ 格式码行为零破坏是替换点选位的核心判据）；⑥ **资源可见性探针**（agent ClassLoader vs 游戏资源搜索路径，`getResourceAsStream()`/`getResource()` 双路，验证 H4） | ⏳ 待启动（骨架已立 2026-12-05，案卷索引见 [docs/research/phase0/](./docs/research/phase0/README.md)） |
 | Phase 1+ | 钩子层/词典层/字形层实现与代际转正（排序依据=Phase 0 miss-log 占比表） | 📋 判决后展开 |
 
 ---
