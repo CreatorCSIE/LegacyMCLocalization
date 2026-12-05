@@ -35,7 +35,7 @@
   - **派生层（Z1）**：Java 1.1 = 56 语言快照（zh_CN/zh_TW/ru_RU/ja_JP/ko_KR/ar/he/th 全在其中），逐 lang 用 en_US 值 → 目标语值机械派生 en→XX 词典。键迁移（`item.23.name`→`tile.tnt.name`）不杀覆盖，值匹配天然绕开。匹配结果三分类入档：**Exact**（英文值全等）/ **Normalized**（空白·格式符归一后等）/ **Ambiguous**（同英文值映射多键且目标译文不一致）——Ambiguous **不自动取第一条**，挂 Z2 人工裁决队列；防"命中但翻错"这类比 miss 更难发现的问题。
   - **自译层（Z2/Z3a）**：值漂移串（`menu.mods`：b1.7.3 "Mods and Texture Packs" → 1.1 "Texture Packs"，案卷②实证；立项时的 "Game Menu"→"Pause Menu" 样本已翻案——两代实为同串硬编码 `"Game menu"`）与 era 独有功能文案（"Generate new level..."）人工补译；术语沿用派生层官方译名（撞概念先查 glossary）。miss-log 逐版点名，只翻实见串。
   - **DNT 层（Z3b）**：splash 全族、彩蛋串、格式串（%s）、纹理路径、URL——不译且不进 backlog（官方惯例 splash 不翻；legacy_cn 把 splash 塞进词典系画蛇添足，本件以 DNT 名单治理）。格式码按代分族：**`&`(38)=Classic/Infdev 带、§(167)=Beta+ 带**（案卷① 断代实锤，单一 § 判据在早期带全盲）；§k 随机码段（pre6 起）不译。
-- **字形层**：QCL 官方中文点阵（glyph_XX.png + glyph_sizes.bin，字模上限 256→4096 补丁）+ 各文字 unicode 页；双向文字（ar/he）不承诺。字体手术走规则化字节码（按语义定位 256 常量及使用点），非逐版预编译补丁。
+- **字形层**：主路线=**官方 1.1 页集剥页编译器 + 全 16px 渲染**（案卷④：QCL 页与官方逐页像素全同；官方 `mq` 半 scale 8px 病根不抄，quad 按 16px——QCL 同款做法）；glyph_XX.png + glyph_sizes.bin（nibble 宽），字模上限 256→4096；缺口 16 字走 Unifont 编译器/自制点阵（远期全量=Unifont，Deferred）；双向文字（ar/he）不承诺。字体手术走规则化字节码（按语义定位 256 常量及使用点），非逐版预编译补丁。
 - **资源注入**：`Instrumentation.appendToSystemClassLoaderSearch()` 挂载，零写版本 jar。**资源可见性不作默认假设**：agent 类与游戏字体资源各走哪个 ClassLoader、追加搜索后 `getResourceAsStream()`/`getResource()` 能否发现新增 unicode 页——单列 Phase 0 ⑥ 探针验证。
 - **幂等共存**：QCL 补丁检测分三态，不合并：**Present**（`sj.class` 在场）/ **Compatible**（补丁语义与本件字形层兼容）/ **Verified**（活体确认字体路径实际走了补丁）——Present≠已打生效（存在只改字模上限、不同字形加载路径、二次修改版等边界）。Android 端 QCL 照旧，桌面端 + QCL 未覆盖版本全吃本件。
 
@@ -43,11 +43,11 @@
 
 | # | 假设 | 若证伪的后果 | 验证项 |
 |---|---|---|---|
-| H1 | 各代存在跨代指纹可命中的"完整可见串最早观测点" | 钩子层选型重做（可能退到资源层或多点钩） | Phase 0 ①——**🔶 静态侧暂立**（[案卷①](./docs/research/phase0/draw-entry-shape-matrix.md)：13/13 版入口拿完整串，指纹=类型+模式禁字母锚；活体欠账） |
-| H2 | Z1 派生词典对 era 文案实际命中率足够高 | 自译工作量失控，Z2/Z3a 预算重排 | Phase 0 ②——**🔶 静态代理初测**（[案卷②](./docs/research/phase0/z1-hitrate.md)：beta lang 带 ~90%、硬编码带 ~30%，四代 miss 去重 83 串=自译预算；活体 miss-log 待 ④） |
-| H3 | 替换后宽度可全链生效——**含调用方先算 `getStringWidth` 再居中的场景**（按钮/标题居中偏移即此风险，只钩绘制参数修不了布局期宽度） | 需连宽度入口一起接管，钩面扩大 | Phase 0 ③——**✅ 风险坐实（案卷①）+ 🔶 对策可行性成立且分层（[案卷③](./docs/research/phase0/glyph-width-recompute.md)：四代宽度算法同构、oracle 自测全过、zh 平均窄 44% 按钮零溢出；b1.7.3 需 font.txt+字形手术，Classic/Infdev 依赖字形层扩表链；活体待 ④）** |
-| H4 | 追加 ClassLoader 搜索后游戏字体加载可见新资源 | 资源注入通路重做 | Phase 0 ⑥——**✅ 桌面直跑路径 Confirmed**（[案卷⑥](./docs/research/phase0/classloader-visibility.md)：四代字体链全走 `Class.getResourceAsStream(绝对)`，无头探针注入件 4/4 代可见+对照零假阳性；硬约束=agent 类必须具名包（默认包撞 Mojang 签名件→SecurityException）；Applet 形态挂 ④） |
-| H5 | QCL 已覆盖版本与本件共存零干扰 | 幂等策略重做 | Phase 0 ④ |
+| H1 | 各代存在跨代指纹可命中的"完整可见串最早观测点" | 钩子层选型重做（可能退到资源层或多点钩） | Phase 0 ①④——**✅ Confirmed**（[案卷①](./docs/research/phase0/draw-entry-shape-matrix.md) 静态 13/13+禁字母锚；[案卷④](./docs/research/phase0/live-verify.md) 活体 b1.7.3/pre6/rc1 三代形状指纹命中真实调用流，中文/影子串上屏） |
+| H2 | Z1 派生词典对 era 文案实际命中率足够高 | 自译工作量失控，Z2/Z3a 预算重排 | Phase 0 ②④——**🔶 初测+活体起点**（[案卷②](./docs/research/phase0/z1-hitrate.md) beta lang ~90%/硬编码 ~30%、miss 去重 83 串；④ 主菜单 5/5 命中+miss 面点名值漂移与复合串；全量 miss-log 欠账） |
+| H3 | 替换后宽度可全链生效——**含调用方先算 `getStringWidth` 再居中的场景**（按钮/标题居中偏移即此风险，只钩绘制参数修不了布局期宽度） | 需连宽度入口一起接管，钩面扩大 | Phase 0 ③④——**✅ Confirmed**（[案卷③](./docs/research/phase0/glyph-width-recompute.md) 四代算法同构+zh 窄 44% 按钮零溢出；[案卷④](./docs/research/phase0/live-verify.md) 活体双钩实锤：居中线随影子宽度移动、中文按钮居中无歪。⚠️ 新钉事实：**注入面全带（Beta/RC）jar 无 unicode 页**，字形手术=必选项，72 空槽≪735 字集→按屏选字归 Phase 1 字形层） |
+| H4 | 追加 ClassLoader 搜索后游戏字体加载可见新资源 | 资源注入通路重做 | Phase 0 ⑥——**✅ Confirmed（无头+实机双路）**（[案卷⑥](./docs/research/phase0/classloader-visibility.md)：四代字体链全走 `Class.getResourceAsStream(绝对)`；[案卷④](./docs/research/phase0/live-verify.md) M0 补关键语义：append=可见**不遮蔽**，资源覆盖走 `-Xbootclasspath/a` 前位遮蔽（AtticCLI 可达，多 flag 叠加共存）；硬约束=agent 类必须具名包（默认包撞 Mojang 签名件→SecurityException）；Applet 形态欠账） |
+| H5 | QCL 已覆盖版本与本件共存零干扰 | 幂等策略重做 | Phase 0 ④——**🔶 Present 态实证**（[案卷④](./docs/research/phase0/live-verify.md)：QCL sj.class 桌面免适配+双钩对补丁 FR 照常命中=词典/字体层正交实锤；Transformer 注册序契约新钉；Compatible/Verified 与 Android 侧仍欠） |
 
 > 状态标记沿用 MCWorldAgent 纪律：**Confirmed**（源码/实跑已证）/ **To Verify**（已提出未验证）/ **Proposed**（设计未实现）/ **Deferred**（暂缓）。本文档所有架构条目默认 To Verify/Proposed，Phase 0 结论落案卷后逐项转正。双文档体系：README=立项卷，[plan.md](./plan.md)=Draft 0.1（**未冻结**，GPT 依案卷证据起草，随 Phase 0 后续判决迭代修订，避免把未验证设计写成不可改路线）。
 
@@ -61,7 +61,7 @@
 | **Seashore-Launcher** | [CreatorCSIE/Seashore-Launcher](https://github.com/CreatorCSIE/Seashore-Launcher) | QCL 移动端 `LegacyChinesePack`（1031 行装机写 jar 机制）=本仓的移动端对应物与幂等共存检测对象；`legacy_cn` 工具（`extract_keys.py`/`en2zh3.tsv`）=既有词典资产（Z3a 人工词条可回收，splash 词条剔除进 DNT）；白名单键集的两头缺陷（该翻的漏、不该翻的翻）为本仓反面教材 |
 | **Attic-Corner-Launcher / legacyfix-attic** | [CreatorCSIE/Attic-Corner-Launcher](https://github.com/CreatorCSIE/Attic-Corner-Launcher)、[CreatorCSIE/legacyfix-attic](https://github.com/CreatorCSIE/legacyfix-attic) | 活测窗启动链（`%APPDATA%\.attic` 数据根、版本 jar 落位、legacyfix 挂载）——本件活测实例与 MCWorldAgent 共用同一数据根 |
 
-> **本地取证工作台（非 git 仓，不入索引、对外文档不写其路径）**：① 0327+ 可读源码树与字节码取证工作台——drawString/FontRenderer 语义基准（可读名对照混淆件）由此供给；② 官方 Java 1.1 client jar 本地已落位（实测 `lang/*.lang` 56 个 + languages.txt + `font/glyph_XX.png` 原生 unicode 页）——Z1 派生层 lang 资产源、字体槽/字形层原生基准取证件（中文点阵页仍由 QCL 供给），免走下载链。两者均为**本机取证通路**：取证结论对外一律以实 jar 字节码 + 公开版本标识（version id / SHA1）为准，工作台缺席不影响结论可复现（jar 可由 Attic/Betacraft 下载链重建）。
+> **本地取证工作台（非 git 仓，不入索引、对外文档不写其路径）**：① 0327+ 可读源码树与字节码取证工作台——drawString/FontRenderer 语义基准（可读名对照混淆件）由此供给；② 官方 Java 1.1 client jar 本地已落位（实测 `lang/*.lang` 56 个 + languages.txt + `font/glyph_XX.png` 原生 unicode 页）——Z1 派生层 lang 资产源、字体槽/字形层原生基准取证件中文点阵主路线=官方 1.1 页集剥页编译器+全 16px 渲染，QCL 件同源共存），免走下载链。两者均为**本机取证通路**：取证结论对外一律以实 jar 字节码 + 公开版本标识（version id / SHA1）为准，工作台缺席不影响结论可复现（jar 可由 Attic/Betacraft 下载链重建）。
 
 ---
 

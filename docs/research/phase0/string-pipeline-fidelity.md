@@ -163,7 +163,7 @@ javap -p -c -classpath out\phase0\inf-20100327 net.minecraft.client.c.k
 | 实见串形态 | **已格式化/已拼接成品串**（ST 内 format、GUI 构造期 format、StringBuilder 复合、服务端 chat 预格式化四路，全部先于 drawString） |
 | 模板键命中前景 | 按 1.1 模板值（含 %s）建键 → **实见零命中**（"Wooden Sword Crafted" ≠ 键 "%1$s Crafted"） |
 | 受影响键数 | 1.1 en_US **31 键/40 处**；b1.7.3 **5 键**；词典 zh_CN **29 行**；其中客户端 format 消费键仅 ~8（key.mouseButton、stat.*4、achievement.*2、disconnect.loginFailedInfo），其余 18+ 为服务端 death.*（chat 腿）；拼接复合串另计（hh 选项行、HUD 调试行——无 % 但整句键同样 miss） |
-| 对策选项（Proposed，待拍板） | **A 模板匹配+重格式化**：含 % 键编译为字面段正则，命中实见串后按中文模板重注入捕获参数（覆盖客户端+服务端 chat 腿）；**B 排除**：% 键不入绘制层词典（接受英文，零成本）；**C 分层**：B 打底 + A 仅对 chat 腿（death/join 高频文案）启用。拼接复合串无占位符语义，只能靠调用方级钩或接受不译——记 ④ 活体量化其占比 |
+| 对策选项（Proposed，待拍板） | **A 模板匹配+重格式化**：含 % 键编译为字面段正则，命中实见串后按中文模板重注入捕获参数（覆盖客户端+服务端 chat 腿）；**B 排除**：% 键不入绘制层词典（接受英文，零成本）；**C 分层**：B 打底 + A 仅对 chat 腿（death/join 高频文案）启用；**D 最长键段译（段译兜底）**：整串查表 MISS 时扫描原串中的最长词典键段并就地替换——须词边界+最小段长防误命中，且替换段宽度与宽度钩同算法防居中歪。**D 的证据=④ C4 活证**：GuiTextField 聚焦态把光标拼进串 `drawString(text+"_")` → `MISS|New World_`(38642 帧) vs `HIT|New World`(19164 帧)；编辑态串逐字符变长+截断（`MISS|Will be saved in: New Worl`）→ **编辑态串无界，整串查表对该面天然不可达**。闪烁面交付拍板=**砍键 DNT**（④ C4：可编辑框初值类键不进出品词典，两态一致显英文）；D 保留给静态拼接面（滑条/提示行——恒显英文无闪烁，属覆盖率问题）。拼接复合串无占位符语义，A/B/C 均不覆盖——占比已由 ④ C4 完成活体量化（原"记 ④ 活体量化其占比"关闭） |
 
 ### 3.2 拆行链
 
@@ -190,7 +190,7 @@ javap -p -c -classpath out\phase0\inf-20100327 net.minecraft.client.c.k
 | 项 | 判决 |
 |---|---|
 | 代理对/非 BMP | Beta 带：半码静默丢弃（宽 0、不可见、不崩）——**已知限制记录**；**&-带：char≥256 → getStringWidth AIOOBE 崩溃**（c0.30-c 连 renderString 也崩；infdev 渲染静默但布局先测宽仍崩） |
-| &-带替换门控 | **Confirmed 硬约束**：Classic/Infdev 替换层必须代际门控——仅 char≤255 的译文可入钩，否则先做字形层手术（QCL 同题）；CJK 直注=&-带必崩 |
+| &-带替换门控 | **Confirmed 硬约束**：Classic/Infdev 替换层必须代际门控——仅 char≤255 的译文可入钩，否则先做字形层手术（目标形状已定=④ C5：backport 1.1 原生 65536 直索引 unicode 路，替代 QCL 256→4096 扩表方案）；CJK 直注=&-带必崩 |
 | 阴影双绘幂等 | **Confirmed 可行**：入口替换一次两绘共用（同串引用）；双钩 a/b 时二次查表 miss→透传，天然幂等；前提=词典构建期查重"译文值≠任何英文键" |
 | bidi | 中文 requiresBidi=false 透传；钩位置在 b(String) 之前（入口）→ 不受重排影响（①结论复核成立） |
 | null | 渲染核 null 安全；drawSplitString null→NPE——钩子替换函数禁返 null（miss 时返回原串） |
@@ -202,7 +202,7 @@ javap -p -c -classpath out\phase0\inf-20100327 net.minecraft.client.c.k
 
 ## 四、置信级
 
-**高（静态侧）**。全部判决出自原始 jar javap -c 直接摘录，消费面/调用点用常量池描述符全集 grep 封闭枚举（无遗漏类）；占位统计为 jar 内文件直接计数。折扣项：(1) 静态可见串全集≠活体渲染串集（拼接复合串占比、分支覆盖待 ④ miss-log 量化）；(2) 1.1 行尾孤 § 字形、§k×CJK 不打乱、硬断标点行首三项为字节码推断，需活体目检转正；(3) 服务端格式化腿（death/chat）以客户端零 ST 引用+lang 无 join 键反证，未拆服务器 jar。
+**高（静态侧）**。全部判决出自原始 jar javap -c 直接摘录，消费面/调用点用常量池描述符全集 grep 封闭枚举（无遗漏类）；占位统计为 jar 内文件直接计数。折扣项：(1) 静态可见串全集≠活体渲染串集（拼接复合串占比、分支覆盖待 ④ miss-log 量化——编辑态复合串一面已由 ④ C4 兑现并催生对策 D，滑条/HUD 拼接面占比仍未逐类量化）；(2) 1.1 行尾孤 § 字形、§k×CJK 不打乱、硬断标点行首三项为字节码推断，需活体目检转正；(3) 服务端格式化腿（death/chat）以客户端零 ST 引用+lang 无 join 键反证，未拆服务器 jar。
 
 ---
 
@@ -229,4 +229,4 @@ javap -p -c -classpath out\phase0\inf-20100327 net.minecraft.client.c.k
 | R15 | 中文长句 | drawSplitString 调用方（如 1.1 pg toast） | **钩在拆行前**：整句一次替换后折行；若日志见行片段查表→钩点漏 Split 入口（§3.2） | 半英半中混排行 |
 | R16 | zh_CN 加载后 | 1.1 全链 | `abn.d()`→unicodeFlag=true→CJK 走 a(char) 路径（e[c]=0 时静默不可见，非崩溃）；b1.7.3 无 flag→fp.a miss 静默 | 页纹理缺失崩溃（glyph_D8 类） |
 
-矩阵执行注记：R5/R11 需双 jar 对照跑；R8/R9 判据随 §3.1 对策拍板（A/B/C）改写后执行；R13/R15 共用一次截图。
+矩阵执行注记：R5/R11 需双 jar 对照跑；R8/R9 判据随 §3.1 对策拍板（A/B/C/D）改写后执行；R13/R15 共用一次截图。
