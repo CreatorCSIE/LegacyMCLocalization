@@ -16,7 +16,16 @@
 | AMBIGUOUS 组数 | 3 |
 | AMBIGUOUS 涉及键数 | 9 |
 | PLACEHOLDER-MISMATCH | 1 |
-| OK | 671 |
+| DNT 砍除（编辑框初值类，④C4） | 1 |
+| OK | 670 |
+
+<details><summary>DNT 砍除清单（1）</summary>
+
+```
+New World	新的世界	selectWorld.newWorld
+```
+
+</details>
 
 <details><summary>UNTRANSLATED 键清单（16）</summary>
 
@@ -53,7 +62,16 @@ enchantment.level.10
 | AMBIGUOUS 组数 | 6 |
 | AMBIGUOUS 涉及键数 | 15 |
 | PLACEHOLDER-MISMATCH | 0 |
-| OK | 669 |
+| DNT 砍除（编辑框初值类，④C4） | 1 |
+| OK | 668 |
+
+<details><summary>DNT 砍除清单（1）</summary>
+
+```
+New World	新的世界	selectWorld.newWorld
+```
+
+</details>
 
 <details><summary>UNTRANSLATED 键清单（15）</summary>
 

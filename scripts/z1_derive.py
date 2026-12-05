@@ -26,6 +26,16 @@ from collections import OrderedDict
 # 占位符：经典 String.format 风格 %s/%d/%f/%x，含位置式 %1$s
 PLACEHOLDER_RE = re.compile(r'%(\d+\$)?[sdfx]')
 
+# DNT（do-not-translate）键表：值流向可编辑 GuiTextField 初值的键不进出品词典。
+# 依据案卷④ C4 活证：GuiTextField 聚焦态 drawString(text+"_") 把光标拼进串——
+# 同串失焦 HIT/聚焦 MISS → 中英交替闪烁（New World 实锤）。静态面无法从绘制层
+# 区分编辑态，交付侧最简解=键不入典（两态一致显原文英文，零闪烁零成本）。
+# 核实（2026-12-05）：selectWorld.newWorld 全 lang 唯一值"New World"键，消费面
+# 仅 GuiCreateWorld 输入框初值（b1.7.3 fj / 1.1 vt，常量池封闭枚举），砍之零连带。
+DNT_KEYS = {
+    'selectWorld.newWorld',  # "New World" = GuiCreateWorld 世界名输入框初值
+}
+
 
 def read_lang(zf, name):
     """读 1.1 的 lang 文件：UTF-8、CRLF、key=value、无注释语义（防御性跳过 # 行）。"""
@@ -72,10 +82,15 @@ def derive(zf, target_name):
         by_en.setdefault(ev, []).append((k, tv))
 
     rows = []
+    dnt_dropped = []
     n_ambiguous_groups = 0
     n_ambiguous_keys = 0
     n_ph_mismatch = 0
     for ev, lst in by_en.items():
+        if all(k in DNT_KEYS for k, _ in lst):
+            # 该 en 值的全部来源键都是 DNT → 不进出品词典（记审计账）
+            dnt_dropped.append('%s\t%s\t%s' % (ev, lst[0][1], ';'.join(k for k, _ in lst)))
+            continue
         targets = {tv for _, tv in lst}
         keys = ';'.join(k for k, _ in lst)
         if len(targets) > 1:
@@ -107,6 +122,7 @@ def derive(zf, target_name):
         'ambiguous_groups': n_ambiguous_groups,
         'ambiguous_keys': n_ambiguous_keys,
         'placeholder_mismatch': n_ph_mismatch,
+        'dnt_dropped': dnt_dropped,
         'ok': sum(1 for r in rows if r[3] == 'OK'),
     }
     return rows, stats
@@ -159,9 +175,13 @@ def main():
             '| AMBIGUOUS 组数 | %d |' % st['ambiguous_groups'],
             '| AMBIGUOUS 涉及键数 | %d |' % st['ambiguous_keys'],
             '| PLACEHOLDER-MISMATCH | %d |' % st['placeholder_mismatch'],
+            '| DNT 砍除（编辑框初值类，④C4） | %d |' % len(st['dnt_dropped']),
             '| OK | %d |' % st['ok'],
             '',
         ]
+        if st['dnt_dropped']:
+            md += ['<details><summary>DNT 砍除清单（%d）</summary>' % len(st['dnt_dropped']), '',
+                   '```', '\n'.join(st['dnt_dropped']), '```', '', '</details>', '']
         if st['untranslated_keys']:
             md += ['<details><summary>UNTRANSLATED 键清单（%d）</summary>' % len(st['untranslated_keys']), '',
                    '```', '\n'.join(st['untranslated_keys']), '```', '', '</details>', '']

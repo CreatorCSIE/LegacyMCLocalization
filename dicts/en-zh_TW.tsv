@@ -35,7 +35,6 @@ Are you sure you want to delete this world?	你確定要刪除這個世界嗎？
 will be lost forever! (A long time!)	將會永遠消失！ | 將無法返回喔!(永遠甚至到世界毀滅)	selectWorld.deleteWarning;selectServer.deleteWarning	AMBIGUOUS
 Rename World	重新命名世界	selectWorld.renameTitle	OK
 Must be converted!	必須轉換！	selectWorld.conversion	OK
-New World	新的世界	selectWorld.newWorld	OK
 World Name	世界名稱	selectWorld.enterName	OK
 Will be saved in:	儲存於：	selectWorld.resultFolder	OK
 Seed for the World Generator	世界種子碼	selectWorld.enterSeed	OK

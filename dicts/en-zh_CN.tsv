@@ -35,7 +35,6 @@ Are you sure you want to delete this world?	确定要删除这个世界吗?	sele
 will be lost forever! (A long time!)	将会永久失去! | 将会永远消失!	selectWorld.deleteWarning;selectServer.deleteWarning	AMBIGUOUS
 Rename World	重命名世界	selectWorld.renameTitle	OK
 Must be converted!	必须进行转换！	selectWorld.conversion	OK
-New World	新的世界	selectWorld.newWorld	OK
 World Name	世界名称	selectWorld.enterName	OK
 Will be saved in:	将会保存于:	selectWorld.resultFolder	OK
 Seed for the World Generator	世界生成器的种子	selectWorld.enterSeed	OK

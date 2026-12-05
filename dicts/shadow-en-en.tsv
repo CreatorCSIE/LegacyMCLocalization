@@ -1,0 +1,31 @@
+en_value	target	src_keys	class
+Singleplayer	[SP]	menu.singleplayer	SHADOW
+Multiplayer	[MP]	menu.multiplayer	SHADOW
+Options...	[OPT]	menu.options	SHADOW
+Mods and Texture Packs	[MODS]	menu.mods(b1.7.3值漂移Z2样本)	SHADOW
+Game menu	[GM]	b1.7.3字面量oz	SHADOW
+Back to Game	[RESUME]	menu.returnToGame	SHADOW
+Achievements	[ACH]	menu.stats	SHADOW
+Quit Game	[QUIT]	menu.quit	SHADOW
+Select World	[SELECT]	selectWorld.title	SHADOW
+Create New World	[NEW]	selectWorld.create	SHADOW
+Play Selected World	[PLAY]	selectWorld.select	SHADOW
+Delete	[DEL]	selectWorld.delete	SHADOW
+Rename	[REN]	selectWorld.rename	SHADOW
+Rename World	[RENW]	selectWorld.renameTitle	SHADOW
+Done	[OK]	gui.done	SHADOW
+Cancel	[CAN]	gui.cancel	SHADOW
+Back to title screen	[B2T]	gui.toMenu	SHADOW
+Options	[OPTS]	options.title	SHADOW
+Controls...	[KEYS]	options.controls	SHADOW
+Video Settings...	[VIDEO]	options.video	SHADOW
+Video Settings	[VIDT]	options.videoTitle	SHADOW
+Music and Sounds...	[SND]	options.sounds	SHADOW
+Generating level	[GEN]	menu.generatingLevel	SHADOW
+Loading level	[LOAD]	menu.loadingLevel	SHADOW
+Building terrain	[TERR]	menu.generatingTerrain	SHADOW
+Saving chunks	[SAVE]	menu.saving	SHADOW
+Yes	[YES]	gui.yes	SHADOW
+No	[NO]	gui.no	SHADOW
+Survival Mode	[SURV]	gameMode.survival	SHADOW
+Creative Mode	[CREA]	gameMode.creative	SHADOW
