@@ -1,0 +1,676 @@
+en_value	target	src_keys	class
+English	简体中文	language.name	OK
+US	中国	language.region	OK
+en_US	zh_CN	language.code	OK
+Done	完成	gui.done;addServer.add	OK
+Cancel	取消	gui.cancel	OK
+Back to title screen	回到标题画面	gui.toMenu	OK
+Up	向上	gui.up	OK
+Down	向下	gui.down	OK
+Yes	是	gui.yes	OK
+No	否	gui.no	OK
+Singleplayer	单人游戏	menu.singleplayer	OK
+Multiplayer	多人游戏	menu.multiplayer	OK
+Texture Packs	材质包	menu.mods	OK
+Options...	选项...	menu.options	OK
+Quit Game	退出游戏	menu.quit	OK
+Save and Quit to Title	保存并退回到标题画面	menu.returnToMenu	OK
+Disconnect	断开连接	menu.disconnect	OK
+Back to Game	回到游戏	menu.returnToGame	OK
+Switching level	转换关卡	menu.switchingLevel	OK
+Generating level	生成关卡	menu.generatingLevel	OK
+Loading level	加载关卡	menu.loadingLevel	OK
+Building terrain	生成地形	menu.generatingTerrain	OK
+Simulating the world for a bit	模拟世界中	menu.simulating	OK
+Respawning	重生中	menu.respawning	OK
+Select World	选择世界	selectWorld.title	OK
+empty	空	selectWorld.empty;selectServer.empty	OK
+World	世界	selectWorld.world	OK
+Play Selected World	进入选中的世界	selectWorld.select	OK
+Create New World	创建新的世界	selectWorld.create	OK
+Play New Demo World	进入新的试玩世界	selectWorld.createDemo	OK
+Delete	删除	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	重命名	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	确定要删除这个世界吗?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	将会永久失去! | 将会永远消失!	selectWorld.deleteWarning;selectServer.deleteWarning	AMBIGUOUS
+Rename World	重命名世界	selectWorld.renameTitle	OK
+Must be converted!	必须进行转换！	selectWorld.conversion	OK
+New World	新的世界	selectWorld.newWorld	OK
+World Name	世界名称	selectWorld.enterName	OK
+Will be saved in:	将会保存于:	selectWorld.resultFolder	OK
+Seed for the World Generator	世界生成器的种子	selectWorld.enterSeed	OK
+Leave blank for a random seed	留空以生成随机种子	selectWorld.seedInfo	OK
+Survival Mode	生存模式	gameMode.survival	OK
+Creative Mode	创造模式	gameMode.creative	OK
+Hardcore Mode!	极限模式!	gameMode.hardcore	OK
+Your game mode has been changed	您的游戏模式已更改	gameMode.changed	OK
+Game Mode:	游戏模式:	selectWorld.gameMode	OK
+Survival	生存	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	探索世界, 收集资源, 合成道具,	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	提高等级, 补充体力和生命值	selectWorld.gameMode.survival.line2	OK
+Creative	创造	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	无限的资源, 自由地飞翔	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	并且能够瞬间破坏方块	selectWorld.gameMode.creative.line2	OK
+Hardcore	极限	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	锁定最高难度的生存模式	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	且只有一条生命	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	更多世界的选项...	selectWorld.moreWorldOptions	OK
+Generate Structures:	生成建筑:	selectWorld.mapFeatures	OK
+Villages, dungeons etc	村庄，地牢，等等	selectWorld.mapFeatures.info	OK
+World Type:	世界类型:	selectWorld.mapType	OK
+Normal	中 | 中等 | 普通 | 正常	selectWorld.mapType.normal;options.fov.min;options.renderDistance.normal;options.difficulty.normal;options.guiScale.normal	AMBIGUOUS
+Hardcore:	极限：	selectWorld.hardcoreMode	OK
+World is deleted upon death	死亡后世界将被删除	selectWorld.hardcoreMode.info	OK
+Default	默认	generator.default	OK
+Superflat	超平坦	generator.flat	OK
+Select Server	选择服务器	selectServer.title	OK
+Join Server	加入服务器	selectServer.select	OK
+Direct Connect	直接连接	selectServer.direct	OK
+Edit	编辑	selectServer.edit	OK
+Add server	添加服务器	selectServer.add	OK
+Minecraft Server	Minecraft 服务器	selectServer.defaultName	OK
+Are you sure you want to remove this server?	确定要删除此服务器吗?	selectServer.deleteQuestion	OK
+Refresh	刷新	selectServer.refresh	OK
+Edit Server Info	编辑服务器信息	addServer.title	OK
+Server Name	服务器名称	addServer.enterName	OK
+Server Address	服务器地址	addServer.enterIp	OK
+Play Multiplayer	多人游戏	multiplayer.title	OK
+Connect	连接	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Minecraft的多人游戏目前并没制作完成，不过我们	multiplayer.info1	OK
+is some buggy early testing going on.	正在进行一些早期测试.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	输入连接到该服务器的IP:	multiplayer.ipinfo	OK
+Downloading terrain	下载地形中	multiplayer.downloadingTerrain	OK
+Leave Bed	起床	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	此试玩版只有5天游戏内时间, 尽力而为吧!	demo.day.1	OK
+Day Two	第二天	demo.day.2	OK
+Day Three	第三天	demo.day.3	OK
+Day Four	第四天	demo.day.4	OK
+This is your last day!	这是你游戏内的最后一天!	demo.day.5	OK
+Your time is almost up!	您的试玩时间即将结束！	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	你已经度过了你试玩游戏的5天时间, 按F2来截图留念	demo.day.6	OK
+The demo time has expired, buy the game to continue or start a new world!	您的试玩游戏时间已经结束, 购买游戏来继续或重新开始一个新的世界！	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	按%1$s、%2$s、%3$s、%4$s以及鼠标来移动	demo.help.movement	OK
+Jump by pressing %1$s	按%1$s跳跃	demo.help.jump	OK
+Use %1$s to open your inventory	按%1$s打开你的道具栏	demo.help.inventory	OK
+Connecting to the server...	连接到服务器...	connect.connecting	OK
+Logging in...	登入中...	connect.authorizing	OK
+Failed to connect to the server	无法连接至服务器	connect.failed	OK
+Disconnected by Server	服务器中断连接	disconnect.disconnected	OK
+Connection Lost	连接已丢失	disconnect.lost	OK
+Was kicked from the game	您已被踢出游戏	disconnect.kicked	OK
+Timed out	连接超时	disconnect.timeout	OK
+Connection closed	连接已关闭	disconnect.closed	OK
+Failed to login	登入失败	disconnect.loginFailed	OK
+Failed to login: %s	登录失败: %s	disconnect.loginFailedInfo	OK
+Quitting	退出	disconnect.quitting	OK
+End of stream	数据流断开	disconnect.endOfStream	OK
+Buffer overflow	缓冲区溢出	disconnect.overflow	OK
+OFF	关	options.off	OK
+ON	开	options.on	OK
+Options	选项	options.title	OK
+Controls...	控制...	options.controls	OK
+Video Settings...	视频设置...	options.video	OK
+Language...	语言...	options.language	OK
+Language translations may not be 100% accurate	语言翻译不一定100%准确	options.languageWarning	OK
+Video Settings	视频设置	options.videoTitle	OK
+Music	音乐	options.music	OK
+Sound	音效	options.sound	OK
+Invert Mouse	鼠标反转	options.invertMouse	OK
+FOV	视野	options.fov	OK
+Quake Pro	广角	options.fov.max	OK
+Brightness	亮度	options.gamma	OK
+Moody	昏暗	options.gamma.min	OK
+Bright	明亮	options.gamma.max	OK
+Sensitivity	鼠标灵敏度	options.sensitivity	OK
+*yawn*	*哈欠*	options.sensitivity.min	OK
+HYPERSPEED!!!	超高速！！！	options.sensitivity.max	OK
+Render Distance	能见度	options.renderDistance	OK
+Tiny	很低	options.renderDistance.tiny	OK
+Short	低	options.renderDistance.short	OK
+Far	高	options.renderDistance.far	OK
+View Bobbing	视角摇晃	options.viewBobbing	OK
+Smooth Lighting	平滑光照	options.ao	OK
+3D Anaglyph	3D效果	options.anaglyph	OK
+Performance	性能	options.framerateLimit	OK
+Difficulty	难度	options.difficulty	OK
+Peaceful	和平	options.difficulty.peaceful	OK
+Easy	简单	options.difficulty.easy	OK
+Hard	困难	options.difficulty.hard	OK
+Graphics	图像品质	options.graphics	OK
+Fancy	花俏的 | 高品质	options.graphics.fancy;potion.prefix.fancy	AMBIGUOUS
+Fast	流畅	options.graphics.fast	OK
+GUI Scale	界面尺寸	options.guiScale	OK
+Auto	自动	options.guiScale.auto	OK
+Small	小	options.guiScale.small	OK
+Large	大	options.guiScale.large	OK
+Advanced OpenGL	高级 OpenGL	options.advancedOpengl	OK
+Clouds	云	options.renderClouds	OK
+A 64 bit Java installation is recommended	推荐安装64位的Java以使用视野距离	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	选项「远」(你目前使用的是32位的JAVA)	options.farWarning2	OK
+Particles	颗粒效果	options.particles	OK
+All	全部	options.particles.all	OK
+Decreased	少量	options.particles.decreased	OK
+Minimal	最少	options.particles.minimal	OK
+Max FPS	最大 FPS	performance.max	OK
+Balanced	平衡	performance.balanced	OK
+Power saver	节能	performance.powersaver	OK
+Controls	按键控制	controls.title	OK
+Forward	前进	key.forward	OK
+Left	向左	key.left	OK
+Back	后退	key.back	OK
+Right	向右	key.right	OK
+Jump	跳跃	key.jump	OK
+Inventory	道具栏	key.inventory	OK
+Drop	丢弃	key.drop	OK
+Chat	聊天	key.chat	OK
+Toggle Fog	切换视野距离	key.fog	OK
+Sneak	潜行	key.sneak	OK
+List Players	玩家列表	key.playerlist	OK
+Attack	攻击	key.attack	OK
+Use Item	使用物品	key.use	OK
+Pick Block	选择方块	key.pickItem	OK
+Button %1$s	按钮%1$s	key.mouseButton	OK
+Open texture pack folder	打开材质包文件夹	texturePack.openFolder	OK
+Select Texture Pack	选择材质包	texturePack.title	OK
+(Place texture pack files here)	(在此放置材质包文件)	texturePack.folderInfo	OK
+Stone	石头	tile.stone.name	OK
+Grass Block	草方块	tile.grass.name	OK
+Dirt	泥土	tile.dirt.name	OK
+Cobblestone	圆石	tile.stonebrick.name	OK
+Wooden Planks	木板	tile.wood.name	OK
+Sapling	树苗	tile.sapling.name	OK
+Dead Bush	枯草	tile.deadbush.name	OK
+Bedrock	基岩	tile.bedrock.name	OK
+Water	水	tile.water.name	OK
+Lava	岩浆	tile.lava.name	OK
+Sand	沙子	tile.sand.name	OK
+Sandstone	砂岩	tile.sandStone.name	OK
+Gravel	砂砾	tile.gravel.name	OK
+Gold Ore	金矿石	tile.oreGold.name	OK
+Iron Ore	铁矿石	tile.oreIron.name	OK
+Coal Ore	煤矿石	tile.oreCoal.name	OK
+Wood	原木	tile.log.name	OK
+Leaves	叶子	tile.leaves.name;item.leaves.name	OK
+Grass	草	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	灌木	tile.tallgrass.shrub.name	OK
+Fern	蕨	tile.tallgrass.fern.name	OK
+Sponge	海绵	tile.sponge.name	OK
+Glass	玻璃	tile.glass.name	OK
+Glass Pane	玻璃板	tile.thinGlass.name	OK
+Wool	羊毛	tile.cloth.name;tile.cloth.white.name	OK
+Flower	蒲公英	tile.flower.name	OK
+Rose	玫瑰	tile.rose.name	OK
+Mushroom	蘑菇	tile.mushroom.name	OK
+Block of Gold	金方块	tile.blockGold.name	OK
+Block of Iron	铁方块	tile.blockIron.name	OK
+Stone Slab	半石块	tile.stoneSlab.stone.name	OK
+Sandstone Slab	半砂岩块n	tile.stoneSlab.sand.name	OK
+Wooden Slab	半木块	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	半圆石块	tile.stoneSlab.cobble.name	OK
+Bricks Slab	半砖块	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	半石砖	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	红砖	tile.brick.name	OK
+Bookshelf	书架	tile.bookshelf.name	OK
+Moss Stone	苔石	tile.stoneMoss.name	OK
+Obsidian	黑曜石	tile.obsidian.name	OK
+Torch	火把	tile.torch.name	OK
+Fire	火	tile.fire.name	OK
+Monster Spawner	刷怪笼	tile.mobSpawner.name	OK
+Wooden Stairs	木楼梯	tile.stairsWood.name	OK
+Chest	箱子	tile.chest.name	OK
+Redstone Dust	红石粉	tile.redstoneDust.name	OK
+Diamond Ore	钻石矿石	tile.oreDiamond.name	OK
+Block of Diamond	钻石方块	tile.blockDiamond.name	OK
+Crafting Table	工作台	tile.workbench.name	OK
+Crops	农作物	tile.crops.name	OK
+Farmland	耕地	tile.farmland.name	OK
+Furnace	熔炉	tile.furnace.name	OK
+Sign	告示牌	tile.sign.name;item.sign.name	OK
+Wooden Door	木门	tile.doorWood.name;item.doorWood.name	OK
+Ladder	梯子	tile.ladder.name	OK
+Rail	铁轨	tile.rail.name	OK
+Powered Rail	动力铁轨	tile.goldenRail.name	OK
+Detector Rail	探测铁轨	tile.detectorRail.name	OK
+Stone Stairs	石楼梯	tile.stairsStone.name	OK
+Lever	拉杆	tile.lever.name	OK
+Pressure Plate	压力板	tile.pressurePlate.name	OK
+Iron Door	铁门	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	红石矿石	tile.oreRedstone.name	OK
+Redstone Torch	红石火把	tile.notGate.name	OK
+Button	按钮	tile.button.name	OK
+Snow	雪	tile.snow.name	OK
+Ice	冰	tile.ice.name	OK
+Cactus	仙人掌	tile.cactus.name	OK
+Clay	粘土	tile.clay.name;item.clay.name	OK
+Sugar cane	甘蔗	tile.reeds.name	OK
+Jukebox	唱片机	tile.jukebox.name	OK
+Fence	栅栏	tile.fence.name	OK
+Fence Gate	栅栏门	tile.fenceGate.name	OK
+Pumpkin	南瓜	tile.pumpkin.name	OK
+Jack 'o' Lantern	南瓜灯	tile.litpumpkin.name	OK
+Netherrack	地狱岩	tile.hellrock.name	OK
+Soul Sand	灵魂沙	tile.hellsand.name	OK
+Glowstone	荧石	tile.lightgem.name	OK
+Portal	传送门	tile.portal.name	OK
+Black Wool	黑色羊毛	tile.cloth.black.name	OK
+Red Wool	红色羊毛	tile.cloth.red.name	OK
+Green Wool	绿色羊毛	tile.cloth.green.name	OK
+Brown Wool	棕色羊毛	tile.cloth.brown.name	OK
+Blue Wool	蓝色羊毛	tile.cloth.blue.name	OK
+Purple Wool	紫色羊毛	tile.cloth.purple.name	OK
+Cyan Wool	青色羊毛	tile.cloth.cyan.name	OK
+Light Gray Wool	淡灰色羊毛	tile.cloth.silver.name	OK
+Gray Wool	灰色羊毛	tile.cloth.gray.name	OK
+Pink Wool	粉红色羊毛	tile.cloth.pink.name	OK
+Lime Wool	柠檬黄色羊毛	tile.cloth.lime.name	OK
+Yellow Wool	黄色羊毛	tile.cloth.yellow.name	OK
+Light Blue Wool	淡蓝色羊毛	tile.cloth.lightBlue.name	OK
+Magenta Wool	品红色羊毛	tile.cloth.magenta.name	OK
+Orange Wool	橙色羊毛	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	青金石矿石	tile.oreLapis.name	OK
+Lapis Lazuli Block	青金石方块	tile.blockLapis.name	OK
+Dispenser	发射器	tile.dispenser.name	OK
+Note Block	音符盒	tile.musicBlock.name	OK
+Cake	蛋糕	tile.cake.name;item.cake.name	OK
+Bed	床	tile.bed.name;item.bed.name	OK
+This bed is occupied	这张床已被占用	tile.bed.occupied	OK
+You can only sleep at night	只能在晚上睡觉	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	周围有怪物在游荡, 吵得睡不着	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	你的床已遗失或被阻挡	tile.bed.notValid	OK
+Locked chest	锁住的箱子	tile.lockedchest.name	OK
+Trapdoor	陷阱门	tile.trapdoor.name	OK
+Cobweb	蜘蛛网	tile.web.name	OK
+Stone Bricks	石砖	tile.stonebricksmooth.name	OK
+Piston	活塞	tile.pistonBase.name	OK
+Sticky Piston	粘性活塞	tile.pistonStickyBase.name	OK
+Iron Bars	铁栏杆	tile.fenceIron.name	OK
+Melon	西瓜	tile.melon.name;item.melon.name	OK
+Brick Stairs	砖楼梯	tile.stairsBrick.name	OK
+Stone Brick Stairs	石砖楼梯	tile.stairsStoneBrickSmooth.name	OK
+Vines	藤蔓	tile.vine.name	OK
+Nether Brick	地狱砖	tile.netherBrick.name	OK
+Nether Brick Fence	地狱砖栅栏	tile.netherFence.name	OK
+Nether Brick Stairs	地狱砖楼梯	tile.stairsNetherBrick.name	OK
+Nether Wart	地狱疣	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	炼药锅	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	附魔台	tile.enchantmentTable.name	OK
+End Stone	末地石	tile.whiteStone.name	OK
+Mycelium	菌丝	tile.mycel.name	OK
+Lily Pad	睡莲	tile.waterlily.name	OK
+Dragon Egg	龙蛋	tile.dragonEgg.name	OK
+Iron Shovel	铁锹	item.shovelIron.name	OK
+Iron Pickaxe	铁镐	item.pickaxeIron.name	OK
+Iron Axe	铁斧	item.hatchetIron.name	OK
+Flint and Steel	打火器	item.flintAndSteel.name	OK
+Apple	苹果	item.apple.name	OK
+Cookie	饼干	item.cookie.name	OK
+Bow	弓	item.bow.name	OK
+Arrow	箭	item.arrow.name	OK
+Coal	煤炭	item.coal.name	OK
+Charcoal	木炭	item.charcoal.name	OK
+Diamond	钻石	item.emerald.name	OK
+Iron Ingot	铁锭	item.ingotIron.name	OK
+Gold Ingot	金锭	item.ingotGold.name	OK
+Iron Sword	铁剑	item.swordIron.name	OK
+Wooden Sword	木剑	item.swordWood.name	OK
+Wooden Shovel	木锹	item.shovelWood.name	OK
+Wooden Pickaxe	木镐	item.pickaxeWood.name	OK
+Wooden Axe	木斧	item.hatchetWood.name	OK
+Stone Sword	石剑	item.swordStone.name	OK
+Stone Shovel	石锹	item.shovelStone.name	OK
+Stone Pickaxe	石镐	item.pickaxeStone.name	OK
+Stone Axe	石斧	item.hatchetStone.name	OK
+Diamond Sword	钻石剑	item.swordDiamond.name	OK
+Diamond Shovel	钻石锹	item.shovelDiamond.name	OK
+Diamond Pickaxe	钻石镐	item.pickaxeDiamond.name	OK
+Diamond Axe	钻石斧	item.hatchetDiamond.name	OK
+Stick	木棍	item.stick.name	OK
+Bowl	碗	item.bowl.name	OK
+Mushroom Stew	蘑菇煲	item.mushroomStew.name	OK
+Golden Sword	金剑	item.swordGold.name	OK
+Golden Shovel	金锹	item.shovelGold.name	OK
+Golden Pickaxe	金镐	item.pickaxeGold.name	OK
+Golden Axe	金斧	item.hatchetGold.name	OK
+String	线	item.string.name	OK
+Feather	羽毛	item.feather.name	OK
+Gunpowder	火药	item.sulphur.name	OK
+Wooden Hoe	木锄	item.hoeWood.name	OK
+Stone Hoe	石锄	item.hoeStone.name	OK
+Iron Hoe	铁锄	item.hoeIron.name	OK
+Diamond Hoe	钻石锄	item.hoeDiamond.name	OK
+Golden Hoe	金锄	item.hoeGold.name	OK
+Seeds	种子	item.seeds.name	OK
+Pumpkin Seeds	南瓜种子	item.seeds_pumpkin.name	OK
+Melon Seeds	西瓜种子	item.seeds_melon.name	OK
+Wheat	小麦	item.wheat.name	OK
+Bread	面包	item.bread.name	OK
+Leather Cap	皮革帽子	item.helmetCloth.name	OK
+Leather Tunic	皮革外套	item.chestplateCloth.name	OK
+Leather Pants	皮革裤子	item.leggingsCloth.name	OK
+Leather Boots	皮革靴子	item.bootsCloth.name	OK
+Chain Helmet	链甲头盔	item.helmetChain.name	OK
+Chain Chestplate	链甲胸甲	item.chestplateChain.name	OK
+Chain Leggings	链甲护腿	item.leggingsChain.name	OK
+Chain Boots	链甲靴子	item.bootsChain.name	OK
+Iron Helmet	铁质头盔	item.helmetIron.name	OK
+Iron Chestplate	铁质胸甲	item.chestplateIron.name	OK
+Iron Leggings	链甲护腿	item.leggingsIron.name	OK
+Iron Boots	铁质靴子	item.bootsIron.name	OK
+Diamond Helmet	钻石头盔	item.helmetDiamond.name	OK
+Diamond Chestplate	钻石胸甲	item.chestplateDiamond.name	OK
+Diamond Leggings	钻石护腿	item.leggingsDiamond.name	OK
+Diamond Boots	钻石靴子	item.bootsDiamond.name	OK
+Golden Helmet	黄金头盔	item.helmetGold.name	OK
+Golden Chestplate	黄金胸甲	item.chestplateGold.name	OK
+Golden Leggings	黄金护腿	item.leggingsGold.name	OK
+Golden boots	黄金靴	item.bootsGold.name	OK
+Flint	燧石	item.flint.name	OK
+Raw Porkchop	生猪排	item.porkchopRaw.name	OK
+Cooked Porkchop	熟猪排	item.porkchopCooked.name	OK
+Raw Chicken	生鸡肉	item.chickenRaw.name	OK
+Cooked Chicken	熟鸡肉	item.chickenCooked.name	OK
+Raw Beef	生牛肉	item.beefRaw.name	OK
+Steak	牛排	item.beefCooked.name	OK
+Painting	画	item.painting.name;entity.Painting.name	OK
+Golden Apple	金苹果	item.appleGold.name	OK
+Bucket	桶	item.bucket.name	OK
+Water Bucket	水桶	item.bucketWater.name	OK
+Lava bucket	岩浆桶	item.bucketLava.name	OK
+Minecart	矿车	item.minecart.name;entity.Minecart.name	OK
+Saddle	鞍	item.saddle.name	OK
+Redstone	红石	item.redstone.name	OK
+Snowball	雪球	item.snowball.name;entity.Snowball.name	OK
+Boat	船	item.boat.name;entity.Boat.name	OK
+Leather	皮革	item.leather.name	OK
+Milk	牛奶	item.milk.name	OK
+Brick	红砖	item.brick.name	OK
+Sugar Canes	甘蔗	item.reeds.name	OK
+Paper	纸	item.paper.name	OK
+Book	书	item.book.name	OK
+Slimeball	史莱姆球	item.slimeball.name	OK
+Minecart with Chest	运输矿车	item.minecartChest.name	OK
+Minecart with Furnace	动力矿车	item.minecartFurnace.name	OK
+Egg	蛋	item.egg.name	OK
+Compass	指南针	item.compass.name	OK
+Fishing Rod	钓鱼竿	item.fishingRod.name	OK
+Clock	钟	item.clock.name	OK
+Glowstone Dust	荧石粉	item.yellowDust.name	OK
+Raw Fish	生鱼	item.fishRaw.name	OK
+Cooked Fish	烤鱼	item.fishCooked.name	OK
+Music Disc	唱片	item.record.name	OK
+Bone	骨头	item.bone.name	OK
+Ink Sac	墨囊	item.dyePowder.black.name	OK
+Rose Red	玫瑰红	item.dyePowder.red.name	OK
+Cactus Green	仙人掌绿	item.dyePowder.green.name	OK
+Cocoa Beans	可可豆	item.dyePowder.brown.name	OK
+Lapis Lazuli	金青石	item.dyePowder.blue.name	OK
+Purple Dye	紫色染料	item.dyePowder.purple.name	OK
+Cyan Dye	青色染料	item.dyePowder.cyan.name	OK
+Light Gray Dye	淡灰色染料	item.dyePowder.silver.name	OK
+Gray Dye	灰色染料	item.dyePowder.gray.name	OK
+Pink Dye	粉红色染料	item.dyePowder.pink.name	OK
+Lime Dye	柠檬黄色染料	item.dyePowder.lime.name	OK
+Dandelion Yellow	蒲公英黄	item.dyePowder.yellow.name	OK
+Light Blue Dye	淡蓝色染料	item.dyePowder.lightBlue.name	OK
+Magenta Dye	品红色染料	item.dyePowder.magenta.name	OK
+Orange Dye	橙色染料	item.dyePowder.orange.name	OK
+Bone Meal	骨粉	item.dyePowder.white.name	OK
+Sugar	糖	item.sugar.name	OK
+Redstone Repeater	红石中继器	item.diode.name	OK
+Map	地图	item.map.name	OK
+Shears	剪刀	item.shears.name	OK
+Rotten Flesh	腐肉	item.rottenFlesh.name	OK
+Ender Pearl	末影珍珠	item.enderPearl.name	OK
+Blaze Rod	烈焰棒	item.blazeRod.name	OK
+Ghast Tear	恶魂之泪	item.ghastTear.name	OK
+Potion	药水	item.potion.name	OK
+Water Bottle	水瓶	item.emptyPotion.name	OK
+Gold Nugget	金粒	item.goldNugget.name	OK
+Glass Bottle	玻璃瓶	item.glassBottle.name	OK
+Spider Eye	蜘蛛眼	item.spiderEye.name	OK
+Fermented Spider Eye	发酵蛛眼	item.fermentedSpiderEye.name	OK
+Blaze Powder	烈焰粉	item.blazePowder.name	OK
+Magma Cream	岩浆膏	item.magmaCream.name	OK
+Brewing Stand	炼药台	item.brewingStand.name	OK
+Eye of Ender	末影之眼	item.eyeOfEnder.name	OK
+Glistering Melon	闪烁的西瓜	item.speckledMelon.name	OK
+Spawn	生成	item.monsterPlacer.name	OK
+Item	物品	entity.Item.name	OK
+Experience Orb	经验球	entity.XPOrb.name	OK
+arrow	箭	entity.Arrow.name	OK
+Mob	生物	entity.Mob.name	OK
+Monster	怪物	entity.Monster.name	OK
+Creeper	爬行者	entity.Creeper.name	OK
+Skeleton	骷髅	entity.Skeleton.name	OK
+Spider	蜘蛛	entity.Spider.name	OK
+Giant	巨人	entity.Giant.name	OK
+Zombie	僵尸	entity.Zombie.name	OK
+Slime	史莱姆	entity.Slime.name	OK
+Ghast	恶魂	entity.Ghast.name	OK
+Pig Zombie	僵尸猪人	entity.PigZombie.name	OK
+Enderman	末影人	entity.Enderman.name	OK
+Silverfish	蠹虫	entity.Silverfish.name	OK
+Cave Spider	洞穴蜘蛛	entity.CaveSpider.name	OK
+Blaze	烈焰人	entity.Blaze.name	OK
+Magma Cube	岩浆怪	entity.LavaSlime.name	OK
+Mooshroom	哞菇	entity.MushroomCow.name	OK
+Villager	村民	entity.Villager.name	OK
+Ender Dragon	末影龙	entity.EnderDragon.name	OK
+Pig	猪	entity.Pig.name	OK
+Sheep	羊	entity.Sheep.name	OK
+Cow	牛	entity.Cow.name	OK
+Chicken	鸡	entity.Chicken.name	OK
+Squid	乌贼	entity.Squid.name	OK
+Wolf	狼	entity.Wolf.name	OK
+Block of TNT	TNT方块	entity.PrimedTnt.name	OK
+Falling Block	下落的方块	entity.FallingSand.name	OK
+unknown	未知	entity.generic.name	OK
+%1$s went up in flames	%1$s浴火焚身	death.inFire	OK
+%1$s burned to death	%1$s被烤熟了	death.onFire	OK
+%1$s tried to swim in lava	%1$s试着在岩浆里游泳	death.lava	OK
+%1$s suffocated in a wall	%1$s被卡死了	death.inWall	OK
+%1$s drowned	%1$s淹死了	death.drown	OK
+%1$s starved to death	%1$饿死了	death.starve	PLACEHOLDER-MISMATCH
+%1$s was pricked to death	%1$s被戳死了	death.cactus	OK
+%1$s hit the ground too hard	%1$s摔死了	death.fall	OK
+%1$s fell out of the world	%1$s掉进了虚空里	death.outOfWorld	OK
+%1$s died	%1$s死了	death.generic	OK
+%1$s blew up	%1$s爆炸了	death.explosion	OK
+%1$s was killed by magic	%1$s被魔法杀死了	death.magic	OK
+%1$s was slain by %2$s	%1$s被%2$s杀死了	death.mob;death.player	OK
+%1$s was shot by %2$s	%1$s被%2$s射杀	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s被%2$s用火球烤死了	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s 被 %2$s 给揍死了	death.thrown	OK
+%1$s was killed by %2$s	%1$s 被 %2$s 杀死了	death.indirectMagic	OK
+Respawn	重生	deathScreen.respawn	OK
+Delete world	删除世界	deathScreen.deleteWorld	OK
+Title screen	标题画面	deathScreen.titleScreen	OK
+Score	分数	deathScreen.score	OK
+Game over!	游戏结束！	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	你不可在极限模式中重生！	deathScreen.hardcoreInfo	OK
+You died!	你挂了！	deathScreen.title	OK
+No Effects	无效果	potion.empty	OK
+Speed	移动加速	potion.moveSpeed	OK
+Slowness	移动减速	potion.moveSlowdown	OK
+Haste	挖掘加速	potion.digSpeed	OK
+Mining Fatigue	挖掘减速	potion.digSlowDown	OK
+Strength	力量增强	potion.damageBoost	OK
+Weakness	力量减弱	potion.weakness	OK
+Instant Health	瞬间治疗	potion.heal	OK
+Instant Damage	瞬间伤害	potion.harm	OK
+Jump Boost	跳跃提升	potion.jump	OK
+Nausea	反胃	potion.confusion	OK
+Regeneration	生命恢复	potion.regeneration	OK
+Resistance	抗性提升	potion.resistance	OK
+Fire Resistance	防火	potion.fireResistance	OK
+Water Breathing	水肺	potion.waterBreathing	OK
+Invisibility	隐身	potion.invisibility	OK
+Blindness	失明	potion.blindness	OK
+Night Vision	夜视	potion.nightVision	OK
+Hunger	饥饿	potion.hunger	OK
+Poison	剧毒	potion.poison	OK
+Potion of Swiftness	迅捷药水	potion.moveSpeed.postfix	OK
+Potion of Slowness	迟缓药水	potion.moveSlowdown.postfix	OK
+Potion of Haste	速掘药水	potion.digSpeed.postfix	OK
+Potion of Dullness	迟缓药水	potion.digSlowDown.postfix	OK
+Potion of Strength	力量药水	potion.damageBoost.postfix	OK
+Potion of Weakness	虚弱药水	potion.weakness.postfix	OK
+Potion of Healing	治疗药水	potion.heal.postfix	OK
+Potion of Harming	伤害药水	potion.harm.postfix	OK
+Potion of Leaping	跳跃药水	potion.jump.postfix	OK
+Potion of Nausea	反胃药水	potion.confusion.postfix	OK
+Potion of Regeneration	重生药水	potion.regeneration.postfix	OK
+Potion of Resistance	抵抗药水	potion.resistance.postfix	OK
+Potion of Fire Resistance	火属性抵抗药水	potion.fireResistance.postfix	OK
+Potion of Water Breathing	水肺药水	potion.waterBreathing.postfix	OK
+Potion of Invisibility	隐身药水	potion.invisibility.postfix	OK
+Potion of Blindness	失明药水	potion.blindness.postfix	OK
+Potion of Night Vision	夜视药水	potion.nightVision.postfix	OK
+Potion of Hunger	饥饿药水	potion.hunger.postfix	OK
+Potion of Poison	剧毒药水	potion.poison.postfix	OK
+Splash	喷溅	potion.prefix.grenade	OK
+Mundane	平凡的	potion.prefix.mundane	OK
+Uninteresting	无聊的	potion.prefix.uninteresting	OK
+Bland	温和的	potion.prefix.bland	OK
+Clear	清澈的	potion.prefix.clear	OK
+Milky	浑浊的	potion.prefix.milky	OK
+Diffuse	弥漫的	potion.prefix.diffuse	OK
+Artless	朴实的	potion.prefix.artless	OK
+Thin	稀薄的	potion.prefix.thin	OK
+Awkward	别扭的	potion.prefix.awkward	OK
+Flat	单调的	potion.prefix.flat	OK
+Bulky	笨重的	potion.prefix.bulky	OK
+Bungling	笨拙的	potion.prefix.bungling	OK
+Buttered	脂状的	potion.prefix.buttered	OK
+Smooth	平滑的	potion.prefix.smooth	OK
+Suave	娴雅的	potion.prefix.suave	OK
+Debonair	快活的	potion.prefix.debonair	OK
+Thick	浓稠的	potion.prefix.thick	OK
+Elegant	优雅的	potion.prefix.elegant	OK
+Charming	迷人的	potion.prefix.charming	OK
+Dashing	活泼的	potion.prefix.dashing	OK
+Refined	精致的	potion.prefix.refined	OK
+Cordial	诚挚的	potion.prefix.cordial	OK
+Sparkling	闪亮的	potion.prefix.sparkling	OK
+Potent	给力的	potion.prefix.potent	OK
+Foul	污秽的	potion.prefix.foul	OK
+Odorless	无味的	potion.prefix.odorless	OK
+Rank	恶臭的	potion.prefix.rank	OK
+Harsh	刺鼻的	potion.prefix.harsh	OK
+Acrid	辛辣的	potion.prefix.acrid	OK
+Gross	恶心的	potion.prefix.gross	OK
+Stinky	异味的	potion.prefix.stinky	OK
+Sharpness	锋利	enchantment.damage.all	OK
+Smite	亡灵杀手	enchantment.damage.undead	OK
+Bane of Arthropods	节肢杀手	enchantment.damage.arthropods	OK
+Knockback	击退	enchantment.knockback	OK
+Fire Aspect	火焰附加	enchantment.fire	OK
+Protection	保护	enchantment.protect.all	OK
+Fire Protection	火焰保护	enchantment.protect.fire	OK
+Feather Falling	掉落保护	enchantment.protect.fall	OK
+Blast Protection	爆炸保护	enchantment.protect.explosion	OK
+Projectile Protection	弹射物保护	enchantment.protect.projectile	OK
+Respiration	氧气消耗减少	enchantment.oxygen	OK
+Aqua Affinity	水下挖掘加速	enchantment.waterWorker	OK
+Efficiency	挖掘效率	enchantment.digging	OK
+Silk Touch	精准采集	enchantment.untouching	OK
+Unbreaking	耐久	enchantment.durability	OK
+Looting	抢夺	enchantment.lootBonus	OK
+Fortune	时运	enchantment.lootBonusDigger	OK
+Power	力量	enchantment.arrowDamage	OK
+Flame	火焰	enchantment.arrowFire	OK
+Punch	沖床	enchantment.arrowKnockback	OK
+Infinity	無限	enchantment.arrowInfinite	OK
+Achievements	成就	gui.achievements	OK
+Statistics	统计信息	gui.stats	OK
+General	通用	stat.generalButton	OK
+Blocks	方块	stat.blocksButton	OK
+Items	物品	stat.itemsButton	OK
+Times Used	道具使用次数	stat.used	OK
+Times Mined	挖矿次数	stat.mined	OK
+Times Depleted	工具消耗数	stat.depleted	OK
+Times Crafted	合成次数	stat.crafted	OK
+Times played	游戏次数	stat.startGame	OK
+Worlds played	玩过的世界数	stat.createWorld	OK
+Saves loaded	读取存档次数	stat.loadWorld	OK
+Multiplayer joins	加入多人游戏次数	stat.joinMultiplayer	OK
+Games quit	游戏退出次数	stat.leaveGame	OK
+Minutes Played	游戏时间(分钟)	stat.playOneMinute	OK
+Distance Walked	行走距离	stat.walkOneCm	OK
+Distance Fallen	掉落高度	stat.fallOneCm	OK
+Distance Swum	游泳距离	stat.swimOneCm	OK
+Distance Flown	飞行距离	stat.flyOneCm	OK
+Distance Climbed	攀爬高度	stat.climbOneCm	OK
+Distance Dove	水下移动距离	stat.diveOneCm	OK
+Distance by Minecart	坐矿车移动距离	stat.minecartOneCm	OK
+Distance by Boat	坐船移动距离	stat.boatOneCm	OK
+Distance by Pig	骑猪移动距离	stat.pigOneCm	OK
+Jumps	跳跃次数	stat.jump	OK
+Items Dropped	道具掉落	stat.drop	OK
+Damage Dealt	造成伤害	stat.damageDealt	OK
+Damage Taken	受到伤害	stat.damageTaken	OK
+Number of Deaths	死亡次数	stat.deaths	OK
+Mob Kills	生物击杀数	stat.mobKills	OK
+Player Kills	玩家击杀数	stat.playerKills	OK
+Fish Caught	捕鱼数	stat.fishCaught	OK
+%1$s Mined	挖掘了 %1$s 个方块	stat.mineBlock	OK
+%1$s Crafted	合成了%1$s个物品	stat.craftItem	OK
+%1$s Used	使用了 %1$s 个物品	stat.useItem	OK
+%1$s Depleted	消耗了 %1$s 个工具	stat.breakItem	OK
+Achievement get!	获得成就!	achievement.get	OK
+Taken!	已得到!	achievement.taken	OK
+Requires '%1$s'	需要「%1$s」	achievement.requires	OK
+Taking Inventory	打开道具栏	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	按「%1$s」来打开你的道具栏	achievement.openInventory.desc	OK
+Getting Wood	获得木头	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	摧毁树木直到跳出一个原木方块	achievement.mineWood.desc	OK
+Benchmarking	这是? 工作台!	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	用四个木材来制作一个工作台	achievement.buildWorkBench.desc	OK
+Time to Mine!	采矿时间到!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	使用木材和木棍来制作木镐	achievement.buildPickaxe.desc	OK
+Hot Topic	「热」门话题	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	用八个圆石来制作一个熔炉	achievement.buildFurnace.desc	OK
+Acquire Hardware	来硬的	achievement.acquireIron	OK
+Smelt an iron ingot	冶炼一块铁	achievement.acquireIron.desc	OK
+Time to Farm!	耕种时间到！n	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	使用木材和木棍来制作木锄	achievement.buildHoe.desc	OK
+Bake Bread	小麦面包师	achievement.makeBread	OK
+Turn wheat into bread	用小麦来做面包	achievement.makeBread.desc	OK
+The Lie	蛋糕是个谎言	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	小麦, 糖, 牛奶和鸡蛋!	achievement.bakeCake.desc	OK
+Getting an Upgrade	道具升级	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	制作一个更好的镐子	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	美味的鱼儿	achievement.cookFish	OK
+Catch and cook fish!	钓鱼煮鱼！	achievement.cookFish.desc	OK
+On A Rail	开通铁路	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	通过矿车旅行, 移动到至少离出发位置1公里	achievement.onARail.desc	OK
+Time to Strike!	是时候出击了!	achievement.buildSword	OK
+Use planks and sticks to make a sword	使用木板和木棍来制作一把木剑!	achievement.buildSword.desc	OK
+Monster Hunter	怪物猎人	achievement.killEnemy	OK
+Attack and destroy a monster	攻击并消灭一只怪物	achievement.killEnemy.desc	OK
+Cow Tipper	斗牛士	achievement.killCow	OK
+Harvest some leather	获得一些皮革	achievement.killCow.desc	OK
+When Pigs Fly	当猪都会飞的时候	achievement.flyPig	OK
+Fly a pig off a cliff	骑上猪, 并让猪从悬崖上飞下	achievement.flyPig.desc	OK
+Sniper Duel	狙击手的对决	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	用弓箭从50米开外远距离干掉一只骷髅	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	钻！石！	achievement.diamonds	OK
+Acquire diamonds with your iron tools	用你的铁镐, 挖一些钻石吧	achievement.diamonds.desc	OK
+We Need to Go Deeper	再深点	achievement.portal	OK
+Build a portal to the Nether	建造一个通往地狱的传送门	achievement.portal.desc	OK
+Return to Sender	见鬼去吧	achievement.ghast	OK
+Destroy a Ghast with a fireball	用一团火球干掉一只恶魂	achievement.ghast.desc	OK
+Into Fire	与火共舞	achievement.blazeRod	OK
+Relieve a Blaze of its rod	得到烈焰人的烈焰棒	achievement.blazeRod.desc	OK
+Local Brewery	本地的酿造厂	achievement.potion	OK
+Brew a potion	酿造一瓶药水	achievement.potion.desc	OK
+The End?	结束了?	achievement.theEnd	OK
+Locate the End	找到「末地」	achievement.theEnd.desc	OK
+The End.	结束了.	achievement.theEnd2	OK
+Defeat the Ender Dragon	击败末影龙	achievement.theEnd2.desc	OK
+Enchanter	魔咒师	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	使用书、黑曜石以及钻石来制作一个施咒台	achievement.enchantments.desc	OK
+Overkill	赶尽杀绝	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	制造一击8点血的伤害	achievement.overkill.desc	OK
+Librarian	图书管理员	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	建造一些书架来强化你的施咒台	achievement.bookcase.desc	OK
