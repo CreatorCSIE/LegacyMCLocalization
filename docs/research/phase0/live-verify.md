@@ -106,7 +106,8 @@ MISS×10：Cogito ergo sum!(splash) | Copyright Mojang AB. Do not distribute. |
 **QCL 机制拆解**（`sj.class` 1383 行 javap 全量反汇编，`out/phase0/live/m2b/sj-verbose.txt`）：
 - 索引=沿用原版 font.txt 槽域：绘制循环 `char→fp.a.indexOf→slot→虚拟码=slot+32`（≤4350）；虚拟码<256 走原版 default.png 显示列表，≥256 走 CJK 腿 `getCjkList(虚拟码)`→真码点→`glyphWidth[真码点]`（ctor 读 `/font/glyph_sizes.bin` 65536B，**1.1 nibble 编码 宽=(gw&15)+1**）→页=`char>>8` 按需 `loadCjkPage`（`Class.getResourceAsStream("/font/glyph_%02X.png")`，H4 通路同款）→显示列表缓存 `cjkLists[虚拟码]`。
 - 资产：页 **256x256=16x16 格×16x16 像素**；font.txt stripped **4064 字符**（2026-12-05 复测修正——原记 4318 系把槽域理论上限（虚拟码≤4350−32）误当实测字数；脚本分布见 C5 表，~92% CJK 码点，无重映射层）；b 表 256→**4096**（ctor 按 glyph_sizes 预填 CJK 宽）。
-- **字源归属更正（2026-12-05 像素 diff 实锤）**：QCL 222 页与 1.1 官方 `font/glyph_XX.png` **逐页像素一致（4px 采样全同）——QCL 系官方页整搬零重绘**。QCL 对官方机制的唯一改动=**渲染 scale**：官方 `mq` CJK 腿 UV 16 texel（`+15.98/256.0f`）但 quad 仅 7.99 单位（**半 scale 渲染 8px**，官方"1.0/1.1 unicode 小糊"病根）；QCL 按 16px 全尺寸画——本卷 M2b 中文清晰截图即"官方页全 16px"的活证。
+- **字源归属更正（2026-12-05 像素 diff 实锤）**：QCL 222 页与 1.1 官方 `font/glyph_XX.png` **逐页像素一致（4px 采样全同）——QCL 系官方页整搬零重绘**。
+- **渲染 scale 表述勘误（2026-12-05 Phase 1 全量反汇编实锤，`out/phase0/_work/qcl_sj_full.txt`）**：前文"QCL 按 16px 全尺寸画"**有误**。QCL `getCjkList` 实测 quad 高 **7.99 单位、UV 高 15.98 texel——与官方 mq 同为半 scale（8px）**。QCL 对官方 CJK 腿的真实改动=**glyphWidth nibble 左右裁边**：`u0=(ch%16)*16+(gw>>4)`、`w=(gw&15)+1-(gw>>4)-0.02f`、quad 宽 `w/2`、推进 `((gw&15)+1-(gw>>4))/2+1`——裁掉 16px 格内左右留白后按半 scale 画，M2b"中文清晰"的病灶解药是**裁边+紧凑推进**而非全尺寸。Phase 1 backport 按 QCL 实测几何抄（M2b 截图=用户验收基准）。官方"1.0/1.1 unicode 小糊"病根表述（半 scale 渲染 8px）维持。
 - **测宽 `a(String)I`=纯原版形状**（§跳码+indexOf→b[slot+32]）→ 推论：本件双钩形状指纹对 QCL 补丁 FR 照样命中，词典钩与字体层**正交**。
 - ctor 签名 `sj(kv,String,ji)` 与桌面原版同型（ji/fp/kv=桌面 verscan 实名，移动 LegacyAndroid 与桌面 beta 同名混淆）→ QCL sj.class 桌面**免适配**。
 
@@ -123,7 +124,7 @@ MISS×10：Cogito ergo sum!(splash) | Copyright Mojang AB. Do not distribute. |
 
 **剥页编译器**（`scripts/glyph_pack.py`，纯 stdlib 可复跑）：官方 jar 直抽页集+sizes（字节原样，产物只落本地 out/，不分发）+ **font.txt 自生成**=原版 144（去重）+补位 80 至 slot 224+词典驱动 CJK 1116（en-zh_CN/TW+shadow 值域 >255 去重，首 CJK slot=224 守卫过）。基表 b1.7.3↔1.1 逐字相同（152 stripped），无代际适配问题。
 
-**活测**（`out/phase0/live/m2c/run-m2c.ps1`；渲染器暂借 QCL sj.class，Phase 1 换自制 backport 后本工具输出即成品资产侧）：主菜单 `单人游戏/多人游戏/选项.../退出游戏` 上屏，与 M2b 基准**逐字一致、居中无歪**（`shot-b173-zhc-menu.png`）；miss-log `misslog-b173-zhc.txt`。→ **剥页编译器产物可直接上产线**，字形层主路线（剥页+全 16px）从定案走到活证。
+**活测**（`out/phase0/live/m2c/run-m2c.ps1`；渲染器暂借 QCL sj.class，Phase 1 换自制 backport 后本工具输出即成品资产侧）：主菜单 `单人游戏/多人游戏/选项.../退出游戏` 上屏，与 M2b 基准**逐字一致、居中无歪**（`shot-b173-zhc-menu.png`）；miss-log `misslog-b173-zhc.txt`。→ **剥页编译器产物可直接上产线**，字形层主路线（剥页+QCL 实测几何=半 scale 裁边，见 C2 勘误）从定案走到活证。
 
 **首跑翻车与槽位纪律（重要补充，2026-12-05 同日返工）**：首版编译器对原版 152 字符做了**去重**（→144），活测出现 ASCII 全体**槽位 -1 移位**（水印 "Minecraft Beta 1.7.3"→"Mhmdbq`es Bds` 1.7.3"、版权行/Mods 按钮同症状；词典 HIT 的 CJK 全对——两腿解耦暴露病灶）。根因：**font.txt 的字符位置本身就是 default.png 格号**（`indexOf(char)+32`=显示列表号），原版表含 8 个重复字符（合法——`indexOf` 取首个，重复位是死格），**任何去重/重排=全表字模错位**。修复=原表层逐字节保序（`orig=152` 不碰），复跑水印/版权/Mods 按钮全部转正（`shot-b173-zhc-fixed.png`）。→ 产线纪律入档：**剥页编译器的原表层禁变换，CJK 追加层只能加在尾部**。
 

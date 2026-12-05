@@ -10,6 +10,7 @@
 | ④ | [live-verify.md](./live-verify.md) | 验证面（**活体批完成 2026-12-05，含 M2b 返工**：H1/H3 活体 Confirmed、H4 实机双路、RC 带转正、矩阵 6 PASS/0 FAIL、QCL 16x16 页机制桌面活证+正交实锤、8x8/AWT 路线证伪、Transformer 顺序契约；欠账见卷末） | **H5** | ✅ 完成（残留欠账挂 Phase 1） |
 | ⑤ | [string-pipeline-fidelity.md](./string-pipeline-fidelity.md) | 字符串管线与格式码保真（**静态批完成 2026-12-05**：占位符时序=实见串已格式化 Confirmed（1.1 31 键/40 %，对策 A/B/C 待拍板）；拆行雷=drawSplitString 硬断 fallback+聊天零拆行，钩集须扩 5 类拆行调用方；格式码保真成立（&-带无 toLowerCase）；代理对 Beta 静默丢/&-带 AIOOBE 须代际门控；阴影幂等 Confirmed；④ 矩阵冻结 16 行；附带翻案 1.1 GuiScreen=ug） | 替换点选位判据 | 🔶 静态完成，④ 执行矩阵 |
 | ⑥ | [classloader-visibility.md](./classloader-visibility.md) | 资源可见性探针（**静态+无头实证批完成 2026-12-05**：四代字体链全=Class.getResourceAsStream(绝对)；append 后注入页/词典件/词典类 4/4 代全可见、对照零假阳性、ImageIO 端到端；副产品=签名 jar 默认包混装硬约束【agent 类必须具名包】；Applet 形态挂 ④） | **H4** | ✅ 桌面直跑路径 Confirmed（活体复核待 ④） |
+| 补 | [lang-lower-bound.md](./lang-lower-bound.md) | lang 系统 Beta 带下界（**补充批完成 2026-12-05**：下界=**b1.0**、全带在场无缺口；stats_US 新增于 b1.4；b1.0 消费类=平台缺省字符集、String.format 自下界即在场；lang 替换路线仍被字符集封死——Phase 1 profile 三级台阶输入） | 带内 lang 边界 | ✅ 完成 |
 
 ## 案卷纪律（续用 MCWorldAgent verscan 格式）
 
