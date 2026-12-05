@@ -1,0 +1,17 @@
+# 构建与实跑产物（本地归档不删，不推远端）
+java/agent/out/
+out/
+
+# 官方资产与下载件（戒律：不分发官方 jar 与 Mojang 资产；仓内零二进制惯例沿用）
+# glyph/lang 原始资产与 1.1 jar 由本地数据链/取证工作台落位，本仓只存派生词典（dicts/）与工具（scripts/）
+data/raw/
+*.jar
+*.png
+
+# 派生词典为文本资产，必须入库——显式豁免
+!dicts/**/*.tsv
+!dicts/**/*.json
+
+__pycache__/
+node_modules/
+.trae/

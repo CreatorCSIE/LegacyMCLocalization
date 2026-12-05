@@ -1,0 +1,19 @@
+# Phase 0 取证批 · 案卷索引
+
+立项判决与假设清单（H1-H5）见仓根 [README.md](../../../README.md)。本目录六案卷对应 Phase 0 ①-⑥，逐案卷落盘后回写状态。
+
+| 项 | 案卷 | 判决对象 | 状态 |
+|---|---|---|---|
+| ① | `draw-entry-shape-matrix.md` | 绘制入口形状矩阵（Classic/Infdev/b1.0/b1.5/b1.7.3/b1.9-pre×5/1.0_17 + QCL 排除清单变体×1~2，指纹含调用关系） | **H1** | ⏳ |
+| ② | `z1-hitrate.md` | 派生层命中率分代实测（1.1 jar lang 56 语派生，miss-log 出 Z1/Z2/Z3 占比 + Exact/Normalized/Ambiguous 三分类账） | **H2** | ⏳ |
+| ③ | `glyph-width-recompute.md` | 字宽回算预研（替换后宽度走 glyph_sizes；含调用方先算 getStringWidth 再居中的布局期风险实测） | **H3** | ⏳ |
+| ④ | `live-verify.md` | 验证面（b1.7.3/1.0_17/b1.9-pre 实跑→中文渲染截图→未收录变体自动命中→Android 侧 QCL 已覆盖版本零变化） | **H5** | ⏳ |
+| ⑤ | `string-pipeline-fidelity.md` | 字符串管线与格式码保真（测试矩阵：空串/§单·多格式码/%s·%1$s·%d/中英混排/非 BMP/超屏宽/多行/阴影重复绘制） | 替换点选位判据 | ⏳ |
+| ⑥ | `classloader-visibility.md` | 资源可见性探针（agent ClassLoader vs 游戏资源搜索路径，getResourceAsStream/getResource 双路） | **H4** | ⏳ |
+
+## 案卷纪律（续用 MCWorldAgent verscan 格式）
+
+- 每案卷四段式：**现象 / 证据行 / 判决 / 置信级**。证据行必须可复跑：javap 输出（带 jar SHA1 + version id）、miss-log 归档指针、截图落 `out/<run>/` 的相对指针。
+- 逐版形状详表归 `docs/compatibility/verscan/`（一版一卷，与案卷索引互链）。
+- 结论与 README 假设冲突时，以实 jar javap + 活体双证为准，回写 README 假设表转正/证伪——**不许为保设计而迁就证据**。
+- 对外案卷不写本地绝对路径（姊妹仓用 GitHub 链，本地工作台匿名引用）。
