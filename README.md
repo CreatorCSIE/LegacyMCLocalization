@@ -1,6 +1,6 @@
 # LegacyMCLocalization - 远古 Minecraft 运行期本地化 Java Agent (Legacy Minecraft Localization Agent)
 
-`LegacyMCLocalization` 是一个**面向 Minecraft Java 版历史版本（Classic → Beta/RC 带）的运行期本地化 javaagent**——绘制期查表翻译 + 官方 lang 资产派生词典 + 覆盖遥测。独立 agent jar、独立 premain，与姊妹项目 `MCWorldAgent` 零代码依赖。
+`LegacyMCLocalization` 是一个**面向 Minecraft Java 版历史版本（Classic → Beta/RC 带）的运行期本地化 javaagent**——绘制期查表翻译 + 官方 lang 资产派生词典 + 覆盖遥测。独立 agent jar、独立 premain，与姊妹项目 `MCWorldAgent` 零代码依赖。**注入面=Classic → Beta/RC 带**；1.1 及其快照/正式版**不在注入面**（官方自带 unicode 字形页+lang 体系，本地化另有其道），1.1 在本仓只作 Z1 词典资产源与语义对照锚。
 
 它的核心理念是**不重写引擎文案、不写版本 jar，只在绘制瞬间换字**：词典不靠人工键表白名单，而是从官方 Java 1.1 的 56 语言资产里机械派生——只有实见串过表，可见性过滤天然成立。
 
@@ -46,7 +46,7 @@
 | H1 | 各代存在跨代指纹可命中的"完整可见串最早观测点" | 钩子层选型重做（可能退到资源层或多点钩） | Phase 0 ①——**🔶 静态侧暂立**（[案卷①](./docs/research/phase0/draw-entry-shape-matrix.md)：13/13 版入口拿完整串，指纹=类型+模式禁字母锚；活体欠账） |
 | H2 | Z1 派生词典对 era 文案实际命中率足够高 | 自译工作量失控，Z2/Z3a 预算重排 | Phase 0 ②——**🔶 静态代理初测**（[案卷②](./docs/research/phase0/z1-hitrate.md)：beta lang 带 ~90%、硬编码带 ~30%，四代 miss 去重 83 串=自译预算；活体 miss-log 待 ④） |
 | H3 | 替换后宽度可全链生效——**含调用方先算 `getStringWidth` 再居中的场景**（按钮/标题居中偏移即此风险，只钩绘制参数修不了布局期宽度） | 需连宽度入口一起接管，钩面扩大 | Phase 0 ③——**✅ 风险坐实（案卷①）+ 🔶 对策可行性成立且分层（[案卷③](./docs/research/phase0/glyph-width-recompute.md)：四代宽度算法同构、oracle 自测全过、zh 平均窄 44% 按钮零溢出；b1.7.3 需 font.txt+字形手术，Classic/Infdev 依赖字形层扩表链；活体待 ④）** |
-| H4 | 追加 ClassLoader 搜索后游戏字体加载可见新资源 | 资源注入通路重做 | Phase 0 ⑥ |
+| H4 | 追加 ClassLoader 搜索后游戏字体加载可见新资源 | 资源注入通路重做 | Phase 0 ⑥——**✅ 桌面直跑路径 Confirmed**（[案卷⑥](./docs/research/phase0/classloader-visibility.md)：四代字体链全走 `Class.getResourceAsStream(绝对)`，无头探针注入件 4/4 代可见+对照零假阳性；硬约束=agent 类必须具名包（默认包撞 Mojang 签名件→SecurityException）；Applet 形态挂 ④） |
 | H5 | QCL 已覆盖版本与本件共存零干扰 | 幂等策略重做 | Phase 0 ④ |
 
 > 状态标记沿用 MCWorldAgent 纪律：**Confirmed**（源码/实跑已证）/ **To Verify**（已提出未验证）/ **Proposed**（设计未实现）/ **Deferred**（暂缓）。本文档所有架构条目默认 To Verify/Proposed，Phase 0 结论落案卷后逐项转正。双文档体系：README=立项卷，[plan.md](./plan.md)=Draft 0.1（**未冻结**，GPT 依案卷证据起草，随 Phase 0 后续判决迭代修订，避免把未验证设计写成不可改路线）。
@@ -69,7 +69,7 @@
 
 | 阶段 | 内容 | 状态 |
 |---|---|---|
-| Phase 0 | 取证批（立项验证）：① 绘制入口形状矩阵（Classic/Infdev/b1.0/b1.5/b1.7.3/b1.9-pre×5/1.1（"1.0_17"系早期立项噪声，索引无此行判不存在，release 代表=1.1） + 1~2 个 QCL 排除清单变体，证"完整可见串最早观测点"钩特征集跨代全命中，指纹含调用关系）；② 派生层命中率分代实测（拉 1.1 jar lang 56 语派生词典，挂原型钩跑 Classic/Infdev/b1.0/b1.7.3/b1.9-pre，miss-log 出 Z1/Z2/Z3 占比表 + Exact/Normalized/Ambiguous 三分类账=自译工作量真实预算+代际转正排序依据）；③ 字宽回算预研（替换后中文串宽度走 glyph_sizes，防裁字/错位；**含 H3 布局期宽度风险**：调用方先 `getStringWidth` 再居中的场景实测）；④ 验证面（桌面 JDK 跑 b1.7.3/1.1/b1.9-pre 各一发→中文渲染截图→未收录变体验证自动命中红利→Android 侧确认 QCL 已覆盖版本零变化）；⑤ **字符串管线与格式码保真验证**（测试矩阵：普通文本/空串/`§a` 单格式码/`§l§n` 多格式码/`%s`·`%1$s`·`%d` 占位符/中英混排/非 BMP/超屏宽长文本/多行换行/阴影+普通重复绘制——§ 格式码行为零破坏是替换点选位的核心判据）；⑥ **资源可见性探针**（agent ClassLoader vs 游戏资源搜索路径，`getResourceAsStream()`/`getResource()` 双路，验证 H4） | 🔶 进行中（① 静态批完成 2026-12-05；②-⑥ 待启动，索引见 [docs/research/phase0/](./docs/research/phase0/README.md)） |
+| Phase 0 | 取证批（立项验证）：① 绘制入口形状矩阵（Classic/Infdev/b1.0/b1.5/b1.7.3/b1.9-pre×5/1.1（"1.0_17"系早期立项噪声，索引无此行判不存在，release 代表=1.1） + 1~2 个 QCL 排除清单变体，证"完整可见串最早观测点"钩特征集跨代全命中，指纹含调用关系）；② 派生层命中率分代实测（拉 1.1 jar lang 56 语派生词典，挂原型钩跑 Classic/Infdev/b1.0/b1.7.3/b1.9-pre，miss-log 出 Z1/Z2/Z3 占比表 + Exact/Normalized/Ambiguous 三分类账=自译工作量真实预算+代际转正排序依据）；③ 字宽回算预研（替换后中文串宽度走 glyph_sizes，防裁字/错位；**含 H3 布局期宽度风险**：调用方先 `getStringWidth` 再居中的场景实测）；④ 验证面（桌面 JDK 跑 b1.7.3/b1.9-pre6/RC 带代表各一发，1.1 仅作面外对照→中文渲染截图→未收录变体验证自动命中红利→Android 侧确认 QCL 已覆盖版本零变化）；⑤ **字符串管线与格式码保真验证**（测试矩阵：普通文本/空串/`§a` 单格式码/`§l§n` 多格式码/`%s`·`%1$s`·`%d` 占位符/中英混排/非 BMP/超屏宽长文本/多行换行/阴影+普通重复绘制——§ 格式码行为零破坏是替换点选位的核心判据）；⑥ **资源可见性探针**（agent ClassLoader vs 游戏资源搜索路径，`getResourceAsStream()`/`getResource()` 双路，验证 H4） | 🔶 进行中（① 静态批完成 2026-12-05；②-⑥ 待启动，索引见 [docs/research/phase0/](./docs/research/phase0/README.md)） |
 | Phase 1+ | 钩子层/词典层/字形层实现与代际转正（排序依据=Phase 0 miss-log 占比表） | 📋 判决后展开 |
 
 ---
