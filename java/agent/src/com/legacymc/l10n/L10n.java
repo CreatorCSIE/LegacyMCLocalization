@@ -25,10 +25,11 @@ import java.util.concurrent.atomic.AtomicLong;
  * miss-log 格式冻结（案卷④ M1）：
  *   L10N|BANNER|mode=..|dict=..|entries=..|version=<lf.version>|java=..
  *   L10N|FR|<class>|<draw..>|<width>|<split>
- *   L10N|STAT|calls=..|hits=..|misses=..|distinct=..|seg=..|distinct-seg=..   （Phase 1 案卷⑧扩展）
+ *   L10N|STAT|calls=..|hits=..|misses=..|distinct=..|seg=..|distinct-seg=..|tpl=..|distinct-tpl=..   （⑧扩 seg，⑭扩 tpl）
  *   L10N|HIT|<count>|<en>
  *   L10N|MISS|<count>|<observed>
  *   L10N|SEG|<count>|<observed>   （对策 D 段译命中面；MISS 语义不变=整串查表 miss 原样计数）
+ *   L10N|TPL|<count>|<observed>   （Phase 2 translate 腿命中面，案卷⑭）
  */
 public final class L10n {
 
@@ -57,6 +58,28 @@ public final class L10n {
     private static final ConcurrentHashMap<String, String> SEG_CACHE = new ConcurrentHashMap<String, String>();
     private static final ConcurrentHashMap<String, Boolean> SEG_OUTS = new ConcurrentHashMap<String, Boolean>();
     private static final ConcurrentHashMap<String, AtomicLong> SEGS = new ConcurrentHashMap<String, AtomicLong>();
+    // Phase 2 translate 腿（案卷⑭）：实见串已格式化（案卷⑤时序钉），词典 %N$s/%s 模板行 exact 永不可达
+    // →模板匹配=en 字面锚（前缀+中间段有序+后缀）捕获变量段→捕获 exact 查典（miss=透传，人名/数字面 DNT）
+    // →按 zh 模板占位编号重组。药水拼接腿=硬编码拼接面（无 lang 模板）：alias 从既有 "Potion of X"→"Y药水"
+    // 行派生（零新增词典行），Potion of X II / Splash Potion of X 语序倒装走此腿。
+    private static volatile boolean tplEnabled = true;
+    private static volatile TplRule[] TPL_RULES = new TplRule[0];
+    private static volatile Map<String, String> POTION_ALIAS = Collections.emptyMap();
+    private static final ConcurrentHashMap<String, String> TPL_CACHE = new ConcurrentHashMap<String, String>();
+    private static final ConcurrentHashMap<String, AtomicLong> TPLS = new ConcurrentHashMap<String, AtomicLong>();
+
+    /** 模板规则：anchors=en 字面段（nums.length+1）；outs=zh 字面段（ph.length+1）；
+     *  nums=en 占位编号序；ph=zh 占位编号序（重组时按编号回指捕获）。 */
+    static final class TplRule {
+        final String[] anchors;
+        final String[] outs;
+        final int[] nums;
+        final int[] ph;
+        final int anchorChars;
+        TplRule(String[] anchors, String[] outs, int[] nums, int[] ph, int anchorChars) {
+            this.anchors = anchors; this.outs = outs; this.nums = nums; this.ph = ph; this.anchorChars = anchorChars;
+        }
+    }
 
     /** 绘制入口回调：命中→译文；miss/停用/null→原样。 */
     public static String hook(String s) {
@@ -88,6 +111,14 @@ public final class L10n {
                 String tt = dict.get(coreT);
                 if (tt != null) { bump(HITS, s); return tt + s.substring(et); }
                 if (dictValues.contains(coreT) || SEG_OUTS.containsKey(coreT)) return s;
+            }
+            if (tplEnabled) {
+                if (SEG_OUTS.containsKey(s)) return s; // 模板输出幂等透传（split 内层逐行重绘面）
+                String tr = tplTranslate(pc > 0 ? s.substring(pc) : s);
+                if (tr != null) {
+                    bump(TPLS, s);
+                    return pc > 0 ? s.substring(0, pc) + tr : tr;
+                }
             }
             if (segEnabled) {
                 if (SEG_OUTS.containsKey(s)) return s; // 段译输出幂等透传（同上不记 miss）
@@ -150,6 +181,33 @@ public final class L10n {
             public int compare(String[] a, String[] b) { return b[0].length() - a[0].length(); }
         });
         SEG_KEYS = segs.toArray(new String[0][]);
+        // translate 腿规则表（案卷⑭）：词典占位模板行 + 药水 alias 派生；构建期校验=占位数≤2、
+        // 字面锚总长≥6（防过松）、en/zh 编号集相等。锚长降序=最具体先配。
+        List<TplRule> rules = new ArrayList<TplRule>();
+        Map<String, String> palias = new HashMap<String, String>();
+        for (Map.Entry<String, String> en : m.entrySet()) {
+            String k = en.getKey(), v = en.getValue();
+            if (k.startsWith("Potion of ") && v.endsWith("药水") && k.length() > 10)
+                palias.put(k.substring(10), v.substring(0, v.length() - 2));
+            if (k.indexOf('%') < 0 || v.indexOf('%') < 0) continue;
+            Object[] pe = parseTpl(k), pv = parseTpl(v);
+            if (pe == null || pv == null) continue;
+            String[] anchors = (String[]) pe[0];
+            int[] nums = (int[]) pe[1];
+            String[] outs = (String[]) pv[0];
+            int[] ph = (int[]) pv[1];
+            int ac = 0;
+            for (int i = 0; i < anchors.length; i++) ac += anchors[i].length();
+            if (ac < 6 || nums.length != ph.length || !sameNumSet(nums, ph)) continue;
+            rules.add(new TplRule(anchors, outs, nums, ph, ac));
+        }
+        Collections.sort(rules, new Comparator<TplRule>() {
+            public int compare(TplRule a, TplRule b) { return b.anchorChars - a.anchorChars; }
+        });
+        TPL_RULES = rules.toArray(new TplRule[0]);
+        POTION_ALIAS = palias;
+        tplEnabled = !"off".equals(cfg.get("tpl"));
+        BANNER.add("L10N|TPL|rules=" + TPL_RULES.length + "|alias=" + palias.size() + "|enabled=" + tplEnabled);
         BANNER.add("L10N|BANNER|mode=" + mode + "|dict=" + new File(dictPath).getAbsolutePath()
                 + "|entries=" + m.size()
                 + "|version=" + System.getProperty("lf.version", "?")
@@ -278,6 +336,114 @@ public final class L10n {
         return r;
     }
 
+    /** 模板串拆段：%s/%d/%f=顺序编号，%N$s 系=显式编号。返 [String[] 字面段, int[] 编号序]；
+     *  0 占位或 >2 占位=不支持（返 null）。 */
+    private static Object[] parseTpl(String tpl) {
+        List<String> segs = new ArrayList<String>();
+        List<Integer> nums = new ArrayList<Integer>();
+        int seq = 0, i = 0;
+        StringBuilder cur = new StringBuilder();
+        while (i < tpl.length()) {
+            char c = tpl.charAt(i);
+            if (c == '%' && i + 1 < tpl.length()) {
+                int j = i + 1, num = 0;
+                while (j < tpl.length() && Character.isDigit(tpl.charAt(j))) { num = num * 10 + (tpl.charAt(j) - '0'); j++; }
+                boolean numbered = num > 0;
+                if (j < tpl.length() && tpl.charAt(j) == '$') j++;
+                if (j < tpl.length() && (tpl.charAt(j) == 's' || tpl.charAt(j) == 'd' || tpl.charAt(j) == 'f')) {
+                    if (numbered) nums.add(num);
+                    else { seq++; nums.add(seq); }
+                    segs.add(cur.toString());
+                    cur.setLength(0);
+                    i = j + 1;
+                    continue;
+                }
+            }
+            cur.append(c);
+            i++;
+        }
+        segs.add(cur.toString());
+        if (nums.isEmpty() || nums.size() > 2) return null;
+        int[] na = new int[nums.size()];
+        for (int k = 0; k < na.length; k++) na[k] = nums.get(k).intValue();
+        return new Object[] { segs.toArray(new String[0]), na };
+    }
+
+    private static boolean sameNumSet(int[] a, int[] b) {
+        if (a.length != b.length) return false;
+        outer:
+        for (int i = 0; i < a.length; i++) {
+            for (int j = 0; j < b.length; j++) if (b[j] == a[i]) continue outer;
+            return false;
+        }
+        return true;
+    }
+
+    /** translate 腿：唯一串记忆化（同 SEG 纪律，""=负缓存）；输出入 SEG_OUTS 透传面。 */
+    private static String tplTranslate(String s) {
+        String c = TPL_CACHE.get(s);
+        if (c != null) return c.length() == 0 ? null : c;
+        String r = null;
+        try {
+            r = tplMatch(s);
+        } catch (Throwable e) {
+            r = null; // 局部 fail-open：模板腿异常不触发整机停用，落回 SEG/MISS
+        }
+        if (TPL_CACHE.size() <= 8192) {
+            TPL_CACHE.putIfAbsent(s, r == null ? "" : r);
+            if (r != null) SEG_OUTS.putIfAbsent(r, Boolean.TRUE);
+        }
+        return r;
+    }
+
+    private static String tplMatch(String s) {
+        TplRule[] rules = TPL_RULES;
+        for (int k = 0; k < rules.length; k++) {
+            TplRule r = rules[k];
+            int n = r.nums.length;
+            if (!s.startsWith(r.anchors[0])) continue;
+            int pos = r.anchors[0].length();
+            String[] caps = new String[n];
+            boolean ok = true;
+            for (int i = 0; i < n; i++) {
+                String a = r.anchors[i + 1];
+                int at = a.isEmpty() ? s.length() : s.indexOf(a, pos);
+                if (at < 0) { ok = false; break; }
+                caps[i] = s.substring(pos, at);
+                if (caps[i].isEmpty() || caps[i].length() > 48) { ok = false; break; }
+                pos = at + a.length();
+            }
+            if (!ok || pos != s.length()) continue;
+            // 捕获 exact 查典；miss=透传（人名/数字/未收录名面 DNT 天然成立）
+            String[] tc = new String[n];
+            for (int i = 0; i < n; i++) {
+                String t = dict.get(caps[i]);
+                tc[i] = t != null ? t : caps[i];
+            }
+            StringBuilder out = new StringBuilder(r.outs[0]);
+            for (int i = 0; i < n; i++) {
+                int ci = -1;
+                for (int j = 0; j < n; j++) if (r.nums[j] == r.ph[i]) { ci = j; break; }
+                out.append(tc[ci]).append(r.outs[i + 1]);
+            }
+            String o = out.toString();
+            if (!o.equals(s)) return o;
+        }
+        // 药水拼接腿（ItemPotion 硬编码 "Potion of "+效果名[+" II"]，无 lang 模板在场）
+        String pfx = "";
+        int cut = -1;
+        if (s.startsWith("Potion of ")) cut = 10;
+        else if (s.startsWith("Splash Potion of ")) { cut = 17; pfx = "喷溅型"; }
+        if (cut > 0) {
+            String base = s.substring(cut);
+            String lvl = "";
+            if (base.endsWith(" II")) { lvl = " II"; base = base.substring(0, base.length() - 3); }
+            String al = POTION_ALIAS.get(base);
+            if (al != null) return pfx + al + "药水" + lvl;
+        }
+        return null;
+    }
+
     /** 词边界匹配：前后非字母数字（串界=界）。 */
     private static int findBounded(String s, String key) {
         int at = -1;
@@ -308,16 +474,19 @@ public final class L10n {
         Writer w = new OutputStreamWriter(new FileOutputStream(f), Charset.forName("UTF-8"));
         try {
             for (String b : BANNER) { w.write(b); w.write("\n"); }
-            long hc = 0, mc = 0, sc = 0;
+            long hc = 0, mc = 0, sc = 0, tpc = 0;
             for (AtomicLong a : HITS.values()) hc += a.get();
             for (AtomicLong a : MISSES.values()) mc += a.get();
             for (AtomicLong a : SEGS.values()) sc += a.get();
+            for (AtomicLong a : TPLS.values()) tpc += a.get();
             w.write("L10N|STAT|calls=" + CALLS.get() + "|hits=" + hc + "|misses=" + mc
                     + "|distinct-hit=" + HITS.size() + "|distinct-miss=" + MISSES.size()
-                    + "|seg=" + sc + "|distinct-seg=" + SEGS.size() + "\n");
+                    + "|seg=" + sc + "|distinct-seg=" + SEGS.size()
+                    + "|tpl=" + tpc + "|distinct-tpl=" + TPLS.size() + "\n");
             dump(w, "HIT", HITS);
             dump(w, "MISS", MISSES);
             dump(w, "SEG", SEGS);
+            dump(w, "TPL", TPLS);
         } finally {
             w.close();
         }

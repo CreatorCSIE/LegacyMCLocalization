@@ -41,7 +41,11 @@ def main():
     ap.add_argument('--out', default=os.path.join('out', 'phase0', 'live', 'm2c'))
     ap.add_argument('--qcl-sj', default=None, help='QCL cn_b173 资产目录（sj.class 渲染器暂借）')
     ap.add_argument('--native', action='store_true',
-                    help='Phase 1 原生路线：res jar 只含 glyph 页+sizes（不写 font.txt、不借 sj.class）')
+                    help='Phase 1 原生路线：res jar 含 glyph 页+sizes+官方 font.txt 补带（不借 sj.class）')
+    ap.add_argument('--b11', default=os.path.expandvars(r'%APPDATA%\.betacraft\versions\b1.1_01.jar'),
+                    help='b1.1_01（font.txt 修复版）jar：其 font.txt 字节原样进 native res jar，'
+                         '吸收 b1.1-1/1245/1255/2 缺陷带（dm 读缺件→charset 空串→文字不可见）；'
+                         'b1.1_01+ 全带同哈希=遮蔽零行为变化，b1.0/早期带无消费腿=静默（案卷⑭§一）')
     a = ap.parse_args()
     if not os.path.exists(a.jar):
         sys.exit('1.1 jar not found: %s' % a.jar)
@@ -58,12 +62,23 @@ def main():
             with open(os.path.join(a.out, n), 'wb') as f:
                 f.write(zipfile.ZipFile(a.jar).read(n))
         resjar = os.path.join(a.out, 'l10n-glyph-res.jar')
+        b11font = None
+        if os.path.exists(a.b11):
+            with zipfile.ZipFile(a.b11) as z11:
+                b11font = z11.read('font.txt')
+            with open(os.path.join(a.out, 'font.txt'), 'wb') as f:
+                f.write(b11font)
+        else:
+            print('WARN: b1.1_01 jar absent, res jar without font.txt (b1.1 缺陷带不吸收): %s' % a.b11)
         with zipfile.ZipFile(resjar, 'w', zipfile.ZIP_DEFLATED) as j:
             j.write(os.path.join(a.out, 'font', 'glyph_sizes.bin'), 'font/glyph_sizes.bin')
+            if b11font is not None:
+                j.writestr('font.txt', b11font)
             for n in pages:
                 j.write(os.path.join(a.out, n), n)
-        print('native res jar: %d pages + sizes -> %s (%dKB)' %
-              (len(pages), resjar, os.path.getsize(resjar) // 1024))
+        print('native res jar: %d pages + sizes + font.txt(%s) -> %s (%dKB)' %
+              (len(pages), '%dB' % len(b11font) if b11font is not None else 'absent',
+               resjar, os.path.getsize(resjar) // 1024))
         zf.close()
         return
     keep, orig_body = read_font_txt(zf)

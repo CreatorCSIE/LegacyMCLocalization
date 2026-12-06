@@ -75,8 +75,8 @@ FR 实名分带登记（同族共字母，重映射只发生在换代点）：
 
 | 项 | 状态 |
 |---|---|
-| `Need to craft and place a ` + 动态名（requires 前缀面，qg 类实锤） | **复合串从未出现在 misslog——疑成就 tooltip 有未钩绘制入口，Phase 2 开工前先补取证** |
-| Limit Framerate: OFF 值联动面 | SEG 只译 label，值面待 translate 腿 |
+| `Need to craft and place a ` + 动态名（requires 前缀面，qg 类实锤） | **已翻案（案卷⑭§二）**：该字面量四枚 beta jar 全扫不存在；requires 真身=lang 模板键 `achievement.requires`，绘制腿=drawSplitString 已钩，Requires 复合串历局 misslog 有出场（本卷"从未出现"系单局误查，更正） |
+| Limit Framerate: OFF 值联动面 | **已销账（案卷⑭§五）**：label 行扩版批已入典，SEG 规则1b 值半键同译兜住 |
 | 单字母键名族（A/D/F/SPACE/LSHIFT） | 键名面 DNT 待 Phase 2 |
 | splash 文本 / 版本串 | DNT 定案维持 |
 | 唱片名 `C418 - *`（含 `§7` 前导变体） | **忠实透传定案**：官方 zh 从未译唱片名（1.5.2 zh 仅 `item.record.name=音乐唱片`；26.x `jukebox_song.*` 歌名原样保留英文） |
@@ -86,7 +86,7 @@ FR 实名分带登记（同族共字母，重映射只发生在换代点）：
 
 | 项 | 状态 |
 |---|---|
-| b1.1 系 font.txt 资源缺失缺陷带 | 活跑未验，res jar 供给面吸收性待下批 |
+| b1.1 系 font.txt 资源缺失缺陷带 | **供给面已落地（案卷⑭§一：res jar 补 b1.1_01 官方 font.txt，遮蔽三方实证安全）**；活跑未验挂账 |
 | b1.2_02-20110517 可读名 artifact | 活跑未验（形状指纹自动命中预期） |
 | pre2 药水实屏 | 挂 MCWorldAgent give 通道（案卷⑫旧账） |
 | 字面全量机械铺开 | 扩版序列第三阶，Phase 2 之后 |
