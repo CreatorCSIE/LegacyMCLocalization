@@ -12,15 +12,17 @@ No	否	gui.no	OK
 Singleplayer	单人游戏	menu.singleplayer	OK
 Multiplayer	多人游戏	menu.multiplayer	OK
 Texture Packs	材质包	menu.mods	OK
-Options...	选项…	menu.options	OK
+Mods and Texture Packs	材质包	menu.mods[curated:值漂移回填,b1.0~b1.3老值;案卷②判漂移未落行,b1.0局活证MISS]	OK
+Options...	选项...	menu.options	OK
 Quit Game	退出游戏	menu.quit	OK
 Copyright Mojang AB. Do not distribute!	© Mojang AB 请勿二次分发！	hardcoded:标题屏版权行[curated:案卷⑫rc1活证历局MISS;现代已lang化=26.3 title.credits官方译,用户复核纠正"从未lang化"误判]	OK
+Copyright Mojang AB. Do not distribute.	© Mojang AB 请勿二次分发！	hardcoded:标题屏版权行[curated:分代双形态实锤,b1.0/b1.7.3=句号式,pre6起=叹号式;zh值同叹号行]	OK
 Save and Quit to Title	保存并退回到标题屏幕	menu.returnToMenu	OK
 Disconnect	断开连接	menu.disconnect	OK
 Back to Game	回到游戏	menu.returnToGame	OK
-Switching level	转换关卡	menu.switchingLevel	OK
-Generating level	生成关卡	menu.generatingLevel	OK
-Loading level	加载关卡	menu.loadingLevel	OK
+Switching level	转接世界中	menu.switchingLevel[curated:26.x/1.11.2缺键→回退1.7.10=1.5.2同值;原"转换关卡"系旧译改判]	OK
+Generating level	生成世界中	menu.generatingLevel[curated:26.x缺→1.11.2权威=生成世界中,1.5.2同律;原"生成关卡"改判]	OK
+Loading level	加载世界中	menu.loadingLevel[curated:26.x缺→1.11.2权威=加载世界中,1.5.2同律;原"加载关卡"改判]	OK
 Building terrain	生成地形中	menu.generatingTerrain	OK
 Simulating the world for a bit	模拟世界中	menu.simulating	OK
 Respawning	重生中	menu.respawning	OK
@@ -35,6 +37,8 @@ Rename	重命名	selectWorld.rename;selectWorld.renameButton	OK
 Are you sure you want to delete this world?	你确定要删除这个世界吗？	selectWorld.deleteQuestion	OK
 will be lost forever! (A long time!)	将会永久失去! | 将会永远消失!	selectWorld.deleteWarning;selectServer.deleteWarning	AMBIGUOUS
 will be lost forever! (A long time!)	将会永久失去!	selectWorld.deleteWarning[curated:键差集批 b1.7.3~b1.9消费面仅删世界确认;selectServer面系1.1另值]	OK
+will be lost forever!	将会永久失去!	selectWorld.deleteWarning[curated:b1.0局活证=短式无(A long time!)尾且世界名'X'前置融合,R2值段腿桥接;zh同v11梯39行]	OK
+Delete world...	删除世界...	hardcoded:删世界确认屏标题[curated:b1.0局活证,z1-hitrate钉hardcoded无梯键;zh桥deathScreen.deleteWorld=删除世界(1.1),三点ASCII式同menu.options行]	OK
 Rename World	重命名世界	selectWorld.renameTitle	OK
 Must be converted!	必须进行转换！	selectWorld.conversion	OK
 World Name	世界名称	selectWorld.enterName	OK
@@ -55,7 +59,7 @@ destroy blocks instantly	并且能够瞬间破坏方块	selectWorld.gameMode.cre
 Hardcore	极限	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
 Same as survival mode, locked at hardest 	锁定最高难度的生存模式	selectWorld.gameMode.hardcore.line1	OK
 difficulty, and one life only	且只有一条生命	selectWorld.gameMode.hardcore.line2	OK
-More World Options...	更多世界选项…	selectWorld.moreWorldOptions	OK
+More World Options...	更多世界选项...	selectWorld.moreWorldOptions	OK
 Generate Structures:	生成建筑:	selectWorld.mapFeatures	OK
 Villages, dungeons etc	村庄，地牢，等等	selectWorld.mapFeatures.info	OK
 World Type:	世界类型:	selectWorld.mapType	OK
@@ -94,8 +98,8 @@ The demo time has expired, buy the game to continue or start a new world!	您的
 Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	按%1$s、%2$s、%3$s、%4$s以及鼠标来移动	demo.help.movement	OK
 Jump by pressing %1$s	按%1$s跳跃	demo.help.jump	OK
 Use %1$s to open your inventory	按%1$s打开你的道具栏	demo.help.inventory	OK
-Connecting to the server...	正在连接至服务器…	connect.connecting	OK
-Logging in...	登录中…	connect.authorizing	OK
+Connecting to the server...	正在连接至服务器...	connect.connecting	OK
+Logging in...	登录中...	connect.authorizing	OK
 Failed to connect to the server	无法连接至服务器	connect.failed	OK
 Disconnected by Server	被服务器中断连接	disconnect.disconnected	OK
 Connection Lost	连接已丢失	disconnect.lost	OK
@@ -109,10 +113,11 @@ End of stream	数据流终止	disconnect.endOfStream	OK
 Buffer overflow	缓冲区溢出	disconnect.overflow	OK
 OFF	关	options.off	OK
 ON	开	options.on	OK
+Limit Framerate	限制帧率	options.limitFramerate[curated:b1.0~b1.5选项屏活证整串MISS,R1标签腿接OFF/ON值腿;梯值=1.7.10官方(本地1.1/v11无此键)]	OK
 Options	选项	options.title	OK
-Controls...	按键控制…	options.controls	OK
-Video Settings...	视频设置…	options.video	OK
-Language...	语言…	options.language	OK
+Controls...	按键控制...	options.controls	OK
+Video Settings...	视频设置...	options.video	OK
+Language...	语言...	options.language	OK
 Language translations may not be 100% accurate	语言翻译不一定100%准确	options.languageWarning	OK
 Video Settings	视频设置	options.videoTitle	OK
 Music	音乐	options.music	OK
@@ -226,6 +231,7 @@ Redstone Dust	红石粉	tile.redstoneDust.name	OK
 Diamond Ore	钻石矿石	tile.oreDiamond.name	OK
 Block of Diamond	钻石块	tile.blockDiamond.name	OK
 Crafting Table	工作台	tile.workbench.name	OK
+Crafting	合成	hardcoded:b1.5物品栏合成网格标签[curated:GuiInventory硬编码;26.x container.crafting=合成权威钉值;方块名系Crafting Table→工作台另行,勿混]	OK
 Crops	农作物	tile.crops.name	OK
 Farmland	耕地	tile.farmland.name	OK
 Furnace	熔炉	tile.furnace.name	OK
@@ -490,6 +496,7 @@ unknown	未知	entity.generic.name	OK
 Respawn	重生	deathScreen.respawn	OK
 Delete world	删除世界	deathScreen.deleteWorld	OK
 Title screen	标题屏幕	deathScreen.titleScreen	OK
+Title menu	标题屏幕	hardcoded:b1.8死亡屏按钮[curated:qg类实锤;26.x deathScreen.titleScreen=标题屏幕权威钉值,与上行Title screen同槽同值;用户初钉标题菜单经梯裁改判]	OK
 Score	分数	deathScreen.score	OK
 Game over!	游戏结束！	deathScreen.title.hardcore	OK
 You cannot respawn in hardcore mode!	你不可在极限模式中重生！	deathScreen.hardcoreInfo	OK
@@ -628,6 +635,7 @@ Requires '%1$s'	需要“%1$s”	achievement.requires	OK
 Taking Inventory	打开物品栏	achievement.openInventory	OK
 Press '%1$s' to open your inventory.	按“%1$s”来打开你的物品栏	achievement.openInventory.desc	OK
 Press 'E' to open your inventory.	按“E”来打开你的物品栏	achievement.openInventory.desc[curated:案卷⑫ run3活证 pre6 stats_US desc键名先格式化,值桥=默认键E面;改绑即脱钩,归Phase 2 translate腿]	OK
+Press 'I' to open your inventory.	按“I”来打开你的物品栏	achievement.openInventory.desc[curated:b1.0~b1.8活证,I式=beta代物品栏键实形,代内串无%1$s;桥L636同键值;跨版形态缺账补录]	OK
 Getting Wood	获得木头	achievement.mineWood	OK
 Attack a tree until a block of wood pops out	摧毁树木直到跳出一个木头方块	achievement.mineWood.desc	OK
 Benchmarking	这是? 工作台!	achievement.buildWorkBench	OK
@@ -779,3 +787,5 @@ Back to game	回到游戏	hardcoded:kb[curated:活跑批pre6 暂停菜单b1.8+�
 Save and quit to title	保存并退回到标题屏幕	hardcoded:kb[curated:活跑批pre6 暂停菜单硬编码小写变体;zh同menu.returnToMenu官方值]	OK
 Game menu	游戏菜单	hardcoded:kb[curated:活跑批pre6 暂停菜单标题硬编码;1.1/1.2+均无此 lang 键,借现代官方 zh 对译]	OK
 Saving level..	保存世界中	hardcoded:loading[curated:活跑批pre6 退世界保存腿硬编码;复审批批改从现代 Saving world=保存世界中]	OK
+# --- pre4-1434 活跑批：唱片机面 ---
+Now playing	正在播放	hardcoded:afn[curated:pre4-1434 活跑MISS;SEG规则1前缀标签锚定,一行覆盖全唱片;冒号半角系SEG机制保留原分隔符(同Game Mode:先例);现代官方=record.nowPlaying 正在播放：%s]	OK

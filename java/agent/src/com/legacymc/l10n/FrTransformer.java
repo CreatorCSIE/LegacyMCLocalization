@@ -25,7 +25,8 @@ import org.objectweb.asm.Opcodes;
  *   INVOKESTATIC GlyphEngine.render/width；替换前置条件=字段形状分析全绿：
  *   buf=唯一 IntBuffer 字段；tex=渲染核内紧邻 glBindTexture 的 int getfield；
  *   base=核内另一个 int getfield（唯一）；widths=唯一 int[] 字段；
- *   charset=核内喂给 String.indexOf(I) 的 getstatic String 字段；
+ *   charset=核内喂给 String.indexOf(I) 的 getstatic String 字段，
+ *   或内联 ldc 表常量（b1.0 系：startsWith " !\"#$" 且含 "0123456789:;<=>?@"，无表类）；
  *   uploader=ctor 内 invokevirtual (BufferedImage)I 的 owner.name，
  *   ji 形参槽位由 ctor desc 定位，ctor 在 super() 后注入 GlyphEngine.bind。
  *   任一判据缺失 → 只织词典腿（fail-open，原版渲染核原样保留）。
@@ -43,12 +44,15 @@ public final class FrTransformer implements ClassFileTransformer {
     static final ConcurrentHashMap<String, FrInfo> FR_INFO = new ConcurrentHashMap<String, FrInfo>();
 
     static final class FrInfo {
-        final String tex, buf, base, widths, charsetOwner, charsetName, uploaderOwner, uploaderName;
+        final String tex, buf, base, widths, charsetOwner, charsetName, charsetInline,
+                uploaderOwner, uploaderName;
 
         FrInfo(String tex, String buf, String base, String widths,
-               String charsetOwner, String charsetName, String uploaderOwner, String uploaderName) {
+               String charsetOwner, String charsetName, String charsetInline,
+               String uploaderOwner, String uploaderName) {
             this.tex = tex; this.buf = buf; this.base = base; this.widths = widths;
             this.charsetOwner = charsetOwner; this.charsetName = charsetName;
+            this.charsetInline = charsetInline;
             this.uploaderOwner = uploaderOwner; this.uploaderName = uploaderName;
         }
     }
@@ -112,6 +116,7 @@ public final class FrTransformer implements ClassFileTransformer {
         String coreTex;
         String coreBaseAmbiguous;
         String charsetOwner, charsetName;
+        String charsetInline; // b1.0 系：字符表为核内 ldc 常量（案卷① b1.0 卷§2.5），无表类
         String uploaderOwner, uploaderName;
         String ctorDesc;
         private String lastGetfieldI;
@@ -163,7 +168,7 @@ public final class FrTransformer implements ClassFileTransformer {
         /** 字形腿织入前置：五项字段全钉 + 唯一 int[]/IntBuffer 字段。 */
         boolean glyphReady() {
             return core && coreTex != null && coreBase() != null && bufCount == 1 && bufName != null
-                    && intTable && intTableCount == 1 && charsetName != null;
+                    && intTable && intTableCount == 1 && (charsetName != null || charsetInline != null);
         }
 
         String coreBase() {
@@ -215,11 +220,20 @@ public final class FrTransformer implements ClassFileTransformer {
 
         FrInfo frInfo() {
             return new FrInfo(coreTex, bufName, coreBase(), intTableName, charsetOwner, charsetName,
-                    uploaderOwner, uploaderName);
+                    charsetInline, uploaderOwner, uploaderName);
         }
 
         /** 渲染核扫描：tex/buf/charset 钉位 + 格式码表 ldc + §/& 引导符定带。 */
         final class CoreScan extends Scan {
+
+            public void visitLdcInsn(Object cst) {
+                super.visitLdcInsn(cst);
+                // 内联字符表捕获（b1.0 系无 getstatic 表类，表=核内 ldc 常量）
+                if (charsetName == null && charsetInline == null && cst instanceof String) {
+                    String s = (String) cst;
+                    if (s.startsWith(" !\"#$") && s.indexOf("0123456789:;<=>?@") >= 0) charsetInline = s;
+                }
+            }
 
             public void visitIntInsn(int op, int val) {
                 if (op == Opcodes.SIPUSH && val == 167) fmtSection = true;

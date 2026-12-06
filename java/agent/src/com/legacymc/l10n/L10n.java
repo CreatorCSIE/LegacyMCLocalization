@@ -47,7 +47,7 @@ public final class L10n {
     private static volatile long qclVerifyDeadline;
     // 对策 D 段译（⑤卷 §3.1 落点，案卷⑧）：整串查表 miss 时的拼接复合串兜底。
     // 规则1 前缀标签：s=`K+": "+rest` 且 K 为精确键→只译 K（滑条行，锚定零误命中）。
-    // 规则2 值段最长键：s 含复合分隔符（": "/" ("/", "）才允许扫描 ≥8 字符键段，
+    // 规则2 值段最长键：s 含复合分隔符（": "/" ("/", "/"' "）才允许扫描 ≥8 字符键段，
     // 词边界（前后非字母数字）+ 最长优先；无分隔符原子串永不触碰（值漂移保护——
     // b1.7.3 "Mods and Texture Packs" 含 13 字符键 "Texture Packs"，段译=半英半中按钮）。
     // 每唯一 miss 串记忆化一次（活证 miss 调用 2.3M 帧 vs distinct=17，扫描成本=去重面）；
@@ -185,7 +185,8 @@ public final class L10n {
                 + "|width=" + width + (split == null ? "" : "|split=" + split)
                 + (glyph ? "|glyph=tex:" + shape.coreTex + ",buf:" + shape.bufName
                         + ",base:" + shape.coreBase() + ",widths:" + shape.intTableName
-                        + ",charset:" + shape.charsetOwner + "." + shape.charsetName
+                        + ",charset:" + (shape.charsetName != null
+                                ? shape.charsetOwner + "." + shape.charsetName : "inline")
                         + ",uploader:" + shape.uploaderOwner + "." + shape.uploaderName
                         : "|glyph=off");
         BANNER.add(line);
@@ -260,7 +261,7 @@ public final class L10n {
                 else r = tv != null ? t + ": " + tv : t + ": " + rest;
             }
         }
-        if (r == null && (sep > 0 || s.indexOf(" (") > 0 || s.indexOf(", ") > 0)) { // 规则2：值段最长键
+        if (r == null && (sep > 0 || s.indexOf(" (") > 0 || s.indexOf(", ") > 0 || s.indexOf("' ") > 0)) { // 规则2：值段最长键（引号名融合式=删世界警告 b1.0 实锤）
             String[][] keys = SEG_KEYS;
             for (int k = 0; k < keys.length; k++) {
                 int at = findBounded(s, keys[k][0]);

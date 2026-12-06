@@ -84,7 +84,7 @@ public final class GlyphEngine {
         int tex = st.texF.getInt(fr);
         IntBuffer buf = (IntBuffer) st.bufF.get(fr);
         int base = st.baseF.getInt(fr);
-        String charset = (String) st.charsetF.get(null);
+        String charset = st.charset();
         if (shadow) {
             int alpha = color & -16777216;
             color = ((color & 16579836) >> 2) + alpha;
@@ -110,14 +110,24 @@ public final class GlyphEngine {
                 continue;
             }
             char ch = s.charAt(i);
-            int pos = charset.indexOf(ch);
+            // 表腿只认 ASCII：beta 系字符表扩展区（pos≥95）整体 UTF-8→CP1252 乱码位移
+            // （… 占 129 画成 ¡ 槽钩形、© 占 103 偏移成 ç 形，b1.0 实屏双实锤），
+            // ≥0x80 一律走 CJK 腿从 unifont 页取正字形（© é 等在 0x00 页）。
+            int pos = ch < 0x80 ? charset.indexOf(ch) : -1;
             if (pos >= 0) {
                 buf.put(base + pos + 32);
             } else if (!st.cjkDead) {
-                int list = cjkList(st, ch, tex);
-                if (list > 0) {
-                    if (buf.position() > 0) flush(buf, tex);
-                    GL11.glCallList(list);
+                // 1.5.2 官方对齐（awv 取证）：unicode quad 腿阴影遍与主体同位=无可见阴影。
+                // 本件取半影折中：阴影遍 CJK quad 偏移 0.5 单位（scale-2 下 1 物理px，
+                // 比英文 2px 轻一档）；推进照走保混排 pen 序。有意偏离官方，见案卷⑬。
+                if (buf.position() > 0) flush(buf, tex); // 保 pen 序：先清 ASCII 批再画表外字
+                if (shadow) {
+                    // 调用方阴影遍已带 (x+1,y+1)，此处回退 0.5 → 净偏移 0.5 单位
+                    GL11.glTranslatef(-0.5F, -0.5F, 0.0F);
+                    cjkDraw(st, ch, tex);
+                    GL11.glTranslatef(0.5F, 0.5F, 0.0F);
+                } else {
+                    cjkDraw(st, ch, tex);
                 }
             }
             if (buf.remaining() == 0) flush(buf, tex);
@@ -136,24 +146,25 @@ public final class GlyphEngine {
 
     // ---------------- CJK 显示列表（QCL getCjkList 实测几何，直码点） ----------------
 
-    private static int cjkList(FrState st, char ch, int fontTex) {
+    /** CJK 立即模式绘制（免显示列表句柄占用；b1.2 阴影 (+2,+2) 疑云实为 GUI scale 2 下
+     *  1 游戏像素——英文段同位移活证，非缺陷）。cjkLists 仅作字形存在缓存：
+     *  0=未查，-1=无字形，1=有。几何每次重算，代价可忽略。 */
+    private static void cjkDraw(FrState st, char ch, int fontTex) {
         try {
-            int cached = st.cjkLists[ch];
-            if (cached != 0) return cached; // >0=列表；-1=负缓存无字形
+            if (st.cjkLists[ch] < 0) return; // 负缓存
             byte[] gw = glyphWidthTable();
-            if (gw == null) { st.cjkDead = true; return -1; }
+            if (gw == null) { st.cjkDead = true; return; }
             int v = gw[ch] & 255;
-            if (v == 0) { st.cjkLists[ch] = -1; return -1; }
+            if (v == 0) { st.cjkLists[ch] = -1; return; }
             int page = (ch >> 8) & 255;
             int pageTex = ensurePage(st, page);
-            if (pageTex < 0) { st.cjkLists[ch] = -1; return -1; }
+            if (pageTex < 0) { st.cjkLists[ch] = -1; return; }
+            st.cjkLists[ch] = 1;
             int hi = v >> 4;
             int lo = v & 15;
             float u0 = (float) ((ch % 16) * 16 + hi);
             float v0 = (float) ((ch & 255) / 16 * 16);
             float w = (float) (lo + 1 - hi) - 0.02F;
-            int list = GL11.glGenLists(1);
-            GL11.glNewList(list, GL11.GL_COMPILE);
             GL11.glBindTexture(GL11.GL_TEXTURE_2D, pageTex != 0 ? pageTex : fontTex);
             GL11.glBegin(GL11.GL_QUADS);
             GL11.glTexCoord2d(u0 / 256.0, (v0 + 15.98F) / 256.0);
@@ -166,14 +177,10 @@ public final class GlyphEngine {
             GL11.glVertex3d(0.0, 0.0, 0.0);
             GL11.glEnd();
             GL11.glBindTexture(GL11.GL_TEXTURE_2D, fontTex); // 回绑字体纹理（QCL 同款）
-            GL11.glTranslatef(advance(v), 0.0F, 0.0F);        // 推进烘焙进列表
-            GL11.glEndList();
-            st.cjkLists[ch] = list;
-            return list;
+            GL11.glTranslatef(advance(v), 0.0F, 0.0F);
         } catch (Throwable t) {
             st.cjkDead = true; // CJK 腿永久停用，ASCII 腿继续
             L10n.banner("glyph-cjk-dead=" + t);
-            return -1;
         }
     }
 
@@ -190,12 +197,12 @@ public final class GlyphEngine {
         if (s == null) return 0;
         FrState st = state(fr);
         int[] widths = (int[]) st.widthsF.get(fr);
-        String charset = (String) st.charsetF.get(null);
+        String charset = st.charset();
         int w = 0;
         for (int i = 0; i < s.length(); i++) {
             char ch = s.charAt(i);
             if (ch == 167) { i++; continue; } // § 跳 2（原版语义）
-            int pos = charset.indexOf(ch);
+            int pos = ch < 0x80 ? charset.indexOf(ch) : -1; // 同 core() 表腿门
             if (pos >= 0) { w += widths[pos + 32]; continue; }
             byte[] gw = glyphWidthTable();
             if (gw != null) {
@@ -282,8 +289,18 @@ public final class GlyphEngine {
             bufF = field(c, info.buf);
             baseF = field(c, info.base);
             widthsF = field(c, info.widths);
-            Class<?> cc = Class.forName(info.charsetOwner.replace('/', '.'), false, c.getClassLoader());
-            charsetF = field(cc, info.charsetName);
+            if (info.charsetInline == null) {
+                Class<?> cc = Class.forName(info.charsetOwner.replace('/', '.'), false, c.getClassLoader());
+                charsetF = field(cc, info.charsetName);
+            } else {
+                charsetF = null; // b1.0 内联表：无字段可反射，charset() 直返常量
+            }
+        }
+
+        /** 字符表统一入口：getstatic 表类走反射字段，内联 ldc 表直返常量。 */
+        String charset() throws Exception {
+            if (info.charsetInline != null) return info.charsetInline;
+            return (String) charsetF.get(null);
         }
 
         int upload(BufferedImage img) throws Exception {
