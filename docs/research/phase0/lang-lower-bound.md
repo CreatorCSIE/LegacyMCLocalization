@@ -64,3 +64,5 @@ javap -p -c -classpath out\phase0\b1.0 l
 | b1.0 命中率≥b1.7.3 初测值 | **未测** | 欠账：②卷补 b1.0 语料行（z1 键桥 × b1.0 213 值集） |
 
 欠账：② 补测 b1.0 侧命中率；Alpha 带是否有任何 lang 痕迹未扫（立项范围=Classic→Beta/RC，Alpha 属 ① 采样欠账顺带）。
+
+**2026-12-06 补充（用户确认 + wiki 实据）**：物品 tooltip 同样 Beta 才有（不止药水，全物品面），Alpha 以前均无——与 lang 系统同下界。实据：minecraft.wiki/w/Tooltip History 表 Java Edition Beta **1.0 行原文 "Added item tooltips."**，表格无 Alpha/Classic 条目（即引入点就是 Beta 1.0，此前无记载面）。旁证链同页相邻行：Beta 1.9-pre2 "tooltips now have an outline and rounded corners"、pre3 "Enchanted!!"、pre4 "物品名移入 tooltip"——与案卷⑨ pre2 药水命名面取证时间线互洽。Alpha 带本地化面因此收窄：无 lang、无 tooltip，剩余面仅 GUI 硬编码串 + 字体/字形。

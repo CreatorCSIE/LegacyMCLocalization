@@ -33,6 +33,7 @@ Delete	删除	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;se
 Rename	重命名	selectWorld.rename;selectWorld.renameButton	OK
 Are you sure you want to delete this world?	确定要删除这个世界吗?	selectWorld.deleteQuestion	OK
 will be lost forever! (A long time!)	将会永久失去! | 将会永远消失!	selectWorld.deleteWarning;selectServer.deleteWarning	AMBIGUOUS
+will be lost forever! (A long time!)	将会永久失去!	selectWorld.deleteWarning[curated:键差集批 b1.7.3~b1.9消费面仅删世界确认;selectServer面系1.1另值]	OK
 Rename World	重命名世界	selectWorld.renameTitle	OK
 Must be converted!	必须进行转换！	selectWorld.conversion	OK
 World Name	世界名称	selectWorld.enterName	OK
@@ -167,6 +168,7 @@ Chat	聊天	key.chat	OK
 Toggle Fog	切换视野距离	key.fog	OK
 Sneak	潜行	key.sneak	OK
 List Players	玩家列表	key.playerlist	OK
+List players	玩家列表	key.playerlist[curated:键差集批 b1.7.3值大小写漂移(1.1=List Players已覆盖,b1.8+即1.1值)]	OK
 Attack	攻击	key.attack	OK
 Use Item	使用物品	key.use	OK
 Pick Block	选择方块	key.pickItem	OK
@@ -472,6 +474,7 @@ unknown	未知	entity.generic.name	OK
 %1$s suffocated in a wall	%1$s被卡死了	death.inWall	OK
 %1$s drowned	%1$s淹死了	death.drown	OK
 %1$s starved to death	%1$饿死了	death.starve	PLACEHOLDER-MISMATCH
+%1$s starved to death	%1$s饿死了	death.starve[curated:键差集批 1.1官方zh占位断链(%1$缺s)修复;b1.8+饿死面上屏]	OK
 %1$s was pricked to death	%1$s被戳死了	death.cactus	OK
 %1$s hit the ground too hard	%1$s摔死了	death.fall	OK
 %1$s fell out of the world	%1$s掉进了虚空里	death.outOfWorld	OK
@@ -675,3 +678,93 @@ Overkill	赶尽杀绝	achievement.overkill	OK
 Deal eight hearts of damage in a single hit	制造一击8点血的伤害	achievement.overkill.desc	OK
 Librarian	图书管理员	achievement.bookcase	OK
 Build some bookshelves to improve your enchantment table	建造一些书架来强化你的施咒台	achievement.bookcase.desc	OK
+# --- pre2 药水命名面（键差集批 curated 派生，键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字）---
+Acrid Potion	辛辣的药水	potion.prefix.acrid[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Artless Potion	朴实的药水	potion.prefix.artless[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Awkward Potion	别扭的药水	potion.prefix.awkward[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Bland Potion	温和的药水	potion.prefix.bland[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Bulky Potion	笨重的药水	potion.prefix.bulky[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Bungling Potion	笨拙的药水	potion.prefix.bungling[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Buttered Potion	脂状的药水	potion.prefix.buttered[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Charming Potion	迷人的药水	potion.prefix.charming[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Clear Potion	清澈的药水	potion.prefix.clear[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Cordial Potion	诚挚的药水	potion.prefix.cordial[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Dashing Potion	活泼的药水	potion.prefix.dashing[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Debonair Potion	快活的药水	potion.prefix.debonair[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Diffuse Potion	弥漫的药水	potion.prefix.diffuse[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Elegant Potion	优雅的药水	potion.prefix.elegant[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Fancy Potion	花俏的药水	potion.prefix.fancy[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Flat Potion	单调的药水	potion.prefix.flat[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Foul Potion	污秽的药水	potion.prefix.foul[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Gross Potion	恶心的药水	potion.prefix.gross[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Harsh Potion	刺鼻的药水	potion.prefix.harsh[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Milky Potion	浑浊的药水	potion.prefix.milky[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Mundane Potion	平凡的药水	potion.prefix.mundane[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Odorless Potion	无味的药水	potion.prefix.odorless[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Potent Potion	给力的药水	potion.prefix.potent[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Rank Potion	恶臭的药水	potion.prefix.rank[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Refined Potion	精致的药水	potion.prefix.refined[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Smooth Potion	平滑的药水	potion.prefix.smooth[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Sparkling Potion	闪亮的药水	potion.prefix.sparkling[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Stinky Potion	异味的药水	potion.prefix.stinky[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Suave Potion	娴雅的药水	potion.prefix.suave[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Thick Potion	浓稠的药水	potion.prefix.thick[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Thin Potion	稀薄的药水	potion.prefix.thin[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Uninteresting Potion	无聊的药水	potion.prefix.uninteresting[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Blindness II	失明 II	potion.blindness[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Blindness III	失明 III	potion.blindness[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Blindness IV	失明 IV	potion.blindness[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Nausea II	反胃 II	potion.confusion[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Nausea III	反胃 III	potion.confusion[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Nausea IV	反胃 IV	potion.confusion[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Strength II	力量增强 II	potion.damageBoost[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Strength III	力量增强 III	potion.damageBoost[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Strength IV	力量增强 IV	potion.damageBoost[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Mining Fatigue II	挖掘减速 II	potion.digSlowDown[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Mining Fatigue III	挖掘减速 III	potion.digSlowDown[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Mining Fatigue IV	挖掘减速 IV	potion.digSlowDown[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Haste II	挖掘加速 II	potion.digSpeed[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Haste III	挖掘加速 III	potion.digSpeed[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Haste IV	挖掘加速 IV	potion.digSpeed[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Fire Resistance II	防火 II	potion.fireResistance[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Fire Resistance III	防火 III	potion.fireResistance[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Fire Resistance IV	防火 IV	potion.fireResistance[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Instant Damage II	瞬间伤害 II	potion.harm[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Instant Damage III	瞬间伤害 III	potion.harm[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Instant Damage IV	瞬间伤害 IV	potion.harm[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Instant Health II	瞬间治疗 II	potion.heal[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Instant Health III	瞬间治疗 III	potion.heal[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Instant Health IV	瞬间治疗 IV	potion.heal[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Hunger II	饥饿 II	potion.hunger[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Hunger III	饥饿 III	potion.hunger[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Hunger IV	饥饿 IV	potion.hunger[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Invisibility II	隐身 II	potion.invisibility[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Invisibility III	隐身 III	potion.invisibility[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Invisibility IV	隐身 IV	potion.invisibility[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Jump Boost II	跳跃提升 II	potion.jump[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Jump Boost III	跳跃提升 III	potion.jump[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Jump Boost IV	跳跃提升 IV	potion.jump[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Slowness II	移动减速 II	potion.moveSlowdown[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Slowness III	移动减速 III	potion.moveSlowdown[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Slowness IV	移动减速 IV	potion.moveSlowdown[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Speed II	移动加速 II	potion.moveSpeed[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Speed III	移动加速 III	potion.moveSpeed[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Speed IV	移动加速 IV	potion.moveSpeed[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Night Vision II	夜视 II	potion.nightVision[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Night Vision III	夜视 III	potion.nightVision[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Night Vision IV	夜视 IV	potion.nightVision[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Poison II	剧毒 II	potion.poison[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Poison III	剧毒 III	potion.poison[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Poison IV	剧毒 IV	potion.poison[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Regeneration II	生命恢复 II	potion.regeneration[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Regeneration III	生命恢复 III	potion.regeneration[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Regeneration IV	生命恢复 IV	potion.regeneration[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Resistance II	抗性提升 II	potion.resistance[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Resistance III	抗性提升 III	potion.resistance[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Resistance IV	抗性提升 IV	potion.resistance[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Water Breathing II	水肺 II	potion.waterBreathing[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Water Breathing III	水肺 III	potion.waterBreathing[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Water Breathing IV	水肺 IV	potion.waterBreathing[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Weakness II	力量减弱 II	potion.weakness[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Weakness III	力量减弱 III	potion.weakness[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+Weakness IV	力量减弱 IV	potion.weakness[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
