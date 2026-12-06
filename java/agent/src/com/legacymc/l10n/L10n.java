@@ -25,9 +25,10 @@ import java.util.concurrent.atomic.AtomicLong;
  * miss-log 格式冻结（案卷④ M1）：
  *   L10N|BANNER|mode=..|dict=..|entries=..|version=<lf.version>|java=..
  *   L10N|FR|<class>|<draw..>|<width>|<split>
- *   L10N|STAT|calls=..|hits=..|misses=..|distinct=..
+ *   L10N|STAT|calls=..|hits=..|misses=..|distinct=..|seg=..|distinct-seg=..   （Phase 1 案卷⑧扩展）
  *   L10N|HIT|<count>|<en>
  *   L10N|MISS|<count>|<observed>
+ *   L10N|SEG|<count>|<observed>   （对策 D 段译命中面；MISS 语义不变=整串查表 miss 原样计数）
  */
 public final class L10n {
 
@@ -44,6 +45,18 @@ public final class L10n {
     private static volatile boolean fontPatchSuspected;
     private static volatile boolean qclPendingVerify;
     private static volatile long qclVerifyDeadline;
+    // 对策 D 段译（⑤卷 §3.1 落点，案卷⑧）：整串查表 miss 时的拼接复合串兜底。
+    // 规则1 前缀标签：s=`K+": "+rest` 且 K 为精确键→只译 K（滑条行，锚定零误命中）。
+    // 规则2 值段最长键：s 含复合分隔符（": "/" ("/", "）才允许扫描 ≥8 字符键段，
+    // 词边界（前后非字母数字）+ 最长优先；无分隔符原子串永不触碰（值漂移保护——
+    // b1.7.3 "Mods and Texture Packs" 含 13 字符键 "Texture Packs"，段译=半英半中按钮）。
+    // 每唯一 miss 串记忆化一次（活证 miss 调用 2.3M 帧 vs distinct=17，扫描成本=去重面）；
+    // 段译输出入 SEG_OUTS 透传面（阴影双绘幂等，不记 miss 不重扫）。
+    private static volatile boolean segEnabled = true;
+    private static volatile String[][] SEG_KEYS = new String[0][0];
+    private static final ConcurrentHashMap<String, String> SEG_CACHE = new ConcurrentHashMap<String, String>();
+    private static final ConcurrentHashMap<String, Boolean> SEG_OUTS = new ConcurrentHashMap<String, Boolean>();
+    private static final ConcurrentHashMap<String, AtomicLong> SEGS = new ConcurrentHashMap<String, AtomicLong>();
 
     /** 绘制入口回调：命中→译文；miss/停用/null→原样。 */
     public static String hook(String s) {
@@ -57,6 +70,14 @@ public final class L10n {
                 return t;
             }
             if (dictValues.contains(s)) return s; // 阴影双绘幂等：已译串二次过钩透传，不记 miss
+            if (segEnabled) {
+                if (SEG_OUTS.containsKey(s)) return s; // 段译输出幂等透传（同上不记 miss）
+                String r = segTranslate(s);
+                if (r != null) {
+                    bump(SEGS, s);
+                    return r;
+                }
+            }
             bump(MISSES, s);
             return s;
         } catch (Throwable e) {
@@ -88,6 +109,16 @@ public final class L10n {
         }
         dict = m;
         dictValues = new HashSet<String>(m.values());
+        segEnabled = !"off".equals(cfg.get("seg"));
+        List<String[]> segs = new ArrayList<String[]>();
+        for (Map.Entry<String, String> en : m.entrySet()) {
+            String k = en.getKey();
+            if (k.length() >= 8 && k.indexOf('%') < 0) segs.add(new String[] { k, en.getValue() });
+        }
+        Collections.sort(segs, new Comparator<String[]>() {
+            public int compare(String[] a, String[] b) { return b[0].length() - a[0].length(); }
+        });
+        SEG_KEYS = segs.toArray(new String[0][]);
         BANNER.add("L10N|BANNER|mode=" + mode + "|dict=" + new File(dictPath).getAbsolutePath()
                 + "|entries=" + m.size()
                 + "|version=" + System.getProperty("lf.version", "?")
@@ -175,6 +206,50 @@ public final class L10n {
         }
     }
 
+    /** 段译兜底：唯一 miss 串记忆化（""=负缓存"无段可译"，活证主成本面）。缓存满 8192=停写不扫描降级。 */
+    private static String segTranslate(String s) {
+        String c = SEG_CACHE.get(s);
+        if (c != null) return c.length() == 0 ? null : c;
+        String r = null;
+        int sep = s.indexOf(": ");
+        if (sep > 0) { // 规则1：前缀标签锚定；值半=精确键时同译（1b，案卷⑧用户拍板"先看行为"）
+            String label = s.substring(0, sep);
+            String t = dict.get(label);
+            if (t != null) {
+                String rest = s.substring(sep + 2);
+                String tv = dict.get(rest);
+                r = tv != null ? t + ": " + tv : t + ": " + rest;
+            }
+        }
+        if (r == null && (sep > 0 || s.indexOf(" (") > 0 || s.indexOf(", ") > 0)) { // 规则2：值段最长键
+            String[][] keys = SEG_KEYS;
+            for (int k = 0; k < keys.length; k++) {
+                int at = findBounded(s, keys[k][0]);
+                if (at >= 0) {
+                    r = s.substring(0, at) + keys[k][1] + s.substring(at + keys[k][0].length());
+                    break;
+                }
+            }
+        }
+        if (SEG_CACHE.size() <= 8192) { // 编辑态串无界：满额停写（仍扫描，量有界=按键速率）
+            SEG_CACHE.putIfAbsent(s, r == null ? "" : r);
+            if (r != null) SEG_OUTS.putIfAbsent(r, Boolean.TRUE);
+        }
+        return r;
+    }
+
+    /** 词边界匹配：前后非字母数字（串界=界）。 */
+    private static int findBounded(String s, String key) {
+        int at = -1;
+        while ((at = s.indexOf(key, at + 1)) >= 0) {
+            if (at > 0 && Character.isLetterOrDigit(s.charAt(at - 1))) continue;
+            int end = at + key.length();
+            if (end < s.length() && Character.isLetterOrDigit(s.charAt(end))) continue;
+            return at;
+        }
+        return -1;
+    }
+
     private static void bump(ConcurrentHashMap<String, AtomicLong> map, String s) {
         AtomicLong a = map.get(s);
         if (a == null) {
@@ -193,13 +268,16 @@ public final class L10n {
         Writer w = new OutputStreamWriter(new FileOutputStream(f), Charset.forName("UTF-8"));
         try {
             for (String b : BANNER) { w.write(b); w.write("\n"); }
-            long hc = 0, mc = 0;
+            long hc = 0, mc = 0, sc = 0;
             for (AtomicLong a : HITS.values()) hc += a.get();
             for (AtomicLong a : MISSES.values()) mc += a.get();
+            for (AtomicLong a : SEGS.values()) sc += a.get();
             w.write("L10N|STAT|calls=" + CALLS.get() + "|hits=" + hc + "|misses=" + mc
-                    + "|distinct-hit=" + HITS.size() + "|distinct-miss=" + MISSES.size() + "\n");
+                    + "|distinct-hit=" + HITS.size() + "|distinct-miss=" + MISSES.size()
+                    + "|seg=" + sc + "|distinct-seg=" + SEGS.size() + "\n");
             dump(w, "HIT", HITS);
             dump(w, "MISS", MISSES);
+            dump(w, "SEG", SEGS);
         } finally {
             w.close();
         }

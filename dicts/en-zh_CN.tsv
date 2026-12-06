@@ -58,6 +58,7 @@ Generate Structures:	生成建筑:	selectWorld.mapFeatures	OK
 Villages, dungeons etc	村庄，地牢，等等	selectWorld.mapFeatures.info	OK
 World Type:	世界类型:	selectWorld.mapType	OK
 Normal	中 | 中等 | 普通 | 正常	selectWorld.mapType.normal;options.fov.min;options.renderDistance.normal;options.difficulty.normal;options.guiScale.normal	AMBIGUOUS
+Normal	普通	options.difficulty.normal[curated:案卷⑧活证 b1.7.3 消费面仅难度(其余四键系 1.1 面)]	OK
 Hardcore:	极限：	selectWorld.hardcoreMode	OK
 World is deleted upon death	死亡后世界将被删除	selectWorld.hardcoreMode.info	OK
 Default	默认	generator.default	OK
@@ -137,6 +138,7 @@ Easy	简单	options.difficulty.easy	OK
 Hard	困难	options.difficulty.hard	OK
 Graphics	图像品质	options.graphics	OK
 Fancy	花俏的 | 高品质	options.graphics.fancy;potion.prefix.fancy	AMBIGUOUS
+Fancy	高品质	options.graphics.fancy[curated:案卷⑧活证 b1.7.3 消费面仅图像品质;potion 面系 1.1]	OK
 Fast	流畅	options.graphics.fast	OK
 GUI Scale	界面尺寸	options.guiScale	OK
 Auto	自动	options.guiScale.auto	OK
