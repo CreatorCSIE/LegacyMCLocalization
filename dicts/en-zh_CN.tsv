@@ -831,3 +831,4 @@ Change world...	更换世界...	hardcoded:alpha菜单[curated:ldc⑯;Z2]	OK
 Play tutorial level	游玩教学世界	hardcoded:pre6暂停屏[curated:ldc⑯;Z2,现代无对应面]	OK
 Save	保存	hardcoded:文件对话框按钮[curated:ldc⑯;26.x值桥歧义(Save|保存|保存模式)裁定=保存]	OK
 Connecting to	正在连接至	hardcoded:连接屏[curated:ldc⑯;26.x connect.connecting=正在连接至服务器…;SEG规则1标签面]	OK
+(Or logged in from another location)	(或已在其他位置登录)	hardcoded:未授权弹窗副行[curated:ldc⑯台架坑账三新面;Z2,26.x disconnect.loggedin 词组参照]	OK

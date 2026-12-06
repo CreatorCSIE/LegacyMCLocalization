@@ -23,7 +23,6 @@ TRANSLATE = {
     'memory. If you are playing in a web browser, try': ('所致。如果你在浏览器中游玩，可尝试', 'Z2自译(现代message已删浏览器段;与上下行连读)'),
     'downloading the game and playing it offline.': ('下载游戏后离线游玩。', 'Z2自译(连读)'),
     'Please restart the game.': ('请重启游戏。', '26.x message 末段"请重启游戏"核'),
-    'Allocated memory:': ('已分配内存', 'Z2;OOM屏内存统计行=SEG规则1标签面'),
     'Level save conflict': ('世界存档冲突', 'Z2(level→世界现代基线)'),
     'Minecraft detected a conflict in the level save data.': ('Minecraft检测到世界存档数据冲突。', 'Z2'),
     'This could be caused by two copies of the game': ('这可能是两份游戏副本', 'Z2(与下行连读)'),
@@ -57,6 +56,7 @@ TRANSLATE = {
     'Play tutorial level': ('游玩教学世界', 'Z2(现代无对应用面)'),
     'Save': ('保存', '26.x值桥歧义(Save|保存|保存模式)裁定=保存(按钮面)'),
     'Connecting to': ('正在连接至', '26.x connect.connecting=正在连接至服务器…;SEG规则1'),
+    '(Or logged in from another location)': ('(或已在其他位置登录)', 'Z2(26.x disconnect.loggedin=该账号已经在其他地方登录 词组参照;坑账三新冒面)'),
 }
 
 # 已覆盖（既有行/既有腿兜住，零新增）
@@ -64,6 +64,7 @@ COVERED = {
     'Now playing: ': '既有"Now playing"行(案卷⑬pre4-1434活证)SEG规则1兜',
     'World ': '既有"World"行(selectWorld.world)尾空格腿兜',
     "' will be lost forever!": '既有"will be lost forever!"行 R2值段腿桥接(b1.0局活证)',
+    'Connecting to ': '既有"Connecting to"行(案卷⑯入典)尾空格腿兜(静态 exact 不可表达尾空格形)',
 }
 
 DNT = {}
@@ -85,7 +86,7 @@ DNT['.mine'] = 'nocontent'       # 目录名 ".minecraft" 拼接件（非绘面�
 DNT['[C]'] = 'nocontent'         # 括注单字符无英文内容（c/lt 类，To Verify 细目）
 
 # agg 串形（带尾空格）→ TRANSLATE 键（无尾空格，尾空格腿兜运行时形）
-ALIAS = {'Connecting to ': 'Connecting to'}   # Allocated memory:/Seed: 直形已入 DNT-debug（改判案二/一）
+ALIAS = {}   # Allocated memory:/Seed: 直形已入 DNT-debug（改判案一/二）
 WATERMARK_RE_PREFIX = ('Minecraft Beta', 'Minecraft Alpha', 'Minecraft Infdev',
                        'Minecraft RC1', 'Minecraft 1.0.0')
 
@@ -133,8 +134,7 @@ def main():
             print('   %r' % s)
     else:
         print('UNREVIEWED=0 全量对账成')
-    print('裁决 TRANSLATE=%d 行（其中已在词典=%d，本批净新增=40；词典现 %d 键）'
-          % (len(TRANSLATE), len(dup), len(dk)))
+    print('裁决 TRANSLATE=%d 行全部已在词典（终账=案卷⑯§七）；词典现 %d 键' % (len(TRANSLATE), len(dk)))
 
 if __name__ == '__main__':
     main()

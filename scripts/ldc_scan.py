@@ -144,7 +144,7 @@ TECH_RE = re.compile(r'^(UTF-8|ASCII|ISO-8859-1|windows-1252|file|C\+\+|LWJGL.*|
 PATH_RE = re.compile(r'^/|\.png$|\.txt$|\.dat$|\.jpg$|\.ogg$|\.wav$|\.zip$|\.json$|\.xml$'
                      r'|\.class$|\.java$|\.properties$|/gui/|/terrain|/background')
 URL_RE = re.compile(r'^https?://|www\.')
-DESC_RE = re.compile(r'^[L\[|;/(]*\(|^L[a-z]+/|^\(|^\)|^<')
+DESC_RE = re.compile(r'^\([A-Za-z0-9_\[\]/;.]*\)[A-Za-z0-9_\[\]/;]+$')   # JVM 描述符形（无空格，案卷⑯坑账三：前导括号吞真 UI）
 CLASSREF_RE = re.compile(r'^[a-z]+(/[a-zA-Z0-9$_]+)+$')
 FMT_RE = re.compile(r'^[\s§&]*$')                                        # 纯空白/码引子
 CODE_STRIP = re.compile(r'[§&][0-9a-fA-FkKlLmMnNoOrR]|[\s§&]')
