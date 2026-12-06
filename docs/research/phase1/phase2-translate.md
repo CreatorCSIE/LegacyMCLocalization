@@ -25,6 +25,7 @@
 - QCL 三态 premain 探针复核：探针数 font.txt 内 CJK(>255) 字符、阈值 >100；补带件 CJK=**0** → 零误报（"自产 res jar 不含 font.txt"旧前提作废，改判"含但 CJK=0"）。
 - 产线：`glyph_pack.py --native` 新增 `--b11`（默认 `%APPDATA%\.betacraft\versions\b1.1_01.jar`），font.txt 字节原样入 res jar（223→224 项）；b11 件缺席时 WARN 降级不阻断。
 - **活测挂账**：b1.1 四枚缺件局（预期=文字恢复+字形层正常）待下批。
+- **范围定位注记（2026-12-06 用户拍板）**：本供给=**注入面先决条件**（空 charset 同杀本件 ASCII 腿——core()/widthOf() indexOf 表腿依赖 charset，不补则该带根本不可注入）+ **官方修复回灌**（b1.1_01 即纯补资源零代码，本件同形态），**非通用 bug 修复责任**——游戏自身历史 bug（`Score: &e` 等）维持忠实保留定案不变，不因本先例扩权。
 
 ## 二、成就 tooltip 悬案翻案（案卷⑬§五"疑未钩绘制入口"证伪）
 
