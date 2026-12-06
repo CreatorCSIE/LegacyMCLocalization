@@ -789,3 +789,4 @@ Game menu	游戏菜单	hardcoded:kb[curated:活跑批pre6 暂停菜单标题硬�
 Saving level..	保存世界中	hardcoded:loading[curated:活跑批pre6 退世界保存腿硬编码;复审批批改从现代 Saving world=保存世界中]	OK
 # --- pre4-1434 活跑批：唱片机面 ---
 Now playing	正在播放	hardcoded:afn[curated:pre4-1434 活跑MISS;SEG规则1前缀标签锚定,一行覆盖全唱片;冒号半角系SEG机制保留原分隔符(同Game Mode:先例);现代官方=record.nowPlaying 正在播放：%s]	OK
+Enchant	附魔	hardcoded:enchantGuiTitle[curated:pre6 回归局实屏MISS 1619次;附魔屏标题硬编码,pre6 jar lang 零 container 键;26.x container.enchant=附魔 值桥权威]	OK
