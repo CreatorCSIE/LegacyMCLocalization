@@ -798,7 +798,6 @@ Java Virtual Machine not being allocated enough	分配给Java虚拟机的内存�
 memory. If you are playing in a web browser, try	所致。如果你在浏览器中游玩，可尝试	hardcoded:OOM弹窗[curated:ldc⑯;Z2自译-现代message已删浏览器段,连读]	OK
 downloading the game and playing it offline.	下载游戏后离线游玩。	hardcoded:OOM弹窗[curated:ldc⑯;Z2自译连读]	OK
 Please restart the game.	请重启游戏。	hardcoded:OOM弹窗[curated:ldc⑯;26.x message 末段"请重启游戏"核]	OK
-Allocated memory:	已分配内存	hardcoded:OOM弹窗内存统计行[curated:ldc⑯;Z2;SEG规则1标签面,尾空格腿兜原形]	OK
 Level save conflict	世界存档冲突	hardcoded:存档冲突弹窗[curated:ldc⑯;Z2,level→世界现代基线]	OK
 Minecraft detected a conflict in the level save data.	Minecraft检测到世界存档数据冲突。	hardcoded:存档冲突弹窗[curated:ldc⑯;Z2]	OK
 This could be caused by two copies of the game	这可能是两份游戏副本	hardcoded:存档冲突弹窗[curated:ldc⑯;Z2连读]	OK

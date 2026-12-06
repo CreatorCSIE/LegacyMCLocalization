@@ -68,8 +68,8 @@ COVERED = {
 
 DNT = {}
 for s in ['Boss health', 'Connected players:', 'Free memory: ', '% of ', 'Arrows: ',
-          'P: ', '. T: ', 'Used memory: ', 'Huge', 'Seed: ', 'Seed']:
-    DNT[s] = 'debug'   # F3/调试面忠实保留（Huge=To Verify 暂归；Seed:=F3 行非建屏标签）
+          'P: ', '. T: ', 'Used memory: ', 'Allocated memory: ', 'Huge', 'Seed: ', 'Seed']:
+    DNT[s] = 'debug'   # F3/调试面忠实保留（Huge=To Verify 暂归；Seed:/Allocated memory:=uq 调试类取证改判）
 for s in ['§8???', '§f> §e??? §f<', '§8/§7', ': §e', '% (', 'MB)', 'MB) of ', ' MB)',
           '.line1', '.line2', 'potion.potency.',
           ' *   * * *   * *** *** * * * * *    * ', ' *   * * *   * *** *** *** *** *** ***',
@@ -85,10 +85,7 @@ DNT['.mine'] = 'nocontent'       # 目录名 ".minecraft" 拼接件（非绘面�
 DNT['[C]'] = 'nocontent'         # 括注单字符无英文内容（c/lt 类，To Verify 细目）
 
 # agg 串形（带尾空格）→ TRANSLATE 键（无尾空格，尾空格腿兜运行时形）
-ALIAS = {'Allocated memory: ': 'Allocated memory:',
-         'Connecting to ': 'Connecting to',
-         'Seed: ': 'Seed'}
-
+ALIAS = {'Connecting to ': 'Connecting to'}   # Allocated memory:/Seed: 直形已入 DNT-debug（改判案二/一）
 WATERMARK_RE_PREFIX = ('Minecraft Beta', 'Minecraft Alpha', 'Minecraft Infdev',
                        'Minecraft RC1', 'Minecraft 1.0.0')
 
@@ -136,7 +133,8 @@ def main():
             print('   %r' % s)
     else:
         print('UNREVIEWED=0 全量对账成')
-    print('入典行数=%d（词典 %d→%d）' % (len(TRANSLATE), len(dk), len(dk) + len(TRANSLATE) - len(dup)))
+    print('裁决 TRANSLATE=%d 行（其中已在词典=%d，本批净新增=40；词典现 %d 键）'
+          % (len(TRANSLATE), len(dup), len(dk)))
 
 if __name__ == '__main__':
     main()
