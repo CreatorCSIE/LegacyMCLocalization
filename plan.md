@@ -3,8 +3,8 @@
 > **Project:** LegacyMCLocalization  
 > **Full Name:** Legacy Minecraft Localization Agent  
 > **Status:** Early Development  
-> **Plan Version:** Draft 0.2  
-> **Last Updated:** 2026-12-05  
+> **Plan Version:** Draft 0.3  
+> **Last Updated:** 2026-12-06  
 > **License:** GNU General Public License v3.0
 
 ---
@@ -113,8 +113,6 @@ The principle also allows future versions and previously unknown GUI elements to
 
 The localization system must never become a critical dependency of Minecraft's rendering loop.
 
-Failure handling:
-
 | Failure | Expected behavior |
 |---|---|
 | Dictionary miss | Return original string |
@@ -160,6 +158,18 @@ The implementation must define how it distinguishes:
 
 A translated result must not accidentally enter a second translation pass and produce an unintended result.
 
+### 2.6 Transformer-Order Awareness
+
+Transformer registration order is part of the runtime compatibility contract.
+
+The agent must not assume that its transformer receives original class bytes or that another agent's transformation will necessarily run after its own.
+
+The established desktop JVMTI behavior is a forward registration chain: transformers execute in registration order, and each transformer receives the output produced by the preceding transformer.
+
+Consequently, compatibility profiles involving other transformation agents must define the expected registration relationship explicitly.
+
+The detailed coexistence contract is specified in §8.4.
+
 ---
 
 ## 3. Evidence & Reference Baseline
@@ -176,12 +186,13 @@ The project uses the following evidence sources:
 6. Official Minecraft Java 1.1 language and font resources.
 7. Existing localization and font-patch implementations.
 8. Related project research from MCWorldAgent and Seashore-Launcher.
+9. Controlled coexistence experiments recorded in `docs/research/phase1/`.
 
 Original JAR files and their SHA-1 values form the primary evidence baseline for version identification.
 
 Readable source trees may be used for structural comparison, but they must not replace the original JAR as the authoritative source for bytecode claims.
 
-Detailed Phase 0 evidence is maintained in the corresponding case files under `docs/research/phase0/`. This plan records conclusions and decisions rather than duplicating the complete investigation records.
+Detailed investigation evidence is maintained in the corresponding case files. This plan records conclusions and decisions rather than duplicating the complete investigation records.
 
 ### 3.2 Initial Static Investigation
 
@@ -239,13 +250,15 @@ The language-file distinction is important to the multilingual architecture: the
 |---|---|---|
 | H1 | A stable complete-string rendering observation point exists across supported generations | Confirmed live in b1.7.3, b1.9-pre6, and 1.0.0-rc1 |
 | H2 | Java 1.1-derived dictionaries provide useful coverage for older-era strings | Z1 hit-rate investigation completed; measured coverage is recorded in the case file. No broader coverage claim is made here |
-| H3 | Localized string width can be made consistent throughout the rendering pipeline | Confirmed live: the width leg follows the translated width |
+| H3 | Localized string width can be made consistent throughout the rendering pipeline | Confirmed live: the width leg follows translated width |
 | H4 | Dynamically supplied resources can be discovered through the game's resource-loading path | Confirmed on desktop for boot/a shadowing and appended-resource visibility; Applet launch form remains open |
-| H5 | LegacyMCLocalization can coexist with QCL and other agents without interference | Three-version co-run observed with zero interference; medium confidence, not a controlled test |
+| H5 | LegacyMCLocalization can coexist with other agents and font transformations | Q1/Q2/Q2b controlled coexistence experiments support the tested registration-order and patch scenarios with medium-high confidence; actual QCL-agent-body and Classic/Infdev `&`-band cases remain open |
 
 H4 is specifically a desktop result. It must not be generalized to the Applet launch form until that form is tested.
 
-H5 is an observation, not a universal coexistence guarantee. Transformer ordering and version-specific interactions remain relevant.
+H5 must be interpreted within the tested scope. The controlled experiments improve confidence in the tested coexistence paths, but they do not establish universal compatibility with every QCL implementation or every historical font path.
+
+The earlier three-version M2b co-run observation recorded approximately 4.6 million hook calls. This result is consistent with the corrected forward transformer-order semantics and does not require the previously assumed reverse-order explanation.
 
 ### 3.5 Evidence Status Terminology
 
@@ -306,8 +319,7 @@ A profile may contain:
 - Font resource configuration.
 - Known incompatibilities.
 - Verification status.
-
-Where appropriate, fingerprint data may be associated with the version registry used by MCWorldAgent, but LegacyMCLocalization must maintain its own font-related fingerprint definitions.
+- Transformer coexistence requirements where applicable.
 
 ### 4.3 Support Levels
 
@@ -463,6 +475,7 @@ The agent should expose enough diagnostic information to establish:
 - How many strings were translated.
 - How many strings missed.
 - Whether a subsystem entered a disabled state.
+- Whether an expected hook was never reached after installation.
 
 Diagnostics should remain lightweight and should not significantly affect rendering performance.
 
@@ -669,17 +682,25 @@ Font integration is therefore a separate subsystem from dictionary replacement.
 
 The selected implementation route is to backport the native Java 1.1 Unicode rendering path into the injection face.
 
-QCL is retained as a research reference, particularly for its full-16px rendering correction, and as a coexistence detection target. Its virtual slot-table mechanism is not the selected glyph architecture.
+QCL is retained as a research reference and as a coexistence detection target. Its virtual slot-table mechanism is not the selected glyph architecture.
 
-The chosen target shape is:
+The chosen data and resource shape is:
 
 - Direct code-point indexing into `glyph_sizes.bin[65536]`, following Java 1.1's `e[char]` model.
 - On-demand Unicode page loading keyed by `char >> 8`.
 - Page resource naming in the form `/font/glyph_%02X.png`.
 - Each page is 256×256 pixels, containing a 16×16 grid of 16×16-pixel glyph cells.
-- Full 16-pixel glyph rendering rather than the official 1.0/1.1 half-scale display behavior.
 
-The full-16px rendering correction is informed by the QCL reference implementation. The selected implementation uses the native Java 1.1 page and width model rather than adopting QCL's slot-table mechanism.
+**Glyph-cell dimensions must not be confused with final on-screen glyph dimensions.**
+
+The previous plan's claim that QCL provides a verified full-16px rendering correction is withdrawn. The QCL rendering behavior measured in the Phase 0 C2 correction is half-scale with clipping, not a demonstrated full-16px fix.
+
+Consequently:
+
+- QCL is not evidence that the full-16px rendering issue has been solved.
+- The selected native Java 1.1 backport does not inherit QCL's rendering-scale behavior as an assumed fix.
+- The actual texture-quad scale, clipping behavior, and visible glyph dimensions must be established from the native rendering path and validated independently.
+- No full-16px rendering guarantee is made until that behavior has been directly verified.
 
 ### 7.3 Glyph Resource and Coverage Model
 
@@ -752,6 +773,8 @@ A font profile may contain:
 - Width-table behavior.
 - Glyph resource paths.
 - Texture-page layout.
+- Rendering scale and quad geometry.
+- Clipping behavior.
 - Formatting-code behavior.
 - Known limitations.
 - QCL detection and coexistence information.
@@ -798,45 +821,128 @@ The implementation must not assume that the game is always launched from a parti
 
 QCL remains an important reference implementation and coexistence target, but it is no longer the selected glyph implementation route.
 
-The project should distinguish three detection states:
+The agent implements three QCL detection states.
 
 **Present**
 
-The relevant QCL class or patch indicator exists.
+Present is established through two complementary probes:
+
+1. Bytecode-side detection of `/font/glyph_*` `ldc` string literals. This probe is independent of obfuscated class and member names.
+2. A premain probe of the `font.txt` CJK character table.
+
+The two paths provide complementary evidence for the presence of QCL-related font resources or patch behavior.
 
 **Compatible**
 
-The detected QCL implementation appears structurally compatible with the proposed LegacyMCLocalization integration.
+Compatible is established when all of the following conditions hold:
+
+- Present has been established.
+- The expected FontRenderer shape is matched.
+- The `§` formatting family is detected.
+
+When these conditions hold, the agent selects **dict-only mode** and suppresses its own glyph leg.
+
+This avoids installing a competing glyph implementation when the detected QCL environment is treated as compatible.
 
 **Verified**
 
-Runtime testing confirms that the expected font path actually uses the compatible patch.
+Verified is reached after Compatible when the dictionary hook is actually called for the first time.
 
-The presence of `sj.class` alone must not be interpreted as proof that the QCL patch is active or compatible.
+This distinguishes a structurally compatible environment from one where the expected runtime hook has demonstrably been reached.
 
-Phase 0 obtained the Present-state detection material. Compatible and Verified detection logic remain unimplemented.
+**UNVERIFIED diagnostic**
+
+The agent also reports an `UNVERIFIED` negative state when an expected hook has been installed but receives no calls within the 30-second observation window.
+
+The diagnostic identifies the possibility that a later full-replacement agent has swallowed the hook.
+
+`UNVERIFIED` is a diagnostic state, not a fourth positive compatibility level. It must not be interpreted as Verified or as proof that QCL is absent.
 
 ### 8.4 Coexistence Requirements and Transformer Ordering
 
-The project should avoid:
+#### 8.4.1 Registration-Order Semantics
 
-- Replacing QCL classes unnecessarily.
-- Applying duplicate font modifications.
-- Overwriting existing resource paths.
-- Assuming that all QCL versions use identical implementation details.
-- Treating the absence of an obvious conflict as proof of compatibility.
+The earlier plan stated that the last registered transformer runs first. That statement is withdrawn.
 
-When a compatible QCL implementation is detected, LegacyMCLocalization should reuse available functionality only where that reuse is supported by evidence. The selected native Java 1.1 Unicode path does not depend on QCL's slot-table mechanism.
+Controlled b1.7.3 live experiments using both registration orders established the following behavior:
 
-When compatibility cannot be established, the agent should prefer a safe disabled state over speculative modification.
+- JVMTI `ClassFileLoadHook` transformations execute in registration order.
+- The first registered transformer executes first.
+- Each subsequent transformer receives the bytecode produced by the preceding transformer.
+- The final class definition uses the output of the last transformer in the chain.
 
-For multiple Java Agents, transformer registration order is semantically relevant:
+The ordering is therefore a forward, chained transformation pipeline.
 
-- Registration order determines weaving order.
-- The last registered transformer runs first for a given class.
-- Phase 1 idempotency and transformer coordination must account for this ordering.
+This is a verified runtime contract for the tested environment and must be reflected in agent-coexistence design.
 
-LegacyMCLocalization and MCWorldAgent prototypes co-ran on three versions with no observed interference. This remains a medium-confidence observation rather than a controlled compatibility result.
+#### 8.4.2 Coexistence with Full-Replacement Font Agents
+
+When coexisting with a full-replacement font agent, LegacyMCLocalization must be registered **after** that agent.
+
+For command-line ordering, the full-replacement agent must appear before LegacyMCLocalization.
+
+Example:
+
+```text
+-javaagent:full-replacement-font-agent.jar
+-javaagent:legacy-mc-localization-agent.jar
+```
+
+The reason is the forward transformation chain:
+
+1. The full-replacement agent transforms the original class.
+2. LegacyMCLocalization receives the patched class bytes.
+3. LegacyMCLocalization can then identify the patched rendering structure and weave its hooks into that output.
+
+If LegacyMCLocalization is registered before the full-replacement agent:
+
+1. LegacyMCLocalization transforms the original class.
+2. The later full-replacement agent receives that output.
+3. Its full replacement can discard the earlier hook.
+4. The localization hook receives no calls.
+
+The controlled failure case produced zero hook calls, left the menu entirely English, and did not crash the game.
+
+Therefore, the required coexistence rule is:
+
+**Full-replacement font agent first; LegacyMCLocalization afterward.**
+
+This rule applies to the tested full-replacement transformation model. Other transformer implementations must be evaluated according to their actual bytecode behavior.
+
+#### 8.4.3 Idempotency and Transformation Input
+
+The implementation must account for the fact that its input may already contain transformations from earlier agents.
+
+Fingerprint matching and transformation logic must therefore distinguish:
+
+- Original game bytecode.
+- Bytecode modified by a compatible upstream agent.
+- Bytecode already containing LegacyMCLocalization hooks.
+- Bytecode replaced by a downstream agent.
+
+Transformations must not assume that the class input is always the original JAR definition.
+
+Idempotency checks must prevent duplicate hook insertion while still allowing the agent to recognize supported upstream patches.
+
+#### 8.4.4 Coexistence Evidence and Remaining Limits
+
+The Q1/Q2/Q2b controlled experiments cover the following scenarios:
+
+- No QCL.
+- QCL present but compatibility initially unknown.
+- Compatible-state classification.
+- Runtime transition to Verified.
+- Existing font patch behavior.
+- Different transformer registration orders.
+
+These controlled results raise confidence in the tested coexistence behavior to medium-high.
+
+The following evidence is still missing:
+
+- Direct evidence from the actual QCL agent body using its Javassist in-place patching mechanism.
+- A real QCL sample combined with the Classic / Infdev `&` formatting band.
+
+The controlled full-replacement proxy tests must not be presented as proof that every behavior of the actual QCL agent body has been verified.
 
 ### 8.5 Relationship with MCWorldAgent
 
@@ -880,8 +986,6 @@ Phase completion means that its exit criteria have been satisfied, not merely th
 
 **Objective:** Establish whether the proposed architecture is technically viable.
 
-Investigations:
-
 | Investigation | Objective | Result |
 |---|---|---|
 | ① Rendering Entry Shape Matrix | Identify stable complete-string rendering points | Static 13-version investigation completed; live verification completed for b1.7.3, b1.9-pre6, and 1.0.0-rc1 |
@@ -897,7 +1001,7 @@ Investigations:
 - H2: Z1 hit-rate measurement completed; the measured result remains documented in the case file.
 - H3: Confirmed live; the width leg follows translated width.
 - H4: Confirmed on desktop for boot/a shadowing and appended-resource visibility. Applet launch form remains open.
-- H5: Three-version co-run observed without interference; medium confidence, not a controlled test.
+- H5: Controlled coexistence experiments Q1/Q2/Q2b support the tested scenarios with medium-high confidence. Actual QCL-agent-body and Classic/Infdev `&`-band evidence remain open.
 
 **Phase status:** Closed on 2026-12-05.
 
@@ -910,13 +1014,13 @@ Investigations:
 - QCL and multi-agent coexistence findings have been documented with appropriate confidence.
 - Known limitations and unsupported cases are explicitly recorded.
 
-Phase 0 does not require every hypothesis to succeed or every matrix row to pass.
+Phase 0 does not require every hypothesis to succeed or every investigation row to pass.
 
 A skipped test remains an explicit limitation or follow-up item. It must not be silently treated as a pass.
 
 ### Phase 1 — Minimum Viable Agent
 
-**Objective:** Implement the smallest functional runtime localization agent using the Phase 0 architecture decisions.
+**Objective:** Implement the smallest functional runtime localization agent using the Phase 0 architecture decisions and Phase 1 coexistence findings.
 
 Planned work:
 
@@ -929,14 +1033,18 @@ Planned work:
 - Implement rendering and width hooks as a coordinated activation unit.
 - Implement the native Java 1.1 Unicode rendering path backport.
 - Implement the 65536-entry direct-index width model.
+- Establish and validate actual glyph quad scale and clipping behavior independently of QCL.
 - Implement boot/a resource integration for the tested desktop launch form.
 - Implement the dictionary loader and its runtime classification gate.
 - Apply the Z3b DNT key exclusions.
 - Implement safe fallback behavior.
-- Produce runtime diagnostics.
-- Account for transformer registration and weaving order.
+- Implement runtime diagnostics, including `UNVERIFIED`.
+- Implement QCL Present / Compatible / Verified state handling.
+- Account for forward transformer registration and weaving order.
+- Enforce the required ordering when coexisting with a full-replacement font agent.
 - Resolve or explicitly gate the outstanding Classic / Infdev `&`-band and character-range behavior.
 - Continue Applet launch-form investigation.
+- Obtain direct evidence from the actual QCL agent body.
 - Decide whether and where static composite-string fallback D should be applied.
 
 The current prototype agent build is reproducible through `java/agent/build.ps1`, producing `out/agent/l10n-agent.jar`. Its manifest resolves ASM through a relative Boot-Class-Path entry.
@@ -962,15 +1070,19 @@ Planned work:
 - Implement generation-aware formatting-code handling.
 - Complete the native Java 1.1 Unicode page-loading path.
 - Complete 65536-entry direct-index width handling.
-- Validate full-16px glyph rendering.
+- Validate actual glyph quad scale and clipping.
 - Validate centered text and GUI buttons.
 - Verify boot/a resource behavior on supported desktop launch forms.
 - Test missing-page handling and safe glyph fallback.
 - Validate transformer coexistence and idempotency.
+- Verify dict-only mode when QCL is classified Compatible.
+- Verify the Verified transition and `UNVERIFIED` diagnostic behavior.
 
 **Exit criteria:**
 
 Localized text displays correctly, and its calculated width agrees with the actual rendering behavior for the verified profiles.
+
+The selected glyph path must have a measured rendering geometry rather than relying on texture-cell dimensions or an assumed QCL correction.
 
 ### Phase 3 — Dictionary Pipeline
 
@@ -1097,7 +1209,7 @@ The current per-character path does not support surrogate-pair composition. Non-
 
 Unsupported characters or absent pages should fail safely.
 
-### 10.5 Width Tests
+### 10.5 Width and Glyph Geometry Tests
 
 Compare:
 
@@ -1108,8 +1220,12 @@ Compare:
 - Button label positioning.
 - Formatting-code width behavior.
 - Width lookup through the 65536-entry direct-index table.
+- Actual texture-quad scale.
+- Clipping and visible glyph boundaries.
 
-The test must establish that the width calculation corresponds to the text actually drawn.
+A 16×16 texture cell is not sufficient evidence that a glyph is rendered at 16 screen pixels.
+
+The test must establish that width calculation corresponds to the text actually drawn and that the rendered glyph geometry matches the intended font profile.
 
 ### 10.6 Runtime Tests
 
@@ -1128,21 +1244,28 @@ Verify:
 - Subsystem disable behavior.
 - Missing-ASM fail-open behavior.
 - Normal game operation after localization failure.
+- QCL state transitions.
+- `UNVERIFIED` reporting when an expected hook receives no calls within the observation window.
 
 ### 10.7 Coexistence Tests
 
-Test at least:
+The following scenarios have been covered by Q1/Q2/Q2b controlled experiments with medium-high confidence:
 
 - No QCL installed.
 - QCL present but compatibility unknown.
 - QCL detected as compatible.
-- QCL compatibility verified at runtime.
-- Existing font patch already supplying the required glyph resources.
-- Multiple Java Agents registered in different orders.
-- Transformer idempotency under repeated or overlapping transformation paths.
-- Co-run with MCWorldAgent on representative versions.
+- Runtime transition to Verified.
+- Existing font-patch behavior.
+- Different transformer registration orders.
 
-The three-version co-run result is an existing observation with medium confidence. Future controlled tests are required before making a stronger general compatibility claim.
+The experiments establish the forward registration-order chain and the required ordering for the tested full-replacement font-agent model.
+
+The following remain open:
+
+- Direct testing of the actual QCL agent body using its Javassist in-place patching mechanism.
+- A real QCL sample combined with the Classic / Infdev `&` formatting band.
+
+The earlier three-version M2b co-run recorded approximately 4.6 million hook calls. This observation is consistent with the forward transformer-order model. It is not a substitute for the remaining actual-QCL-agent-body test.
 
 ### 10.8 Regression Baseline
 
@@ -1156,7 +1279,7 @@ Every newly supported version should have a reproducible record containing:
 - Dictionary version.
 - Font configuration.
 - Resource-loading channel.
-- Transformer ordering where multiple agents are present.
+- Transformer registration order where multiple agents are present.
 - Test results.
 - Known limitations.
 
@@ -1199,8 +1322,10 @@ The selected native Java 1.1 path has the following boundaries:
 - E0–F8 private-use pages are not provided.
 - Arabic and Hebrew page existence does not establish shaping or bidirectional layout support.
 - Missing pages outside the official 222-page set require self-authored bitmap resources.
+- Texture-cell dimensions do not establish final on-screen glyph dimensions.
+- QCL's measured half-scale and clipping behavior must not be described as a verified full-16px rendering correction.
 
-**Mitigation:** Use the native 65536-entry width model, load pages on demand, supply missing BMP pages where required, and skip unavailable pages safely without crashing. Do not claim universal Unicode support.
+**Mitigation:** Use the native 65536-entry width model, load pages on demand, supply missing BMP pages where required, and skip unavailable pages safely without crashing. Independently verify glyph scale and clipping. Do not claim universal Unicode support.
 
 ### 11.6 ClassLoader and Resource Shadowing
 
@@ -1212,9 +1337,13 @@ The agent and game may use different resource-loading paths. Appending a JAR to 
 
 Existing font patches and other Java Agents may modify overlapping classes or resource paths. Transformer registration order affects weaving order.
 
-The existing three-version co-run had no observed interference, but it was not a controlled test.
+The established order is forward and chained: earlier registered transformers execute first, and later transformers receive their output.
 
-**Mitigation:** Maintain explicit QCL detection states, test transformer ordering, make transformations idempotent, and retain medium confidence for the current co-run observation.
+For the tested full-replacement font-agent model, LegacyMCLocalization must be registered after the full-replacement agent. The opposite order can result in the localization hook being discarded by the later full replacement.
+
+Q1/Q2/Q2b controlled experiments support the tested coexistence paths with medium-high confidence. Direct testing of the actual QCL agent body and the Classic / Infdev `&`-band with a real QCL sample remain outstanding.
+
+**Mitigation:** Maintain explicit QCL detection states, enforce the required transformer order, test transformation idempotency, and keep compatibility claims scoped to the tested implementations.
 
 ### 11.8 Performance Overhead
 
@@ -1242,7 +1371,7 @@ An unrecognized version may superficially resemble a known implementation.
 
 Unknown versions should remain untouched until a compatible profile is established.
 
-### 11.11 Outstanding Phase 0 Follow-up Debt
+### 11.11 Outstanding Follow-up Debt
 
 Phase 0 is closed, but closure does not mean every investigation row or launch form is fully verified.
 
@@ -1251,12 +1380,14 @@ The following remain open:
 - The ten skipped rows in the live string-pipeline matrix: R5–R9, R11–R13, R15, and R16.
 - Classic / Infdev `&`-band live testing and character-range crash gating for characters at or above 256.
 - Applet launch-form resource loading.
-- QCL three-state detection logic beyond the Present-state material; Compatible and Verified remain unimplemented.
+- Direct testing of the actual QCL agent body using its Javassist in-place patching mechanism.
+- A real QCL sample combined with the Classic / Infdev `&` formatting band.
 - The volume and completeness of the `verscan` `1.0.0-rc1.md` case.
 - Font-set supply for the 16 characters missing from the official page set.
 - The Phase 1 decision on A/B/C/D composite-string handling, especially the scope of fallback D.
+- Final verification of glyph quad scale and clipping in the selected native Java 1.1 backport.
 
-These items must not be silently marked complete as part of Phase 0 closure.
+These items must not be silently marked complete as part of Phase 0 closure or the Q1/Q2/Q2b coexistence results.
 
 ---
 
@@ -1310,6 +1441,7 @@ Future research may investigate:
 - More comprehensive width-table handling.
 - Compatibility with additional historical font patches.
 - Better handling of mixed-script text within the supported character model.
+- More accurate glyph quad and clipping behavior across historical renderers.
 
 Complex script shaping and non-BMP support are not implied by these extensions and would require a separate architectural decision.
 
@@ -1374,10 +1506,10 @@ Every substantial change should distinguish:
 4. Deferred or rejected approaches.
 5. Remaining open debt and confidence limitations.
 
-The plan remains in Draft status while implementation and compatibility expansion continue. Phase 0 closure establishes the research baseline and selected architecture; it does not mean Phase 1 or the complete project is finished.
+The plan remains in Draft status while implementation and compatibility expansion continue. Phase 0 closure establishes the research baseline and selected architecture; Phase 1 coexistence experiments refine the runtime integration contract but do not mean Phase 1 or the complete project is finished.
 
 ---
 
-**Current project status:** Early Development — Phase 0 closed; Phase 1 implementation readiness.
+**Current project status:** Early Development — Phase 0 closed; Phase 1 implementation and coexistence refinement.
 
-**Current plan status:** Draft 0.2 — Phase 0 conclusions and architecture decisions incorporated; implementation and outstanding compatibility debt remain subject to evidence-based revision.
+**Current plan status:** Draft 0.3 — Phase 0 conclusions and Phase 1 QCL coexistence findings incorporated; implementation and outstanding compatibility debt remain subject to evidence-based revision.
