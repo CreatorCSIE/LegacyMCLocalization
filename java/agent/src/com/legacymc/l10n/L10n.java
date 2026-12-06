@@ -70,12 +70,31 @@ public final class L10n {
                 return t;
             }
             if (dictValues.contains(s)) return s; // 阴影双绘幂等：已译串二次过钩透传，不记 miss
+            // § 格式码腿（活跑批 pre6 实见）：pre4+ tooltip 名行带码直绘（§fSugar），词典键=裸名——
+            // 剥前导格式码序列再查，命中回贴前缀；芯已译/已段译=透传（幂等）。
+            int pc = leadingCodes(s);
+            if (pc > 0) {
+                String core = s.substring(pc);
+                String tc = dict.get(core);
+                if (tc != null) { bump(HITS, s); return s.substring(0, pc) + tc; }
+                if (dictValues.contains(core) || SEG_OUTS.containsKey(core)) return s;
+            }
+            // 尾空格腿（pre6 "Must be converted! " 16k calls 实见）：trim 重查，命中回填尾空格；
+            // 译文+尾空格=透传（run2 实见漏：成就 toast 译串带尾空格被记 MISS——幂等补漏）。
+            int et = s.length();
+            while (et > 0 && s.charAt(et - 1) == ' ') et--;
+            if (et < s.length() && et > 0) {
+                String coreT = s.substring(0, et);
+                String tt = dict.get(coreT);
+                if (tt != null) { bump(HITS, s); return tt + s.substring(et); }
+                if (dictValues.contains(coreT) || SEG_OUTS.containsKey(coreT)) return s;
+            }
             if (segEnabled) {
                 if (SEG_OUTS.containsKey(s)) return s; // 段译输出幂等透传（同上不记 miss）
-                String r = segTranslate(s);
+                String r = segTranslate(pc > 0 ? s.substring(pc) : s);
                 if (r != null) {
                     bump(SEGS, s);
-                    return r;
+                    return pc > 0 ? s.substring(0, pc) + r : r;
                 }
             }
             bump(MISSES, s);
@@ -84,6 +103,18 @@ public final class L10n {
             fatal("hook", e);
             return s;
         }
+    }
+
+    /** 前导 § 格式码序列长度（0=无码）。码集=0-9a-fA-F、k-oK-o、rR。 */
+    private static int leadingCodes(String s) {
+        int p = 0;
+        while (p + 1 < s.length() && s.charAt(p) == '§' && isFormatCode(s.charAt(p + 1))) p += 2;
+        return p;
+    }
+
+    private static boolean isFormatCode(char c) {
+        return (c >= '0' && c <= '9') || (c >= 'a' && c <= 'f') || (c >= 'A' && c <= 'F')
+                || (c >= 'k' && c <= 'o') || (c >= 'K' && c <= 'O') || c == 'r' || c == 'R';
     }
 
     static void init(Map<String, String> cfg) throws Exception {
@@ -213,12 +244,20 @@ public final class L10n {
         String r = null;
         int sep = s.indexOf(": ");
         if (sep > 0) { // 规则1：前缀标签锚定；值半=精确键时同译（1b，案卷⑧用户拍板"先看行为"）
+            // 冒号变体（活跑批 pre6 实见）：词典键自身可含冒号（"Game Mode:"→"游戏模式:"），
+            // 无冒号 label 查不到→按 label+":" 重查；值已含冒号则输出直拼（不重复冒号）。
             String label = s.substring(0, sep);
             String t = dict.get(label);
+            boolean colonInKey = false;
+            if (t == null) {
+                t = dict.get(label + ":");
+                colonInKey = t != null;
+            }
             if (t != null) {
                 String rest = s.substring(sep + 2);
                 String tv = dict.get(rest);
-                r = tv != null ? t + ": " + tv : t + ": " + rest;
+                if (colonInKey) r = tv != null ? t + " " + tv : t + " " + rest;
+                else r = tv != null ? t + ": " + tv : t + ": " + rest;
             }
         }
         if (r == null && (sep > 0 || s.indexOf(" (") > 0 || s.indexOf(", ") > 0)) { // 规则2：值段最长键

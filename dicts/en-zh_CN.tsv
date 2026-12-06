@@ -206,12 +206,12 @@ Rose	玫瑰	tile.rose.name	OK
 Mushroom	蘑菇	tile.mushroom.name	OK
 Block of Gold	金方块	tile.blockGold.name	OK
 Block of Iron	铁方块	tile.blockIron.name	OK
-Stone Slab	半石块	tile.stoneSlab.stone.name	OK
-Sandstone Slab	半砂岩块n	tile.stoneSlab.sand.name	OK
-Wooden Slab	半木块	tile.stoneSlab.wood.name	OK
-Cobblestone Slab	半圆石块	tile.stoneSlab.cobble.name	OK
-Bricks Slab	半砖块	tile.stoneSlab.brick.name	OK
-Stone Bricks Slab	半石砖	tile.stoneSlab.smoothStoneBrick.name	OK
+Stone Slab	石台阶	tile.stoneSlab.stone.name[curated:案卷⑩ 1.1zh定位改键桥-only,译名从现代官方台阶系]	OK
+Sandstone Slab	砂岩台阶	tile.stoneSlab.sand.name[curated:案卷⑩ 1.1zh原文"半砂岩块n"系官方笔误+生硬,改现代官方]	OK
+Wooden Slab	木台阶	tile.stoneSlab.wood.name[curated:案卷⑩ 现代官方台阶系]	OK
+Cobblestone Slab	圆石台阶	tile.stoneSlab.cobble.name[curated:案卷⑩ 现代官方台阶系]	OK
+Bricks Slab	砖台阶	tile.stoneSlab.brick.name[curated:案卷⑩ 现代官方台阶系]	OK
+Stone Bricks Slab	石砖台阶	tile.stoneSlab.smoothStoneBrick.name[curated:案卷⑩ 现代官方台阶系]	OK
 Bricks	红砖	tile.brick.name	OK
 Bookshelf	书架	tile.bookshelf.name	OK
 Moss Stone	苔石	tile.stoneMoss.name	OK
@@ -768,3 +768,12 @@ Water Breathing IV	水肺 IV	potion.waterBreathing[curated:键差集批pre2药�
 Weakness II	力量减弱 II	potion.weakness[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
 Weakness III	力量减弱 III	potion.weakness[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
 Weakness IV	力量减弱 IV	potion.weakness[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字]	OK
+# --- pre6 活跑批：③硬编码面 curated（miss-log 实见，pre6/1.1 双代硬编码无 lang 键，1.1 zh 无官方对榫=人工定夺）---
+Item selection	物品选择	hardcoded:rd.<init>[curated:活跑批pre6 创造背包标题,allitems.png 面]	OK
+The default look of Minecraft	Minecraft 的默认材质	hardcoded:texturePack-default[curated:活跑批pre6 材质包屏默认包描述;本带术语=材质(现代官方=外观不采)]	OK
+Saving chunks	保存区块中	hardcoded:loading[curated:活跑批pre6 退世界保存腿;1.2+ lang 同款官方值借译]	OK
+Simulating world for a bit	模拟世界中	hardcoded:loading[curated:活跑批pre6 加载屏;=menu.simulating 去 the 变体,同值]	OK
+Back to game	回到游戏	hardcoded:kb[curated:活跑批pre6 暂停菜单b1.8+硬编码小写变体;zh同menu.returnToGame官方值]	OK
+Save and quit to title	保存并退回到标题画面	hardcoded:kb[curated:活跑批pre6 暂停菜单硬编码小写变体;zh同menu.returnToMenu官方值]	OK
+Game menu	游戏菜单	hardcoded:kb[curated:活跑批pre6 暂停菜单标题硬编码;1.1/1.2+均无此 lang 键,借现代官方 zh 对译]	OK
+Saving level..	保存关卡..	hardcoded:loading[curated:活跑批pre6 退世界保存腿硬编码;同族 Loading level=加载关卡 风格,尾两点保留]	OK
