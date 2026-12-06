@@ -14,6 +14,7 @@ Multiplayer	多人游戏	menu.multiplayer	OK
 Texture Packs	材质包	menu.mods	OK
 Options...	选项…	menu.options	OK
 Quit Game	退出游戏	menu.quit	OK
+Copyright Mojang AB. Do not distribute!	© Mojang AB 请勿二次分发！	hardcoded:标题屏版权行[curated:案卷⑫rc1活证历局MISS;现代已lang化=26.3 title.credits官方译,用户复核纠正"从未lang化"误判]	OK
 Save and Quit to Title	保存并退回到标题屏幕	menu.returnToMenu	OK
 Disconnect	断开连接	menu.disconnect	OK
 Back to Game	回到游戏	menu.returnToGame	OK
@@ -626,6 +627,7 @@ Taken!	已得到！	achievement.taken	OK
 Requires '%1$s'	需要“%1$s”	achievement.requires	OK
 Taking Inventory	打开物品栏	achievement.openInventory	OK
 Press '%1$s' to open your inventory.	按“%1$s”来打开你的物品栏	achievement.openInventory.desc	OK
+Press 'E' to open your inventory.	按“E”来打开你的物品栏	achievement.openInventory.desc[curated:案卷⑫ run3活证 pre6 stats_US desc键名先格式化,值桥=默认键E面;改绑即脱钩,归Phase 2 translate腿]	OK
 Getting Wood	获得木头	achievement.mineWood	OK
 Attack a tree until a block of wood pops out	摧毁树木直到跳出一个木头方块	achievement.mineWood.desc	OK
 Benchmarking	这是? 工作台!	achievement.buildWorkBench	OK
