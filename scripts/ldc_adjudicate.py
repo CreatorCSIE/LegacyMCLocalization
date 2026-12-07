@@ -56,6 +56,7 @@ TRANSLATE = {
     'Play tutorial level': ('游玩教学世界', 'Z2(现代无对应用面)'),
     'Save': ('保存', '26.x值桥歧义(Save|保存|保存模式)裁定=保存(按钮面)'),
     'Connecting to': ('正在连接至', '26.x connect.connecting=正在连接至服务器…;SEG规则1'),
+    'Select world': ('选择世界', 'selectWorld.title 同词(案卷⑰改判⑯框题案：窗题拼接腿+绘面腿并存，a1015 世界列表屏 MISS×21288 绘面活证)'),
     '(Or logged in from another location)': ('(或已在其他位置登录)', 'Z2(26.x disconnect.loggedin=该账号已经在其他地方登录 词组参照;坑账三新冒面)'),
 }
 
@@ -81,7 +82,7 @@ for s in ['Happy birthday, Notch!', 'Happy birthday, ez!', 'Merry X-mas!', 'Happ
           'Happy birthday! I love you! Alex x', 'Notch <3 Ez!']:
     DNT[s] = 'egg'
 DNT['Score: &e'] = 'bug'          # 案卷⑭&色码 bug 忠实保留定案
-DNT['Select world'] = 'frametitle'  # 框题案（案卷⑮§三）
+# 'Select world' 框题案改判（案卷⑰）：窗题拼接腿+绘面腿并存串，移入 TRANSLATE
 DNT['.mine'] = 'nocontent'       # 目录名 ".minecraft" 拼接件（非绘面）
 DNT['[C]'] = 'nocontent'         # 括注单字符无英文内容（c/lt 类，To Verify 细目）
 

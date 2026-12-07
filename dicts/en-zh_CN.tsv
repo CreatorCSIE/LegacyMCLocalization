@@ -831,4 +831,14 @@ Change world...	更换世界...	hardcoded:alpha菜单[curated:ldc⑯;Z2]	OK
 Play tutorial level	游玩教学世界	hardcoded:pre6暂停屏[curated:ldc⑯;Z2,现代无对应面]	OK
 Save	保存	hardcoded:文件对话框按钮[curated:ldc⑯;26.x值桥歧义(Save|保存|保存模式)裁定=保存]	OK
 Connecting to	正在连接至	hardcoded:连接屏[curated:ldc⑯;26.x connect.connecting=正在连接至服务器…;SEG规则1标签面]	OK
+Select world	选择世界	hardcoded:世界列表屏标题[curated:⑰改判⑯框题案=窗题拼接腿+绘面腿并存串，a1015 MISS×21288 绘面活证;L29 Select World 同词]	OK
+Invert mouse	鼠标反转	hardcoded:alpha选项屏[curated:⑰活测窗批;L125 Invert Mouse 同词 era-casing 变体]	OK
+Render distance	渲染距离	hardcoded:alpha选项屏[curated:⑰;L134 同词 era-casing 变体]	OK
+View bobbing	视角摇晃	hardcoded:alpha选项屏[curated:⑰;L138 同词 era-casing 变体]	OK
+3d anaglyph	3D效果	hardcoded:alpha选项屏[curated:⑰;L140 同词 era-casing 变体]	OK
+Limit framerate	限制帧率	hardcoded:alpha选项屏[curated:⑰;L116 同词 era-casing 变体]	OK
+Toggle fog	切换视野距离	hardcoded:alpha键位屏[curated:⑰;L174 Toggle Fog 同词 era-casing 变体]	OK
+Show FPS	显示 FPS	hardcoded:alpha选项屏独有行[curated:⑰;Z2自译 全梯无对应面(beta 已删行)，FPS 字面按 1.5.2 performance.max=最大 FPS 保真]	OK
+FAR	高	hardcoded:alpha选项值大写形[curated:⑰;L137 Far 同词 casing 变体]	OK
+FANCY	高品质	hardcoded:alpha选项值大写形[curated:⑰;L148 Fancy 同词 casing 变体]	OK
 (Or logged in from another location)	(或已在其他位置登录)	hardcoded:未授权弹窗副行[curated:ldc⑯台架坑账三新面;Z2,26.x disconnect.loggedin 词组参照]	OK
