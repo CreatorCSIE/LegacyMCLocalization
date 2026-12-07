@@ -70,3 +70,14 @@
 - MISS 面残留扫账（排除性正则三向核）：非 debug 噪声仅剩 splash `Uninflammable!`、`NP is not in P!`、`Player606`、`World N (x MB)`、F3 overlay/内存行——**全 DNT 用户内容/调试面，UI 英文串零残留**。
 - STAT 总账：calls=4433110 hits=1193469 seg=809060；misses=1435854/distinct-miss=3311 虚高=F3 调试 overlay 逐帧动态串（百分比/fps 全异串）入 MISS 账，非 UI 欠账。
 - **§六"实屏复验挂再跑局"挂账至此闭合**；⑰值面批全案收口。
+
+## 七、a1.2.6 对照局（alpha 带收口批，2026-12-07）
+
+稀疏路线下 alpha 带第二代表活跑对照（用户导航：值全循环+键位屏+世界列表+删档确认+多人屏+材质包屏+暂停菜单+退世界保存）。局正常退出 code=0，`entries=839` 对榫。账（`misslog-a126-zh.txt`）：
+
+- **HIT 35 枚**：⑯/⑮批所备 alpha 独有行集中活证——`Select world`/`Delete world...`（绘面+窗题双腿）、`Delete world`（L497）、`Game menu`（L788）、`Saving chunks`（L784）、`Simulating world for a bit`（L785，去 the 变体行）、`Mods and Texture Packs`（值漂移回填行）、`- empty -`、材质包三件、版权行**句号式** `Copyright Mojang Specifications. Do not distribute.` HIT=L19 分代行（§二公司名分代注记再实锤：alpha=Specifications+句号式）。
+- **SEG 21 行零新欠**：casing 族全复打 a1.0.15 同形（`Invert mouse`/`Render distance: FAR`/`Graphics: FANCY` 等）；新形仅 `Sneak: LSHIFT`（标签腿典行 L175 在场，值=键名 DNT）。
+- **MISS distinct=9 全 DNT**：splash×2、版本水印、`World N (x MB)`、`_`——**UI 英文串零残留**（本局无 F3 长驻，misses 无虚高）。
+- `FR=ls charset:inline`：a1.0.15=`js`、a1.2.6=`ls` 两混淆形态注入通路照样命中=H1 行为指纹跨命名形态 alpha 带再实锤；charset inline 与 §二"alpha 带字符表内联"判一致。
+
+**alpha 带收口判决**：静态全扫双代表（a1.0.15/a1.2.6，案卷⑮§二）+活跑双对照（本卷§六系列+本节）均零欠账——**alpha 带收口**，后续带外新串只走裁决账治理不再加测活跑局；交互面六项挂账维持用户手玩批（跨带共用，不阻收口）。
