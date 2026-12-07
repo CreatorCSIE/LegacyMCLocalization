@@ -56,3 +56,9 @@
 - 对账复跑：`ldc_adjudicate.py` **UNREVIEWED=0**，终账 173=DNT 168+COVERED 4+TRANSLATE 1（Select world 转）；TRANSLATE 42 全数在典。词典总行 844、**OK=835**（agent entries 对榫口径）。
 - 值面 ON/OFF/Normal 既有行兜住（`Music: 关`/`难度: 普通` 同局活证）；世界名 `World N (x MB)`/`Player71`/数字/`_`=DNT 用户内容面，零处置。
 - 活验回环：casing 行=exact 查表确定性翻转，**实屏复验挂下局**（同局导航选项屏，HIT 翻正即销）。
+
+### 六之补·复验局收口（2026-12-07 同日三跑，用户导航值全循环）
+
+- **翻正实锤**：`Select world` 转 HIT；6 casing 标签+`Toggle fog`+`Show FPS` 全走 SEG 腿；`FAR`→高经 **1.7.10 梯级复核确认**（`options.renderDistance.far=高`，能见度阶梯 很低/低/中等/高 官方口径；26.x/1.11.2/1.9.4 无此键逐级回退命中——"远/遥远"系键面直觉误猜，值词权威=高）。
+- **值面新欠账 4 枚**（用户点遍值循环暴露，§六首裁只见屏上首形之过）：`TINY`/`SHORT`/`NORMAL`/`FAST` 大写形（典内只有 beta 小写形；难度值 Easy/Peaceful/Hard 已在典零欠）→补 4 行（1.7.10 梯级值：很低/低/中等/流畅；`NORMAL`=中等与难度面 `Normal`=普通异串不撞）。词典 **835→839**。
+- 教训续账：**值半键与标签同权**——casing 批首裁只补了实见首屏形（FAR/FANCY），未把同族值全循环扫一遍；复验局以"值全循环导航"为销账判据。
