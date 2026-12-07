@@ -62,3 +62,11 @@
 - **翻正实锤**：`Select world` 转 HIT；6 casing 标签+`Toggle fog`+`Show FPS` 全走 SEG 腿；`FAR`→高经 **1.7.10 梯级复核确认**（`options.renderDistance.far=高`，能见度阶梯 很低/低/中等/高 官方口径；26.x/1.11.2/1.9.4 无此键逐级回退命中——"远/遥远"系键面直觉误猜，值词权威=高）。
 - **值面新欠账 4 枚**（用户点遍值循环暴露，§六首裁只见屏上首形之过）：`TINY`/`SHORT`/`NORMAL`/`FAST` 大写形（典内只有 beta 小写形；难度值 Easy/Peaceful/Hard 已在典零欠）→补 4 行（1.7.10 梯级值：很低/低/中等/流畅；`NORMAL`=中等与难度面 `Normal`=普通异串不撞）。词典 **835→839**。
 - 教训续账：**值半键与标签同权**——casing 批首裁只补了实见首屏形（FAR/FANCY），未把同族值全循环扫一遍；复验局以"值全循环导航"为销账判据。
+
+### 六之补·终验（四跑局，2026-12-07 夜；4 枚值行实屏复验**销账**）
+
+- 起局账面对榫：`L10N|premain|entries=839`（新典加载实锤）；局正常退出 code=0。
+- **值全循环导航实锤**（用户手点）：misslog SEG 腿在场 `Render distance: TINY/SHORT/NORMAL/FAR` 四形全出（L3398/3408/3410/3411）+`Graphics: FANCY`；选项屏截图目视值面全中文零英文残留——`渲染距离: 高`、`图像品质: 高品质`、`难度: 和平`、`显示 FPS: 开`（Z2 行活证）、`视角摇晃: 开`、`限制帧率: 关`；键位屏截图 `切换视野距离: F`（Toggle fog casing 行活证）。SEG 行记原串，翻正判据=截图目视（本局已抓）。
+- MISS 面残留扫账（排除性正则三向核）：非 debug 噪声仅剩 splash `Uninflammable!`、`NP is not in P!`、`Player606`、`World N (x MB)`、F3 overlay/内存行——**全 DNT 用户内容/调试面，UI 英文串零残留**。
+- STAT 总账：calls=4433110 hits=1193469 seg=809060；misses=1435854/distinct-miss=3311 虚高=F3 调试 overlay 逐帧动态串（百分比/fps 全异串）入 MISS 账，非 UI 欠账。
+- **§六"实屏复验挂再跑局"挂账至此闭合**；⑰值面批全案收口。
