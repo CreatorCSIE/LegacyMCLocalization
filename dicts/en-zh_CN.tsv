@@ -846,3 +846,6 @@ SHORT	低	hardcoded:alpha选项值大写形[curated:⑰复验局;L136 同词,1.7
 NORMAL	中等	hardcoded:alpha能见度值大写形[curated:⑰复验局;1.7.10 renderDistance.normal=中等;难度面 Normal=普通 L67 异串不撞]	OK
 FAST	流畅	hardcoded:alpha图像值大写形[curated:⑰复验局;L149 Fast 同词,1.7.10 graphics.fast=流畅]	OK
 (Or logged in from another location)	(或已在其他位置登录)	hardcoded:未授权弹窗副行[curated:ldc⑯台架坑账三新面;Z2,26.x disconnect.loggedin 词组参照]	OK
+Save location:	保存位置:	hardcoded:Infdev存读屏[curated:⑱活跑MISS;Z2自译,era=Save level 保存系;SEG规则1前缀标签,键名提示RETURN透传]	OK
+Load location:	加载位置:	hardcoded:Infdev存读屏[curated:⑱活跑MISS;Z2自译,era=Load level 加载系同词;SEG规则1前缀标签,键名字母透传]	OK
+Loading chunks	加载区块中	hardcoded:Infdev加载屏[curated:⑱之补 用户点名0327形态(save chunks 前形态);镜像L784 Saving chunks=保存区块中 同族,Load level 加载系同词]	OK

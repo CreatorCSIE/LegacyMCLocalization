@@ -23,8 +23,14 @@ import org.lwjgl.opengl.GL11;
  * /font/glyph_%02X.png，每码点烘焙一个显示列表（QCL 实测几何：半 scale、
  * 左右裁边、列表自带推进）。缺页/缺字=静默跳过，绝不崩渲染。
  * 纹理上传优先复用游戏 ji.a(BufferedImage)I（ctor 捕获实例+反射记录名，
- * 与 QCL 同路=用户验收基准 M2b）；捕获失败回退自传 GL11（LINEAR）。
+ * 与 QCL 同路=用户验收基准 M2b）；捕获失败回退自传 GL11（NEAREST——像素字体
+ * 过滤基准，amp 带无上传腿恒走此路；LINEAR 在窗口拉伸非整数 scale 下发虚，
+ * inf-20100327 实屏 2026-12-08 点名劣化案）。
  * 字段名由 FrTransformer 形状分析得出（禁字母锚），经 FR_INFO 注册表交接。
+ * Amp Profile（案卷⑱，GPT 裁决 Infdev 接线批）：复用本引擎字形/排版主体，
+ * Infdev 带（&=38）独立描述四条差异腿——格式码引导符、ASCII 直索引（base+ch，
+ * 无字符表映射）、阴影遍不保 alpha（α≡1）、宽法直表（charWidth[ch]，无 +32）。
+ * 颜色索引/clamp/阴影区+16、CJK quad 腿、缺字前置处理与 Beta 带共用（实 jar javap 对榫）。
  */
 public final class GlyphEngine {
 
@@ -81,19 +87,25 @@ public final class GlyphEngine {
     private static void core(Object fr, String s, int x, int y, int color, boolean shadow) throws Exception {
         if (s == null) return;
         FrState st = state(fr);
+        boolean amp = st.info.amp;
+        char fmt = amp ? (char) 38 : (char) 167; // Amp Profile：Infdev 引导符=&；Beta=§
         int tex = st.texF.getInt(fr);
         IntBuffer buf = (IntBuffer) st.bufF.get(fr);
         int base = st.baseF.getInt(fr);
-        String charset = st.charset();
+        String charset = amp ? null : st.charset(); // amp 核无字符表腿（直索引）
         if (shadow) {
-            int alpha = color & -16777216;
-            color = ((color & 16579836) >> 2) + alpha;
+            if (amp) {
+                color = (color & 16579836) >> 2; // infdev 原版：阴影遍不保 alpha（实 jar javap 对榫）
+            } else {
+                int alpha = color & -16777216;
+                color = ((color & 16579836) >> 2) + alpha;
+            }
         }
         GL11.glBindTexture(GL11.GL_TEXTURE_2D, tex);
         float r = (float) (color >> 16 & 255) / 255.0F;
         float g = (float) (color >> 8 & 255) / 255.0F;
         float b = (float) (color & 255) / 255.0F;
-        float a = (float) (color >> 24 & 255) / 255.0F;
+        float a = amp ? 1.0F : (float) (color >> 24 & 255) / 255.0F; // infdev glColor4f α≡1
         if (a == 0.0F) a = 1.0F;
         GL11.glColor4f(r, g, b, a);
         buf.clear();
@@ -101,7 +113,7 @@ public final class GlyphEngine {
         GL11.glTranslatef(x, y, 0.0F);
         int len = s.length();
         for (int i = 0; i < len; ) {
-            if (i < len - 1 && s.charAt(i) == 167) { // § 格式码腿（原版：clamp 15，阴影区 +16）
+            if (i < len - 1 && s.charAt(i) == fmt) { // 格式码腿（原版：clamp 15，阴影区 +16）
                 int idx = "0123456789abcdef".indexOf(Character.toLowerCase(s.charAt(i + 1)));
                 if (idx < 0 || idx > 15) idx = 15;
                 buf.put(base + 256 + idx + (shadow ? 16 : 0));
@@ -110,12 +122,15 @@ public final class GlyphEngine {
                 continue;
             }
             char ch = s.charAt(i);
-            // 表腿只认 ASCII：beta 系字符表扩展区（pos≥95）整体 UTF-8→CP1252 乱码位移
-            // （… 占 129 画成 ¡ 槽钩形、© 占 103 偏移成 ç 形，b1.0 实屏双实锤），
-            // ≥0x80 一律走 CJK 腿从 unifont 页取正字形（© é 等在 0x00 页）。
-            int pos = ch < 0x80 ? charset.indexOf(ch) : -1;
+            // Amp 直索引腿：display lists 0-255 由原版 ctor 全量烘焙（实 jar 对榫 glGenLists(288)），
+            // ch<0x80 即安全；≥0x80 禁走直索引——原版纹理=CP437 位序 256 格表，Unicode 码点≠格号
+            // （©=U+00A9 画成 169 格他形=实见偏移，inf-20100327 活屏 2026-12-08），与 beta 表扩展区
+            // 乱码同构，一律走 CJK 腿从 unifont 页取正字形（© é 等在 0x00 页）。
+            // Beta 表腿只认 ASCII：字符表扩展区（pos≥95）整体 UTF-8→CP1252 乱码位移
+            // （… 占 129 画成 ¡ 槽钩形、© 占 103 偏移成 ç 形，b1.0 实屏双实锤）。
+            int pos = ch < 0x80 ? (amp ? ch : charset.indexOf(ch)) : -1;
             if (pos >= 0) {
-                buf.put(base + pos + 32);
+                buf.put(base + pos + (amp ? 0 : 32));
             } else if (!st.cjkDead) {
                 // 1.5.2 官方对齐（awv 取证）：unicode quad 腿阴影遍与主体同位=无可见阴影。
                 // 本件取半影折中：阴影遍 CJK quad 偏移 0.5 单位（scale-2 下 1 物理px，
@@ -196,14 +211,18 @@ public final class GlyphEngine {
     private static int widthOf(Object fr, String s) throws Exception {
         if (s == null) return 0;
         FrState st = state(fr);
+        boolean amp = st.info.amp;
+        char fmt = amp ? (char) 38 : (char) 167;
         int[] widths = (int[]) st.widthsF.get(fr);
-        String charset = st.charset();
+        String charset = amp ? null : st.charset();
         int w = 0;
         for (int i = 0; i < s.length(); i++) {
             char ch = s.charAt(i);
-            if (ch == 167) { i++; continue; } // § 跳 2（原版语义）
-            int pos = ch < 0x80 ? charset.indexOf(ch) : -1; // 同 core() 表腿门
-            if (pos >= 0) { w += widths[pos + 32]; continue; }
+            if (ch == fmt) { i++; continue; } // 跳 2（原版语义）
+            // amp 直表：charWidth[256] 仅 0-127 被 ctor 扫纹填充；≥0x80 与 core() 同门走 CJK 腿
+            // （CP437 位序≠码点，128-255 直表=原版零宽怪癖不再继承，译文面 ≥0x80 全归 unifont）。
+            int pos = ch < 0x80 ? (amp ? ch : charset.indexOf(ch)) : -1;
+            if (pos >= 0) { w += widths[pos + (amp ? 0 : 32)]; continue; }
             byte[] gw = glyphWidthTable();
             if (gw != null) {
                 int v = gw[ch] & 255;
@@ -289,11 +308,11 @@ public final class GlyphEngine {
             bufF = field(c, info.buf);
             baseF = field(c, info.base);
             widthsF = field(c, info.widths);
-            if (info.charsetInline == null) {
+            if (info.amp || info.charsetInline != null) {
+                charsetF = null; // amp 直索引核无表腿；b1.0 内联表无字段可反射，charset() 直返常量
+            } else {
                 Class<?> cc = Class.forName(info.charsetOwner.replace('/', '.'), false, c.getClassLoader());
                 charsetF = field(cc, info.charsetName);
-            } else {
-                charsetF = null; // b1.0 内联表：无字段可反射，charset() 直返常量
             }
         }
 
@@ -327,8 +346,8 @@ public final class GlyphEngine {
             bb.flip();
             int id = GL11.glGenTextures();
             GL11.glBindTexture(GL11.GL_TEXTURE_2D, id);
-            GL11.glTexParameteri(GL11.GL_TEXTURE_2D, GL11.GL_TEXTURE_MIN_FILTER, GL11.GL_LINEAR);
-            GL11.glTexParameteri(GL11.GL_TEXTURE_2D, GL11.GL_TEXTURE_MAG_FILTER, GL11.GL_LINEAR);
+            GL11.glTexParameteri(GL11.GL_TEXTURE_2D, GL11.GL_TEXTURE_MIN_FILTER, GL11.GL_NEAREST);
+            GL11.glTexParameteri(GL11.GL_TEXTURE_2D, GL11.GL_TEXTURE_MAG_FILTER, GL11.GL_NEAREST);
             GL11.glTexParameteri(GL11.GL_TEXTURE_2D, GL11.GL_TEXTURE_WRAP_S, GL11.GL_CLAMP);
             GL11.glTexParameteri(GL11.GL_TEXTURE_2D, GL11.GL_TEXTURE_WRAP_T, GL11.GL_CLAMP);
             GL11.glTexImage2D(GL11.GL_TEXTURE_2D, 0, GL11.GL_RGBA, w, h, 0,

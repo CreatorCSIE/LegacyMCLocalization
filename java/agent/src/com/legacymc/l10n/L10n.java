@@ -244,8 +244,10 @@ public final class L10n {
                 + (glyph ? "|glyph=tex:" + shape.coreTex + ",buf:" + shape.bufName
                         + ",base:" + shape.coreBase() + ",widths:" + shape.intTableName
                         + ",charset:" + (shape.charsetName != null
-                                ? shape.charsetOwner + "." + shape.charsetName : "inline")
-                        + ",uploader:" + shape.uploaderOwner + "." + shape.uploaderName
+                                ? shape.charsetOwner + "." + shape.charsetName
+                                : (shape.fmtAmp && !shape.fmtSection) ? "amp-direct" : "inline")
+                        + ",uploader:" + (shape.uploaderOwner == null ? "self"
+                                : shape.uploaderOwner + "." + shape.uploaderName)
                         : "|glyph=off");
         BANNER.add(line);
         System.out.println(line);

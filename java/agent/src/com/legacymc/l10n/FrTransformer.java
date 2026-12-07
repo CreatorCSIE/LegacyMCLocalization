@@ -29,7 +29,12 @@ import org.objectweb.asm.Opcodes;
  *   或内联 ldc 表常量（b1.0 系：startsWith " !\"#$" 且含 "0123456789:;<=>?@"，无表类）；
  *   uploader=ctor 内 invokevirtual (BufferedImage)I 的 owner.name，
  *   ji 形参槽位由 ctor desc 定位，ctor 在 super() 后注入 GlyphEngine.bind。
- *   任一判据缺失 → 只织词典腿（fail-open，原版渲染核原样保留）。
+ *   任一判据缺失 → 只织词典腿（Beta 带 fail-open，原版渲染核原样保留）。
+ * Amp 带联合门控（案卷⑱，GPT 裁决）：词典腿在 display-list 裸索引核上不安全——
+ *   amp 形状命中但 Adapter（glyphReadyAmp 判据+资源在场）织不成 → 整类返回 null
+ *   （翻译入口关闭保原文）；织成 → 渲染核+宽法双方法整体替换（不可拆单元），词典腿方放行。
+ *   amp ctor 无 BufferedImage 上传腿（getTexture(String) 系）→ CtorBinder 自然跳过，
+ *   CJK 页纹理走 GlyphEngine selfUpload 回退。
  * QCL 共存（plan §8.3/§8.4 三态）：字节含 /font/glyph_* 字面量=Present（QCL 字体腿已在，
  *   注册序=后注册者先织，我们看到补丁字节）→ 强制只织词典腿（Compatible，禁重复字体手术）；
  *   首调用转正 Verified 在 L10n.hook；premain 字表探针兜另一注册序侧（L10nAgent）。
@@ -46,14 +51,17 @@ public final class FrTransformer implements ClassFileTransformer {
     static final class FrInfo {
         final String tex, buf, base, widths, charsetOwner, charsetName, charsetInline,
                 uploaderOwner, uploaderName;
+        /** Amp Profile（案卷⑱）：Infdev 带 & 核——直索引 ASCII、无表腿、阴影不保 alpha。 */
+        final boolean amp;
 
         FrInfo(String tex, String buf, String base, String widths,
                String charsetOwner, String charsetName, String charsetInline,
-               String uploaderOwner, String uploaderName) {
+               String uploaderOwner, String uploaderName, boolean amp) {
             this.tex = tex; this.buf = buf; this.base = base; this.widths = widths;
             this.charsetOwner = charsetOwner; this.charsetName = charsetName;
             this.charsetInline = charsetInline;
             this.uploaderOwner = uploaderOwner; this.uploaderName = uploaderName;
+            this.amp = amp;
         }
     }
 
@@ -73,20 +81,33 @@ public final class FrTransformer implements ClassFileTransformer {
                 L10n.banner("already-woven skip=" + name.replace('/', '.'));
                 return null;
             }
-            // 兼容 profile（plan §4.2/§6.7，Phase 1 MVP=仅 §-带）：渲染核引导符探测定带
-            if (shape.fmtAmp && !shape.fmtSection) {
+            // 兼容 profile（plan §4.2/§6.7）：渲染核引导符探测定带。
+            // Amp 带（Classic/Infdev，&=38）接线史（案卷⑰→⑱）：
+            // 首试只织词典腿实锤崩溃（2010-12-07 前批 inf-20100327 局）——译文 CJK 直灌原版核
+            // → display-list 裸 char 索引 AIOOBE(35831)（renderString `fontDisplayLists + c[i]`、
+            // getStringWidth `charWidth[c]` 均无掩码；实 jar javap 对榫：bipush 38×2、无 167、
+            // glGenLists(288)、唯一 int[]/IntBuffer 字段）。
+            // GPT 裁决（案卷⑱架构前置）：翻译 Hook 安全性不能脱离目标版原生渲染输入域判定——
+            // amp 带采用联合门控：Adapter（渲染核+宽法双方法整体替换，GlyphEngine Amp Profile）
+            // 织不成 → 翻译入口整体关闭保原文；织成 → 绘制/字宽统一走新引擎，词典腿方放行。
+            boolean ampBand = shape.fmtAmp && !shape.fmtSection;
+            boolean qcl = shape.qcl || L10n.fontPatchSuspected();
+            if (ampBand && !(GlyphEngine.isEnabled() && shape.glyphReadyAmp() && !qcl)) {
                 L10n.banner("PROFILE|" + name.replace('/', '.')
-                        + "|band=amp(Classic/Infdev)|action=gated"
-                        + (shape.qcl ? "|qcl=present" : ""));
+                        + "|band=amp(Classic/Infdev)|action=gated|reason=adapter-unweavable"
+                        + (qcl ? "|qcl=present" : "")
+                        + (GlyphEngine.isEnabled() ? "" : "|glyph-res=absent")
+                        + (shape.glyphReadyAmp() ? "" : "|shape=partial"));
                 return null;
             }
             // QCL 三态（plan §8.3）Present+Compatible：字节含 QCL 字体字面量（或 premain 字表探针
             // 疑有第三方字体补丁）且 FR 形状照常命中（案卷④ 双钩×QCL 正交实锤）→ 只织词典腿，
             // 字形腿抑制（§8.4 禁重复字体手术/禁无谓替换 QCL 件）；首调用时转正 Verified（L10n.hook）。
-            boolean qcl = shape.qcl || L10n.fontPatchSuspected();
-            if (qcl) L10n.qclCompatible(name, shape.qcl ? "bytes" : "premain-probe");
-            String profile = (shape.fmtSection ? "beta-§" : "unknown") + (qcl ? "+qcl" : "");
-            boolean glyph = GlyphEngine.isEnabled() && shape.fmtSection && shape.glyphReady() && !qcl;
+            if (qcl && !ampBand) L10n.qclCompatible(name, shape.qcl ? "bytes" : "premain-probe");
+            String profile = (ampBand ? "infdev-&" : shape.fmtSection ? "beta-§" : "unknown")
+                    + (qcl ? "+qcl" : "");
+            boolean glyph = GlyphEngine.isEnabled()
+                    && (ampBand || (shape.fmtSection && shape.glyphReady())) && !qcl;
             ClassWriter cw = new ClassWriter(null, ClassWriter.COMPUTE_MAXS);
             HookWeaver hw = new HookWeaver(cw, name, shape, glyph);
             new ClassReader(buf).accept(hw, 0);
@@ -171,6 +192,13 @@ public final class FrTransformer implements ClassFileTransformer {
                     && intTable && intTableCount == 1 && (charsetName != null || charsetInline != null);
         }
 
+        /** Amp Adapter 织入前置（案卷⑱）：同 glyphReady 但去字符表面——
+         *  直索引核无表腿（charset indexOf 面是 Beta 专属），其余字段判据一致。 */
+        boolean glyphReadyAmp() {
+            return core && coreTex != null && coreBase() != null && bufCount == 1 && bufName != null
+                    && intTable && intTableCount == 1;
+        }
+
         String coreBase() {
             if (coreTex == null || coreIntFields.isEmpty()) return null;
             String found = null;
@@ -220,7 +248,7 @@ public final class FrTransformer implements ClassFileTransformer {
 
         FrInfo frInfo() {
             return new FrInfo(coreTex, bufName, coreBase(), intTableName, charsetOwner, charsetName,
-                    charsetInline, uploaderOwner, uploaderName);
+                    charsetInline, uploaderOwner, uploaderName, fmtAmp && !fmtSection);
         }
 
         /** 渲染核扫描：tex/buf/charset 钉位 + 格式码表 ldc + §/& 引导符定带。 */
