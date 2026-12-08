@@ -151,11 +151,25 @@ public final class L10n {
     static void init(Map<String, String> cfg) throws Exception {
         mode = cfg.get("mode") == null ? "shadow" : cfg.get("mode");
         String dictPath = cfg.get("dict");
+        String lang = cfg.get("lang");
         String logPath = cfg.get("log");
-        if (dictPath == null || dictPath.isEmpty()) throw new IllegalArgumentException("dict= missing");
+        // 语言选择（㉓后批）：lang=<代码> 直取 jar 内置 /dicts/en-<LANG>.tsv（build.ps1 打包
+        // dicts/en-*.tsv）；显式 dict= 路径优先（取证批未入库词典走此腿）。
+        java.io.InputStream din;
+        String dictLabel;
+        if (dictPath != null && !dictPath.isEmpty()) {
+            din = Files.newInputStream(new File(dictPath).toPath());
+            dictLabel = new File(dictPath).getAbsolutePath();
+        } else if (lang != null && !lang.isEmpty()) {
+            if (!lang.matches("[A-Za-z0-9_]{2,8}")) throw new IllegalArgumentException("bad lang=" + lang);
+            din = L10n.class.getResourceAsStream("/dicts/en-" + lang + ".tsv");
+            if (din == null) throw new IllegalArgumentException("bundled dict absent for lang=" + lang);
+            dictLabel = "bundled:en-" + lang + ".tsv";
+        } else {
+            throw new IllegalArgumentException("dict=/lang= missing");
+        }
         Map<String, String> m = new HashMap<String, String>();
-        BufferedReader r = new BufferedReader(
-                new InputStreamReader(Files.newInputStream(new File(dictPath).toPath()), Charset.forName("UTF-8")));
+        BufferedReader r = new BufferedReader(new InputStreamReader(din, Charset.forName("UTF-8")));
         try {
             String line;
             while ((line = r.readLine()) != null) {
@@ -210,7 +224,7 @@ public final class L10n {
         POTION_ALIAS = palias;
         tplEnabled = !"off".equals(cfg.get("tpl"));
         BANNER.add("L10N|TPL|rules=" + TPL_RULES.length + "|alias=" + palias.size() + "|enabled=" + tplEnabled);
-        BANNER.add("L10N|BANNER|mode=" + mode + "|dict=" + new File(dictPath).getAbsolutePath()
+        BANNER.add("L10N|BANNER|mode=" + mode + "|dict=" + dictLabel
                 + "|entries=" + m.size()
                 + "|version=" + System.getProperty("lf.version", "?")
                 + "|java=" + System.getProperty("java.version"));

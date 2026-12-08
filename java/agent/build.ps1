@@ -24,6 +24,11 @@ Set-Content -Path "$Out\manifest.txt" -Encoding ASCII -Value @(
     "Can-Retransform-Classes: true",
     "Boot-Class-Path: ../../java/agent/libs/asm-9.7.jar"
 )
+# Bundle dicts into jar resources: agent arg lang=<code> loads /dicts/en-<code>.tsv (L10n.init)
+$DictSrc = "$RepoRoot\dicts"
+if (Test-Path "$Out\classes\dicts") { Remove-Item -Recurse -Force "$Out\classes\dicts" }
+New-Item -ItemType Directory -Force "$Out\classes\dicts" | Out-Null
+Copy-Item "$DictSrc\en-*.tsv" "$Out\classes\dicts\"
 & $Jar cfm "$Out\l10n-agent.jar" "$Out\manifest.txt" -C "$Out\classes" .
 if ($LASTEXITCODE -ne 0) { throw "jar failed" }
 Write-Output "BUILD-OK|$Out\l10n-agent.jar"

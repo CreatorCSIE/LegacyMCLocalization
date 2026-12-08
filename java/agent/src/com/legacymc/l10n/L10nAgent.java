@@ -8,8 +8,9 @@ import java.util.jar.JarFile;
 /**
  * LegacyMCLocalization 原型 agent（Phase 0 案卷④ M1）。
  * 硬约束（案卷⑥ §3.3）：全部类具名包——默认包撞 Mojang 签名件 = SecurityException。
- * 用法：-javaagent:l10n-agent.jar=[config=<properties文件绝对路径>,]dict=<词典tsv>,log=<misslog>,
- *       mode=shadow|zh[,res=<注入jar>][,glyph=off][,seg=off]
+ * 用法：-javaagent:l10n-agent.jar=[config=<properties文件绝对路径>,](dict=<词典tsv>|lang=<语言代码>),
+ *       log=<misslog>,mode=shadow|zh[,res=<注入jar>][,glyph=off][,seg=off]
+ * 语言选择：lang=<代码>（如 zh_CN/zh_TW）直取 jar 内置 /dicts/en-<代码>.tsv；显式 dict= 路径优先。
  * 配置化（plan §5.2 AgentConfig，Phase 1）：config= 指向 UTF-8 key=value 行文件（键同名，# 注释），
  * 命令行键优先覆盖文件键；值不做转义语义（Windows 路径原样）；文件缺失/损坏=fail-open 停用。
  * 戒律：任何异常 = 永久 fail-open 停用（回退纯英文），绝不崩渲染。
