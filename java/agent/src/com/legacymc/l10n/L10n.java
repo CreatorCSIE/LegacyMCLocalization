@@ -248,6 +248,7 @@ public final class L10n {
                                 : (shape.fmtAmp && !shape.fmtSection) ? "amp-direct" : "inline")
                         + ",uploader:" + (shape.uploaderOwner == null ? "self"
                                 : shape.uploaderOwner + "." + shape.uploaderName)
+                        + (shape.coreTexToggle ? ",texToggle=1" : "") // ㉒ 开关腿活证
                         : "|glyph=off");
         BANNER.add(line);
         System.out.println(line);

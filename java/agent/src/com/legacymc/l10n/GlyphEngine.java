@@ -38,6 +38,8 @@ public final class GlyphEngine {
     private static volatile boolean enabled;
     private static volatile byte[] glyphWidth;
     private static volatile boolean gwTried;
+    private static int pageDiag;   // ㉒ 诊断批：解码面探针限次
+    private static int cjkThrowDiag; // ㉒ 诊断批：cjkQuad 异常面限次
     private static final Map<Object, FrState> STATES =
             Collections.synchronizedMap(new IdentityHashMap<Object, FrState>());
 
@@ -175,6 +177,14 @@ public final class GlyphEngine {
         int tex = st.texF.getInt(fr);
         int[] widths = (int[]) st.widthsF.get(fr);
         if (shadow) color = (color & 16579836) >> 2;
+        // ㉒ 块字案修复（2026-12-08，用户实屏观察=ASCII 段同块，判决见卷§六）：
+        // 早期 Classic 带（c0.0.x~c0.30）原版核自带 texturing 开关腿——核首 glEnable(GL_TEXTURE_2D)
+        // （fr-c022/c030-javap L183）+核末 glDisable（L397）；0.0.x 屏代码在核外关断 texturing 的
+        // 窗口里调 FR → 0202 形制核（零 enable 腿，fr-0202-javap 实扫核实）画出的 quad=纯 glColor
+        // 实心块（ASCII/CJK 同染，与五段探针全绿吻合）。判据=FrTransformer 形状分析
+        // coreTexToggle（SIPUSH 3553→glEnable 紧邻序列）→ 仅带内复刻，indev 0.31-dev 零变化。
+        boolean texToggle = st.info.texToggle;
+        if (texToggle) GL11.glEnable(GL11.GL_TEXTURE_2D);
         GL11.glBindTexture(GL11.GL_TEXTURE_2D, tex);
         GL11.glColor4f((float) (color >> 16 & 255) / 255.0F,
                 (float) (color >> 8 & 255) / 255.0F,
@@ -221,6 +231,7 @@ public final class GlyphEngine {
                 i++;
             } else i++;
         }
+        if (texToggle) GL11.glDisable(GL11.GL_TEXTURE_2D); // 原版核末腿复刻（契约：画完关断，见头注）
     }
 
     /** 全格 8×8 quad：四顶点照 0202 javap（上边 y+7.99、UV 右/下边 +7.99 裁边）。 */
@@ -255,6 +266,56 @@ public final class GlyphEngine {
             float adv = advance(v);
             // bind 在 begin 前（cjkDraw 同纪律）；每字独立 begin/end=coreQuad run 外调用
             GL11.glBindTexture(GL11.GL_TEXTURE_2D, pageTex != 0 ? pageTex : fontTex);
+            // GL 绑定诊断腿（案卷㉒ 块状字批，GPT 提议 2026-12-08：上传成功≠采样命中——
+            // 绑定后回读 GL_TEXTURE_BINDING_2D+glGetError 一次性遥测，区分"绑定未生效"
+            // vs"绑定正常仍块=UV/纹理内容/状态冲突"；限 3 条防刷屏，实测线程实测上下文）
+            if (st.quadDiag < 3) {
+                st.quadDiag++;
+                int want = pageTex != 0 ? pageTex : fontTex;
+                int bound = GL11.glGetInteger(GL11.GL_TEXTURE_BINDING_2D);
+                int err = GL11.glGetError();
+                // 内容面探针（㉒ 诊断批二段：绑定 OK 仍块→查采样/上传内容）：
+                // 读当前绑定（=want）纹理 (8,8) 纹素——非零 RGBA=页上传内容在位（块因缩 UV/混合）；
+                // 全零=内容缺失；pxerr=1282(INVALID_OP)=组合下读失败
+                // 三段探针（自纠 2：glReadPixels 读的是帧缓冲非绑定纹理=二段探针目标错误作废；
+                // glGetTexLevelParameteri/glGetTexEnvi/glGetBoolean=纯 GL1.0 查询——
+                // ifmt=6408(RGBA) vs 3(RGB)=alpha 通道在否（RGB 纹理采样恒 α=1→透明区画实块=头号嫌疑）；
+                // blend/atest=游戏态残留判据（关混合下透明纹素直接盖黑）；env=8453(MODULATE) 基准）
+                int tw = -1, th = -1, ifmt = -1, env = -1, afun = -1, aref = -1;
+                boolean blend = false, atest = false, valid = false, texen = false;
+                float cr = -1, cg = -1, cb = -1, ca = -1;
+                try {
+                    valid = GL11.glIsTexture(want);
+                    tw = GL11.glGetTexLevelParameteri(GL11.GL_TEXTURE_2D, 0, GL11.GL_TEXTURE_WIDTH);
+                    th = GL11.glGetTexLevelParameteri(GL11.GL_TEXTURE_2D, 0, GL11.GL_TEXTURE_HEIGHT);
+                    ifmt = GL11.glGetTexLevelParameteri(GL11.GL_TEXTURE_2D, 0, GL11.GL_TEXTURE_INTERNAL_FORMAT);
+                    env = GL11.glGetTexEnvi(GL11.GL_TEXTURE_ENV, GL11.GL_TEXTURE_ENV_MODE);
+                    blend = GL11.glGetBoolean(GL11.GL_BLEND);
+                    atest = GL11.glGetBoolean(GL11.GL_ALPHA_TEST);
+                    texen = GL11.glGetBoolean(GL11.GL_TEXTURE_2D);
+                    // 四段差分探针：alpha 丢弃真参数（静态=NOT_EQUAL 0 系 h.class 启动腿，
+                    // 菜单态实效未验——ALWAYS/GEQUAL 下透明背景全过=实块）+ 当前 glColor
+                    afun = GL11.glGetInteger(GL11.GL_ALPHA_TEST_FUNC);
+                    aref = GL11.glGetInteger(GL11.GL_ALPHA_TEST_REF);
+                } catch (Throwable t2) { tw = -2; }
+                // 自纠 3：glGetFloat(GL_CURRENT_COLOR) 在本 LWJGL 抛异常（二段同款连坐教训）——
+                // 独立 try，不再覆盖前面已成功的读数
+                String colThrow = null;
+                try {
+                    java.nio.FloatBuffer cc = BufferUtils.createFloatBuffer(16); // LWJGL2 硬要求容量≥16（自纠②）
+                    GL11.glGetFloat(GL11.GL_CURRENT_COLOR, cc);
+                    cr = cc.get(); cg = cc.get(); cb = cc.get(); ca = cc.get();
+                } catch (Throwable t3) { colThrow = String.valueOf(t3); }
+                int err3 = GL11.glGetError();
+                L10n.banner("glyph-quad-diag ch=" + Integer.toHexString(ch) + " want=" + want
+                        + " bound=" + bound + " err=" + err + (bound == want ? " OK" : " MISMATCH")
+                        + " valid=" + valid + " lvl0=" + tw + "x" + th
+                        + " ifmt=" + ifmt + " env=" + env + " blend=" + blend + " atest=" + atest
+                        + " texen=" + texen + " afun=" + afun + " aref=" + aref
+                        + " col=" + cr + "," + cg + "," + cb + "," + ca
+                        + " err2=" + err3);
+                if (colThrow != null) L10n.banner("glyph-quad-colthrow=" + colThrow);
+            }
             GL11.glBegin(GL11.GL_QUADS);
             GL11.glTexCoord2d(u0 / 256.0, (v0 + 15.98F) / 256.0);
             GL11.glVertex3f(px, py + 7.99F, 0.0F);
@@ -268,6 +329,10 @@ public final class GlyphEngine {
             GL11.glBindTexture(GL11.GL_TEXTURE_2D, fontTex); // 回绑（cjkDraw 同款）
             return (int) adv;
         } catch (Throwable t) {
+            if (cjkThrowDiag < 3) {
+                cjkThrowDiag++;
+                L10n.banner("glyph-quad-throw ch=" + Integer.toHexString(ch) + " " + t);
+            }
             return -1;
         }
     }
@@ -377,6 +442,25 @@ public final class GlyphEngine {
             BufferedImage img;
             try { img = ImageIO.read(in); } finally { in.close(); }
             if (img == null) return st.pageTex[page] = -1;
+            // 解码面探针（五段：双带 GL 态逐位相同=状态论死，同码同态不同果→余下分差=
+            // classic 运行时页纹理实际内容。P 模式+tRNS PNG 靠 ImageIO 保 alpha——
+            // hasAlpha=false 或 a0=0（无透明像素）=运行时解码丢 alpha→背景 α=255 全过
+            // NOT_EQUAL 0→ADD 下整 quad 文字色=实块，症状吻合）
+            if (pageDiag < 2) {
+                pageDiag++;
+                try {
+                    int pw = img.getWidth(), ph = img.getHeight();
+                    int[] pbuf = new int[pw * ph];
+                    img.getRGB(0, 0, pw, ph, pbuf, 0, pw);
+                    int a0 = 0;
+                    for (int p : pbuf) if ((p >>> 24) == 0) a0++;
+                    L10n.banner("glyph-page-decode page=" + page + " type=" + img.getType()
+                            + " hasAlpha=" + img.getColorModel().hasAlpha()
+                            + " transp=" + img.getTransparency()
+                            + " px0=" + Integer.toHexString(pbuf[0])
+                            + " a0=" + a0 + "/" + pbuf.length);
+                } catch (Throwable td) { L10n.banner("glyph-page-decode-throw=" + td); }
+            }
             int id = st.upload(img);
             L10n.banner("glyph-page=" + page + " tex=" + id);
             return st.pageTex[page] = id;
@@ -431,6 +515,8 @@ public final class GlyphEngine {
         final int[] pageTex = new int[256];
         final boolean[] pageTried = new boolean[256];
         boolean cjkDead;
+        /** quad 腿绑定诊断计数（㉒ 块状字批，限 3 条一次性）。 */
+        int quadDiag;
 
         FrState(Object fr) throws Exception {
             String cls = fr.getClass().getName().replace('.', '/');

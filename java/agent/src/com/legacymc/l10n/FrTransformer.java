@@ -56,6 +56,9 @@ public final class FrTransformer implements ClassFileTransformer {
         /** Quad Profile（案卷㉑）：0.31-dev 带初代 Tessellator 逐字符全格 quad 核——
          *  无 display-list/IntBuffer 腿，纹理=128×128，pen 坐标累加。 */
         boolean quad;
+        /** ㉒ 块字案修复：Classic 早期带核自管 texturing 开关腿——coreQuad 须复刻
+         *  glEnable(核首)/glDisable(核末)，否则游戏关断窗口内画字=纯 glColor 实心块。 */
+        boolean texToggle;
 
         FrInfo(String tex, String buf, String base, String widths,
                String charsetOwner, String charsetName, String charsetInline,
@@ -162,6 +165,9 @@ public final class FrTransformer implements ClassFileTransformer {
         boolean woven;
         boolean fmtSection; // 核内 SIPUSH 167（§-带：Beta/RC）
         boolean fmtAmp;     // 核内 BIPUSH 38（&-带：Classic/Infdev）
+        /** ㉒ 块字案：核内 glEnable(GL_TEXTURE_2D) 开关腿在场（早期 Classic 带 c0.0.x~c0.30 独有，
+         *  fr-c022/c030-javap 对榫；0202 核零 enable 腿=fr-0202-javap 实扫核实）。 */
+        boolean coreTexToggle;
         boolean qcl;        // QCL Present：字节含 /font/glyph_* 资源字面量（案卷④ C2 反汇编实锤，混淆无关）
 
         Shape() { super(Opcodes.ASM9); }
@@ -200,7 +206,11 @@ public final class FrTransformer implements ClassFileTransformer {
             }
         }
 
-        boolean isFr() { return intTable && drawPair >= 2 && width && core && fmtTable; }
+        /** ㉒ 自纠⑤（12a_03 缺面案，用户点名）：drawPair>=2 系 beta/indev 双 public 画腿形制外推——
+         *  早期件（c0.0.12a_03 e.a 实证）shadow 腿缺席=单 public 画方法，双判据整类漏检=翻译面全缺
+         *  （活跑 calls=0 三度、屏上有字）。五腿组合（intTable+width+core+fmtTable+draw>=1）已 FR-特异，
+         *  放宽至 >=1 无误阳面。 */
+        boolean isFr() { return intTable && drawPair >= 1 && width && core && fmtTable; }
 
         /** 字形腿织入前置：五项字段全钉 + 唯一 int[]/IntBuffer 字段。 */
         boolean glyphReady() {
@@ -265,7 +275,10 @@ public final class FrTransformer implements ClassFileTransformer {
         FrInfo frInfo() {
             FrInfo fi = new FrInfo(coreTex, bufName, coreBase(), intTableName, charsetOwner, charsetName,
                     charsetInline, uploaderOwner, uploaderName, fmtAmp && !fmtSection);
-            if (fi.amp && bufCount == 0) fi.quad = true; // 0.31-dev quad 核（案卷㉑）：amp 带无批处理腿
+            if (fi.amp && bufCount == 0) {
+                fi.quad = true; // 0.31-dev quad 核（案卷㉑）：amp 带无批处理腿
+                fi.texToggle = coreTexToggle; // ㉒：早期 Classic 带开关腿形状判据
+            }
             return fi;
         }
 
@@ -280,6 +293,8 @@ public final class FrTransformer implements ClassFileTransformer {
         /** 渲染核扫描：tex/buf/charset 钉位 + 格式码表 ldc + §/& 引导符定带。 */
         final class CoreScan extends Scan {
 
+            boolean tex2dPending;
+
             public void visitLdcInsn(Object cst) {
                 super.visitLdcInsn(cst);
                 // 内联字符表捕获（b1.0 系无 getstatic 表类，表=核内 ldc 常量）
@@ -292,9 +307,11 @@ public final class FrTransformer implements ClassFileTransformer {
             public void visitIntInsn(int op, int val) {
                 if (op == Opcodes.SIPUSH && val == 167) fmtSection = true;
                 if (op == Opcodes.BIPUSH && val == 38) fmtAmp = true;
+                tex2dPending = op == Opcodes.SIPUSH && val == 3553; // ㉒ 开关腿判据：SIPUSH 3553 紧邻 glEnable
             }
 
             public void visitFieldInsn(int op, String owner, String name, String desc) {
+                tex2dPending = false; // 非紧邻序列作废
                 if (op == Opcodes.GETFIELD && owner.equals(ctorOwner())) {
                     if ("I".equals(desc)) { lastGetfieldI = name; coreIntFields.add(name); }
                     else if ("Ljava/lang/String;".equals(desc)) { /* 核内无 String 字段读 */ }
@@ -306,6 +323,11 @@ public final class FrTransformer implements ClassFileTransformer {
 
             public void visitMethodInsn(int op, String owner, String name, String desc, boolean itf) {
                 super.visitMethodInsn(op, owner, name, desc, itf);
+                if (op == Opcodes.INVOKESTATIC && "org/lwjgl/opengl/GL11".equals(owner)
+                        && "glEnable".equals(name) && "(I)V".equals(desc) && tex2dPending) {
+                    coreTexToggle = true; // ㉒：SIPUSH 3553→glEnable=核自管 texturing 开腿
+                }
+                tex2dPending = false;
                 if (op == Opcodes.INVOKESTATIC && "org/lwjgl/opengl/GL11".equals(owner)
                         && "glBindTexture".equals(name) && "(II)V".equals(desc)) {
                     if (coreTex == null && lastGetfieldI != null) coreTex = lastGetfieldI;
