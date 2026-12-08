@@ -108,7 +108,6 @@ Connecting to the server...	正在连接至服务器...	connect.connecting	OK
 Logging in...	登录中...	connect.authorizing	OK
 Failed to connect to the server	无法连接至服务器	connect.failed	OK
 Failed to connect	无法连接至服务器	connect.failed[c0.30短式,同值]	OK
-Connecting to	正在连接至	connect.connecting[b1.x/RC前缀拼接形"Connecting to "+host,SEG词界腿无尾空格形;zh同26.x系]	OK
 Disconnected by Server	被服务器中断连接	disconnect.disconnected	OK
 Connection Lost	连接已丢失	disconnect.lost	OK
 Was kicked from the game	您已被踢出游戏	disconnect.kicked	OK
@@ -830,6 +829,37 @@ Save level	保存世界	hardcoded:Classic/Infdev菜单[curated:ldc⑯;Z2]	OK
 Save level..	保存世界..	hardcoded:Classic/Infdev菜单[curated:ldc⑯;Z2]	OK
 Load level	加载世界	hardcoded:Classic/Infdev菜单[curated:ldc⑯;Z2,menu.loadingLevel同词]	OK
 Load level..	加载世界..	hardcoded:Classic/Infdev菜单[curated:ldc⑯;Z2]	OK
+Create	创建	hardcoded:Indev新建屏[curated:in223尾局MISS×72078;26.x无同文键,Z2,selectWorld.create同词系]	OK
+Size: Normal	尺寸：普通	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=en2zh3.tsv Size:=尺寸：/Normal=普通,同难度面Normal=普通L250一致]	OK
+Size: Small	尺寸：小	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=小]	OK
+Size: Huge	尺寸：巨大	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Huge=巨大]	OK
+Theme: Normal	主题：普通	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Normal=普通]	OK
+Theme: Hell	主题：地狱	hardcoded:Indev选关循环钮[in223尾局;Z2,era专名Hell非nether下界]	OK
+Theme: Paradise	主题：天堂	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
+Theme: Woods	主题：森林	hardcoded:Indev选关循环钮[in223尾局;Z2,26.x Woods系=森林]	OK
+Shape: Square	形状：方形	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
+Shape: Long	形状：长条	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Long=长条]	OK
+Shape: Deep	形状：深	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Deep=深]	OK
+Type: Island	类型：岛屿	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
+Type: Original	类型：原始	hardcoded:0.31-dev选关Type首值[in0106系b.m实jar串面;带内漂移=0201后Original腿消亡换Island起循环,QCL无面Z2=原始]	OK
+Type: Inland	类型：内陆	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
+Type: Floating	类型：浮空	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
+Type: Flat	类型：平坦	hardcoded:Indev选关循环钮[in223尾局;Z2,26.x superflat=超平坦同词系]	OK
+Soiling..	铺土中..	hardcoded:Indev生成阶段串[in223尾局;Z2,era双点形照Save level..惯例]	OK
+Lighting..	光照中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK
+Carving..	雕刻中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK
+Raising..	抬升中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK
+Eroding..	侵蚀中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK
+Growing..	生长中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK
+Planting..	种植中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK
+Watering..	浇水中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK
+Melting..	融化中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK
+Spawning..	出生中..	hardcoded:Indev生成阶段串[in223尾局;Z2,用户裁定=出生中;与Generating level=生成世界中避撞]	OK
+Building..	建造中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK
+Assembling..	组装中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK
+Post-processing..	后处理中..	hardcoded:Indev生成阶段串[in206首局;Z2,同族双点形]	OK
+Calculating light..	光照计算中..	hardcoded:Indev生成阶段串[in206首局;Z2,带内漂移对=in223 Lighting..光照中..同义异串]	OK
+Singleplayer!	单人游戏！	hardcoded:Indev主菜单钮[in206首局MISS×70140;era感叹形,Singleplayer=单人游戏同词加！照Game over!惯例]	OK
 Load file...	加载文件...	hardcoded:文件对话框[curated:ldc⑯;Z2]	OK
 Save file...	保存文件...	hardcoded:文件对话框[curated:ldc⑯;Z2]	OK
 Select block	选择方块	hardcoded:Classic选块屏[curated:ldc⑯;Z2]	OK

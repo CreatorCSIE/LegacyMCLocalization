@@ -53,6 +53,9 @@ public final class FrTransformer implements ClassFileTransformer {
                 uploaderOwner, uploaderName;
         /** Amp Profile（案卷⑱）：Infdev 带 & 核——直索引 ASCII、无表腿、阴影不保 alpha。 */
         final boolean amp;
+        /** Quad Profile（案卷㉑）：0.31-dev 带初代 Tessellator 逐字符全格 quad 核——
+         *  无 display-list/IntBuffer 腿，纹理=128×128，pen 坐标累加。 */
+        boolean quad;
 
         FrInfo(String tex, String buf, String base, String widths,
                String charsetOwner, String charsetName, String charsetInline,
@@ -75,7 +78,14 @@ public final class FrTransformer implements ClassFileTransformer {
         try {
             Shape shape = new Shape();
             new ClassReader(buf).accept(shape, 0);
-            if (!shape.isFr()) return null;
+            if (!shape.isFr()) {
+                if (System.getProperty("l10n.debug") != null) {
+                    L10n.banner("shape-miss|" + name + "|intTbl=" + shape.intTable + "|intCnt=" + shape.intTableCount
+                            + "|buf=" + shape.bufCount + "|draw=" + shape.drawPair
+                            + "|w=" + shape.width + "|core=" + shape.core + "|tbl=" + shape.fmtTable);
+                }
+                return null;
+            }
             // 幂等（plan §8.4）：字节已引用本件门面=已织入过（重转换/双注册场景）→ 跳过防双钩双译
             if (shape.woven) {
                 L10n.banner("already-woven skip=" + name.replace('/', '.'));
@@ -92,19 +102,25 @@ public final class FrTransformer implements ClassFileTransformer {
             // 织不成 → 翻译入口整体关闭保原文；织成 → 绘制/字宽统一走新引擎，词典腿方放行。
             boolean ampBand = shape.fmtAmp && !shape.fmtSection;
             boolean qcl = shape.qcl || L10n.fontPatchSuspected();
-            if (ampBand && !(GlyphEngine.isEnabled() && shape.glyphReadyAmp() && !qcl)) {
+            // 案卷㉑：amp 带内再分 display-list 形制（⑱）与 0.31-dev quad 形制（无 IntBuffer 腿）。
+            boolean quadBand = ampBand && shape.glyphReadyQuad();
+            if (System.getProperty("l10n.debug") != null && shape.isFr()) {
+                L10n.banner("shape|" + name + "|amp=" + ampBand + "|quad=" + quadBand
+                        + "|readyAmp=" + shape.glyphReadyAmp() + "|qcl=" + qcl);
+            }
+            if (ampBand && !(GlyphEngine.isEnabled() && (shape.glyphReadyAmp() || quadBand) && !qcl)) {
                 L10n.banner("PROFILE|" + name.replace('/', '.')
                         + "|band=amp(Classic/Infdev)|action=gated|reason=adapter-unweavable"
                         + (qcl ? "|qcl=present" : "")
                         + (GlyphEngine.isEnabled() ? "" : "|glyph-res=absent")
-                        + (shape.glyphReadyAmp() ? "" : "|shape=partial"));
+                        + "|shape=partial");
                 return null;
             }
             // QCL 三态（plan §8.3）Present+Compatible：字节含 QCL 字体字面量（或 premain 字表探针
             // 疑有第三方字体补丁）且 FR 形状照常命中（案卷④ 双钩×QCL 正交实锤）→ 只织词典腿，
             // 字形腿抑制（§8.4 禁重复字体手术/禁无谓替换 QCL 件）；首调用时转正 Verified（L10n.hook）。
             if (qcl && !ampBand) L10n.qclCompatible(name, shape.qcl ? "bytes" : "premain-probe");
-            String profile = (ampBand ? "infdev-&" : shape.fmtSection ? "beta-§" : "unknown")
+            String profile = (quadBand ? "dev31-quad" : ampBand ? "infdev-&" : shape.fmtSection ? "beta-§" : "unknown")
                     + (qcl ? "+qcl" : "");
             boolean glyph = GlyphEngine.isEnabled()
                     && (ampBand || (shape.fmtSection && shape.glyphReady())) && !qcl;
@@ -247,8 +263,18 @@ public final class FrTransformer implements ClassFileTransformer {
         }
 
         FrInfo frInfo() {
-            return new FrInfo(coreTex, bufName, coreBase(), intTableName, charsetOwner, charsetName,
+            FrInfo fi = new FrInfo(coreTex, bufName, coreBase(), intTableName, charsetOwner, charsetName,
                     charsetInline, uploaderOwner, uploaderName, fmtAmp && !fmtSection);
+            if (fi.amp && bufCount == 0) fi.quad = true; // 0.31-dev quad 核（案卷㉑）：amp 带无批处理腿
+            return fi;
+        }
+
+        /** Quad Adapter 织入前置（案卷㉑）：amp 带+**无** IntBuffer+唯一 int[]+核内纹理字段钉死
+         *  （0202 javap：bind 前最后 getfield int=纹理 ID 槽，无 base 腿）。
+         *  注：b1.0 内联表类同有 charsetInline 字段——须排除，防 beta 带误路由 quad 分派。 */
+        boolean glyphReadyQuad() {
+            return core && coreTex != null && bufCount == 0 && charsetName == null
+                    && intTable && intTableCount == 1;
         }
 
         /** 渲染核扫描：tex/buf/charset 钉位 + 格式码表 ldc + §/& 引导符定带。 */

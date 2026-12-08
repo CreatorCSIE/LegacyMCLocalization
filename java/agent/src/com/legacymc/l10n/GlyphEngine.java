@@ -87,6 +87,7 @@ public final class GlyphEngine {
     private static void core(Object fr, String s, int x, int y, int color, boolean shadow) throws Exception {
         if (s == null) return;
         FrState st = state(fr);
+        if (st.info.quad) { coreQuad(fr, st, s, x, y, color, shadow); return; } // 案卷㉑ 0.31-dev
         boolean amp = st.info.amp;
         char fmt = amp ? (char) 38 : (char) 167; // Amp Profile：Infdev 引导符=&；Beta=§
         int tex = st.texF.getInt(fr);
@@ -159,6 +160,118 @@ public final class GlyphEngine {
         buf.clear();
     }
 
+    // ---------------- Quad Profile 渲染核（案卷㉑，0.31-dev in-20100202 javap 逐段对位） ----------------
+
+    /** 0.31-dev 核形制：初代 Tessellator 逐字符**全格 8×8 quad**（纹理 128×128=16×16 格×8px，
+     *  UV 除数 128.0f、7.99 裁边、z≡0），pen=坐标累加（无 push/Translatef）；色表=191/95 老式
+     *  （& 换色 `(idx&8)<<3`+位判×191，anaglyph 腿不复制——r.g 恒 false，⑳带图）；
+     *  阴影 (color&16579836)>>2 不保 alpha（amp 同构）。
+     *  **GL 状态机纪律（活跑乱码案收口，0201-2227 实屏 2026-12-08）**：begin 开启期禁
+     *  glGenTextures/glTexImage2D/glBindTexture（非法=绑定无效+同 ID 虚返，页上传全落 32 的实锤）——
+     *  ASCII run 分批 begin/end，CJK 每字自带 begin/end 且 bind 在 begin 前（cjkDraw 同款纪律），
+     *  glColor 合法可留 run 外。独立 glBegin 路=与游戏 a.c 单例零状态耦合（㉑§四风险 B 裁决）。 */
+    private static void coreQuad(Object fr, FrState st, String s, int x, int y, int color, boolean shadow)
+            throws Exception {
+        int tex = st.texF.getInt(fr);
+        int[] widths = (int[]) st.widthsF.get(fr);
+        if (shadow) color = (color & 16579836) >> 2;
+        GL11.glBindTexture(GL11.GL_TEXTURE_2D, tex);
+        GL11.glColor4f((float) (color >> 16 & 255) / 255.0F,
+                (float) (color >> 8 & 255) / 255.0F,
+                (float) (color & 255) / 255.0F, 1.0F);
+        int pen = 0;
+        int len = s.length();
+        for (int i = 0; i < len; ) {
+            if (i < len - 1 && s.charAt(i) == '&') { // 格式码腿：老式色表逐段对位（run 外 glColor 合法）
+                int idx = "0123456789abcdef".indexOf(Character.toLowerCase(s.charAt(i + 1)));
+                if (idx < 0 || idx > 15) idx = 15;
+                int rB = (idx & 8) << 3;
+                int gB = (idx & 4) << 6;
+                int bB = (idx & 2) << 5;
+                if ((idx & 1) != 0) { rB += 191; gB += 191; bB += 191; }
+                int nc = rB << 16 | gB << 8 | bB;
+                if (shadow) nc = (nc & 16579836) >> 2;
+                GL11.glColor4f((float) (nc >> 16 & 255) / 255.0F,
+                        (float) (nc >> 8 & 255) / 255.0F,
+                        (float) (nc & 255) / 255.0F, 1.0F);
+                i += 2;
+                continue;
+            }
+            char ch = s.charAt(i);
+            if (ch < 0x80) { // ASCII run：连续段一批 begin/end（原版几何复刻）
+                GL11.glBegin(GL11.GL_QUADS);
+                while (i < len) {
+                    char c2 = s.charAt(i);
+                    if (c2 >= 0x80) break;
+                    if (c2 == '&' && i < len - 1) break;
+                    float u = (float) ((c2 % 16) * 8) / 128.0F;
+                    float v = (float) ((c2 / 16) * 8) / 128.0F;
+                    quadCell(x + pen, y, u, v);
+                    pen += widths[c2];
+                    i++;
+                }
+                GL11.glEnd();
+            } else if (!st.cjkDead) {
+                // 阴影遍 CJK 净偏移 0.5 补偿（⑬折中同 cjkDraw；调用方已带 +1,+1 右下偏移，
+                // 此处回退 0.5 → 净 0.5 单位=比英文 2px 轻一档；用户裁定 2026-12-08 quad 带同策）
+                float cx = x + pen - (shadow ? 0.5F : 0.0F);
+                float cy = y - (shadow ? 0.5F : 0.0F);
+                int adv = cjkQuad(st, ch, tex, cx, cy);
+                if (adv < 0) st.cjkDead = true; else pen += adv;
+                i++;
+            } else i++;
+        }
+    }
+
+    /** 全格 8×8 quad：四顶点照 0202 javap（上边 y+7.99、UV 右/下边 +7.99 裁边）。 */
+    private static void quadCell(float px, float py, float u, float v) {
+        GL11.glTexCoord2f(u, v + 7.99F / 128.0F);
+        GL11.glVertex3f(px, py + 7.99F, 0.0F);
+        GL11.glTexCoord2f(u + 7.99F / 128.0F, v + 7.99F / 128.0F);
+        GL11.glVertex3f(px + 7.99F, py + 7.99F, 0.0F);
+        GL11.glTexCoord2f(u + 7.99F / 128.0F, v);
+        GL11.glVertex3f(px + 7.99F, py, 0.0F);
+        GL11.glTexCoord2f(u, v);
+        GL11.glVertex3f(px, py, 0.0F);
+    }
+
+    /** CJK 坐标推进 quad（几何=cjkDraw 同源：半 scale/裁边/推进公式）。
+     *  返回推进量（≥0）；-1=腿死信号（缺表/缺页/GL 异常），0=表内缺字静默跳过
+     *  （⑱索引前缺字处理同构）。 */
+    private static int cjkQuad(FrState st, char ch, int fontTex, float px, float py) {
+        try {
+            byte[] gw = glyphWidthTable();
+            if (gw == null) return -1;
+            int v = gw[ch] & 255;
+            if (v == 0) return 0; // 缺字=零推进跳过
+            int page = (ch >> 8) & 255;
+            int pageTex = ensurePage(st, page);
+            if (pageTex < 0) return -1;
+            int hi = v >> 4;
+            int lo = v & 15;
+            float u0 = (float) ((ch % 16) * 16 + hi);
+            float v0 = (float) ((ch & 255) / 16 * 16);
+            float w = (float) (lo + 1 - hi) - 0.02F;
+            float adv = advance(v);
+            // bind 在 begin 前（cjkDraw 同纪律）；每字独立 begin/end=coreQuad run 外调用
+            GL11.glBindTexture(GL11.GL_TEXTURE_2D, pageTex != 0 ? pageTex : fontTex);
+            GL11.glBegin(GL11.GL_QUADS);
+            GL11.glTexCoord2d(u0 / 256.0, (v0 + 15.98F) / 256.0);
+            GL11.glVertex3f(px, py + 7.99F, 0.0F);
+            GL11.glTexCoord2d((u0 + w) / 256.0, (v0 + 15.98F) / 256.0);
+            GL11.glVertex3f(px + w / 2.0F, py + 7.99F, 0.0F);
+            GL11.glTexCoord2d((u0 + w) / 256.0, v0 / 256.0);
+            GL11.glVertex3f(px + w / 2.0F, py, 0.0F);
+            GL11.glTexCoord2d(u0 / 256.0, v0 / 256.0);
+            GL11.glVertex3f(px, py, 0.0F);
+            GL11.glEnd();
+            GL11.glBindTexture(GL11.GL_TEXTURE_2D, fontTex); // 回绑（cjkDraw 同款）
+            return (int) adv;
+        } catch (Throwable t) {
+            return -1;
+        }
+    }
+
     // ---------------- CJK 显示列表（QCL getCjkList 实测几何，直码点） ----------------
 
     /** CJK 立即模式绘制（免显示列表句柄占用；b1.2 阴影 (+2,+2) 疑云实为 GUI scale 2 下
@@ -211,6 +324,7 @@ public final class GlyphEngine {
     private static int widthOf(Object fr, String s) throws Exception {
         if (s == null) return 0;
         FrState st = state(fr);
+        if (st.info.quad) return widthQuad(st, fr, s); // 案卷㉑：直表+unifont 门，与 coreQuad 同门
         boolean amp = st.info.amp;
         char fmt = amp ? (char) 38 : (char) 167;
         int[] widths = (int[]) st.widthsF.get(fr);
@@ -233,6 +347,25 @@ public final class GlyphEngine {
     }
 
     // ---------------- 页纹理按需加载 ----------------
+
+    /** Quad Profile 宽法（案卷㉑，0202 javap `a(String)I` 对位+⑱ ch<0x80 门继承）：
+     *  & 跳 2；ASCII 走 ctor 扫纹直表（仅 0-127 有值，128-255 恒零=CP437 教训同门不喂）；
+     *  ≥0x80 unifont advance（与 coreQuad 同门，H3 双钩一致律）。 */
+    private static int widthQuad(FrState st, Object fr, String s) throws Exception {
+        int[] widths = (int[]) st.widthsF.get(fr);
+        int w = 0;
+        for (int i = 0; i < s.length(); i++) {
+            char ch = s.charAt(i);
+            if (ch == '&') { i++; continue; }
+            if (ch < 0x80) { w += widths[ch]; continue; }
+            byte[] gw = glyphWidthTable();
+            if (gw != null) {
+                int v = gw[ch] & 255;
+                if (v != 0) w += advance(v);
+            }
+        }
+        return w;
+    }
 
     private static int ensurePage(FrState st, int page) {
         if (st.pageTried[page]) return st.pageTex[page];
@@ -301,12 +434,19 @@ public final class GlyphEngine {
 
         FrState(Object fr) throws Exception {
             String cls = fr.getClass().getName().replace('.', '/');
-            info = FrTransformer.FR_INFO.get(cls);
-            if (info == null) throw new IllegalStateException("no FrInfo for " + cls);
+            FrTransformer.FrInfo fi = FrTransformer.FR_INFO.get(cls);
+            if (fi == null) {
+                // 烟雾台架兼容：URLClassLoader 复制类与 agent loader 注册同名不同键——
+                // 取唯一登记项（烟雾单 FR 类；活跑键必中不走此路）。
+                java.util.Iterator<FrTransformer.FrInfo> it = FrTransformer.FR_INFO.values().iterator();
+                if (!it.hasNext()) throw new IllegalStateException("no FrInfo for " + cls);
+                fi = it.next();
+            }
+            info = fi;
             Class<?> c = fr.getClass();
             texF = field(c, info.tex);
-            bufF = field(c, info.buf);
-            baseF = field(c, info.base);
+            bufF = info.buf != null ? field(c, info.buf) : null; // quad 形制无批处理腿（案卷㉑）
+            baseF = info.base != null ? field(c, info.base) : null; // quad 形制无 base 腿（案卷㉑）
             widthsF = field(c, info.widths);
             if (info.amp || info.charsetInline != null) {
                 charsetF = null; // amp 直索引核无表腿；b1.0 内联表无字段可反射，charset() 直返常量

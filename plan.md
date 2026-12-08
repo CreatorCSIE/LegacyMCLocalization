@@ -962,6 +962,8 @@ It must not depend on MCWorldAgent being installed or active.
 
 ### 8.6 Relationship with Seashore-Launcher
 
+QCL here means the standalone upstream project [ALLEN201123/Quanta-Craft-Launcher](https://github.com/ALLEN201123/Quanta-Craft-Launcher) — not a Seashore-owned component; Seashore hosts it under `reference/` and this repo inherits some of QCL's assets (glyph pages, legacy_cn dictionaries, coexistence detection).
+
 Seashore-Launcher provides useful historical references:
 
 - `LegacyChinesePack`.
