@@ -84,6 +84,12 @@ Play Multiplayer	多人游戏	multiplayer.title	OK
 Connect	连接	multiplayer.connect	OK
 Minecraft Multiplayer is currently not finished, but there	Minecraft 多人模式还未完成，但我们	multiplayer.info1	OK
 is some buggy early testing going on.	正在进行一些早期测试。	multiplayer.info2	OK
+is some invite-only testing going on.	正在进行一些仅限受邀者的测试。	multiplayer.info2-alpha	OK
+Public (and buggy) testing is coming in a few weeks or so.	公开（且有 bug 的）测试将在几周后推出。	multiplayer.info3-alpha	OK
+If you've received an invite code, enter the code below:	如果你收到了邀请码，请在下方输入：	multiplayer.inviteCode-alpha	OK
+is some very buggy early testing going on.	正在进行一些非常粗糙的早期测试。	multiplayer.info2-a1014	OK
+The server is almost never running, but if you want to	服务器几乎从不开着，但如果你想	multiplayer.serverNote-a1014	OK
+try to connect, enter "%1$s" below:	试着连接，请在下方输入"%1$s"：	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传]	OK
 Enter the IP of a server to connect to it:	输入服务器的IP来连接：	multiplayer.ipinfo	OK
 Downloading terrain	下载地形中	multiplayer.downloadingTerrain	OK
 Leave Bed	起床	multiplayer.stopSleeping	OK
@@ -101,11 +107,14 @@ Use %1$s to open your inventory	按%1$s打开你的道具栏	demo.help.inventory
 Connecting to the server...	正在连接至服务器...	connect.connecting	OK
 Logging in...	登录中...	connect.authorizing	OK
 Failed to connect to the server	无法连接至服务器	connect.failed	OK
+Failed to connect	无法连接至服务器	connect.failed[c0.30短式,同值]	OK
+Connecting to	正在连接至	connect.connecting[b1.x/RC前缀拼接形"Connecting to "+host,SEG词界腿无尾空格形;zh同26.x系]	OK
 Disconnected by Server	被服务器中断连接	disconnect.disconnected	OK
 Connection Lost	连接已丢失	disconnect.lost	OK
 Was kicked from the game	您已被踢出游戏	disconnect.kicked	OK
 Timed out	连接超时	disconnect.timeout	OK
 Connection closed	连接已关闭	disconnect.closed	OK
+Connection timed out: connect	无法连接至服务器	hardcoded:mp[curated:Alpha复验14局建连失败面(Java裸异常上屏);zh锚=26.x权威connect.failed同值(梯级1.2.5/1.5.2同文互证);面归属=无法连接面非disconnect断开面]	OK
 Failed to login	登入失败	disconnect.loginFailed	OK
 Failed to login: %s	登录失败：%s	disconnect.loginFailedInfo	OK
 Quitting	正在退出	disconnect.quitting	OK
@@ -785,6 +794,7 @@ Saving chunks	保存区块中	hardcoded:loading[curated:活跑批pre6 退世界�
 Simulating world for a bit	模拟世界中	hardcoded:loading[curated:活跑批pre6 加载屏;=menu.simulating 去 the 变体,同值]	OK
 Back to game	回到游戏	hardcoded:kb[curated:活跑批pre6 暂停菜单b1.8+硬编码小写变体;zh同menu.returnToGame官方值]	OK
 Save and quit to title	保存并退回到标题屏幕	hardcoded:kb[curated:活跑批pre6 暂停菜单硬编码小写变体;zh同menu.returnToMenu官方值]	OK
+Save and quit to title..	保存并退回到标题屏幕	hardcoded:kb[curated:Alpha补验收a1.0.5局双点era变体;zh同上行,点式归一照Saving level..先例]	OK
 Game menu	游戏菜单	hardcoded:kb[curated:活跑批pre6 暂停菜单标题硬编码;1.1/1.2+均无此 lang 键,借现代官方 zh 对译]	OK
 Saving level..	保存世界中	hardcoded:loading[curated:活跑批pre6 退世界保存腿硬编码;复审批批改从现代 Saving world=保存世界中]	OK
 # --- pre4-1434 活跑批：唱片机面 ---
