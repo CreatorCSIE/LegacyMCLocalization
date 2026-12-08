@@ -830,21 +830,29 @@ Save level..	保存世界..	hardcoded:Classic/Infdev菜单[curated:ldc⑯;Z2]	OK
 Load level	加载世界	hardcoded:Classic/Infdev菜单[curated:ldc⑯;Z2,menu.loadingLevel同词]	OK
 Load level..	加载世界..	hardcoded:Classic/Infdev菜单[curated:ldc⑯;Z2]	OK
 Create	创建	hardcoded:Indev新建屏[curated:in223尾局MISS×72078;26.x无同文键,Z2,selectWorld.create同词系]	OK
-Size: Normal	尺寸：普通	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=en2zh3.tsv Size:=尺寸：/Normal=普通,同难度面Normal=普通L250一致]	OK
-Size: Small	尺寸：小	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=小]	OK
-Size: Huge	尺寸：巨大	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Huge=巨大]	OK
-Theme: Normal	主题：普通	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Normal=普通]	OK
-Theme: Hell	主题：地狱	hardcoded:Indev选关循环钮[in223尾局;Z2,era专名Hell非nether下界]	OK
-Theme: Paradise	主题：天堂	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
-Theme: Woods	主题：森林	hardcoded:Indev选关循环钮[in223尾局;Z2,26.x Woods系=森林]	OK
-Shape: Square	形状：方形	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
-Shape: Long	形状：长条	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Long=长条]	OK
-Shape: Deep	形状：深	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Deep=深]	OK
-Type: Island	类型：岛屿	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
-Type: Original	类型：原始	hardcoded:0.31-dev选关Type首值[in0106系b.m实jar串面;带内漂移=0201后Original腿消亡换Island起循环,QCL无面Z2=原始]	OK
-Type: Inland	类型：内陆	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
-Type: Floating	类型：浮空	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
-Type: Flat	类型：平坦	hardcoded:Indev选关循环钮[in223尾局;Z2,26.x superflat=超平坦同词系]	OK
+Size: Normal	尺寸: 普通	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=en2zh3.tsv Size:=尺寸: /Normal=普通,同难度面Normal=普通L250一致]	OK
+Size: Small	尺寸: 小	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=小]	OK
+Size: Huge	尺寸: 巨大	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Huge=巨大]	OK
+Theme: Normal	主题: 普通	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Normal=普通]	OK
+Theme: Hell	主题: 地狱	hardcoded:Indev选关循环钮[in223尾局;Z2,era专名Hell非nether下界]	OK
+Theme: Paradise	主题: 天堂	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
+Theme: Woods	主题: 森林	hardcoded:Indev选关循环钮[in223尾局;Z2,26.x Woods系=森林]	OK
+Shape: Square	形状: 方形	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
+Shape: Long	形状: 长条	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Long=长条]	OK
+Shape: Deep	形状: 深	hardcoded:Indev选关循环钮[in223尾局;QCL对榫=Deep=深]	OK
+Type: Island	类型: 岛屿	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
+Type: Original	类型: 原始	hardcoded:0.31-dev选关Type首值[in0106系b.m实jar串面;带内漂移=0201后Original腿消亡换Island起循环,QCL无面Z2=原始]	OK
+Huge	巨大	hardcoded:Classic 0.28_01活跑MISS实面[值独立上屏腿,非组合行;QCL en2zh3 Huge=巨大对榫+难度面同词]	OK
+Reading..	读取中..	hardcoded:Classic存读屏阶段串[c0.28_01活跑;双点era形照Save level..惯例,Load level加载系同词]	OK
+Saving level	保存世界中	hardcoded:Indev保存腿串[0223存档链补测局MISS实锤;26.x commands.save.success=游戏已保存同save动词面,Generating level=生成世界中同构]	OK
+Writing..	写入中..	hardcoded:Indev保存阶段串[0223存档链补测局;Z2,同族双点形]	OK
+Preparing level..	准备世界中..	hardcoded:Indev生成阶段串[0223存档链补测局;26.x createWorld.preparing=正在准备生成世界…同prepare面,level系世界]	OK
+Preparing entities..	准备实体中..	hardcoded:Indev生成阶段串[0223存档链补测局;entities=实体26.x面]	OK
+Client error	客户端错误	hardcoded:崩溃对话框标题[static-scan㉒;全带在场c0.0.18a_02~infdev(d/h/k.class)，c0.0.15a/13a无=前代；26.x无同文键，chat.validation_error=聊天验证错误同构译形，免活测用户裁定]	OK
+The game broke!	游戏崩溃了！	hardcoded:崩溃对话框正文[static-scan㉒;全带在场，后接异常栈拼接段不译(栈面=DNT-raw先例)；26.x无同文键，debug.crash系=崩溃同词面]	OK
+Type: Inland	类型: 内陆	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
+Type: Floating	类型: 浮空	hardcoded:Indev选关循环钮[in223尾局;Z2]	OK
+Type: Flat	类型: 平坦	hardcoded:Indev选关循环钮[in223尾局;Z2,26.x superflat=超平坦同词系]	OK
 Soiling..	铺土中..	hardcoded:Indev生成阶段串[in223尾局;Z2,era双点形照Save level..惯例]	OK
 Lighting..	光照中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK
 Carving..	雕刻中..	hardcoded:Indev生成阶段串[in223尾局;Z2]	OK

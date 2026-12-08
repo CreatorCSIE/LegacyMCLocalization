@@ -38,8 +38,9 @@
 
 ## 五、挂账与后续
 
-- 用户实屏复核圈（选关屏/生成阶段/暂停菜单中文形）。
+- **0223 存档链补测局（用户点名 2026-12-08，entries=884）**：保存腿**实锤在场**——`Saving level`/`Writing..`/`Preparing level..`/`Preparing entities..` 4 枚新串入典（884→**888**；26.x 对榫：save 动词面 commands.save.success、preparing=createWorld.preparing，entities=实体）；`Save level..` 既有行 HIT 续证。**收口更正**：⑳ 带尾局导航未触保存动作腿（同深纪律三面：暂停菜单已补、保存链此补）——distinct-miss=443 形=调试角标逐变体族（C:/E:/P:/Free memory 系虚高四度续账）+splash 噪声（Minors welcome!）+`-` 占位，**除 4 新串外零新欠**。
 - **6 行活验已销（复验局 in-20100223，entries=881，2026-12-08）**：`Theme: Paradise/Woods`、`Lighting..`、`Spawning..`、`Building..`、`Assembling..` 全 HIT；QCL 改齐 6 行同局上屏（Size: Normal 等 HIT 面）。distinct-miss=6 **全 DNT**（`Minecraft Indev`=brand、内存角标=debug、**`700+ hits on YouTube!`×4184=Indev splash 首现面→DNT-splash 续账**）。→ **Indev 带判决收口**：静态 19 点+活跑三局（尾/首/复验）+新行全活验，带外新串只走裁决账不加测。
+- **Indev 带收口更正（2026-12-08 用户点名）**：原判"带尾局零新欠"覆盖面不含**保存动作腿**（同深纪律三面：暂停菜单已补⑲、保存链此补）——0223 补测局实锤 4 新串入典（见 §五），Indev 带收口口径并入 ㉒ Classic 批统一收口（早期四点活测欠账同批清）。
 - **0.31-dev 段 Quad Profile=另批**（用户裁决）：核=逐 quad 直绘（`a.c` 助手），ASCII 腿需按 256 格 UV+ctor 扫纹宽表新写描述腿；CJK 腿现成 GL_QUADS 路可复用；gated 期间该段保原文（安全形，非缺陷）。
 - Classic 批（c0.30 系）在其后（⑱§六序）。
 
