@@ -64,7 +64,7 @@ public final class L10n {
     // 行派生（零新增词典行），Potion of X II / Splash Potion of X 语序倒装走此腿。
     private static volatile boolean tplEnabled = true;
     private static volatile TplRule[] TPL_RULES = new TplRule[0];
-    private static volatile Map<String, String> POTION_ALIAS = Collections.emptyMap();
+    private static volatile Map<String, String[]> POTION_ALIAS = Collections.emptyMap();
     private static final ConcurrentHashMap<String, String> TPL_CACHE = new ConcurrentHashMap<String, String>();
     private static final ConcurrentHashMap<String, AtomicLong> TPLS = new ConcurrentHashMap<String, AtomicLong>();
 
@@ -184,11 +184,13 @@ public final class L10n {
         // translate 腿规则表（案卷⑭）：词典占位模板行 + 药水 alias 派生；构建期校验=占位数≤2、
         // 字面锚总长≥6（防过松）、en/zh 编号集相等。锚长降序=最具体先配。
         List<TplRule> rules = new ArrayList<TplRule>();
-        Map<String, String> palias = new HashMap<String, String>();
+        Map<String, String[]> palias = new HashMap<String, String[]>();
         for (Map.Entry<String, String> en : m.entrySet()) {
             String k = en.getKey(), v = en.getValue();
-            if (k.startsWith("Potion of ") && v.endsWith("药水") && k.length() > 10)
-                palias.put(k.substring(10), v.substring(0, v.length() - 2));
+            // ㉓ 简繁双形：药水后缀按词典字形（zh_CN=药水 / zh_TW=藥水），alias 携后缀交接拼接腿
+            String psuf = v.endsWith("藥水") ? "藥水" : (v.endsWith("药水") ? "药水" : null);
+            if (k.startsWith("Potion of ") && psuf != null && k.length() > 10)
+                palias.put(k.substring(10), new String[]{v.substring(0, v.length() - psuf.length()), psuf});
             if (k.indexOf('%') < 0 || v.indexOf('%') < 0) continue;
             Object[] pe = parseTpl(k), pv = parseTpl(v);
             if (pe == null || pv == null) continue;
@@ -433,16 +435,20 @@ public final class L10n {
             if (!o.equals(s)) return o;
         }
         // 药水拼接腿（ItemPotion 硬编码 "Potion of "+效果名[+" II"]，无 lang 模板在场）
-        String pfx = "";
+        // ㉓ 简繁双形：喷溅前缀随字形（简体=喷溅型 / 繁体=飛濺，26.x splash_potion.effect 词系）。
         int cut = -1;
         if (s.startsWith("Potion of ")) cut = 10;
-        else if (s.startsWith("Splash Potion of ")) { cut = 17; pfx = "喷溅型"; }
+        else if (s.startsWith("Splash Potion of ")) cut = 17;
         if (cut > 0) {
             String base = s.substring(cut);
             String lvl = "";
             if (base.endsWith(" II")) { lvl = " II"; base = base.substring(0, base.length() - 3); }
-            String al = POTION_ALIAS.get(base);
-            if (al != null) return pfx + al + "药水" + lvl;
+            String[] al = POTION_ALIAS.get(base);
+            if (al != null) {
+                boolean splash = cut == 17;
+                String pfx = !splash ? "" : ("藥水".equals(al[1]) ? "飛濺" : "喷溅型");
+                return pfx + al[0] + al[1] + lvl;
+            }
         }
         return null;
     }

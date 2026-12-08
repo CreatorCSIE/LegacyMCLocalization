@@ -52,6 +52,8 @@ enchantment.level.10
 
 ## en→zh_TW
 
+> **㉓ 统合覆账（2026-12-09）**：本节数字=案卷② 1.1 派生基线存档。现 `en-zh_TW.tsv` 已经 ㉓ 三层法重裁+overlay 重建为 **890 行**（对齐 zh_CN 面，全量对账账目=案卷㉓§二/§三 + out/phase2/tw/tw-changes.tsv 823 行），不再是纯 1.1 派生。详见 docs/research/phase1/tw-unify.md。
+
 | 指标 | 值 |
 |---|---|
 | en_US 键数 | 721 |
