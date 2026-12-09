@@ -46,6 +46,16 @@
 | **b1.7.3**（dict=TW，beta § 面） | entries=890；HIT 21 形（标题菜单/材质包屏/多人信息段全 TW 行）；miss=3：`_`（DNT-field 先例）、版本行（DNT-brand）、**`Do not distribute!`**（见§七挂账） |
 | **c0.28_01**（dict=TW，Classic quad 面） | entries=890；织入 `e.l|dev31-quad|draw=a/b`（texToggle=0 同 ㉒§二 判据账）；HIT 16 形（Game menu/生成阶段词族全 TW）；miss=版本行 only **零新键** |
 
+**复验批（2026-12-09，`lang=` 内置表首跑活证）**：三局 b1.7.3×TW、b1.7.3×CN、c0.28_01×TW（premain entries=891，双面补行后）+ 复验中翻案——见 §七挂账①自纠。旧 run1 证据账已存 `misslog-b173-tw-run1.txt`/`misslog-c02801-tw-run1.txt`。终账（三局 code=0 收）：
+>
+> | 局 | STAT 尾账 | MISS distinct | 判 |
+> |---|---|---|---|
+> | b173-tw | calls=1.12M / hits=554k / distinct-hit=10 / seg=8030 | 2：版本行（DNT-brand）+ `NP is not in P!`（**splash L100，DNT**） | 零新键；splash 翻案活证=本局随机 splash 换形而独立行不再现 |
+> | b173-zh | calls=1.29M / hits=646k / distinct-hit=6 | 2：版本行 + `Hot tamale, hot hot tamale!`（**vanilla splash，DNT**） | 回归无扰动 |
+> | c02801-tw | calls=3.2M / hits=1.65M / distinct-hit=18 / seg=95360 | 181：**180 全 `N fps, M chunk updates` 帧变体（DNT）** + 版本行 | 零新键（深游局长跑面） |
+>
+> 补行回滚后重建 jar=890/890 内置表；下局起 premain 应回 `entries=890`。
+
 ## 六、字形覆盖账（用户点名"新版 default.png"勘察）
 
 - **现代 26.x 字体资产**：`textures/font/ascii.png`（=default.png 改名，810B 仅拉丁）+ `accented.png` + `nonlatin_european.png` + `ascii_sga.png`；`font/uniform.json`→`include/unifont.json`（**空 providers=启动器运行时注入 unifont**，jar 内无 png）——**现代无可采 CJK 图集**。
@@ -55,8 +65,8 @@
 
 ## 七、挂账
 
-1. **`Do not distribute!` 标题屏第二行段**——TW 局活证 MISS；**CN 面同缺**（890 行无此独立行，历局 misslog 同形）——双面补行与否待用户圈（值段腿：TW=請勿二次分發！/CN=请勿二次分发！）。
-2. **TW 实屏圈**（两窗口在场：b1.7.3+c0.28_01）——繁体字形质量+缺字 9 字上屏面。
+1. **`Do not distribute!` 独立行=改判 splash 族 DNT，销账（自纠⑨）**——原判"标题屏版权第二行段"系归属误判：复验局 b1.7.3×TW splash 换为 `NP is not in P!`（MISS 129096=版权行 64548 的 2× 同签名）而独立行消失=逐局随机化对照组；实 jar 对榫 `title/splashes.txt`（b1.7.3，226 条）L135=`Do not distribute!`、L100=`NP is not in P!` 双双在场。**Z3b splash 全族 DNT 既有政策覆盖→补行违反政策已回滚（891→890 双面）**，run1 MISS=正常 splash 未译面，非词典缺口。教训入账：misslog 计数签名（2×=阴影双绘）只证绘点类型，**串归属必须对 jar 资源/字节码实榫后才可定"版权段"类结构性归属**（AGENTS §1/§2 再犯账）。
+2. **TW 实屏圈**——复验批三窗口在场（b1.7.3×TW/CN + c0.28_01×TW），待用户圈繁体字形质量+缺字 9 字上屏面。
 3. 缺字 9 字补页=Unifont 批（与 CN 同批）。
 4. 其他语优先子集（ru/ja/ko/th 等 8-10 语）=下批；56 语入库政策之后再说（用户原话）。
 5. 唱片 14 面（⑲ 账）仍挂。
