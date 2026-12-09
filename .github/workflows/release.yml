@@ -1,0 +1,56 @@
+name: release
+on:
+  push:
+    tags: ['v*']
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
+  release:
+    needs: ci
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '8'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Compile unifont glyph pages (embedded supply)
+        shell: pwsh
+        run: |
+          python -m pip install pillow
+          python scripts/unifont_pack.py
+
+      - name: Build agent jar with embedded unifont
+        shell: pwsh
+        run: |
+          powershell -File java/agent/build.ps1 -Release
+          if ($LASTEXITCODE -ne 0 -and $null -ne $LASTEXITCODE) { throw "release build failed" }
+
+      - name: Create GitHub Release with dual artifacts + pin table
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          cd out/dist
+          {
+            echo "| artifact | sha256 | size |"
+            echo "|---|---|---|"
+            for f in l10n-agent.jar asm-9.7.jar; do
+              echo "| $f | $(sha256sum $f | cut -d' ' -f1) | $(stat -c%s $f) |"
+            done
+          } > pin-table.md
+          cat pin-table.md
+          cd "$GITHUB_WORKSPACE"
+          gh release create "$TAG" out/dist/l10n-agent.jar out/dist/asm-9.7.jar out/dist/pin-table.md \
+            third_party/unifont/LICENSE.txt \
+            --title "$TAG" --notes-file docs/release-notes.md

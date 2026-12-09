@@ -63,11 +63,23 @@ public final class L10nAgent {
                     if (cjk > 100) L10n.setFontPatchSuspected(cjk);
                 }
             } catch (Throwable f) { /* 探针失败不致命：transform 侧 /font/glyph_* 字面量仍是主判据 */ }
-            // 字形腿门控（plan §7.2/§7.5）：配置可关；资源（boot/a 或 res 注入）在场才替换渲染核
+            // 内嵌 unifont 页供给腿（发版批 2026-12-09）：直开本 agent jar——-javaagent 追加在
+            // 系统 CL 尾部，1.1+ 游戏自带页会遮蔽内嵌页，故 GlyphEngine 走 agentJar 优先查找序。
+            try {
+                java.net.URL loc = L10nAgent.class.getProtectionDomain()
+                        .getCodeSource().getLocation();
+                if (loc != null && "file".equals(loc.getProtocol())) {
+                    java.io.File f = new java.io.File(new java.net.URI(loc.toString()));
+                    if (f.isFile() && f.getName().toLowerCase().endsWith(".jar")) {
+                        GlyphEngine.setAgentJar(new JarFile(f));
+                    }
+                }
+            } catch (Throwable j) { /* 目录 classpath（烟雾）/URI 异常=退化 CL 查找 */ }
+            // 字形腿门控（plan §7.2/§7.5）：配置可关；资源（内嵌/boot/a/res 注入）在场才替换渲染核
             String g = cfg.get("glyph");
             if (g != null && g.equals("off")) {
                 L10n.banner("glyph=off(config)");
-            } else if (GlyphEngine.class.getResource("/font/glyph_sizes.bin") != null) {
+            } else if (GlyphEngine.hasRes("/font/glyph_sizes.bin")) {
                 GlyphEngine.setEnabled(true);
                 L10n.banner("glyph=on");
             } else {

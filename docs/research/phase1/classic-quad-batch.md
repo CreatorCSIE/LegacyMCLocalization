@@ -11,7 +11,7 @@
 | c0.24_st_03 / c0.25_05_st / c0.26_st | `com/mojang/minecraft/c/k` | amp，glyphReady=false |
 | c0.27 / c0.28 / c0.29_01 / c0.30-c / c0.30-s | `com/mojang/minecraft/e/l` | amp，glyphReady=false |
 
-混淆名两族漂移（禁字母锚续账）；c0.19a_06 前**无 FR**（GUI 前代=天然带界，无翻译面可织）。
+混淆名两族漂移（禁字母锚续账）；~~c0.19a_06 前**无 FR**（GUI 前代=天然带界，无翻译面可织）~~ **已翻案（§十一自纠⑤：160 件全扫 c0.0.1a~c0.30 全带 FR 在场）**；版本名账面修正=index 行名 **c0.0.19a_06**（双建条目 -0132 无 jar / -0137 已存档，"c0.19a_06"系脱前缀误写）。
 
 **实 jar javap 对榫（c0.30-s，`out/phase1/classic/fr-c030-javap.txt`）= 0.31-dev quad 核直系前身**：
 - ctor：`int[256]` 只扫 0-127（8px 格 alpha≤128 截断、char32 特判=4）——逐段同 0202；纹理=`b.a.a(String)I`。

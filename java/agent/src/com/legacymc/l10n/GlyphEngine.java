@@ -46,6 +46,32 @@ public final class GlyphEngine {
     static void setEnabled(boolean v) { enabled = v; }
     public static boolean isEnabled() { return enabled; }
 
+    /** 发版批·unifont 内嵌案（用户裁定 2026-12-09）：agent jar 由 -javaagent **追加**到系统 CL 尾部，
+     *  1.1+ 游戏 jar 自带官方 glyph 页会遮蔽内嵌页（CL 首位=游戏 jar）——全替换语义要求
+     *  内嵌资源优先，故 premain 直开 agent jar（JarFile），查找序 = agentJar ＞ getResourceAsStream
+     *  （后者兜 res=/bootclasspath 注入与烟雾目录 classpath）。禁走 appendToBootstrapClassLoaderSearch
+     *  ——boot 侧看不见 app CL 的 org.lwjgl（GlyphEngine 引 GL11=NoClassDefFoundError）。 */
+    private static volatile java.util.jar.JarFile agentJar;
+    static void setAgentJar(java.util.jar.JarFile jf) { agentJar = jf; }
+
+    /** abs="/font/xxx"：内嵌优先的资源读取。缺=null（调用侧静默，plan §7.3 同律）。 */
+    static InputStream openRes(String abs) {
+        java.util.jar.JarFile jf = agentJar;
+        if (jf != null) {
+            try {
+                java.util.jar.JarEntry e = jf.getJarEntry(abs.substring(1));
+                if (e != null) return jf.getInputStream(e);
+            } catch (Throwable t) { /* 内嵌读败=退化 CL 查找，不致命 */ }
+        }
+        return GlyphEngine.class.getResourceAsStream(abs);
+    }
+
+    static boolean hasRes(String abs) {
+        java.util.jar.JarFile jf = agentJar;
+        if (jf != null && jf.getJarEntry(abs.substring(1)) != null) return true;
+        return GlyphEngine.class.getResource(abs) != null;
+    }
+
     /** ctor 织入回调：登记 (kv,String,ji) 里传进来的游戏纹理上传器实例。
      *  public 硬约束：被织入的游戏默认包类 INVOKESTATIC 调用，包私有=IllegalAccessError。 */
     public static void bind(Object fr, Object uploader) {
@@ -437,7 +463,7 @@ public final class GlyphEngine {
         st.pageTried[page] = true;
         try {
             String res = String.format("/font/glyph_%02X.png", page);
-            InputStream in = GlyphEngine.class.getResourceAsStream(res);
+            InputStream in = openRes(res);
             if (in == null) return st.pageTex[page] = -1;
             BufferedImage img;
             try { img = ImageIO.read(in); } finally { in.close(); }
@@ -475,7 +501,7 @@ public final class GlyphEngine {
             if (!gwTried) {
                 gwTried = true;
                 try {
-                    InputStream in = GlyphEngine.class.getResourceAsStream("/font/glyph_sizes.bin");
+                    InputStream in = openRes("/font/glyph_sizes.bin");
                     if (in != null) {
                         ByteArrayOutputStream bo = new ByteArrayOutputStream();
                         byte[] tmp = new byte[8192];

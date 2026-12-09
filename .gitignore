@@ -11,6 +11,8 @@ data/raw/
 # 派生词典为文本资产，必须入库——显式豁免
 !dicts/**/*.tsv
 !dicts/**/*.json
+# 第三方开源构建依赖（ASM BSD-3 / LWJGL2 BSD）入库——非 Mojang 资产，不违不分发戒律
+!java/agent/libs/*.jar
 
 __pycache__/
 node_modules/

@@ -60,14 +60,15 @@
 
 - **现代 26.x 字体资产**：`textures/font/ascii.png`（=default.png 改名，810B 仅拉丁）+ `accented.png` + `nonlatin_european.png` + `ascii_sga.png`；`font/uniform.json`→`include/unifont.json`（**空 providers=启动器运行时注入 unifont**，jar 内无 png）——**现代无可采 CJK 图集**。
 - **1.12.2 jar**=unicode_page_XX 全量 222 页，**与现页集逐页同**（同源，无供给增量）。
-- **TW 码点账**：词典 target 列非 ASCII 码点 834，**页级零缺口**；格级缺字 **9**：© … 。 三 且 永 耕 ！ ？——**与 CN 面 9 缺字同族**（CN=©。三且丝永耕！？）=1.1 官方页集稀疏 CJK 结构缺，**非繁体特有**。
-- 处置=补页归 **Unifont 批**（Deferred 定案不变）；本批只出账。
+- **TW 码点账**：词典 target 列非 ASCII 码点 834，**页级零缺口**；~~格级缺字 9~~——**自纠⑩（2026-12-09 发版批）：缺字 9 账=扫描腿误报，实为格级零缺口**。逐格像素对榫（`out/tmp/missing8_probe.py` 可复跑，输出存档于下）：©=34px(page00)、…=6px(20)、。=8px(30)、三=39px、且=62px(4E)、永=47px(6C)、耕=84px(80)、！=24px、？=18px(FF)——**9/9 全 PRESENT**。误因=扫描腿只查 unicode_page 带未含 page00 CP437 带+页名/格坐标口径出入，修正轮仍未剔净；教训入账：**覆盖账必须逐格 getdata 非零断言，禁以"页在场≈字在场"或目录级比对代格级**。
+- **ascii.png vs default.png 差异账（用户观察，©例）**：现代 26.x `textures/font/ascii.png` 系**重绘形**（非 default.png 改名同字节）——era 口径下本仓供给=default.png CP437 形（8×8，©=19px）+1.1 页集 16px 形（©=34px），⑱ 已活屏定 © 走页集腿。发版双层案（1.1 主层+unifont 兜底）中兜底腿**只作未来语面保险**，不覆盖既有 era 形。
+- 处置=**Unifont 批降级**：双语面（zh_CN+zh_TW）无补页需求（格级零缺口），unifont 兜底腿仅挂其他语批（ru/ja/ko/th 8-10 语）勘察；Deferred 定性不变、触发条件改=新语面实测缺口。
 
 ## 七、挂账
 
 1. **`Do not distribute!` 独立行=改判 splash 族 DNT，销账（自纠⑨）**——原判"标题屏版权第二行段"系归属误判：复验局 b1.7.3×TW splash 换为 `NP is not in P!`（MISS 129096=版权行 64548 的 2× 同签名）而独立行消失=逐局随机化对照组；实 jar 对榫 `title/splashes.txt`（b1.7.3，226 条）L135=`Do not distribute!`、L100=`NP is not in P!` 双双在场。**Z3b splash 全族 DNT 既有政策覆盖→补行违反政策已回滚（891→890 双面）**，run1 MISS=正常 splash 未译面，非词典缺口。教训入账：misslog 计数签名（2×=阴影双绘）只证绘点类型，**串归属必须对 jar 资源/字节码实榫后才可定"版权段"类结构性归属**（AGENTS §1/§2 再犯账）。
 2. **TW 实屏圈**——复验批三窗口在场（b1.7.3×TW/CN + c0.28_01×TW），待用户圈繁体字形质量+缺字 9 字上屏面。
-3. 缺字 9 字补页=Unifont 批（与 CN 同批）。
+3. ~~缺字 9 字补页=Unifont 批~~——**销账（自纠⑩）**：逐格验实 9/9 在场，双语面格级零缺口；unifont 兜底腿改挂其他语批保险（见§六）。
 4. 其他语优先子集（ru/ja/ko/th 等 8-10 语）=下批；56 语入库政策之后再说（用户原话）。
 5. 唱片 14 面（⑲ 账）仍挂。
 
