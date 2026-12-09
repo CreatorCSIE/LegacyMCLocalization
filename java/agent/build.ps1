@@ -8,8 +8,15 @@ param([switch]$Release)
 $ErrorActionPreference = "Stop"
 $AgentDir = $PSScriptRoot
 $RepoRoot = (Resolve-Path "$AgentDir\..\..").Path
-$Jdk8 = if ($env:JDK8_HOME) { $env:JDK8_HOME } else { "C:\Program Files\Java\jdk1.8.0_202" }
+# JDK8 resolution order: explicit JDK8_HOME > local dev-box default (if present, keeps
+# this machine pinned to 8 even when JAVA_HOME points elsewhere) > JAVA_HOME (CI leg:
+# setup-java temurin@8 exports JAVA_HOME; run 48337812435 hardcode miss).
+$Jdk8 = if ($env:JDK8_HOME) { $env:JDK8_HOME }
+        elseif (Test-Path "C:\Program Files\Java\jdk1.8.0_202\bin\javac.exe") { "C:\Program Files\Java\jdk1.8.0_202" }
+        elseif ($env:JAVA_HOME) { $env:JAVA_HOME }
+        else { throw "no JDK8 found: set JDK8_HOME or JAVA_HOME" }
 $Javac = "$Jdk8\bin\javac.exe"; $Jar = "$Jdk8\bin\jar.exe"
+if (-not (Test-Path $Javac)) { throw "javac missing under $Jdk8" }
 $Asm = "$AgentDir\libs\asm-9.7.jar"
 if (-not (Test-Path $Asm)) { throw "ASM missing: $Asm" }
 # LWJGL only referenced at compile time (runtime shares system CL with the game).
