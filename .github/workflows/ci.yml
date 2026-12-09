@@ -35,9 +35,9 @@ jobs:
         run: |
           New-Item -ItemType Directory -Force .ci/jars | Out-Null
           $map = @(
-            @{ n='b1.7.3.jar';           u="https://launcher.mojang.com/v1/objects/$env:SHA_B173/b1.7.3.jar";           s=$env:SHA_B173 },
-            @{ n='1.1.jar';              u="https://launcher.mojang.com/v1/objects/$env:SHA_11/1.1.jar";                s=$env:SHA_11 },
-            @{ n='b1.1_01.jar';          u="https://launcher.mojang.com/v1/objects/$env:SHA_B1101/b1.1_01.jar";          s=$env:SHA_B1101 },
+            @{ n='b1.7.3.jar';           u="https://launcher.mojang.com/v1/objects/$env:SHA_B173/client.jar";           s=$env:SHA_B173 },
+            @{ n='1.1.jar';              u="https://launcher.mojang.com/v1/objects/$env:SHA_11/client.jar";                s=$env:SHA_11 },
+            @{ n='b1.1_01.jar';          u="https://launcher.mojang.com/v1/objects/$env:SHA_B1101/client.jar";          s=$env:SHA_B1101 },
             @{ n='inf-20100630-1835.jar';u='https://files.betacraft.uk/launcher/assets/versions/inf-20100630-2.jar';     s=$env:SHA_INF },
             @{ n='in-20100201-2227.jar'; u='https://files.betacraft.uk/launcher/assets/versions/in-20100201-2.jar';      s=$env:SHA_IN0201 }
           )
