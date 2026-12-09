@@ -1,7 +1,7 @@
-# 🎉 LegacyMCLocalization v0.1.0 首发发布！
+# 🎉 LegacyMCLocalization v0.1.1 发布！
 
 > [!NOTE]
-> 首发版本，无升级路径。后续版本将在此处补充升级须知。
+> 本版修复 v0.1.0 游戏日志泄漏调试行问题（见 Changelog 首条）；构件与 v0.1.0 **功能等价**（除日志面），直接覆盖替换即可，无数据迁移。
 
 ---
 
@@ -15,7 +15,9 @@
 
 ---
 
-### 🛠️ 更新内容 (Changelog)
+### 🛠️ 修复与更新内容 (Changelog)
+
+* **[修复]** **v0.1.0 游戏日志泄漏调试行**（用户实见，本条=v0.1.1 唯一功能差异）：字形层取证期诊断遥测（页上传账 `glyph-page=`、GL 绑定四段探针 `glyph-quad-diag`、解码面探针 `glyph-page-decode`、异常限次账）此前默认打印；现全部收进 **`diag=on`** 参数键——**默认静默**，排查注入/字形问题时显式开启。启动校验行（`glyph=on`、`FR|<类名>|<profile>` 等）与错误面不受门，保持可见。
 
 * **[新增]** 运行期注入引擎：ASM **形状分析**自动识别各版本 FontRenderer（不依赖逐版硬编码混淆名表），按代际分三个渲染 Profile——`beta-§`（Beta/RC）、`amp-infdev`（Infdev~b1.5 / Alpha 早期）、`dev31-quad`（Classic / 0.31-dev）——**Classic→Beta 全带接线+活跑+实屏收口**。
 
@@ -46,6 +48,6 @@
    -javaagent:<目录>\l10n-agent.jar=lang=zh_CN,mode=zh,log=<misslog输出路径>
    ```
 
-   繁体用 `lang=zh_TW`；自有词典文件走 `dict=<tsv路径>`（优先于 `lang`）；亦可 `config=<文件>` 键值配置（命令行参数优先）。
+   繁体用 `lang=zh_TW`；自有词典文件走 `dict=<tsv路径>`（优先于 `lang`）；`diag=on` 开启字形层诊断遥测（默认关）；亦可 `config=<文件>` 键值配置（命令行参数优先）。
 3. 校验：对照附件 **`pin-table.md`** 的 sha256/size（CI 构建产出）；启动后 banner 出现 `glyph=on` 与 `FR|<类名>|<profile>` 即注入成功。
 4. 卸载：删除该启动参数即恢复原状（游戏文件全程未被修改）。

@@ -88,7 +88,7 @@
   -javaagent:<目录>/l10n-agent.jar=lang=zh_CN,mode=zh,log=<misslog路径>
   ```
 
-  键：`lang=<zh_CN|zh_TW>`（jar 内置词典 890 行/面）或 `dict=<tsv路径>`（显式词典优先）；`log=` 未命中串回灌账；`mode=zh` 启用翻译腿；可选 `glyph=off`/`seg=off`/`tpl=off` 分腿关闭、`config=<文件>` 键值配置（命令行优先）。
+  键：`lang=<zh_CN|zh_TW>`（jar 内置词典 890 行/面）或 `dict=<tsv路径>`（显式词典优先）；`log=` 未命中串回灌账；`mode=zh` 启用翻译腿；`diag=on` 开启字形层诊断遥测（默认静默，v0.1.1 起）；可选 `glyph=off`/`seg=off`/`tpl=off` 分腿关闭、`config=<文件>` 键值配置（命令行优先）。
 - **构建**（本仓开发用，无 Maven/Gradle，javac+jar 纪律）：`python scripts/unifont_pack.py` → `powershell -File java/agent/build.ps1`（`-Release` 出 `out/dist/` 双构件+钉版行）。发版说明正文=[docs/release-notes.md](./docs/release-notes.md)。
 
 ## ✅ 支持矩阵（注入面=Classic/Indev/Infdev/Alpha/Beta 五带，代际表述与 MCWorldAgent 对齐）

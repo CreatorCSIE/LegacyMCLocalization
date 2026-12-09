@@ -270,6 +270,12 @@ public final class L10n {
         System.out.println(line);
     }
 
+    /** 诊断遥测门（发版纪律 2026-12-10：v0.1.0 泄漏调试行实锤——㉒ 诊断腿/页上传账
+     *  默认静默，agent 参数 `diag=on` 显式开启；启动 banner 不受门（用户校验注入用）。 */
+    private static volatile boolean diag;
+    static void setDiag(boolean v) { diag = v; if (v) banner("diag=on"); }
+    public static boolean diag() { return diag; }
+
     /** premain 字表探针判得第三方 CJK 字体补丁在场（注册序"补丁件后跑"侧的 Present 兜底）。 */
     static void setFontPatchSuspected(int cjkChars) {
         fontPatchSuspected = true;

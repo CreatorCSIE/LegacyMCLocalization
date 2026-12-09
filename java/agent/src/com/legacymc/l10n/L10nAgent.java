@@ -40,6 +40,7 @@ public final class L10nAgent {
                 L10n.banner("config-file=" + cfgPath);
             }
             L10n.init(cfg);
+            if ("on".equals(cfg.get("diag"))) L10n.setDiag(true);
             String res = cfg.get("res");
             if (res != null && !res.isEmpty()) {
                 inst.appendToSystemClassLoaderSearch(new JarFile(res));

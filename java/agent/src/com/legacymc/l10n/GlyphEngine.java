@@ -295,7 +295,7 @@ public final class GlyphEngine {
             // GL 绑定诊断腿（案卷㉒ 块状字批，GPT 提议 2026-12-08：上传成功≠采样命中——
             // 绑定后回读 GL_TEXTURE_BINDING_2D+glGetError 一次性遥测，区分"绑定未生效"
             // vs"绑定正常仍块=UV/纹理内容/状态冲突"；限 3 条防刷屏，实测线程实测上下文）
-            if (st.quadDiag < 3) {
+            if (L10n.diag() && st.quadDiag < 3) {
                 st.quadDiag++;
                 int want = pageTex != 0 ? pageTex : fontTex;
                 int bound = GL11.glGetInteger(GL11.GL_TEXTURE_BINDING_2D);
@@ -355,7 +355,7 @@ public final class GlyphEngine {
             GL11.glBindTexture(GL11.GL_TEXTURE_2D, fontTex); // 回绑（cjkDraw 同款）
             return (int) adv;
         } catch (Throwable t) {
-            if (cjkThrowDiag < 3) {
+            if (L10n.diag() && cjkThrowDiag < 3) {
                 cjkThrowDiag++;
                 L10n.banner("glyph-quad-throw ch=" + Integer.toHexString(ch) + " " + t);
             }
@@ -472,7 +472,7 @@ public final class GlyphEngine {
             // classic 运行时页纹理实际内容。P 模式+tRNS PNG 靠 ImageIO 保 alpha——
             // hasAlpha=false 或 a0=0（无透明像素）=运行时解码丢 alpha→背景 α=255 全过
             // NOT_EQUAL 0→ADD 下整 quad 文字色=实块，症状吻合）
-            if (pageDiag < 2) {
+            if (L10n.diag() && pageDiag < 2) {
                 pageDiag++;
                 try {
                     int pw = img.getWidth(), ph = img.getHeight();
@@ -488,7 +488,7 @@ public final class GlyphEngine {
                 } catch (Throwable td) { L10n.banner("glyph-page-decode-throw=" + td); }
             }
             int id = st.upload(img);
-            L10n.banner("glyph-page=" + page + " tex=" + id);
+            if (L10n.diag()) L10n.banner("glyph-page=" + page + " tex=" + id);
             return st.pageTex[page] = id;
         } catch (Throwable t) {
             return st.pageTex[page] = -1; // 缺页静默（plan §7.3）
