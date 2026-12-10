@@ -157,7 +157,9 @@ public final class GlyphEngine {
             // 乱码同构，一律走 CJK 腿从 unifont 页取正字形（© é 等在 0x00 页）。
             // Beta 表腿只认 ASCII：字符表扩展区（pos≥95）整体 UTF-8→CP1252 乱码位移
             // （… 占 129 画成 ¡ 槽钩形、© 占 103 偏移成 ç 形，b1.0 实屏双实锤）。
-            int pos = ch < 0x80 ? (amp ? ch : charset.indexOf(ch)) : -1;
+            // uni=force 让位 unifont 腿时空格/控制符留守原生腿：unifont U+0020 无位图
+            // （宽表 nibble=0，直索引=零宽粘连雷）；原生空格=空格子+正确推进，无风格差。
+            int pos = (ch < 0x80 && (!L10n.uniForce() || ch <= ' ')) ? (amp ? ch : charset.indexOf(ch)) : -1;
             if (pos >= 0) {
                 buf.put(base + pos + (amp ? 0 : 32));
             } else if (!st.cjkDead) {
@@ -234,11 +236,11 @@ public final class GlyphEngine {
                 continue;
             }
             char ch = s.charAt(i);
-            if (ch < 0x80) { // ASCII run：连续段一批 begin/end（原版几何复刻）
+            if (ch < 0x80 && (!L10n.uniForce() || ch <= ' ')) { // ASCII run：连续段一批 begin/end（原版几何复刻；uni=force 让位 unifont 腿，空格留守=零宽粘连雷）
                 GL11.glBegin(GL11.GL_QUADS);
                 while (i < len) {
                     char c2 = s.charAt(i);
-                    if (c2 >= 0x80) break;
+                    if (c2 >= 0x80 || (L10n.uniForce() && c2 > ' ')) break;
                     if (c2 == '&' && i < len - 1) break;
                     float u = (float) ((c2 % 16) * 8) / 128.0F;
                     float v = (float) ((c2 / 16) * 8) / 128.0F;
@@ -426,7 +428,7 @@ public final class GlyphEngine {
             if (ch == fmt) { i++; continue; } // 跳 2（原版语义）
             // amp 直表：charWidth[256] 仅 0-127 被 ctor 扫纹填充；≥0x80 与 core() 同门走 CJK 腿
             // （CP437 位序≠码点，128-255 直表=原版零宽怪癖不再继承，译文面 ≥0x80 全归 unifont）。
-            int pos = ch < 0x80 ? (amp ? ch : charset.indexOf(ch)) : -1;
+            int pos = (ch < 0x80 && (!L10n.uniForce() || ch <= ' ')) ? (amp ? ch : charset.indexOf(ch)) : -1;
             if (pos >= 0) { w += widths[pos + (amp ? 0 : 32)]; continue; }
             byte[] gw = glyphWidthTable();
             if (gw != null) {
@@ -448,7 +450,7 @@ public final class GlyphEngine {
         for (int i = 0; i < s.length(); i++) {
             char ch = s.charAt(i);
             if (ch == '&') { i++; continue; }
-            if (ch < 0x80) { w += widths[ch]; continue; }
+            if (ch < 0x80 && (!L10n.uniForce() || ch <= ' ')) { w += widths[ch]; continue; }
             byte[] gw = glyphWidthTable();
             if (gw != null) {
                 int v = gw[ch] & 255;

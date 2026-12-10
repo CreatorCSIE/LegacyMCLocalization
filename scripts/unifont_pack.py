@@ -98,8 +98,10 @@ def main():
     sizes = bytearray(65536)
     nfilled = 0
     for cp, (rows, width) in glyphs.items():
-        if cp < 0x80:
-            continue  # ASCII 腿游戏原生，禁覆盖
+        if cp < 0x21:
+            continue  # 空格/控制符=原生腿例外（unifont 无位图，入表=零宽雷）；
+                      # 0x21-0x7E 入表=uni=force 供给面（Phase 2 裁决 2026-12-10，
+                      # 非 zh 语言全字符走 unifont 腿；zh 默认不强制时此带不被消费）
         if (cp >> 8) not in pages:
             continue
         minx, maxx = bbox(rows, width)
@@ -122,7 +124,7 @@ def main():
         for cell in range(256):
             cp = (page << 8) | cell
             g = glyphs.get(cp)
-            if g is None or cp < 0x80 or sizes[cp] == 0:
+            if g is None or cp < 0x21 or sizes[cp] == 0:
                 continue
             rows, width = g
             col, row = cell % 16, cell // 16

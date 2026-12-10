@@ -186,6 +186,13 @@ public final class L10n {
         dict = m;
         dictValues = new HashSet<String>(m.values());
         segEnabled = !"off".equals(cfg.get("seg"));
+        // uni 腿解析（字段注释=Phase 2 裁决账）：dict= 显式路径无 lang 时按 zh 默认处理
+        String uni = cfg.get("uni");
+        boolean force = "force".equals(uni) || "on".equals(uni)
+                || (uni == null && lang != null && !lang.startsWith("zh"));
+        if ("off".equals(uni)) force = false;
+        uniForce = force;
+        banner("uni=" + (force ? "force" : "native-ascii"));
         List<String[]> segs = new ArrayList<String[]>();
         for (Map.Entry<String, String> en : m.entrySet()) {
             String k = en.getKey();
@@ -269,6 +276,14 @@ public final class L10n {
         BANNER.add(line);
         System.out.println(line);
     }
+
+    /** Unicode 强制腿（Phase 2 裁决 2026-12-10，对位原版 forceUnicodeFont 遗制）：
+     *  开=打印字符（含 ASCII）全走 unifont 65536 直索引腿，风格统一零缺字；
+     *  关=ASCII 走原生 charset/直索引腿。自动态：非 zh 语言默认强制（欧语变音符
+     *  混风格/CP437 逐带差异规避），zh 默认不强制（用户实屏验收观感保持）。
+     *  参数键 uni=force/on 显式开、uni=off 显式关，覆盖自动判。 */
+    private static volatile boolean uniForce;
+    public static boolean uniForce() { return uniForce; }
 
     /** 诊断遥测门（发版纪律 2026-12-10：v0.1.0 泄漏调试行实锤——㉒ 诊断腿/页上传账
      *  默认静默，agent 参数 `diag=on` 显式开启；启动 banner 不受门（用户校验注入用）。 */
