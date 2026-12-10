@@ -1,0 +1,676 @@
+en_value	target	src_keys	class
+English	한국어	language.name	OK
+US	대한민국	language.region	OK
+en_US	kor_KR	language.code	OK
+Done	완료	gui.done;addServer.add	OK
+Cancel	취소	gui.cancel	OK
+Back to title screen	서버 목록으로 돌아가기	gui.toMenu	OK
+Up	위로	gui.up	OK
+Down	아래로	gui.down	OK
+Yes	예	gui.yes	OK
+No	아니요	gui.no	OK
+Singleplayer	싱글플레이	menu.singleplayer	OK
+Multiplayer	멀티플레이	menu.multiplayer	OK
+Texture Packs	텍스쳐팩	menu.mods	OK
+Options...	설정...	menu.options	OK
+Quit Game	게임 종료	menu.quit	OK
+Save and Quit to Title	저장하고 나가기	menu.returnToMenu	OK
+Disconnect	연결 끊기	menu.disconnect	OK
+Back to Game	게임으로	menu.returnToGame	OK
+Switching level	세계 전환 중...	menu.switchingLevel	OK
+Generating level	세계 생성 중	menu.generatingLevel	OK
+Loading level	세계를 불러오는 중	menu.loadingLevel	OK
+Building terrain	지형 생성 중	menu.generatingTerrain	OK
+Simulating the world for a bit	세계 테스트 중...	menu.simulating	OK
+Respawning	리스폰 중	menu.respawning	OK
+Select World	세계 선택	selectWorld.title	OK
+empty	선택되지 않음	selectWorld.empty;selectServer.empty	OK
+World	세계	selectWorld.world	OK
+Play Selected World	선택한 세계 플레이	selectWorld.select	OK
+Create New World	새로운 세계 만들기	selectWorld.create	OK
+Play New Demo World	새 체험판 세계 시작	selectWorld.createDemo	OK
+Delete	삭제	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	이름 바꾸기	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	이 세계를 지우시겠습니까?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	'%s'이(가) 영원히 사라지게 됩니다!	selectWorld.deleteWarning;selectServer.deleteWarning	PLACEHOLDER-MISMATCH
+Rename World	세계 이름 바꾸기	selectWorld.renameTitle	OK
+Must be converted!	변환 작업이 필요합니다!	selectWorld.conversion	OK
+World Name	세계 이름	selectWorld.enterName	OK
+Will be saved in:	저장될 위치:	selectWorld.resultFolder	OK
+Seed for the World Generator	세계 생성기 시드	selectWorld.enterSeed	OK
+Leave blank for a random seed	무작위 시드를 적용하려면 비워 두십시오	selectWorld.seedInfo	OK
+Survival Mode	서바이벌 모드	gameMode.survival	OK
+Creative Mode	크리에이티브 모드	gameMode.creative	OK
+Hardcore Mode!	하드코어 모드	gameMode.hardcore	OK
+Your game mode has been changed	게임 모드가 %s로 갱신되었습니다	gameMode.changed	PLACEHOLDER-MISMATCH
+Game Mode:	게임 모드	selectWorld.gameMode	OK
+Survival	서바이벌	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	자원을 찾고, 제작할 수 있으며	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	레벨, 생명력, 배고픔이 있습니다	selectWorld.gameMode.survival.line2	OK
+Creative	크리에이티브	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	자원이 무제한이고 자유롭게 날 수 있으며,	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	블록을 즉시 파괴할 수 있습니다	selectWorld.gameMode.creative.line2	OK
+Hardcore	하드코어	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	서바이벌 모드와 비슷하지만 가장 어려운 난이도로 고정되며,	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	한 번 죽으면 부활할 수 없습니다	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	고급 세계 설정...	selectWorld.moreWorldOptions	OK
+Generate Structures:	구조물 생성	selectWorld.mapFeatures	OK
+Villages, dungeons etc	마을, 난파선 등	selectWorld.mapFeatures.info	OK
+World Type:	세계 유형	selectWorld.mapType	OK
+Normal	보통 | 일반	selectWorld.mapType.normal;options.fov.min;options.renderDistance.normal;options.difficulty.normal;options.guiScale.normal	AMBIGUOUS
+Hardcore:	하드코어:	selectWorld.hardcoreMode	OK
+World is deleted upon death	죽으면 세계가 삭제됩니다	selectWorld.hardcoreMode.info	OK
+Default	기본	generator.default	OK
+Superflat	완전한 평지	generator.flat	OK
+Select Server	서버 선택	selectServer.title	OK
+Join Server	서버 참여	selectServer.select	OK
+Direct Connect	직접 연결	selectServer.direct	OK
+Edit	편집	selectServer.edit	OK
+Add server	서버 추가	selectServer.add	OK
+Minecraft Server	Minecraft 서버	selectServer.defaultName	OK
+Are you sure you want to remove this server?	이 서버를 지우시겠습니까?	selectServer.deleteQuestion	OK
+Refresh	새로 고침	selectServer.refresh	OK
+Edit Server Info	서버 정보 편집	addServer.title	OK
+Server Name	서버 이름	addServer.enterName	OK
+Server Address	서버 주소	addServer.enterIp	OK
+Play Multiplayer	멀티플레이	multiplayer.title	OK
+Connect	연결	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Minecraft의 멀티플레이는 아직 완성되지 않았지만,	multiplayer.info1	OK
+is some buggy early testing going on.	버그가 있는 시험 버전이 있습니다.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	접속하려는 서버의 IP를 입력하세요:	multiplayer.ipinfo	OK
+Downloading terrain	지형 불러오는 중...	multiplayer.downloadingTerrain	OK
+Leave Bed	일어나기	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	이 체험판은 게임 시간으로 5일 동안 즐길 수 있습니다. 최선을 다해 보세요!	demo.day.1	OK
+Day Two	2일째	demo.day.2	OK
+Day Three	3일째	demo.day.3	OK
+Day Four	4일째	demo.day.4	OK
+This is your last day!	오늘은 체험판의 마지막 날입니다!	demo.day.5	OK
+Your time is almost up!	시간이 거의 다 되었습니다!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	다섯 번째 날이 지났습니다. %s을(를) 눌러 창작물을 스크린샷으로 저장할 수 있습니다.	demo.day.6	PLACEHOLDER-MISMATCH
+The demo time has expired, buy the game to continue or start a new world!	체험판 기간이 만료되었습니다. 게임을 구매하거나 새로운 세계를 시작하세요!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	%1$s, %2$s, %3$s, %4$s 키와 마우스를 사용해 움직일 수 있습니다	demo.help.movement	OK
+Jump by pressing %1$s	%1$s 키를 눌러 점프할 수 있습니다	demo.help.jump	OK
+Use %1$s to open your inventory	%1$s 키를 눌러 보관함을 열 수 있습니다	demo.help.inventory	OK
+Connecting to the server...	서버에 접속하는 중...	connect.connecting	OK
+Logging in...	로그인 중...	connect.authorizing	OK
+Failed to connect to the server	서버 접속에 실패했습니다	connect.failed	OK
+Disconnected by Server	서버에서 연결을 끊었습니다	disconnect.disconnected	OK
+Connection Lost	연결 끊김	disconnect.lost	OK
+Was kicked from the game	게임에서 퇴장되었습니다	disconnect.kicked	OK
+Timed out	시간 초과	disconnect.timeout	OK
+Connection closed	서버가 닫혔습니다	disconnect.closed	OK
+Failed to login	로그인에 실패했습니다	disconnect.loginFailed	OK
+Failed to login: %s	로그인에 실패했습니다: %s	disconnect.loginFailedInfo	OK
+Quitting	종료	disconnect.quitting	OK
+End of stream	연결이 종료되었습니다	disconnect.endOfStream	OK
+Buffer overflow	버퍼 오버플로	disconnect.overflow	OK
+OFF	꺼짐	options.off	OK
+ON	켜짐	options.on	OK
+Options	설정	options.title	OK
+Controls...	조작...	options.controls	OK
+Video Settings...	비디오 설정...	options.video	OK
+Language...	언어...	options.language	OK
+Language translations may not be 100% accurate	번역은 100%% 정확하지 않을 수 있습니다.	options.languageWarning	OK
+Video Settings	비디오 설정	options.videoTitle	OK
+Music	배경음	options.music	OK
+Sound	효과음	options.sound	OK
+Invert Mouse	마우스 반전	options.invertMouse	OK
+FOV	시야 범위	options.fov	OK
+Quake Pro	최대	options.fov.max	OK
+Brightness	밝기	options.gamma	OK
+Moody	어둡게	options.gamma.min	OK
+Bright	밝게	options.gamma.max	OK
+Sensitivity	마우스 감도	options.sensitivity	OK
+*yawn*	하~암...	options.sensitivity.min	OK
+HYPERSPEED!!!	엄청 빠름!!	options.sensitivity.max	OK
+Render Distance	렌더 거리	options.renderDistance	OK
+Tiny	매우 짧게	options.renderDistance.tiny	OK
+Short	짧게	options.renderDistance.short	OK
+Far	넓게	options.renderDistance.far	OK
+View Bobbing	화면 흔들림	options.viewBobbing	OK
+Smooth Lighting	부드러운 조명 효과	options.ao	OK
+3D Anaglyph	3D 애너글리프	options.anaglyph	OK
+Performance	최대 프레임률	options.framerateLimit	OK
+Difficulty	난이도	options.difficulty	OK
+Peaceful	평화로움	options.difficulty.peaceful	OK
+Easy	쉬움	options.difficulty.easy	OK
+Hard	어려움	options.difficulty.hard	OK
+Graphics	그래픽	options.graphics	OK
+Fancy	멋진 | 화려하게	options.graphics.fancy;potion.prefix.fancy	AMBIGUOUS
+Fast	빠르게	options.graphics.fast	OK
+GUI Scale	GUI 배율	options.guiScale	OK
+Auto	자동	options.guiScale.auto	OK
+Small	작게	options.guiScale.small	OK
+Large	넓게	options.guiScale.large	OK
+Advanced OpenGL	고급 OpenGL	options.advancedOpengl	OK
+Clouds	구름	options.renderClouds	OK
+A 64 bit Java installation is recommended	넓은 시야를 위해서는 64비트 Java	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	설치를 권장합니다 (현재 32비트 Java를 사용 중)	options.farWarning2	OK
+Particles	입자	options.particles	OK
+All	모두	options.particles.all	OK
+Decreased	적게	options.particles.decreased	OK
+Minimal	최소	options.particles.minimal	OK
+Max FPS	최고 프레임	performance.max	OK
+Balanced	균형 조절	performance.balanced	OK
+Power saver	절전	performance.powersaver	OK
+Controls	조작	controls.title	OK
+Forward	앞으로 걷기	key.forward	OK
+Left	왼쪽으로 걷기	key.left	OK
+Back	뒤로 걷기	key.back	OK
+Right	오른쪽으로 걷기	key.right	OK
+Jump	점프	key.jump	OK
+Inventory	보관함 열기/닫기	key.inventory	OK
+Drop	선택한 아이템 떨어뜨리기	key.drop	OK
+Chat	대화 열기	key.chat	OK
+Toggle Fog	안개 효과	key.fog	OK
+Sneak	웅크리기	key.sneak	OK
+List Players	플레이어 목록 보기	key.playerlist	OK
+Attack	공격/파괴	key.attack	OK
+Use Item	아이템 사용/블록 놓기	key.use	OK
+Pick Block	블록 선택	key.pickItem	OK
+Button %1$s	버튼 %1$s	key.mouseButton	OK
+Open texture pack folder	텍스처 팩 폴더 열기	texturePack.openFolder	OK
+Select Texture Pack	텍스처 팩 선택	texturePack.title	OK
+(Place texture pack files here)	(이곳에 텍스처 팩 파일을 넣으세요)	texturePack.folderInfo	OK
+Stone	돌	tile.stone.name	OK
+Grass Block	잔디 블록	tile.grass.name	OK
+Dirt	흙	tile.dirt.name	OK
+Cobblestone	조약돌	tile.stonebrick.name	OK
+Wooden Planks	나무 판자	tile.wood.name	OK
+Sapling	묘목	tile.sapling.name	OK
+Dead Bush	마른 덤불	tile.deadbush.name	OK
+Bedrock	기반암	tile.bedrock.name	OK
+Water	물	tile.water.name	OK
+Lava	용암	tile.lava.name	OK
+Sand	모래	tile.sand.name	OK
+Sandstone	사암	tile.sandStone.name	OK
+Gravel	자갈	tile.gravel.name	OK
+Gold Ore	금광석	tile.oreGold.name	OK
+Iron Ore	철광석	tile.oreIron.name	OK
+Coal Ore	석탄 광석	tile.oreCoal.name	OK
+Wood	나무	tile.log.name	OK
+Leaves	나뭇잎	tile.leaves.name;item.leaves.name	OK
+Grass	잔디	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	덤불	tile.tallgrass.shrub.name	OK
+Fern	고사리	tile.tallgrass.fern.name	OK
+Sponge	스펀지	tile.sponge.name	OK
+Glass	유리	tile.glass.name	OK
+Glass Pane	유리판	tile.thinGlass.name	OK
+Wool	양털 | 하얀색 양털	tile.cloth.name;tile.cloth.white.name	AMBIGUOUS
+Flower	꽃	tile.flower.name	OK
+Rose	장미	tile.rose.name	OK
+Mushroom	버섯	tile.mushroom.name	OK
+Block of Gold	황금 블록	tile.blockGold.name	OK
+Block of Iron	철 블록	tile.blockIron.name	OK
+Stone Slab	돌 반 블록	tile.stoneSlab.stone.name	OK
+Sandstone Slab	사암 반 블록	tile.stoneSlab.sand.name	OK
+Wooden Slab	판자 반 블록	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	조약돌 반 블록	tile.stoneSlab.cobble.name	OK
+Bricks Slab	벽돌 반 블록	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	석재 벽돌 반 블록	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	벽돌	tile.brick.name	OK
+Bookshelf	책장	tile.bookshelf.name	OK
+Moss Stone	이끼 낀 돌	tile.stoneMoss.name	OK
+Obsidian	흑요석	tile.obsidian.name	OK
+Torch	횃불	tile.torch.name	OK
+Fire	불	tile.fire.name	OK
+Monster Spawner	몬스터 생성기	tile.mobSpawner.name	OK
+Wooden Stairs	참나무 계단	tile.stairsWood.name	OK
+Chest	상자	tile.chest.name	OK
+Redstone Dust	레드스톤 가루	tile.redstoneDust.name	OK
+Diamond Ore	다이아몬드 원석	tile.oreDiamond.name	OK
+Block of Diamond	다이아몬드 블록	tile.blockDiamond.name	OK
+Crafting Table	제작대	tile.workbench.name	OK
+Crops	작물	tile.crops.name	OK
+Farmland	경작지	tile.farmland.name	OK
+Furnace	화로	tile.furnace.name	OK
+Sign	표지판	tile.sign.name;item.sign.name	OK
+Wooden Door	나무 문 | 나무문	tile.doorWood.name;item.doorWood.name	AMBIGUOUS
+Ladder	사다리	tile.ladder.name	OK
+Rail	선로	tile.rail.name	OK
+Powered Rail	전동 선로	tile.goldenRail.name	OK
+Detector Rail	탐지 선로	tile.detectorRail.name	OK
+Stone Stairs	조약돌 계단	tile.stairsStone.name	OK
+Lever	레버	tile.lever.name	OK
+Pressure Plate	감압판	tile.pressurePlate.name	OK
+Iron Door	철문	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	레드스톤 광석	tile.oreRedstone.name	OK
+Redstone Torch	레드스톤 횃불	tile.notGate.name	OK
+Button	버튼	tile.button.name	OK
+Snow	눈	tile.snow.name	OK
+Ice	얼음	tile.ice.name	OK
+Cactus	선인장	tile.cactus.name	OK
+Clay	점토	tile.clay.name;item.clay.name	OK
+Sugar cane	사탕수수	tile.reeds.name	OK
+Jukebox	주크박스	tile.jukebox.name	OK
+Fence	참나무 울타리	tile.fence.name	OK
+Fence Gate	참나무 울타리 문	tile.fenceGate.name	OK
+Pumpkin	호박	tile.pumpkin.name	OK
+Jack 'o' Lantern	잭 오 랜턴	tile.litpumpkin.name	OK
+Netherrack	네더랙	tile.hellrock.name	OK
+Soul Sand	영혼 모래	tile.hellsand.name	OK
+Glowstone	발광석	tile.lightgem.name	OK
+Portal	관문	tile.portal.name	OK
+Black Wool	검은색 양털	tile.cloth.black.name	OK
+Red Wool	빨간색 양털	tile.cloth.red.name	OK
+Green Wool	초록색 양털	tile.cloth.green.name	OK
+Brown Wool	갈색 양털	tile.cloth.brown.name	OK
+Blue Wool	파란색 양털	tile.cloth.blue.name	OK
+Purple Wool	보라색 양털	tile.cloth.purple.name	OK
+Cyan Wool	청록색 양털	tile.cloth.cyan.name	OK
+Light Gray Wool	회백색 양털	tile.cloth.silver.name	OK
+Gray Wool	회색 양털	tile.cloth.gray.name	OK
+Pink Wool	분홍색 양털	tile.cloth.pink.name	OK
+Lime Wool	연두색 양털	tile.cloth.lime.name	OK
+Yellow Wool	노란색 양털	tile.cloth.yellow.name	OK
+Light Blue Wool	하늘색 양털	tile.cloth.lightBlue.name	OK
+Magenta Wool	자홍색 양털	tile.cloth.magenta.name	OK
+Orange Wool	주황색 양털	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	청금석 원석	tile.oreLapis.name	OK
+Lapis Lazuli Block	청금석 블록	tile.blockLapis.name	OK
+Dispenser	발사기	tile.dispenser.name	OK
+Note Block	노트 블록	tile.musicBlock.name	OK
+Cake	케이크	tile.cake.name;item.cake.name	OK
+Bed	침대	tile.bed.name;item.bed.name	OK
+This bed is occupied	다른 사람이 이미 침대에 누워 있습니다	tile.bed.occupied	OK
+You can only sleep at night	밤에만 잘 수 있습니다	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	근처에 몬스터가 있어 쉴 수 없습니다	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	마지막으로 잤던 침대가 없어졌거나 접근할 수 없습니다	tile.bed.notValid	OK
+Locked chest	잠긴 상자	tile.lockedchest.name	OK
+Trapdoor	나무 다락문	tile.trapdoor.name	OK
+Cobweb	거미줄	tile.web.name	OK
+Stone Bricks	석재 벽돌	tile.stonebricksmooth.name	OK
+Piston	피스톤	tile.pistonBase.name	OK
+Sticky Piston	끈끈이 피스톤	tile.pistonStickyBase.name	OK
+Iron Bars	철창	tile.fenceIron.name	OK
+Melon	수박	tile.melon.name;item.melon.name	OK
+Brick Stairs	벽돌 계단	tile.stairsBrick.name	OK
+Stone Brick Stairs	석재 벽돌 계단	tile.stairsStoneBrickSmooth.name	OK
+Vines	덩굴	tile.vine.name	OK
+Nether Brick	네더 벽돌	tile.netherBrick.name	OK
+Nether Brick Fence	네더 벽돌 울타리	tile.netherFence.name	OK
+Nether Brick Stairs	네더 벽돌 계단	tile.stairsNetherBrick.name	OK
+Nether Wart	네더 사마귀	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	가마솥	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	마법 부여대	tile.enchantmentTable.name	OK
+End Stone	엔드 돌	tile.whiteStone.name	OK
+Mycelium	균사체	tile.mycel.name	OK
+Lily Pad	수련잎	tile.waterlily.name	OK
+Dragon Egg	드래곤 알	tile.dragonEgg.name	OK
+Iron Shovel	철 삽	item.shovelIron.name	OK
+Iron Pickaxe	철 곡괭이	item.pickaxeIron.name	OK
+Iron Axe	철 도끼	item.hatchetIron.name	OK
+Flint and Steel	부싯돌과 부시	item.flintAndSteel.name	OK
+Apple	사과	item.apple.name	OK
+Cookie	쿠키	item.cookie.name	OK
+Bow	활	item.bow.name	OK
+Arrow	화살	item.arrow.name	OK
+Coal	석탄	item.coal.name	OK
+Charcoal	숯	item.charcoal.name	OK
+Diamond	에메랄드	item.emerald.name	OK
+Iron Ingot	철괴	item.ingotIron.name	OK
+Gold Ingot	금괴	item.ingotGold.name	OK
+Iron Sword	철 검	item.swordIron.name	OK
+Wooden Sword	나무 검	item.swordWood.name	OK
+Wooden Shovel	나무 삽	item.shovelWood.name	OK
+Wooden Pickaxe	나무 곡괭이	item.pickaxeWood.name	OK
+Wooden Axe	나무 도끼	item.hatchetWood.name	OK
+Stone Sword	돌 검	item.swordStone.name	OK
+Stone Shovel	돌 삽	item.shovelStone.name	OK
+Stone Pickaxe	돌 곡괭이	item.pickaxeStone.name	OK
+Stone Axe	돌 도끼	item.hatchetStone.name	OK
+Diamond Sword	다이아몬드 검	item.swordDiamond.name	OK
+Diamond Shovel	다이아몬드 삽	item.shovelDiamond.name	OK
+Diamond Pickaxe	다이아몬드 곡괭이	item.pickaxeDiamond.name	OK
+Diamond Axe	다이아몬드 도끼	item.hatchetDiamond.name	OK
+Stick	막대기	item.stick.name	OK
+Bowl	그릇	item.bowl.name	OK
+Mushroom Stew	버섯 스튜	item.mushroomStew.name	OK
+Golden Sword	황금 검	item.swordGold.name	OK
+Golden Shovel	황금 삽	item.shovelGold.name	OK
+Golden Pickaxe	황금 곡괭이	item.pickaxeGold.name	OK
+Golden Axe	황금 도끼	item.hatchetGold.name	OK
+String	실	item.string.name	OK
+Feather	깃털	item.feather.name	OK
+Gunpowder	화약	item.sulphur.name	OK
+Wooden Hoe	나무 괭이	item.hoeWood.name	OK
+Stone Hoe	돌 괭이	item.hoeStone.name	OK
+Iron Hoe	철 괭이	item.hoeIron.name	OK
+Diamond Hoe	다이아몬드 괭이	item.hoeDiamond.name	OK
+Golden Hoe	황금 괭이	item.hoeGold.name	OK
+Seeds	씨앗	item.seeds.name	OK
+Pumpkin Seeds	호박씨	item.seeds_pumpkin.name	OK
+Melon Seeds	수박씨	item.seeds_melon.name	OK
+Wheat	밀	item.wheat.name	OK
+Bread	빵	item.bread.name	OK
+Leather Cap	가죽 모자	item.helmetCloth.name	OK
+Leather Tunic	가죽 튜닉	item.chestplateCloth.name	OK
+Leather Pants	가죽 바지	item.leggingsCloth.name	OK
+Leather Boots	가죽 부츠	item.bootsCloth.name	OK
+Chain Helmet	사슬 투구	item.helmetChain.name	OK
+Chain Chestplate	사슬 흉갑	item.chestplateChain.name	OK
+Chain Leggings	사슬 각반	item.leggingsChain.name	OK
+Chain Boots	사슬 부츠	item.bootsChain.name	OK
+Iron Helmet	철 투구	item.helmetIron.name	OK
+Iron Chestplate	철 흉갑	item.chestplateIron.name	OK
+Iron Leggings	철 각반	item.leggingsIron.name	OK
+Iron Boots	철 부츠	item.bootsIron.name	OK
+Diamond Helmet	다이아몬드 투구	item.helmetDiamond.name	OK
+Diamond Chestplate	다이아몬드 흉갑	item.chestplateDiamond.name	OK
+Diamond Leggings	다이아몬드 각반	item.leggingsDiamond.name	OK
+Diamond Boots	다이아몬드 부츠	item.bootsDiamond.name	OK
+Golden Helmet	황금 투구	item.helmetGold.name	OK
+Golden Chestplate	황금 흉갑	item.chestplateGold.name	OK
+Golden Leggings	황금 각반	item.leggingsGold.name	OK
+Golden boots	황금 부츠	item.bootsGold.name	OK
+Flint	부싯돌	item.flint.name	OK
+Raw Porkchop	익히지 않은 돼지고기	item.porkchopRaw.name	OK
+Cooked Porkchop	익힌 돼지고기	item.porkchopCooked.name	OK
+Raw Chicken	익히지 않은 닭고기	item.chickenRaw.name	OK
+Cooked Chicken	익힌 닭고기	item.chickenCooked.name	OK
+Raw Beef	익히지 않은 소고기	item.beefRaw.name	OK
+Steak	스테이크	item.beefCooked.name	OK
+Painting	그림	item.painting.name;entity.Painting.name	OK
+Golden Apple	황금 사과	item.appleGold.name	OK
+Bucket	양동이	item.bucket.name	OK
+Water Bucket	물 양동이	item.bucketWater.name	OK
+Lava bucket	용암 양동이	item.bucketLava.name	OK
+Minecart	광산 수레	item.minecart.name;entity.Minecart.name	OK
+Saddle	안장	item.saddle.name	OK
+Redstone	레드스톤	item.redstone.name	OK
+Snowball	눈덩이	item.snowball.name;entity.Snowball.name	OK
+Boat	보트	item.boat.name;entity.Boat.name	OK
+Leather	가죽	item.leather.name	OK
+Milk	우유	item.milk.name	OK
+Brick	벽돌	item.brick.name	OK
+Sugar Canes	사탕수수	item.reeds.name	OK
+Paper	종이	item.paper.name	OK
+Book	책	item.book.name	OK
+Slimeball	슬라임볼	item.slimeball.name	OK
+Minecart with Chest	상자가 실린 광산 수레	item.minecartChest.name	OK
+Minecart with Furnace	화로가 실린 광산 수레	item.minecartFurnace.name	OK
+Egg	달걀	item.egg.name	OK
+Compass	나침반	item.compass.name	OK
+Fishing Rod	낚싯대	item.fishingRod.name	OK
+Clock	시계	item.clock.name	OK
+Glowstone Dust	발광석 가루	item.yellowDust.name	OK
+Raw Fish	익히지 않은 생선	item.fishRaw.name	OK
+Cooked Fish	익힌 생선	item.fishCooked.name	OK
+Music Disc	음반	item.record.name	OK
+Bone	뼈	item.bone.name	OK
+Ink Sac	먹물 주머니	item.dyePowder.black.name	OK
+Rose Red	빨강 장미 염료	item.dyePowder.red.name	OK
+Cactus Green	초록 선인장 염료	item.dyePowder.green.name	OK
+Cocoa Beans	코코아 콩	item.dyePowder.brown.name	OK
+Lapis Lazuli	청금석	item.dyePowder.blue.name	OK
+Purple Dye	보라색 염료	item.dyePowder.purple.name	OK
+Cyan Dye	청록색 염료	item.dyePowder.cyan.name	OK
+Light Gray Dye	회백색 염료	item.dyePowder.silver.name	OK
+Gray Dye	회색 염료	item.dyePowder.gray.name	OK
+Pink Dye	분홍색 염료	item.dyePowder.pink.name	OK
+Lime Dye	연두색 염료	item.dyePowder.lime.name	OK
+Dandelion Yellow	노랑 민들레 염료	item.dyePowder.yellow.name	OK
+Light Blue Dye	하늘색 염료	item.dyePowder.lightBlue.name	OK
+Magenta Dye	자홍색 염료	item.dyePowder.magenta.name	OK
+Orange Dye	주황색 염료	item.dyePowder.orange.name	OK
+Bone Meal	뼛가루	item.dyePowder.white.name	OK
+Sugar	설탕	item.sugar.name	OK
+Redstone Repeater	레드스톤 중계기	item.diode.name	OK
+Map	지도	item.map.name	OK
+Shears	가위	item.shears.name	OK
+Rotten Flesh	썩은 고기	item.rottenFlesh.name	OK
+Ender Pearl	엔더 진주	item.enderPearl.name	OK
+Blaze Rod	블레이즈 막대기	item.blazeRod.name	OK
+Ghast Tear	가스트 눈물	item.ghastTear.name	OK
+Potion	물약	item.potion.name	OK
+Water Bottle	물병	item.emptyPotion.name	OK
+Gold Nugget	황금 조각	item.goldNugget.name	OK
+Glass Bottle	유리병	item.glassBottle.name	OK
+Spider Eye	거미 눈	item.spiderEye.name	OK
+Fermented Spider Eye	발효된 거미 눈	item.fermentedSpiderEye.name	OK
+Blaze Powder	블레이즈 가루	item.blazePowder.name	OK
+Magma Cream	마그마 크림	item.magmaCream.name	OK
+Brewing Stand	양조기	item.brewingStand.name	OK
+Eye of Ender	엔더의 눈	item.eyeOfEnder.name	OK
+Glistering Melon	반짝이는 수박	item.speckledMelon.name	OK
+Spawn	생성:	item.monsterPlacer.name	OK
+Item	아이템	entity.Item.name	OK
+Experience Orb	경험치 구슬	entity.XPOrb.name	OK
+arrow	화살	entity.Arrow.name	OK
+Mob	몹	entity.Mob.name	OK
+Monster	몬스터	entity.Monster.name	OK
+Creeper	크리퍼	entity.Creeper.name	OK
+Skeleton	스켈레톤	entity.Skeleton.name	OK
+Spider	거미	entity.Spider.name	OK
+Giant	거인	entity.Giant.name	OK
+Zombie	좀비	entity.Zombie.name	OK
+Slime	슬라임	entity.Slime.name	OK
+Ghast	가스트	entity.Ghast.name	OK
+Pig Zombie	좀비 피그맨	entity.PigZombie.name	OK
+Enderman	엔더맨	entity.Enderman.name	OK
+Silverfish	좀벌레	entity.Silverfish.name	OK
+Cave Spider	동굴 거미	entity.CaveSpider.name	OK
+Blaze	블레이즈	entity.Blaze.name	OK
+Magma Cube	마그마 큐브	entity.LavaSlime.name	OK
+Mooshroom	무시룸	entity.MushroomCow.name	OK
+Villager	주민	entity.Villager.name	OK
+Ender Dragon	엔더 드래곤	entity.EnderDragon.name	OK
+Pig	돼지	entity.Pig.name	OK
+Sheep	양	entity.Sheep.name	OK
+Cow	소	entity.Cow.name	OK
+Chicken	닭	entity.Chicken.name	OK
+Squid	오징어	entity.Squid.name	OK
+Wolf	늑대	entity.Wolf.name	OK
+Block of TNT	TNT 블록	entity.PrimedTnt.name	OK
+Falling Block	떨어지는 블록	entity.FallingSand.name	OK
+unknown	알 수 없음	entity.generic.name	OK
+%1$s went up in flames	%1$s은(는) 불속으로 뛰어들었습니다	death.inFire	OK
+%1$s burned to death	%1$s은(는) 타 죽었습니다	death.onFire	OK
+%1$s tried to swim in lava	%1$s은(는) 용암에 빠져 죽었습니다	death.lava	OK
+%1$s suffocated in a wall	%1$s은(는) 벽에 깔려 죽었습니다	death.inWall	OK
+%1$s drowned	%1$s은(는) 익사했습니다	death.drown	OK
+%1$s starved to death	%1$s은(는) 굶어 죽었습니다	death.starve	OK
+%1$s was pricked to death	%1$s은(는) 찔려 죽었습니다	death.cactus	OK
+%1$s hit the ground too hard	%1$s은(는) 땅에 아주 세게 부딪혀 죽었습니다	death.fall	OK
+%1$s fell out of the world	%1$s은(는) 세계 바깥으로 떨어졌습니다	death.outOfWorld	OK
+%1$s died	%1$s은(는) 죽었습니다	death.generic	OK
+%1$s blew up	%1$s은(는) 폭발했습니다	death.explosion	OK
+%1$s was killed by magic	%1$s은(는) 마법으로 살해당했습니다	death.magic	OK
+%1$s was slain by %2$s	%1$s은(는) %2$s에게 살해당했습니다	death.mob;death.player	OK
+%1$s was shot by %2$s	%1$s은(는) %2$s이(가) 쏜 화살에 맞아 죽었습니다	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s은(는) %2$s이(가) 쏜 파이어볼을 맞아 죽었습니다	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s은(는) %2$s에게 맞아 죽었습니다	death.thrown	OK
+%1$s was killed by %2$s	%1$s은(는) %2$s에게 살해당했습니다	death.indirectMagic	OK
+Respawn	리스폰	deathScreen.respawn	OK
+Delete world	세계 삭제	deathScreen.deleteWorld	OK
+Title screen	타이틀 화면	deathScreen.titleScreen	OK
+Score	점수	deathScreen.score	OK
+Game over!	게임 오버!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	하드코어 모드에서는 리스폰 할 수 없습니다!	deathScreen.hardcoreInfo	OK
+You died!	죽었습니다!	deathScreen.title	OK
+No Effects	효과 없음	potion.empty	OK
+Speed	신속	potion.moveSpeed	OK
+Slowness	구속	potion.moveSlowdown	OK
+Haste	성급함	potion.digSpeed	OK
+Mining Fatigue	피로	potion.digSlowDown	OK
+Strength	힘	potion.damageBoost	OK
+Weakness	나약함	potion.weakness	OK
+Instant Health	즉시 회복	potion.heal	OK
+Instant Damage	즉시 대미지	potion.harm	OK
+Jump Boost	점프 강화	potion.jump	OK
+Nausea	멀미	potion.confusion	OK
+Regeneration	재생	potion.regeneration	OK
+Resistance	저항	potion.resistance	OK
+Fire Resistance	화염 저항	potion.fireResistance	OK
+Water Breathing	수중 호흡	potion.waterBreathing	OK
+Invisibility	투명화	potion.invisibility	OK
+Blindness	실명	potion.blindness	OK
+Night Vision	야간 투시	potion.nightVision	OK
+Hunger	허기	potion.hunger	OK
+Poison	독	potion.poison	OK
+Potion of Swiftness	신속의 포션	potion.moveSpeed.postfix	OK
+Potion of Slowness	구속의 포션	potion.moveSlowdown.postfix	OK
+Potion of Haste	성급함의 포션	potion.digSpeed.postfix	OK
+Potion of Dullness	나태의 포션	potion.digSlowDown.postfix	OK
+Potion of Strength	힘의 포션	potion.damageBoost.postfix	OK
+Potion of Weakness	나약의 포션	potion.weakness.postfix	OK
+Potion of Healing	회복 포션	potion.heal.postfix	OK
+Potion of Harming	고통의 포션	potion.harm.postfix	OK
+Potion of Leaping	도약의 포션	potion.jump.postfix	OK
+Potion of Nausea	멀미 포션	potion.confusion.postfix	OK
+Potion of Regeneration	재생 포션	potion.regeneration.postfix	OK
+Potion of Resistance	저항 포션	potion.resistance.postfix	OK
+Potion of Fire Resistance	화염 저항 포션	potion.fireResistance.postfix	OK
+Potion of Water Breathing	수중 호흡 포션	potion.waterBreathing.postfix	OK
+Potion of Invisibility	투명화 포션	potion.invisibility.postfix	OK
+Potion of Blindness	실명 포션	potion.blindness.postfix	OK
+Potion of Night Vision	야간 투시 포션	potion.nightVision.postfix	OK
+Potion of Hunger	허기의 포션	potion.hunger.postfix	OK
+Potion of Poison	독 포션	potion.poison.postfix	OK
+Splash	투척용	potion.prefix.grenade	OK
+Mundane	평범한	potion.prefix.mundane	OK
+Uninteresting	흥미없는	potion.prefix.uninteresting	OK
+Bland	단조로운	potion.prefix.bland	OK
+Clear	맑은	potion.prefix.clear	OK
+Milky	우윳빛	potion.prefix.milky	OK
+Diffuse	퍼진	potion.prefix.diffuse	OK
+Artless	투박한	potion.prefix.artless	OK
+Thin	묽은	potion.prefix.thin	OK
+Awkward	이상한	potion.prefix.awkward	OK
+Flat	김 빠진	potion.prefix.flat	OK
+Bulky	큰	potion.prefix.bulky	OK
+Bungling	어설픈	potion.prefix.bungling	OK
+Buttered	느끼한	potion.prefix.buttered	OK
+Smooth	부드러운	potion.prefix.smooth	OK
+Suave	상냥한	potion.prefix.suave	OK
+Debonair	유쾌한	potion.prefix.debonair	OK
+Thick	진한	potion.prefix.thick	OK
+Elegant	우아한	potion.prefix.elegant	OK
+Charming	매력적인	potion.prefix.charming	OK
+Dashing	근사한	potion.prefix.dashing	OK
+Refined	정제된	potion.prefix.refined	OK
+Cordial	다정한	potion.prefix.cordial	OK
+Sparkling	반짝이는	potion.prefix.sparkling	OK
+Potent	강한	potion.prefix.potent	OK
+Foul	더러운	potion.prefix.foul	OK
+Odorless	무취의	potion.prefix.odorless	OK
+Rank	등급	potion.prefix.rank	OK
+Harsh	가혹한	potion.prefix.harsh	OK
+Acrid	매캐한	potion.prefix.acrid	OK
+Gross	역겨운	potion.prefix.gross	OK
+Stinky	지독한	potion.prefix.stinky	OK
+Sharpness	날카로움	enchantment.damage.all	OK
+Smite	강타	enchantment.damage.undead	OK
+Bane of Arthropods	살충	enchantment.damage.arthropods	OK
+Knockback	밀치기	enchantment.knockback	OK
+Fire Aspect	발화	enchantment.fire	OK
+Protection	보호	enchantment.protect.all	OK
+Fire Protection	화염으로부터 보호	enchantment.protect.fire	OK
+Feather Falling	가벼운 착지	enchantment.protect.fall	OK
+Blast Protection	폭발로부터 보호	enchantment.protect.explosion	OK
+Projectile Protection	발사체로부터 보호	enchantment.protect.projectile	OK
+Respiration	호흡	enchantment.oxygen	OK
+Aqua Affinity	친수성	enchantment.waterWorker	OK
+Efficiency	효율	enchantment.digging	OK
+Silk Touch	섬세한 손길	enchantment.untouching	OK
+Unbreaking	내구성	enchantment.durability	OK
+Looting	약탈	enchantment.lootBonus	OK
+Fortune	행운	enchantment.lootBonusDigger	OK
+Power	힘	enchantment.arrowDamage	OK
+Flame	화염	enchantment.arrowFire	OK
+Punch	밀어내기	enchantment.arrowKnockback	OK
+Infinity	무한	enchantment.arrowInfinite	OK
+Achievements	업적	gui.achievements	OK
+Statistics	통계	gui.stats	OK
+General	일반	stat.generalButton	OK
+Blocks	블록	stat.blocksButton	OK
+Items	아이템	stat.itemsButton	OK
+Times Used	사용 횟수	stat.used	OK
+Times Mined	채굴 횟수	stat.mined	OK
+Times Depleted	부서진 횟수	stat.depleted	OK
+Times Crafted	제작 횟수	stat.crafted	OK
+Times played	플레이 횟수	stat.startGame	OK
+Worlds played	세계를 생성한 횟수	stat.createWorld	OK
+Saves loaded	저장된 세계를 불러온 횟수	stat.loadWorld	OK
+Multiplayer joins	멀티플레이 참가	stat.joinMultiplayer	OK
+Games quit	종료 횟수	stat.leaveGame	OK
+Minutes Played	플레이 시간	stat.playOneMinute	OK
+Distance Walked	걸어간 거리	stat.walkOneCm	OK
+Distance Fallen	떨어진 거리	stat.fallOneCm	OK
+Distance Swum	수영한 거리	stat.swimOneCm	OK
+Distance Flown	날아간 거리	stat.flyOneCm	OK
+Distance Climbed	올라간 거리	stat.climbOneCm	OK
+Distance Dove	잠수한 거리	stat.diveOneCm	OK
+Distance by Minecart	광산 수레를 타고 이동한 거리	stat.minecartOneCm	OK
+Distance by Boat	보트를 타고 이동한 거리	stat.boatOneCm	OK
+Distance by Pig	돼지를 타고 이동한 거리	stat.pigOneCm	OK
+Jumps	점프 횟수	stat.jump	OK
+Items Dropped	아이템을 버린 횟수	stat.drop	OK
+Damage Dealt	입힌 피해	stat.damageDealt	OK
+Damage Taken	받은 피해	stat.damageTaken	OK
+Number of Deaths	사망 횟수	stat.deaths	OK
+Mob Kills	죽인 몹	stat.mobKills	OK
+Player Kills	죽인 플레이어	stat.playerKills	OK
+Fish Caught	잡은 물고기	stat.fishCaught	OK
+%1$s Mined	%1$s 채굴 횟수	stat.mineBlock	OK
+%1$s Crafted	%1$s 제작 횟수	stat.craftItem	OK
+%1$s Used	%1$s 사용 횟수	stat.useItem	OK
+%1$s Depleted	%1$s 소모 횟수	stat.breakItem	OK
+Achievement get!	업적 달성!	achievement.get	OK
+Taken!	달성!	achievement.taken	OK
+Requires '%1$s'	%1$s 업적을 먼저 달성해야 합니다	achievement.requires	OK
+Taking Inventory	보관함 열기	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	%1$s키를 눌러 보관함을 여세요	achievement.openInventory.desc	OK
+Getting Wood	아낌없이 주는 나무	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	한 개의 나무 블록을 얻으세요	achievement.mineWood.desc	OK
+Benchmarking	일을 시작해볼까?	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	판자 4개로 제작대를 만드세요	achievement.buildWorkBench.desc	OK
+Time to Mine!	땅 팔 시간이다!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	판자와 막대기로 곡괭이를 만드세요	achievement.buildPickaxe.desc	OK
+Hot Topic	화끈한 화제	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	조약돌 블록 8개로 화로를 만드세요	achievement.buildFurnace.desc	OK
+Acquire Hardware	철물 입수	achievement.acquireIron	OK
+Smelt an iron ingot	철괴를 제련하세요	achievement.acquireIron.desc	OK
+Time to Farm!	농사 개시!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	판자와 막대기로 괭이를 만드세요	achievement.buildHoe.desc	OK
+Bake Bread	갓 구운 빵	achievement.makeBread	OK
+Turn wheat into bread	밀로 빵을 만드세요	achievement.makeBread.desc	OK
+The Lie	The Cake is a Lie	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	밀, 설탕, 우유, 달걀!	achievement.bakeCake.desc	OK
+Getting an Upgrade	보다 더 나은 것	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	보다 더 좋은 곡괭이를 만드세요	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	둘이 먹다 하나가 죽어도 모를 맛	achievement.cookFish	OK
+Catch and cook fish!	물고기를 잡아서 구우세요!	achievement.cookFish.desc	OK
+On A Rail	레일 위에서	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	광산 수레를 타고 출발한 지점에서 최소 1km 이상 이동하세요	achievement.onARail.desc	OK
+Time to Strike!	공격 개시!	achievement.buildSword	OK
+Use planks and sticks to make a sword	판자와 막대기로 검을 만드세요	achievement.buildSword.desc	OK
+Monster Hunter	몬스터 헌터	achievement.killEnemy	OK
+Attack and destroy a monster	몬스터를 사냥하세요	achievement.killEnemy.desc	OK
+Cow Tipper	도축업자	achievement.killCow	OK
+Harvest some leather	가죽을 얻으세요	achievement.killCow.desc	OK
+When Pigs Fly	돼지, 날다	achievement.flyPig	OK
+Fly a pig off a cliff	돼지를 타고 절벽에서 떨어지세요	achievement.flyPig.desc	OK
+Sniper Duel	저격 대결	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	화살로 50m 이상 떨어져 있는 스켈레톤을 죽이세요	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	다이아몬드!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	철 곡괭이를 사용하여 다이아몬드를 캐세요	achievement.diamonds.desc	OK
+We Need to Go Deeper	더 깊은 곳으로	achievement.portal	OK
+Build a portal to the Nether	네더로 가는 관문을 만드세요	achievement.portal.desc	OK
+Return to Sender	전해지지 않은 러브레터	achievement.ghast	OK
+Destroy a Ghast with a fireball	가스트의 화염구를 받아쳐서 죽이세요	achievement.ghast.desc	OK
+Into Fire	포화 속으로	achievement.blazeRod	OK
+Relieve a Blaze of its rod	블레이즈의 막대기를 얻으세요	achievement.blazeRod.desc	OK
+Local Brewery	물약 양조장	achievement.potion	OK
+Brew a potion	물약을 양조하세요	achievement.potion.desc	OK
+The End?	이걸로 끝이야?	achievement.theEnd	OK
+Locate the End	세상의 끝으로 가세요	achievement.theEnd.desc	OK
+The End.	끝이야.	achievement.theEnd2	OK
+Defeat the Ender Dragon	엔더 드래곤을 격파하세요	achievement.theEnd2.desc	OK
+Enchanter	마법 부여자	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	책, 흑요석, 다이아몬드를 이용하여 마법 부여대를 만드세요	achievement.enchantments.desc	OK
+Overkill	오버킬	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	단 한 번의 타격으로 하트 9개의 피해를 입히세요	achievement.overkill.desc	OK
+Librarian	책벌레	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	마법 부여대의 능력을 향상시키기 위해 책장을 지으세요	achievement.bookcase.desc	OK
+Mods and Texture Packs	텍스쳐팩	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK

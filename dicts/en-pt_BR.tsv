@@ -1,0 +1,662 @@
+en_value	target	src_keys	class
+English	Português	language.name	OK
+US	Brasil	language.region	OK
+en_US	por_BR	language.code	OK
+Done	Concluído	gui.done;addServer.add	OK
+Cancel	Cancelar	gui.cancel	OK
+Back to title screen	Voltar à lista de servidores	gui.toMenu	OK
+Up	Cima	gui.up	OK
+Down	Baixo	gui.down	OK
+Yes	Sim	gui.yes	OK
+No	Não	gui.no	OK
+Singleplayer	Um jogador	menu.singleplayer	OK
+Multiplayer	Multijogador	menu.multiplayer	OK
+Texture Packs	Pacotes de Textura	menu.mods	OK
+Options...	Opções...	menu.options	OK
+Quit Game	Sair do jogo	menu.quit	OK
+Save and Quit to Title	Salvar e voltar ao menu principal	menu.returnToMenu	OK
+Disconnect	Desconectar	menu.disconnect	OK
+Back to Game	Voltar ao jogo	menu.returnToGame	OK
+Switching level	Trocando mundos	menu.switchingLevel	OK
+Generating level	Gerando mundo	menu.generatingLevel	OK
+Loading level	Carregando mundo	menu.loadingLevel	OK
+Building terrain	Construindo terreno	menu.generatingTerrain	OK
+Simulating the world for a bit	Simulando o mundo um pouquinho	menu.simulating	OK
+Respawning	Renascendo	menu.respawning	OK
+Select World	Selecionar mundo	selectWorld.title	OK
+empty	vazio	selectWorld.empty;selectServer.empty	OK
+World	Mundo	selectWorld.world	OK
+Play Selected World	Jogar no mundo selecionado	selectWorld.select	OK
+Create New World	Criar novo mundo	selectWorld.create	OK
+Play New Demo World	Jogar Novo Mundo Demo	selectWorld.createDemo	OK
+Delete	Apagar	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Renomear	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Deseja mesmo apagar esse mundo?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	"%s" será perdido para sempre! (é muito tempo!)	selectWorld.deleteWarning;selectServer.deleteWarning	PLACEHOLDER-MISMATCH
+Rename World	Renomear Mundo	selectWorld.renameTitle	OK
+Must be converted!	Deve ser convertido!	selectWorld.conversion	OK
+World Name	Nome do mundo	selectWorld.enterName	OK
+Will be saved in:	Será salvo em:	selectWorld.resultFolder	OK
+Seed for the World Generator	Semente para o gerador de mundos	selectWorld.enterSeed	OK
+Leave blank for a random seed	Deixe em branco para uma semente aleatória	selectWorld.seedInfo	OK
+Survival Mode	Modo Sobrevivência	gameMode.survival	OK
+Creative Mode	Modo Criativo	gameMode.creative	OK
+Hardcore Mode!	Modo Intenso	gameMode.hardcore	OK
+Your game mode has been changed	Seu modo de jogo foi alterado para %s	gameMode.changed	PLACEHOLDER-MISMATCH
+Game Mode:	Modo de jogo	selectWorld.gameMode	OK
+Survival	Sobrevivência	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Busque recursos, fabrique ferramentas,	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	suba de nível e coma para sobreviver	selectWorld.gameMode.survival.line2	OK
+Creative	Criativo	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Recursos ilimitados, voo livre e	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	destruição instantânea de blocos	selectWorld.gameMode.creative.line2	OK
+Hardcore	Intenso	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	Igual ao Modo Sobrevivência, bloqueado	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	na dificuldade máxima e uma só vida	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Mais opções do mundo...	selectWorld.moreWorldOptions	OK
+Generate Structures:	Gerar estruturas	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Vilas, naufrágios etc.	selectWorld.mapFeatures.info	OK
+World Type:	Tipo de mundo	selectWorld.mapType	OK
+Normal	Padrão	selectWorld.mapType.normal;options.fov.min;options.difficulty.normal	OK
+World is deleted upon death	O mundo é apagado após a morte	selectWorld.hardcoreMode.info	OK
+Default	Padrão	generator.default	OK
+Superflat	Superplano	generator.flat	OK
+Select Server	Selecionar Servidor	selectServer.title	OK
+Join Server	Entrar no servidor	selectServer.select	OK
+Direct Connect	Conexão direta	selectServer.direct	OK
+Edit	Editar	selectServer.edit	OK
+Add server	Adicionar servidor	selectServer.add	OK
+Minecraft Server	Servidor de Minecraft	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Deseja mesmo remover esse servidor?	selectServer.deleteQuestion	OK
+Refresh	Atualizar	selectServer.refresh	OK
+Edit Server Info	Editar informações do servidor	addServer.title	OK
+Server Name	Nome do servidor	addServer.enterName	OK
+Server Address	Endereço do servidor	addServer.enterIp	OK
+Play Multiplayer	Multijogador	multiplayer.title	OK
+Connect	Conectar	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	No momento o Multiplayer do Minecraft não está concluído,	multiplayer.info1	OK
+is some buggy early testing going on.	mas há alguns testes de bugs acontecendo.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Digite o IP de um servidor para se conectar a ele:	multiplayer.ipinfo	OK
+Downloading terrain	Carregando terreno...	multiplayer.downloadingTerrain	OK
+Leave Bed	Levantar-se da cama	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Essa demonstração durará cinco dias de jogo. Dê o seu melhor!	demo.day.1	OK
+Day Two	Segundo dia	demo.day.2	OK
+Day Three	Terceiro dia	demo.day.3	OK
+Day Four	Quarto dia	demo.day.4	OK
+This is your last day!	Este é o seu último dia!	demo.day.5	OK
+Your time is almost up!	O tempo está prestes a acabar!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Seu quinto dia terminou. Pressione %s para salvar uma captura de tela da sua criação.	demo.day.6	PLACEHOLDER-MISMATCH
+The demo time has expired, buy the game to continue or start a new world!	A demonstração terminou. Compre o jogo para continuar ou inicie um novo mundo!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Use o mouse e as teclas %1$s, %2$s, %3$s, %4$s para andar	demo.help.movement	OK
+Jump by pressing %1$s	Pressione %1$s para saltar	demo.help.jump	OK
+Use %1$s to open your inventory	Pressione %1$s para abrir o inventário	demo.help.inventory	OK
+Connecting to the server...	Conectando-se ao servidor...	connect.connecting	OK
+Logging in...	Iniciando sessão...	connect.authorizing	OK
+Failed to connect to the server	Falha ao se conectar ao servidor	connect.failed	OK
+Disconnected by Server	Desconectado pelo Servidor	disconnect.disconnected	OK
+Connection Lost	Conexão perdida	disconnect.lost	OK
+Was kicked from the game	Foi expulso do jogo	disconnect.kicked	OK
+Timed out	Tempo esgotado	disconnect.timeout	OK
+Connection closed	Conexão encerrada	disconnect.closed	OK
+Failed to login	Falha no login	disconnect.loginFailed	OK
+Failed to login: %s	Falha ao entrar: %s	disconnect.loginFailedInfo	OK
+Quitting	Saindo	disconnect.quitting	OK
+End of stream	Fim da transmissão	disconnect.endOfStream	OK
+Buffer overflow	Sobrecarga do buffer	disconnect.overflow	OK
+OFF	Não	options.off	OK
+ON	Sim	options.on	OK
+Options	Opções	options.title	OK
+Controls...	Controles...	options.controls	OK
+Video Settings...	Gráficos...	options.video	OK
+Language...	Idioma...	options.language	OK
+Language translations may not be 100% accurate	A localização é um esforço colaborativo da comunidade.	options.languageWarning	OK
+Video Settings	Ajustes gráficos	options.videoTitle	OK
+Music	Música	options.music	OK
+Sound	Som	options.sound	OK
+Invert Mouse	Inverter mouse	options.invertMouse	OK
+FOV	Campo visual	options.fov	OK
+Brightness	Brilho	options.gamma	OK
+Moody	Sombrio	options.gamma.min	OK
+Bright	Claro	options.gamma.max	OK
+Sensitivity	Sensibilidade	options.sensitivity	OK
+*yawn*	*bocejo*	options.sensitivity.min	OK
+HYPERSPEED!!!	HIPER-RÁPIDA!	options.sensitivity.max	OK
+Render Distance	Distância de renderização	options.renderDistance	OK
+Tiny	Mínima	options.renderDistance.tiny	OK
+Short	Curta	options.renderDistance.short	OK
+Far	Longa	options.renderDistance.far	OK
+View Bobbing	Balanço da visão	options.viewBobbing	OK
+Smooth Lighting	Iluminação suave	options.ao	OK
+3D Anaglyph	Modo 3D	options.anaglyph	OK
+Performance	Limite de FPS	options.framerateLimit	OK
+Difficulty	Dificuldade	options.difficulty	OK
+Peaceful	Pacífica	options.difficulty.peaceful	OK
+Easy	Fácil	options.difficulty.easy	OK
+Hard	Difícil	options.difficulty.hard	OK
+Graphics	Gráficos	options.graphics	OK
+Fancy	Bela | Detalhada	options.graphics.fancy;potion.prefix.fancy	AMBIGUOUS
+Fast	Rápida	options.graphics.fast	OK
+GUI Scale	Escala da interface	options.guiScale	OK
+Auto	Automática	options.guiScale.auto	OK
+Small	Pequena	options.guiScale.small	OK
+Large	Grande	options.guiScale.large	OK
+Advanced OpenGL	OpenGL Avançado	options.advancedOpengl	OK
+Clouds	Nuvens	options.renderClouds	OK
+A 64 bit Java installation is recommended	Recomenda-se uma instalação do Java de 64 bits	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	para a distância 'Longa' (você tem 32 bits)	options.farWarning2	OK
+Particles	Partículas	options.particles	OK
+All	Todas	options.particles.all	OK
+Decreased	Reduzidas	options.particles.decreased	OK
+Minimal	Mínimas	options.particles.minimal	OK
+Max FPS	Maximizar FPS	performance.max	OK
+Balanced	Equilibrado	performance.balanced	OK
+Power saver	Economia de Energia	performance.powersaver	OK
+Controls	Controles	controls.title	OK
+Forward	Andar em frente	key.forward	OK
+Left	Andar para a esquerda	key.left	OK
+Back	Andar para trás	key.back	OK
+Right	Andar para a direita	key.right	OK
+Jump	Saltar	key.jump	OK
+Inventory	Abrir/Fechar inventário	key.inventory	OK
+Drop	Largar item selecionado	key.drop	OK
+Chat	Abrir chat	key.chat	OK
+Toggle Fog	Trocar Névoa	key.fog	OK
+Sneak	Agachar	key.sneak	OK
+List Players	Lista de jogadores	key.playerlist	OK
+Attack	Atacar/Destruir	key.attack	OK
+Use Item	Usar item/Colocar bloco	key.use	OK
+Pick Block	Escolher bloco	key.pickItem	OK
+Button %1$s	Botão %1$s	key.mouseButton	OK
+Open texture pack folder	Abrir pasta	texturePack.openFolder	OK
+Select Texture Pack	Escolher Pacote de Texturas	texturePack.title	OK
+(Place texture pack files here)	(Coloque arquivos dos pacotes de texturas aqui)	texturePack.folderInfo	OK
+Stone	Pedra	tile.stone.name	OK
+Grass Block	Bloco de Grama	tile.grass.name	OK
+Dirt	Terra	tile.dirt.name	OK
+Cobblestone	Pedregulho	tile.stonebrick.name	OK
+Wooden Planks	Tábuas	tile.wood.name	OK
+Sapling	Muda	tile.sapling.name	OK
+Dead Bush	Arbusto Morto	tile.deadbush.name	OK
+Bedrock	Rocha Matriz	tile.bedrock.name	OK
+Water	Água	tile.water.name	OK
+Sand	Areia	tile.sand.name	OK
+Sandstone	Arenito	tile.sandStone.name	OK
+Gravel	Cascalho	tile.gravel.name	OK
+Gold Ore	Minério de Ouro	tile.oreGold.name	OK
+Iron Ore	Minério de Ferro	tile.oreIron.name	OK
+Coal Ore	Minério de Carvão	tile.oreCoal.name	OK
+Wood	Madeira	tile.log.name	OK
+Leaves	Folhas	tile.leaves.name;item.leaves.name	OK
+Grass	Grama	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Arbusto	tile.tallgrass.shrub.name	OK
+Fern	Samambaia	tile.tallgrass.fern.name	OK
+Sponge	Esponja	tile.sponge.name	OK
+Glass	Vidro	tile.glass.name	OK
+Glass Pane	Painel de Vidro	tile.thinGlass.name	OK
+Wool	Lã | Lã Branca	tile.cloth.name;tile.cloth.white.name	AMBIGUOUS
+Flower	Flor	tile.flower.name	OK
+Rose	Rosa	tile.rose.name	OK
+Mushroom	Cogumelo	tile.mushroom.name	OK
+Block of Gold	Bloco de Ouro	tile.blockGold.name	OK
+Block of Iron	Bloco de Ferro	tile.blockIron.name	OK
+Stone Slab	Laje de Pedra	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Laje de Arenito	tile.stoneSlab.sand.name	OK
+Wooden Slab	Laje de Madeira	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Laje de Pedregulho	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Laje de Tijolos	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Laje de Tijolos de Pedra	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Tijolos	tile.brick.name	OK
+TNT	Dinamite	tile.tnt.name	OK
+Bookshelf	Estante	tile.bookshelf.name	OK
+Moss Stone	Pedra com Musgo	tile.stoneMoss.name	OK
+Obsidian	Obsidiana	tile.obsidian.name	OK
+Torch	Tocha	tile.torch.name	OK
+Fire	Fogo	tile.fire.name	OK
+Monster Spawner	Gerador de Monstros	tile.mobSpawner.name	OK
+Wooden Stairs	Escadas de Carvalho	tile.stairsWood.name	OK
+Chest	Baú	tile.chest.name	OK
+Redstone Dust	Pó de Redstone	tile.redstoneDust.name	OK
+Diamond Ore	Minério de Diamante	tile.oreDiamond.name	OK
+Block of Diamond	Bloco de Diamante	tile.blockDiamond.name	OK
+Crafting Table	Bancada de Trabalho	tile.workbench.name	OK
+Crops	Plantação	tile.crops.name	OK
+Farmland	Terra Arada	tile.farmland.name	OK
+Furnace	Fornalha	tile.furnace.name	OK
+Sign	Placa	tile.sign.name;item.sign.name	OK
+Wooden Door	Porta de Madeira	tile.doorWood.name;item.doorWood.name	OK
+Ladder	Escada	tile.ladder.name	OK
+Rail	Trilho	tile.rail.name	OK
+Powered Rail	Trilho Elétrico	tile.goldenRail.name	OK
+Detector Rail	Trilho Detector	tile.detectorRail.name	OK
+Stone Stairs	Escadas de Pedra	tile.stairsStone.name	OK
+Lever	Alavanca	tile.lever.name	OK
+Pressure Plate	Placa de Pressão	tile.pressurePlate.name	OK
+Iron Door	Porta de Ferro	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Minério de Redstone	tile.oreRedstone.name	OK
+Redstone Torch	Tocha de Redstone	tile.notGate.name	OK
+Button	Botão	tile.button.name	OK
+Snow	Neve	tile.snow.name	OK
+Ice	Gelo	tile.ice.name	OK
+Cactus	Cacto	tile.cactus.name	OK
+Clay	Argila	tile.clay.name;item.clay.name	OK
+Sugar cane	Cana-de-açúcar	tile.reeds.name	OK
+Fence	Cerca de Carvalho	tile.fence.name	OK
+Fence Gate	Portão de Carvalho	tile.fenceGate.name	OK
+Pumpkin	Abóbora	tile.pumpkin.name	OK
+Jack 'o' Lantern	Abóbora de Halloween	tile.litpumpkin.name	OK
+Soul Sand	Areia de Almas	tile.hellsand.name	OK
+Glowstone	Pedra Luminosa	tile.lightgem.name	OK
+Black Wool	Lã Preta	tile.cloth.black.name	OK
+Red Wool	Lã Vermelha	tile.cloth.red.name	OK
+Green Wool	Lã Verde	tile.cloth.green.name	OK
+Brown Wool	Lã Marrom	tile.cloth.brown.name	OK
+Blue Wool	Lã Azul	tile.cloth.blue.name	OK
+Purple Wool	Lã Lilás	tile.cloth.purple.name	OK
+Cyan Wool	Lã Ciano	tile.cloth.cyan.name	OK
+Light Gray Wool	Lã Cinza Claro	tile.cloth.silver.name	OK
+Gray Wool	Lã Cinza	tile.cloth.gray.name	OK
+Pink Wool	Lã Rosa	tile.cloth.pink.name	OK
+Lime Wool	Lã Verde Limão	tile.cloth.lime.name	OK
+Yellow Wool	Lã Amarela	tile.cloth.yellow.name	OK
+Light Blue Wool	Lã Azul Claro	tile.cloth.lightBlue.name	OK
+Magenta Wool	Lã Magenta	tile.cloth.magenta.name	OK
+Orange Wool	Lã Laranja	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Minério de Lápis-Lazúli	tile.oreLapis.name	OK
+Lapis Lazuli Block	Bloco de Lápis-Lazúli	tile.blockLapis.name	OK
+Dispenser	Ejetor	tile.dispenser.name	OK
+Note Block	Bloco de Nota Musical	tile.musicBlock.name	OK
+Cake	Bolo	tile.cake.name;item.cake.name	OK
+Bed	Cama	tile.bed.name;item.bed.name	OK
+This bed is occupied	Esta cama está ocupada	tile.bed.occupied	OK
+You can only sleep at night	Você só pode dormir à noite	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Você não pode dormir agora, há monstros por perto	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Sua cama não foi encontrada ou está obstruída	tile.bed.notValid	OK
+Locked chest	Baú Trancado	tile.lockedchest.name	OK
+Trapdoor	Alçapão de Madeira	tile.trapdoor.name	OK
+Cobweb	Teia	tile.web.name	OK
+Stone Bricks	Tijolos de Pedra	tile.stonebricksmooth.name	OK
+Piston	Pistão	tile.pistonBase.name	OK
+Sticky Piston	Pistão Grudento	tile.pistonStickyBase.name	OK
+Iron Bars	Grades de Ferro	tile.fenceIron.name	OK
+Melon	Melancia	tile.melon.name;item.melon.name	OK
+Brick Stairs	Escadas de Tijolos	tile.stairsBrick.name	OK
+Stone Brick Stairs	Escadas de Tijolos de Pedra	tile.stairsStoneBrickSmooth.name	OK
+Vines	Vinhas	tile.vine.name	OK
+Nether Brick	Tijolos do Nether	tile.netherBrick.name	OK
+Nether Brick Fence	Cerca de Tijolos do Nether	tile.netherFence.name	OK
+Nether Brick Stairs	Escadas de Tijolos do Nether	tile.stairsNetherBrick.name	OK
+Nether Wart	Fungo do Nether	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Caldeirão	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Mesa de Encantamentos	tile.enchantmentTable.name	OK
+End Stone	Pedra do End	tile.whiteStone.name	OK
+Mycelium	Micélio	tile.mycel.name	OK
+Lily Pad	Vitória-Régia	tile.waterlily.name	OK
+Dragon Egg	Ovo de Dragão	tile.dragonEgg.name	OK
+Iron Shovel	Pá de Ferro	item.shovelIron.name	OK
+Iron Pickaxe	Picareta de Ferro	item.pickaxeIron.name	OK
+Iron Axe	Machado de Ferro	item.hatchetIron.name	OK
+Flint and Steel	Pederneira	item.flintAndSteel.name	OK
+Apple	Maçã	item.apple.name	OK
+Cookie	Biscoito	item.cookie.name	OK
+Bow	Arco	item.bow.name	OK
+Arrow	Flecha	item.arrow.name	OK
+Coal	Carvão	item.coal.name	OK
+Charcoal	Carvão Vegetal	item.charcoal.name	OK
+Diamond	Esmeralda	item.emerald.name	OK
+Iron Ingot	Barra de Ferro	item.ingotIron.name	OK
+Gold Ingot	Barra de Ouro	item.ingotGold.name	OK
+Iron Sword	Espada de Ferro	item.swordIron.name	OK
+Wooden Sword	Espada de Madeira	item.swordWood.name	OK
+Wooden Shovel	Pá de Madeira	item.shovelWood.name	OK
+Wooden Pickaxe	Picareta de Madeira	item.pickaxeWood.name	OK
+Wooden Axe	Machado de Madeira	item.hatchetWood.name	OK
+Stone Sword	Espada de Pedra	item.swordStone.name	OK
+Stone Shovel	Pá de Pedra	item.shovelStone.name	OK
+Stone Pickaxe	Picareta de Pedra	item.pickaxeStone.name	OK
+Stone Axe	Machado de Pedra	item.hatchetStone.name	OK
+Diamond Sword	Espada de Diamante	item.swordDiamond.name	OK
+Diamond Shovel	Pá de Diamante	item.shovelDiamond.name	OK
+Diamond Pickaxe	Picareta de Diamante	item.pickaxeDiamond.name	OK
+Diamond Axe	Machado de Diamante	item.hatchetDiamond.name	OK
+Stick	Graveto	item.stick.name	OK
+Bowl	Tigela	item.bowl.name	OK
+Mushroom Stew	Ensopado de Cogumelos	item.mushroomStew.name	OK
+Golden Sword	Espada de Ouro	item.swordGold.name	OK
+Golden Shovel	Pá de Ouro	item.shovelGold.name	OK
+Golden Pickaxe	Picareta de Ouro	item.pickaxeGold.name	OK
+Golden Axe	Machado de Ouro	item.hatchetGold.name	OK
+String	Linha	item.string.name	OK
+Feather	Pena	item.feather.name	OK
+Gunpowder	Pólvora	item.sulphur.name	OK
+Wooden Hoe	Enxada de Madeira	item.hoeWood.name	OK
+Stone Hoe	Enxada de Pedra	item.hoeStone.name	OK
+Iron Hoe	Enxada de Ferro	item.hoeIron.name	OK
+Diamond Hoe	Enxada de Diamante	item.hoeDiamond.name	OK
+Golden Hoe	Enxada de Ouro	item.hoeGold.name	OK
+Seeds	Sementes	item.seeds.name	OK
+Pumpkin Seeds	Sementes de Abóbora	item.seeds_pumpkin.name	OK
+Melon Seeds	Sementes de Melancia	item.seeds_melon.name	OK
+Wheat	Trigo	item.wheat.name	OK
+Bread	Pão	item.bread.name	OK
+Leather Cap	Capuz de Couro	item.helmetCloth.name	OK
+Leather Tunic	Túnica de Couro	item.chestplateCloth.name	OK
+Leather Pants	Calças de Couro	item.leggingsCloth.name	OK
+Leather Boots	Botas de Couro	item.bootsCloth.name	OK
+Chain Helmet	Coifa de Cota de Malha	item.helmetChain.name	OK
+Chain Chestplate	Peitoral de Cota de Malha	item.chestplateChain.name	OK
+Chain Leggings	Calças de Cota de Malha	item.leggingsChain.name	OK
+Chain Boots	Botas de Cota de Malha	item.bootsChain.name	OK
+Iron Helmet	Elmo de Ferro	item.helmetIron.name	OK
+Iron Chestplate	Peitoral de Ferro	item.chestplateIron.name	OK
+Iron Leggings	Calças de Ferro	item.leggingsIron.name	OK
+Iron Boots	Botas de Ferro	item.bootsIron.name	OK
+Diamond Helmet	Elmo de Diamante	item.helmetDiamond.name	OK
+Diamond Chestplate	Peitoral de Diamante	item.chestplateDiamond.name	OK
+Diamond Leggings	Calças de Diamante	item.leggingsDiamond.name	OK
+Diamond Boots	Botas de Diamante	item.bootsDiamond.name	OK
+Golden Helmet	Elmo de Ouro	item.helmetGold.name	OK
+Golden Chestplate	Peitoral de Ouro	item.chestplateGold.name	OK
+Golden Leggings	Calças de Ouro	item.leggingsGold.name	OK
+Golden boots	Botas de Ouro	item.bootsGold.name	OK
+Flint	Sílex	item.flint.name	OK
+Raw Porkchop	Carne de Porco Crua	item.porkchopRaw.name	OK
+Cooked Porkchop	Carne de Porco Assada	item.porkchopCooked.name	OK
+Raw Chicken	Frango Cru	item.chickenRaw.name	OK
+Cooked Chicken	Frango Assado	item.chickenCooked.name	OK
+Raw Beef	Bife Cru	item.beefRaw.name	OK
+Steak	Filé	item.beefCooked.name	OK
+Painting	Pintura	item.painting.name;entity.Painting.name	OK
+Golden Apple	Maçã Dourada	item.appleGold.name	OK
+Bucket	Balde	item.bucket.name	OK
+Water Bucket	Balde de Água	item.bucketWater.name	OK
+Lava bucket	Balde de Lava	item.bucketLava.name	OK
+Minecart	Carrinho	item.minecart.name;entity.Minecart.name	OK
+Saddle	Sela	item.saddle.name	OK
+Snowball	Bola de Neve	item.snowball.name;entity.Snowball.name	OK
+Boat	Bote	item.boat.name;entity.Boat.name	OK
+Leather	Couro	item.leather.name	OK
+Milk	Leite	item.milk.name	OK
+Brick	Tijolo	item.brick.name	OK
+Sugar Canes	Canas-de-Açúcar	item.reeds.name	OK
+Paper	Papel	item.paper.name	OK
+Book	Livro	item.book.name	OK
+Slimeball	Gosma de Slime	item.slimeball.name	OK
+Minecart with Chest	Carrinho com Baú	item.minecartChest.name	OK
+Minecart with Furnace	Carrinho com Fornalha	item.minecartFurnace.name	OK
+Egg	Ovo	item.egg.name	OK
+Compass	Bússola	item.compass.name	OK
+Fishing Rod	Vara de Pescar	item.fishingRod.name	OK
+Clock	Relógio	item.clock.name	OK
+Glowstone Dust	Pó de Pedra Luminosa	item.yellowDust.name	OK
+Raw Fish	Peixe Cru	item.fishRaw.name	OK
+Cooked Fish	Peixe Assado	item.fishCooked.name	OK
+Music Disc	Disco de Música	item.record.name	OK
+Bone	Osso	item.bone.name	OK
+Ink Sac	Bolsa de Tinta	item.dyePowder.black.name	OK
+Rose Red	Vermelho da Rosa	item.dyePowder.red.name	OK
+Cactus Green	Verde do Cacto	item.dyePowder.green.name	OK
+Cocoa Beans	Sementes de Cacau	item.dyePowder.brown.name	OK
+Lapis Lazuli	Lápis-Lazúli	item.dyePowder.blue.name	OK
+Purple Dye	Corante Lilás	item.dyePowder.purple.name	OK
+Cyan Dye	Corante Ciano	item.dyePowder.cyan.name	OK
+Light Gray Dye	Corante Cinza Claro	item.dyePowder.silver.name	OK
+Gray Dye	Corante Cinza	item.dyePowder.gray.name	OK
+Pink Dye	Corante Rosa	item.dyePowder.pink.name	OK
+Lime Dye	Corante Verde Limão	item.dyePowder.lime.name	OK
+Dandelion Yellow	Amarelo do Dente-de-Leão	item.dyePowder.yellow.name	OK
+Light Blue Dye	Corante Azul Claro	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Corante Magenta	item.dyePowder.magenta.name	OK
+Orange Dye	Corante Laranja	item.dyePowder.orange.name	OK
+Bone Meal	Farinha de Osso	item.dyePowder.white.name	OK
+Sugar	Açúcar	item.sugar.name	OK
+Redstone Repeater	Repetidor de Redstone	item.diode.name	OK
+Map	Mapa	item.map.name	OK
+Shears	Tesoura	item.shears.name	OK
+Rotten Flesh	Carne Podre	item.rottenFlesh.name	OK
+Ender Pearl	Pérola do End	item.enderPearl.name	OK
+Blaze Rod	Vara Incandescente	item.blazeRod.name	OK
+Ghast Tear	Lágrima de Ghast	item.ghastTear.name	OK
+Potion	Poção	item.potion.name	OK
+Water Bottle	Frasco com Água	item.emptyPotion.name	OK
+Gold Nugget	Pepita de Ouro	item.goldNugget.name	OK
+Glass Bottle	Frasco de Vidro	item.glassBottle.name	OK
+Spider Eye	Olho de Aranha	item.spiderEye.name	OK
+Fermented Spider Eye	Olho de Aranha Fermentado	item.fermentedSpiderEye.name	OK
+Blaze Powder	Pó de Blaze	item.blazePowder.name	OK
+Magma Cream	Creme de Magma	item.magmaCream.name	OK
+Brewing Stand	Suporte de Poções	item.brewingStand.name	OK
+Eye of Ender	Olho do End	item.eyeOfEnder.name	OK
+Glistering Melon	Melancia Reluzente	item.speckledMelon.name	OK
+Spawn	Invocar	item.monsterPlacer.name	OK
+Experience Orb	Orbe de Experiência	entity.XPOrb.name	OK
+arrow	Flecha	entity.Arrow.name	OK
+Mob	Criatura	entity.Mob.name	OK
+Monster	Monstro	entity.Monster.name	OK
+Skeleton	Esqueleto	entity.Skeleton.name	OK
+Spider	Aranha	entity.Spider.name	OK
+Giant	Gigante	entity.Giant.name	OK
+Zombie	Zumbi	entity.Zombie.name	OK
+Pig Zombie	Homem-porco Zumbi	entity.PigZombie.name	OK
+Silverfish	Traça	entity.Silverfish.name	OK
+Cave Spider	Aranha da Caverna	entity.CaveSpider.name	OK
+Magma Cube	Cubo de Magma	entity.LavaSlime.name	OK
+Mooshroom	Coguvaca	entity.MushroomCow.name	OK
+Villager	Aldeão	entity.Villager.name	OK
+Ender Dragon	Dragão do End	entity.EnderDragon.name	OK
+Pig	Porco	entity.Pig.name	OK
+Sheep	Ovelha	entity.Sheep.name	OK
+Cow	Vaca	entity.Cow.name	OK
+Chicken	Galinha	entity.Chicken.name	OK
+Squid	Lula	entity.Squid.name	OK
+Wolf	Lobo	entity.Wolf.name	OK
+Block of TNT	Bloco de Dinamite	entity.PrimedTnt.name	OK
+Falling Block	Bloco em Queda	entity.FallingSand.name	OK
+unknown	desconhecido	entity.generic.name	OK
+%1$s went up in flames	%1$s pegou fogo	death.inFire	OK
+%1$s burned to death	%1$s queimou até a morte	death.onFire	OK
+%1$s tried to swim in lava	%1$s tentou nadar na lava	death.lava	OK
+%1$s suffocated in a wall	%1$s se sufocou em uma parede	death.inWall	OK
+%1$s drowned	%1$s se afogou	death.drown	OK
+%1$s starved to death	%1$s morreu de fome	death.starve	OK
+%1$s was pricked to death	%1$s foi espetado até morrer	death.cactus	OK
+%1$s hit the ground too hard	%1$s caiu no chão com muita força	death.fall	OK
+%1$s fell out of the world	%1$s caiu do mundo	death.outOfWorld	OK
+%1$s died	%1$s morreu	death.generic	OK
+%1$s blew up	%1$s explodiu	death.explosion	OK
+%1$s was killed by magic	%1$s foi morto por magia	death.magic	OK
+%1$s was slain by %2$s	%1$s foi executado por %2$s | %1$s foi morto por %2$s	death.mob;death.player	AMBIGUOUS
+%1$s was shot by %2$s	%1$s foi atingido por %2$s	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s foi queimado por %2$s	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s foi agredido por %2$s	death.thrown	OK
+%1$s was killed by %2$s	%1$s foi morto por %2$s	death.indirectMagic	OK
+Respawn	Renascer	deathScreen.respawn	OK
+Delete world	Apagar o mundo	deathScreen.deleteWorld	OK
+Title screen	Menu principal	deathScreen.titleScreen	OK
+Score	Pontuação	deathScreen.score	OK
+Game over!	Fim do jogo!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	Você não pode renascer no modo Hardcore!	deathScreen.hardcoreInfo	OK
+You died!	Você morreu!	deathScreen.title	OK
+No Effects	Sem Efeitos	potion.empty	OK
+Speed	Velocidade	potion.moveSpeed	OK
+Slowness	Lentidão	potion.moveSlowdown	OK
+Haste	Pressa	potion.digSpeed	OK
+Mining Fatigue	Cansaço	potion.digSlowDown	OK
+Strength	Força	potion.damageBoost	OK
+Weakness	Fraqueza	potion.weakness	OK
+Instant Health	Vida Instantânea	potion.heal	OK
+Instant Damage	Dano Instantâneo	potion.harm	OK
+Jump Boost	Super Pulo	potion.jump	OK
+Nausea	Náusea	potion.confusion	OK
+Regeneration	Regeneração	potion.regeneration	OK
+Resistance	Resistência	potion.resistance	OK
+Fire Resistance	Resistência ao Fogo	potion.fireResistance	OK
+Water Breathing	Respiração Aquática	potion.waterBreathing	OK
+Invisibility	Invisibilidade	potion.invisibility	OK
+Blindness	Cegueira	potion.blindness	OK
+Night Vision	Visão Noturna	potion.nightVision	OK
+Hunger	Fome	potion.hunger	OK
+Poison	Veneno	potion.poison	OK
+Potion of Swiftness	Poção da Agilidade	potion.moveSpeed.postfix	OK
+Potion of Slowness	Poção da Lentidão	potion.moveSlowdown.postfix	OK
+Potion of Haste	Poção da Pressa	potion.digSpeed.postfix	OK
+Potion of Dullness	Poção da Lerdeza	potion.digSlowDown.postfix	OK
+Potion of Strength	Poção da Força	potion.damageBoost.postfix	OK
+Potion of Weakness	Poção da Fraqueza	potion.weakness.postfix	OK
+Potion of Healing	Poção de Cura	potion.heal.postfix	OK
+Potion of Harming	Poção de Dano	potion.harm.postfix	OK
+Potion of Leaping	Poção do Pulo	potion.jump.postfix	OK
+Potion of Nausea	Poção de Náusea	potion.confusion.postfix	OK
+Potion of Regeneration	Poção da Regeneração	potion.regeneration.postfix	OK
+Potion of Resistance	Poção de Resistência	potion.resistance.postfix	OK
+Potion of Fire Resistance	Poção de Resistência ao Fogo	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Poção de Respiração Aquática	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Poção da Invisibilidade	potion.invisibility.postfix	OK
+Potion of Blindness	Poção da Cegueira	potion.blindness.postfix	OK
+Potion of Night Vision	Poção da Visão Noturna	potion.nightVision.postfix	OK
+Potion of Hunger	Poção da Fome	potion.hunger.postfix	OK
+Potion of Poison	Poção Venenosa	potion.poison.postfix	OK
+Splash	Arremessável	potion.prefix.grenade	OK
+Mundane	Mundana	potion.prefix.mundane	OK
+Uninteresting	Desinteressante	potion.prefix.uninteresting	OK
+Bland	Branda	potion.prefix.bland	OK
+Clear	Limpa	potion.prefix.clear	OK
+Milky	Leitosa	potion.prefix.milky	OK
+Diffuse	Difusa	potion.prefix.diffuse	OK
+Artless	Simplória	potion.prefix.artless	OK
+Thin	Leve	potion.prefix.thin	OK
+Awkward	Estranha	potion.prefix.awkward	OK
+Flat	Insossa	potion.prefix.flat	OK
+Bulky	Robusta	potion.prefix.bulky	OK
+Bungling	Mal-feita	potion.prefix.bungling	OK
+Buttered	Amanteigada	potion.prefix.buttered	OK
+Smooth	Suave	potion.prefix.smooth	OK
+Debonair	Jovial	potion.prefix.debonair	OK
+Thick	Espessa	potion.prefix.thick	OK
+Elegant	Elegante	potion.prefix.elegant	OK
+Charming	Charmosa	potion.prefix.charming	OK
+Dashing	Espirituosa	potion.prefix.dashing	OK
+Refined	Refinada	potion.prefix.refined	OK
+Sparkling	Brilhante	potion.prefix.sparkling	OK
+Potent	Potente	potion.prefix.potent	OK
+Foul	Terrível	potion.prefix.foul	OK
+Odorless	Inodora	potion.prefix.odorless	OK
+Rank	Fétida	potion.prefix.rank	OK
+Harsh	Severa	potion.prefix.harsh	OK
+Acrid	Pungente	potion.prefix.acrid	OK
+Gross	Nojenta	potion.prefix.gross	OK
+Stinky	Fedida	potion.prefix.stinky	OK
+Sharpness	Afiação	enchantment.damage.all	OK
+Smite	Julgamento	enchantment.damage.undead	OK
+Bane of Arthropods	Ruína dos Artrópodes	enchantment.damage.arthropods	OK
+Knockback	Repulsão	enchantment.knockback	OK
+Fire Aspect	Aspecto Flamejante	enchantment.fire	OK
+Protection	Proteção	enchantment.protect.all	OK
+Fire Protection	Proteção Contra Fogo	enchantment.protect.fire	OK
+Feather Falling	Peso Pena	enchantment.protect.fall	OK
+Blast Protection	Proteção Contra Explosões	enchantment.protect.explosion	OK
+Projectile Protection	Proteção Contra Projéteis	enchantment.protect.projectile	OK
+Respiration	Respiração	enchantment.oxygen	OK
+Aqua Affinity	Afinidade Aquática	enchantment.waterWorker	OK
+Efficiency	Eficiência	enchantment.digging	OK
+Silk Touch	Toque Suave	enchantment.untouching	OK
+Unbreaking	Inquebrável	enchantment.durability	OK
+Looting	Pilhagem	enchantment.lootBonus	OK
+Fortune	Fortuna	enchantment.lootBonusDigger	OK
+Power	Força	enchantment.arrowDamage	OK
+Flame	Chama	enchantment.arrowFire	OK
+Punch	Impacto	enchantment.arrowKnockback	OK
+Infinity	Infinidade	enchantment.arrowInfinite	OK
+Achievements	Conquistas	gui.achievements	OK
+Statistics	Estatísticas	gui.stats	OK
+General	Gerais	stat.generalButton	OK
+Blocks	Blocos	stat.blocksButton	OK
+Items	Itens	stat.itemsButton	OK
+Times Used	Vezes Usado	stat.used	OK
+Times Mined	Vezes Minerado	stat.mined	OK
+Times Depleted	Vezes Destruído	stat.depleted	OK
+Times Crafted	Vezes Fabricado	stat.crafted	OK
+Times played	Vezes Jogadas	stat.startGame	OK
+Worlds played	Mundos criados	stat.createWorld	OK
+Saves loaded	Jogos Carregados	stat.loadWorld	OK
+Multiplayer joins	Entradas no Multiplayer	stat.joinMultiplayer	OK
+Games quit	Jogos Encerrados	stat.leaveGame	OK
+Minutes Played	Minutos Jogados	stat.playOneMinute	OK
+Distance Walked	Distância Caminhada	stat.walkOneCm	OK
+Distance Fallen	Distância em Queda	stat.fallOneCm	OK
+Distance Swum	Distância Nadada	stat.swimOneCm	OK
+Distance Flown	Distância em Voo	stat.flyOneCm	OK
+Distance Climbed	Distância Escalada	stat.climbOneCm	OK
+Distance Dove	Distância Mergulhada	stat.diveOneCm	OK
+Distance by Minecart	Distância à Carrinho	stat.minecartOneCm	OK
+Distance by Boat	Distância à Bote	stat.boatOneCm	OK
+Distance by Pig	Distância à Porco	stat.pigOneCm	OK
+Jumps	Pulos	stat.jump	OK
+Items Dropped	Itens Soltos	stat.drop	OK
+Damage Dealt	Dano Causado	stat.damageDealt	OK
+Damage Taken	Dano Sofrido	stat.damageTaken	OK
+Number of Deaths	Número de Mortes	stat.deaths	OK
+Mob Kills	Criaturas Mortas	stat.mobKills	OK
+Player Kills	Jogadores Mortos	stat.playerKills	OK
+Fish Caught	Peixes Fisgados	stat.fishCaught	OK
+%1$s Mined	%1$s Minerado	stat.mineBlock	OK
+%1$s Crafted	%1$s Fabricado	stat.craftItem	OK
+%1$s Used	%1$s Usado	stat.useItem	OK
+%1$s Depleted	%1$s Esgotado	stat.breakItem	OK
+Achievement get!	Conquista realizada!	achievement.get	OK
+Taken!	Realizado!	achievement.taken	OK
+Requires '%1$s'	Requer '%1$s'	achievement.requires	OK
+Taking Inventory	Fazendo Logística	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Pressione '%1$s' para abrir seu inventário	achievement.openInventory.desc	OK
+Getting Wood	Pegando Madeira	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Soque uma árvore até que um bloco de madeira se solte	achievement.mineWood.desc	OK
+Benchmarking	Construindo	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Fabrique uma bancada de trabalho com quatro blocos de tábuas	achievement.buildWorkBench.desc	OK
+Time to Mine!	Hora de Minerar!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Use tábuas e gravetos para fazer uma picareta	achievement.buildPickaxe.desc	OK
+Hot Topic	Assunto Quente	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Construa uma fornalha com oito pedregulhos	achievement.buildFurnace.desc	OK
+Acquire Hardware	Adquira Equipamento	achievement.acquireIron	OK
+Smelt an iron ingot	Funda uma barra de ferro	achievement.acquireIron.desc	OK
+Time to Farm!	Hora de Plantar!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Use tábuas e gravetos para fazer uma enxada	achievement.buildHoe.desc	OK
+Bake Bread	Assar Pão	achievement.makeBread	OK
+Turn wheat into bread	Transforme Trigo em Pão	achievement.makeBread.desc	OK
+The Lie	A Mentira	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Trigo, açúcar, leite e ovos!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Conseguindo uma Melhoria	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Construa uma picareta melhor	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Peixe Delicioso	achievement.cookFish	OK
+Catch and cook fish!	Fisgue e cozinhe um peixe!	achievement.cookFish.desc	OK
+On A Rail	Nos Trilhos	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Ande de carrinho por pelo menos 1 km de onde você começou	achievement.onARail.desc	OK
+Time to Strike!	Hora de Atacar!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Use tábuas e gravetos para fazer uma espada	achievement.buildSword.desc	OK
+Monster Hunter	Caçador de Monstros	achievement.killEnemy	OK
+Attack and destroy a monster	Ataque e destrua um monstro	achievement.killEnemy.desc	OK
+Cow Tipper	Tombador de Vacas	achievement.killCow	OK
+Harvest some leather	Adquira couro	achievement.killCow.desc	OK
+When Pigs Fly	Quando os Porcos Voarem	achievement.flyPig	OK
+Fly a pig off a cliff	Voe com um porco montanha abaixo	achievement.flyPig.desc	OK
+Sniper Duel	Duelo de Snipers	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Mate um esqueleto com uma flecha a uma distância maior que 50 metros	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	DIAMANTES!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Adquira diamantes com suas ferramentas de ferro	achievement.diamonds.desc	OK
+We Need to Go Deeper	Precisamos Ir Mais Fundo	achievement.portal	OK
+Build a portal to the Nether	Construa um portal para o Nether	achievement.portal.desc	OK
+Return to Sender	Retornar ao Remetente	achievement.ghast	OK
+Destroy a Ghast with a fireball	Destrua um Ghast com uma bola de fogo	achievement.ghast.desc	OK
+Into Fire	Em Chamas	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Extraia uma vara de um Blaze	achievement.blazeRod.desc	OK
+Local Brewery	Boticário Local	achievement.potion	OK
+Brew a potion	Faça uma poção	achievement.potion.desc	OK
+The End?	O Fim?	achievement.theEnd	OK
+Locate the End	Localize o End	achievement.theEnd.desc	OK
+The End.	O Fim.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Derrote o Dragão do End	achievement.theEnd2.desc	OK
+Enchanter	Encantador	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Use um livro, obsidiana e diamantes para construir um altar de encantamentos	achievement.enchantments.desc	OK
+Overkill	Matança	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	Cause nove corações de dano em um único ataque	achievement.overkill.desc	OK
+Librarian	Bibliotecário	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Construa algumas estantes para melhorar seu altar de encantamentos	achievement.bookcase.desc	OK
+Mods and Texture Packs	Pacotes de Textura	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK

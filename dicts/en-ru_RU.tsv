@@ -1,0 +1,677 @@
+en_value	target	src_keys	class
+English	Русский	language.name	OK
+US	Россия	language.region	OK
+en_US	rus_RU	language.code	OK
+Done	Готово	gui.done;addServer.add	OK
+Cancel	Отмена	gui.cancel	OK
+Back to title screen	К списку серверов	gui.toMenu	OK
+Up	Вверх	gui.up	OK
+Down	Вниз	gui.down	OK
+Yes	Да	gui.yes	OK
+No	Нет	gui.no	OK
+Singleplayer	Одиночная игра	menu.singleplayer	OK
+Multiplayer	Сетевая игра	menu.multiplayer	OK
+Texture Packs	Текстуры	menu.mods	OK
+Options...	Настройки...	menu.options	OK
+Quit Game	Выйти из игры	menu.quit	OK
+Save and Quit to Title	Сохранить и выйти	menu.returnToMenu	OK
+Disconnect	Отключиться	menu.disconnect	OK
+Back to Game	Вернуться к игре	menu.returnToGame	OK
+Switching level	Смена миров	menu.switchingLevel	OK
+Generating level	Создание мира	menu.generatingLevel	OK
+Loading level	Загрузка мира	menu.loadingLevel	OK
+Building terrain	Генерация ландшафта	menu.generatingTerrain	OK
+Simulating the world for a bit	Симуляция...	menu.simulating	OK
+Respawning	Возрождение	menu.respawning	OK
+Select World	Выбор мира	selectWorld.title	OK
+empty	пусто	selectWorld.empty;selectServer.empty	OK
+World	Мир	selectWorld.world	OK
+Play Selected World	Играть в выбранном мире	selectWorld.select	OK
+Create New World	Создать новый мир	selectWorld.create	OK
+Play New Demo World	Демонстрационная игра	selectWorld.createDemo	OK
+Delete	Удалить	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Переименовать	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Вы действительно хотите удалить этот мир?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	«%s» будет удалён навсегда! (Безвозвратно!)	selectWorld.deleteWarning;selectServer.deleteWarning	PLACEHOLDER-MISMATCH
+Rename World	Переименовать мир	selectWorld.renameTitle	OK
+Must be converted!	Требуется конвертация!	selectWorld.conversion	OK
+World Name	Название мира	selectWorld.enterName	OK
+Will be saved in:	Будет сохранён как:	selectWorld.resultFolder	OK
+Seed for the World Generator	Ключ для генератора мира	selectWorld.enterSeed	OK
+Leave blank for a random seed	Оставьте пустым для случайного значения	selectWorld.seedInfo	OK
+Survival Mode	Режим выживания	gameMode.survival	OK
+Creative Mode	Творческий режим	gameMode.creative	OK
+Hardcore Mode!	Хардкор	gameMode.hardcore	OK
+Your game mode has been changed	Ваш режим игры изменён на %s	gameMode.changed	PLACEHOLDER-MISMATCH
+Game Mode:	Режим игры	selectWorld.gameMode	OK
+Survival	Выживание	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Ищите ресурсы, мастерите, поднимайте свой	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	уровень, следите за здоровьем и голодом	selectWorld.gameMode.survival.line2	OK
+Creative	Творческий	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Неограниченные ресурсы, возможность полёта и	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	мгновенное разрушение блоков	selectWorld.gameMode.creative.line2	OK
+Hardcore	Хардкор	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	То же, что и режим выживания, но с наибольшей	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	сложностью и только одной жизнью	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Настройки мира...	selectWorld.moreWorldOptions	OK
+Generate Structures:	Генерация строений	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Деревни, клады и т. п.	selectWorld.mapFeatures.info	OK
+World Type:	Тип мира	selectWorld.mapType	OK
+Normal	Нормальная | Нормально | Нормальный | Обычный	selectWorld.mapType.normal;options.fov.min;options.renderDistance.normal;options.difficulty.normal;options.guiScale.normal	AMBIGUOUS
+Hardcore:	Хардкор:	selectWorld.hardcoreMode	OK
+World is deleted upon death	Мир удаляется после смерти	selectWorld.hardcoreMode.info	OK
+Default	По умолчанию	generator.default	OK
+Superflat	Суперплоскость	generator.flat	OK
+Select Server	Выбор сервера	selectServer.title	OK
+Join Server	Подключиться	selectServer.select	OK
+Direct Connect	По адресу	selectServer.direct	OK
+Edit	Настроить	selectServer.edit	OK
+Add server	Добавить	selectServer.add	OK
+Minecraft Server	Сервер Minecraft	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Вы действительно хотите удалить этот сервер?	selectServer.deleteQuestion	OK
+Refresh	Обновить	selectServer.refresh	OK
+Edit Server Info	Информация о сервере	addServer.title	OK
+Server Name	Название сервера	addServer.enterName	OK
+Server Address	Адрес сервера	addServer.enterIp	OK
+Play Multiplayer	Сетевая игра	multiplayer.title	OK
+Connect	Подключиться	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Сетевой режим Minecraft еще не доработан, но	multiplayer.info1	OK
+is some buggy early testing going on.	мы работаем над этим.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Введите IP-адрес сервера для подключения:	multiplayer.ipinfo	OK
+Downloading terrain	Загрузка территории...	multiplayer.downloadingTerrain	OK
+Leave Bed	Встать с кровати	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Демонстрация закончится через 5 игровых дней. Проявите себя!	demo.day.1	OK
+Day Two	День второй	demo.day.2	OK
+Day Three	День третий	demo.day.3	OK
+Day Four	День четвёртый	demo.day.4	OK
+This is your last day!	Это последний день!	demo.day.5	OK
+Your time is almost up!	Ваше время почти вышло!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Пятый день завершён. Нажмите %s, чтобы сохранить скриншот своего творения.	demo.day.6	PLACEHOLDER-MISMATCH
+The demo time has expired, buy the game to continue or start a new world!	Время демонстрации вышло. Чтобы продолжить играть, купите игру или создайте новый мир!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Используйте %1$s, %2$s, %3$s, %4$s и мышь для передвижения	demo.help.movement	OK
+Jump by pressing %1$s	Для прыжка нажимайте %1$s	demo.help.jump	OK
+Use %1$s to open your inventory	Используйте %1$s для просмотра инвентаря	demo.help.inventory	OK
+Connecting to the server...	Подключение к серверу...	connect.connecting	OK
+Logging in...	Выполняется вход...	connect.authorizing	OK
+Failed to connect to the server	Не удалось подключиться к серверу	connect.failed	OK
+Disconnected by Server	Отключён сервером	disconnect.disconnected	OK
+Connection Lost	Соединение потеряно	disconnect.lost	OK
+Was kicked from the game	Вас выгнали с сервера	disconnect.kicked	OK
+Timed out	Превышено время ожидания	disconnect.timeout	OK
+Connection closed	Соединение прервано	disconnect.closed	OK
+Failed to login	Ошибка входа	disconnect.loginFailed	OK
+Failed to login: %s	Ошибка входа: %s	disconnect.loginFailedInfo	OK
+Quitting	Выход	disconnect.quitting	OK
+End of stream	Конец потока	disconnect.endOfStream	OK
+Buffer overflow	Переполнение буфера	disconnect.overflow	OK
+OFF	Выкл	options.off	OK
+ON	Вкл	options.on	OK
+Options	Настройки	options.title	OK
+Controls...	Управление...	options.controls	OK
+Video Settings...	Настройки графики...	options.video	OK
+Language...	Язык...	options.language	OK
+Language translations may not be 100% accurate	Переводы могут содержать ошибки.	options.languageWarning	OK
+Video Settings	Настройки графики	options.videoTitle	OK
+Music	Музыка	options.music	OK
+Sound	Звуки	options.sound	OK
+Invert Mouse	Инверсия мыши	options.invertMouse	OK
+FOV	Поле зрения	options.fov	OK
+Quake Pro	Quake-про	options.fov.max	OK
+Brightness	Яркость	options.gamma	OK
+Moody	Тускло	options.gamma.min	OK
+Bright	Ярко	options.gamma.max	OK
+Sensitivity	Чувствительность	options.sensitivity	OK
+*yawn*	не засни...	options.sensitivity.min	OK
+HYPERSPEED!!!	СКОРОСТЬ!	options.sensitivity.max	OK
+Render Distance	Прорисовка	options.renderDistance	OK
+Tiny	Очень близко	options.renderDistance.tiny	OK
+Short	Малая	options.renderDistance.short	OK
+Far	Дальняя	options.renderDistance.far	OK
+View Bobbing	Покачивание камеры	options.viewBobbing	OK
+Smooth Lighting	Мягкое освещение	options.ao	OK
+3D Anaglyph	3D анаглиф	options.anaglyph	OK
+Performance	Частота кадров	options.framerateLimit	OK
+Difficulty	Сложность	options.difficulty	OK
+Peaceful	Мирная	options.difficulty.peaceful	OK
+Easy	Лёгкая	options.difficulty.easy	OK
+Hard	Сложная	options.difficulty.hard	OK
+Graphics	Графика	options.graphics	OK
+Fancy	Детально | Красивое	options.graphics.fancy;potion.prefix.fancy	AMBIGUOUS
+Fast	Быстро	options.graphics.fast	OK
+GUI Scale	Интерфейс	options.guiScale	OK
+Auto	Авто	options.guiScale.auto	OK
+Small	Мелкий	options.guiScale.small	OK
+Large	Крупный	options.guiScale.large	OK
+Advanced OpenGL	Расширенный OpenGL	options.advancedOpengl	OK
+Clouds	Облака	options.renderClouds	OK
+A 64 bit Java installation is recommended	Для максимальной дальности прорисовки	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	рекомендуется 64-битная версия Java (у Вас 32-битная)	options.farWarning2	OK
+Particles	Частицы	options.particles	OK
+All	Все	options.particles.all	OK
+Decreased	Меньше	options.particles.decreased	OK
+Minimal	Минимум	options.particles.minimal	OK
+Max FPS	Максимум FPS	performance.max	OK
+Balanced	Сбалансированный	performance.balanced	OK
+Power saver	Энергосбережение	performance.powersaver	OK
+Controls	Управление	controls.title	OK
+Forward	Вперёд	key.forward	OK
+Left	Влево	key.left	OK
+Back	Назад	key.back	OK
+Right	Вправо	key.right	OK
+Jump	Прыжок	key.jump	OK
+Inventory	Открыть/закрыть инвентарь	key.inventory	OK
+Drop	Выбросить предмет	key.drop	OK
+Chat	Открыть чат	key.chat	OK
+Toggle Fog	Туман	key.fog	OK
+Sneak	Красться	key.sneak	OK
+List Players	Список игроков	key.playerlist	OK
+Attack	Атаковать/Разрушить	key.attack	OK
+Use Item	Использовать/Установить	key.use	OK
+Pick Block	Выбор блока	key.pickItem	OK
+Button %1$s	Кнопка %1$s	key.mouseButton	OK
+Open texture pack folder	Открыть папку с текстурами	texturePack.openFolder	OK
+Select Texture Pack	Выбрать текстуры	texturePack.title	OK
+(Place texture pack files here)	(Поместите сюда архив с текстурами)	texturePack.folderInfo	OK
+Stone	Камень	tile.stone.name	OK
+Grass Block	Дёрн	tile.grass.name	OK
+Dirt	Земля	tile.dirt.name	OK
+Cobblestone	Булыжник	tile.stonebrick.name	OK
+Wooden Planks	Доски	tile.wood.name	OK
+Sapling	Саженец	tile.sapling.name	OK
+Dead Bush	Мёртвый куст	tile.deadbush.name	OK
+Bedrock	Бедрок	tile.bedrock.name	OK
+Water	Вода	tile.water.name	OK
+Lava	Лава	tile.lava.name	OK
+Sand	Песок	tile.sand.name	OK
+Sandstone	Песчаник	tile.sandStone.name	OK
+Gravel	Гравий	tile.gravel.name	OK
+Gold Ore	Золотая руда	tile.oreGold.name	OK
+Iron Ore	Железная руда	tile.oreIron.name	OK
+Coal Ore	Каменный уголь	tile.oreCoal.name	OK
+Wood	Дерево	tile.log.name	OK
+Leaves	Листья	tile.leaves.name;item.leaves.name	OK
+Grass	Трава	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Куст	tile.tallgrass.shrub.name	OK
+Fern	Папоротник	tile.tallgrass.fern.name	OK
+Sponge	Губка	tile.sponge.name	OK
+Glass	Стекло	tile.glass.name	OK
+Glass Pane	Стеклянная панель	tile.thinGlass.name	OK
+Wool	Белая шерсть | Шерсть	tile.cloth.name;tile.cloth.white.name	AMBIGUOUS
+Flower	Цветок	tile.flower.name	OK
+Rose	Роза	tile.rose.name	OK
+Mushroom	Гриб	tile.mushroom.name	OK
+Block of Gold	Золотой блок	tile.blockGold.name	OK
+Block of Iron	Железный блок	tile.blockIron.name	OK
+Stone Slab	Каменная плита	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Песчаниковая плита	tile.stoneSlab.sand.name	OK
+Wooden Slab	Деревянная плита	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Булыжная плита	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Кирпичная плита	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Плита из каменных кирпичей	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Кирпичи	tile.brick.name	OK
+TNT	Динамит	tile.tnt.name	OK
+Bookshelf	Книжная полка	tile.bookshelf.name	OK
+Moss Stone	Замшелый булыжник	tile.stoneMoss.name	OK
+Obsidian	Обсидиан	tile.obsidian.name	OK
+Torch	Факел	tile.torch.name	OK
+Fire	Огонь	tile.fire.name	OK
+Monster Spawner	Рассадник монстров	tile.mobSpawner.name	OK
+Wooden Stairs	Дубовые ступеньки	tile.stairsWood.name	OK
+Chest	Сундук	tile.chest.name	OK
+Redstone Dust	Редстоун	tile.redstoneDust.name	OK
+Diamond Ore	Алмазная руда	tile.oreDiamond.name	OK
+Block of Diamond	Алмазный блок	tile.blockDiamond.name	OK
+Crafting Table	Верстак	tile.workbench.name	OK
+Crops	Всходы	tile.crops.name	OK
+Farmland	Пашня	tile.farmland.name	OK
+Furnace	Печь	tile.furnace.name	OK
+Sign	Табличка	tile.sign.name;item.sign.name	OK
+Wooden Door	Деревянная дверь	tile.doorWood.name;item.doorWood.name	OK
+Ladder	Лестница	tile.ladder.name	OK
+Rail	Рельсы	tile.rail.name	OK
+Powered Rail	Энергорельсы	tile.goldenRail.name	OK
+Detector Rail	Рельсы с датчиком	tile.detectorRail.name	OK
+Stone Stairs	Булыжные ступеньки	tile.stairsStone.name	OK
+Lever	Рычаг	tile.lever.name	OK
+Pressure Plate	Нажимная плита	tile.pressurePlate.name	OK
+Iron Door	Железная дверь	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Редстоуновая руда	tile.oreRedstone.name	OK
+Redstone Torch	Редстоуновый факел	tile.notGate.name	OK
+Button	Кнопка	tile.button.name	OK
+Snow	Снег	tile.snow.name	OK
+Ice	Лёд	tile.ice.name	OK
+Cactus	Кактус	tile.cactus.name	OK
+Clay	Глина	tile.clay.name;item.clay.name	OK
+Sugar cane	Сахарный тростник	tile.reeds.name	OK
+Jukebox	Проигрыватель	tile.jukebox.name	OK
+Fence	Дубовый забор	tile.fence.name	OK
+Fence Gate	Дубовая калитка	tile.fenceGate.name	OK
+Pumpkin	Тыква	tile.pumpkin.name	OK
+Jack 'o' Lantern	Светильник Джека	tile.litpumpkin.name	OK
+Netherrack	Незерит	tile.hellrock.name	OK
+Soul Sand	Песок душ	tile.hellsand.name	OK
+Glowstone	Светокамень	tile.lightgem.name	OK
+Portal	Портал	tile.portal.name	OK
+Black Wool	Чёрная шерсть	tile.cloth.black.name	OK
+Red Wool	Красная шерсть	tile.cloth.red.name	OK
+Green Wool	Зелёная шерсть	tile.cloth.green.name	OK
+Brown Wool	Коричневая шерсть	tile.cloth.brown.name	OK
+Blue Wool	Синяя шерсть	tile.cloth.blue.name	OK
+Purple Wool	Фиолетовая шерсть	tile.cloth.purple.name	OK
+Cyan Wool	Бирюзовая шерсть	tile.cloth.cyan.name	OK
+Light Gray Wool	Светло-серая шерсть	tile.cloth.silver.name	OK
+Gray Wool	Серая шерсть	tile.cloth.gray.name	OK
+Pink Wool	Розовая шерсть	tile.cloth.pink.name	OK
+Lime Wool	Лаймовая шерсть	tile.cloth.lime.name	OK
+Yellow Wool	Жёлтая шерсть	tile.cloth.yellow.name	OK
+Light Blue Wool	Голубая шерсть	tile.cloth.lightBlue.name	OK
+Magenta Wool	Пурпурная шерсть	tile.cloth.magenta.name	OK
+Orange Wool	Оранжевая шерсть	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Лазуритовая руда	tile.oreLapis.name	OK
+Lapis Lazuli Block	Лазуритовый блок	tile.blockLapis.name	OK
+Dispenser	Раздатчик	tile.dispenser.name	OK
+Note Block	Нотный блок	tile.musicBlock.name	OK
+Cake	Торт	tile.cake.name;item.cake.name	OK
+Bed	Кровать	tile.bed.name;item.bed.name	OK
+This bed is occupied	Эта кровать занята	tile.bed.occupied	OK
+You can only sleep at night	Спать можно только ночью	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Вы не можете уснуть, пока рядом есть монстры	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Ваша кровать пропала или доступ к ней затруднён	tile.bed.notValid	OK
+Locked chest	Запертый сундук	tile.lockedchest.name	OK
+Trapdoor	Люк	tile.trapdoor.name	OK
+Cobweb	Паутина	tile.web.name	OK
+Stone Bricks	Каменные кирпичи	tile.stonebricksmooth.name	OK
+Piston	Поршень	tile.pistonBase.name	OK
+Sticky Piston	Липкий поршень	tile.pistonStickyBase.name	OK
+Iron Bars	Железные прутья	tile.fenceIron.name	OK
+Melon	Арбуз	tile.melon.name;item.melon.name	OK
+Brick Stairs	Кирпичные ступеньки	tile.stairsBrick.name	OK
+Stone Brick Stairs	Ступеньки из каменного кирпича	tile.stairsStoneBrickSmooth.name	OK
+Vines	Лоза	tile.vine.name	OK
+Nether Brick	Незеритовый кирпич	tile.netherBrick.name	OK
+Nether Brick Fence	Незеритовый забор	tile.netherFence.name	OK
+Nether Brick Stairs	Незеритовые ступеньки	tile.stairsNetherBrick.name	OK
+Nether Wart	Нарост из Незера	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Котёл	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Чародейский стол	tile.enchantmentTable.name	OK
+End Stone	Эндерняк	tile.whiteStone.name	OK
+Mycelium	Мицелий	tile.mycel.name	OK
+Lily Pad	Кувшинка	tile.waterlily.name	OK
+Dragon Egg	Яйцо дракона	tile.dragonEgg.name	OK
+Iron Shovel	Железная лопата	item.shovelIron.name	OK
+Iron Pickaxe	Железная кирка	item.pickaxeIron.name	OK
+Iron Axe	Железный топор	item.hatchetIron.name	OK
+Flint and Steel	Огниво	item.flintAndSteel.name	OK
+Apple	Яблоко	item.apple.name	OK
+Cookie	Печенье	item.cookie.name	OK
+Bow	Лук	item.bow.name	OK
+Arrow	Стрела	item.arrow.name	OK
+Coal	Уголь	item.coal.name	OK
+Charcoal	Древесный уголь	item.charcoal.name	OK
+Diamond	Изумруд	item.emerald.name	OK
+Iron Ingot	Железный слиток	item.ingotIron.name	OK
+Gold Ingot	Золотой слиток	item.ingotGold.name	OK
+Iron Sword	Железный меч	item.swordIron.name	OK
+Wooden Sword	Деревянный меч	item.swordWood.name	OK
+Wooden Shovel	Деревянная лопата	item.shovelWood.name	OK
+Wooden Pickaxe	Деревянная кирка	item.pickaxeWood.name	OK
+Wooden Axe	Деревянный топор	item.hatchetWood.name	OK
+Stone Sword	Каменный меч	item.swordStone.name	OK
+Stone Shovel	Каменная лопата	item.shovelStone.name	OK
+Stone Pickaxe	Каменная кирка	item.pickaxeStone.name	OK
+Stone Axe	Каменный топор	item.hatchetStone.name	OK
+Diamond Sword	Алмазный меч	item.swordDiamond.name	OK
+Diamond Shovel	Алмазная лопата	item.shovelDiamond.name	OK
+Diamond Pickaxe	Алмазная кирка	item.pickaxeDiamond.name	OK
+Diamond Axe	Алмазный топор	item.hatchetDiamond.name	OK
+Stick	Палка	item.stick.name	OK
+Bowl	Миска	item.bowl.name	OK
+Mushroom Stew	Тушёные грибы	item.mushroomStew.name	OK
+Golden Sword	Золотой меч	item.swordGold.name	OK
+Golden Shovel	Золотая лопата	item.shovelGold.name	OK
+Golden Pickaxe	Золотая кирка	item.pickaxeGold.name	OK
+Golden Axe	Золотой топор	item.hatchetGold.name	OK
+String	Нить	item.string.name	OK
+Feather	Перо	item.feather.name	OK
+Gunpowder	Порох	item.sulphur.name	OK
+Wooden Hoe	Деревянная мотыга	item.hoeWood.name	OK
+Stone Hoe	Каменная мотыга	item.hoeStone.name	OK
+Iron Hoe	Железная мотыга	item.hoeIron.name	OK
+Diamond Hoe	Алмазная мотыга	item.hoeDiamond.name	OK
+Golden Hoe	Золотая мотыга	item.hoeGold.name	OK
+Seeds	Семена пшеницы	item.seeds.name	OK
+Pumpkin Seeds	Семена тыквы	item.seeds_pumpkin.name	OK
+Melon Seeds	Семена арбуза	item.seeds_melon.name	OK
+Wheat	Пшеница	item.wheat.name	OK
+Bread	Хлеб	item.bread.name	OK
+Leather Cap	Кожаный шлем	item.helmetCloth.name	OK
+Leather Tunic	Кожаная куртка	item.chestplateCloth.name	OK
+Leather Pants	Кожаные штаны	item.leggingsCloth.name	OK
+Leather Boots	Кожаные ботинки	item.bootsCloth.name	OK
+Chain Helmet	Койф	item.helmetChain.name	OK
+Chain Chestplate	Кольчуга	item.chestplateChain.name	OK
+Chain Leggings	Кольчужные поножи	item.leggingsChain.name	OK
+Chain Boots	Кольчужные ботинки	item.bootsChain.name	OK
+Iron Helmet	Железный шлем	item.helmetIron.name	OK
+Iron Chestplate	Железный нагрудник	item.chestplateIron.name	OK
+Iron Leggings	Железные поножи	item.leggingsIron.name	OK
+Iron Boots	Железные ботинки	item.bootsIron.name	OK
+Diamond Helmet	Алмазный шлем	item.helmetDiamond.name	OK
+Diamond Chestplate	Алмазный нагрудник	item.chestplateDiamond.name	OK
+Diamond Leggings	Алмазные поножи	item.leggingsDiamond.name	OK
+Diamond Boots	Алмазные ботинки	item.bootsDiamond.name	OK
+Golden Helmet	Золотой шлем	item.helmetGold.name	OK
+Golden Chestplate	Золотой нагрудник	item.chestplateGold.name	OK
+Golden Leggings	Золотые поножи	item.leggingsGold.name	OK
+Golden boots	Золотые ботинки	item.bootsGold.name	OK
+Flint	Кремень	item.flint.name	OK
+Raw Porkchop	Сырая свинина	item.porkchopRaw.name	OK
+Cooked Porkchop	Жареная свинина	item.porkchopCooked.name	OK
+Raw Chicken	Курятина	item.chickenRaw.name	OK
+Cooked Chicken	Жареная курица	item.chickenCooked.name	OK
+Raw Beef	Сырая говядина	item.beefRaw.name	OK
+Steak	Стейк	item.beefCooked.name	OK
+Painting	Картина	item.painting.name;entity.Painting.name	OK
+Golden Apple	Золотое яблоко	item.appleGold.name	OK
+Bucket	Ведро	item.bucket.name	OK
+Water Bucket	Ведро воды	item.bucketWater.name	OK
+Lava bucket	Ведро лавы	item.bucketLava.name	OK
+Minecart	Вагонетка	item.minecart.name;entity.Minecart.name	OK
+Saddle	Седло	item.saddle.name	OK
+Redstone	Редстоун	item.redstone.name	OK
+Snowball	Снежок	item.snowball.name;entity.Snowball.name	OK
+Boat	Лодка	item.boat.name;entity.Boat.name	OK
+Leather	Кожа	item.leather.name	OK
+Milk	Молоко	item.milk.name	OK
+Brick	Кирпич	item.brick.name	OK
+Sugar Canes	Сахарный тростник	item.reeds.name	OK
+Paper	Бумага	item.paper.name	OK
+Book	Книга	item.book.name	OK
+Slimeball	Сгусток слизи	item.slimeball.name	OK
+Minecart with Chest	Грузовая вагонетка	item.minecartChest.name	OK
+Minecart with Furnace	Самоходная вагонетка	item.minecartFurnace.name	OK
+Egg	Яйцо	item.egg.name	OK
+Compass	Компас	item.compass.name	OK
+Fishing Rod	Удочка	item.fishingRod.name	OK
+Clock	Часы	item.clock.name	OK
+Glowstone Dust	Светокаменная пыль	item.yellowDust.name	OK
+Raw Fish	Сырая рыба	item.fishRaw.name	OK
+Cooked Fish	Жареная рыба	item.fishCooked.name	OK
+Music Disc	Пластинка	item.record.name	OK
+Bone	Кость	item.bone.name	OK
+Ink Sac	Чернильный мешок	item.dyePowder.black.name	OK
+Rose Red	Красный краситель	item.dyePowder.red.name	OK
+Cactus Green	Зелёный краситель	item.dyePowder.green.name	OK
+Cocoa Beans	Какао-бобы	item.dyePowder.brown.name	OK
+Lapis Lazuli	Лазурит	item.dyePowder.blue.name	OK
+Purple Dye	Фиолетовый краситель	item.dyePowder.purple.name	OK
+Cyan Dye	Бирюзовый краситель	item.dyePowder.cyan.name	OK
+Light Gray Dye	Светло-серый краситель	item.dyePowder.silver.name	OK
+Gray Dye	Серый краситель	item.dyePowder.gray.name	OK
+Pink Dye	Розовый краситель	item.dyePowder.pink.name	OK
+Lime Dye	Лаймовый краситель	item.dyePowder.lime.name	OK
+Dandelion Yellow	Жёлтый краситель	item.dyePowder.yellow.name	OK
+Light Blue Dye	Голубой краситель	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Пурпурный краситель	item.dyePowder.magenta.name	OK
+Orange Dye	Оранжевый краситель	item.dyePowder.orange.name	OK
+Bone Meal	Костная мука	item.dyePowder.white.name	OK
+Sugar	Сахар	item.sugar.name	OK
+Redstone Repeater	Редстоуновый повторитель	item.diode.name	OK
+Map	Карта	item.map.name	OK
+Shears	Ножницы	item.shears.name	OK
+Rotten Flesh	Гнилая плоть	item.rottenFlesh.name	OK
+Ender Pearl	Эндер-жемчуг	item.enderPearl.name	OK
+Blaze Rod	Огненный жезл	item.blazeRod.name	OK
+Ghast Tear	Слеза гаста	item.ghastTear.name	OK
+Potion	Зелье	item.potion.name	OK
+Water Bottle	Пузырёк воды	item.emptyPotion.name	OK
+Gold Nugget	Кусочек золота	item.goldNugget.name	OK
+Glass Bottle	Пузырёк	item.glassBottle.name	OK
+Spider Eye	Паучий глаз	item.spiderEye.name	OK
+Fermented Spider Eye	Маринованный паучий глаз	item.fermentedSpiderEye.name	OK
+Blaze Powder	Огненный порошок	item.blazePowder.name	OK
+Magma Cream	Сгусток магмы	item.magmaCream.name	OK
+Brewing Stand	Зельеварка	item.brewingStand.name	OK
+Eye of Ender	Око Эндера	item.eyeOfEnder.name	OK
+Glistering Melon	Сверкающий арбуз	item.speckledMelon.name	OK
+Spawn	Яйцо призыва —	item.monsterPlacer.name	OK
+Item	Предмет	entity.Item.name	OK
+Experience Orb	Сфера опыта	entity.XPOrb.name	OK
+arrow	Стрела	entity.Arrow.name	OK
+Mob	Существо	entity.Mob.name	OK
+Monster	Монстр	entity.Monster.name	OK
+Creeper	Крипер	entity.Creeper.name	OK
+Skeleton	Скелет	entity.Skeleton.name	OK
+Spider	Паук	entity.Spider.name	OK
+Giant	Гигант	entity.Giant.name	OK
+Zombie	Зомби	entity.Zombie.name	OK
+Slime	Слизень	entity.Slime.name	OK
+Ghast	Гаст	entity.Ghast.name	OK
+Pig Zombie	Свинозомби	entity.PigZombie.name	OK
+Enderman	Эндермен	entity.Enderman.name	OK
+Silverfish	Чешуйница	entity.Silverfish.name	OK
+Cave Spider	Пещерный паук	entity.CaveSpider.name	OK
+Blaze	Всполох	entity.Blaze.name	OK
+Magma Cube	Магмовый куб	entity.LavaSlime.name	OK
+Mooshroom	Муухомор	entity.MushroomCow.name	OK
+Villager	Деревенщина	entity.Villager.name	OK
+Ender Dragon	Эндер-дракон	entity.EnderDragon.name	OK
+Pig	Свинья	entity.Pig.name	OK
+Sheep	Овца	entity.Sheep.name	OK
+Cow	Корова	entity.Cow.name	OK
+Chicken	Курица	entity.Chicken.name	OK
+Squid	Спрут	entity.Squid.name	OK
+Wolf	Волк	entity.Wolf.name	OK
+Block of TNT	Блок динамита	entity.PrimedTnt.name	OK
+Falling Block	Падающий блок	entity.FallingSand.name	OK
+unknown	неизвестно	entity.generic.name	OK
+%1$s went up in flames	%1$s умер в огне	death.inFire	OK
+%1$s burned to death	%1$s сгорел заживо	death.onFire	OK
+%1$s tried to swim in lava	%1$s решил поплавать в лаве	death.lava	OK
+%1$s suffocated in a wall	%1$s погребен заживо	death.inWall	OK
+%1$s drowned	%1$s утонул	death.drown	OK
+%1$s starved to death	%1$s проголодался до смерти	death.starve	OK
+%1$s was pricked to death	%1$s умер в объятиях кактуса	death.cactus	OK
+%1$s hit the ground too hard	%1$s поцеловал Землю-матушку	death.fall	OK
+%1$s fell out of the world	%1$s выпал из мира	death.outOfWorld	OK
+%1$s died	%1$s умер	death.generic	OK
+%1$s blew up	%1$s взорвался	death.explosion	OK
+%1$s was killed by magic	%1$s был убит магией	death.magic	OK
+%1$s was slain by %2$s	%1$s был убит %2$s	death.mob;death.player	OK
+%1$s was shot by %2$s	%1$s застрелен %2$s	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s убит огненным шаром %2$s	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s забит до смерти %2$s	death.thrown	OK
+%1$s was killed by %2$s	%1$s умер от рук %2$s	death.indirectMagic	OK
+Respawn	Возродиться	deathScreen.respawn	OK
+Delete world	Удалить мир	deathScreen.deleteWorld	OK
+Title screen	Главное меню	deathScreen.titleScreen	OK
+Score	Счёт	deathScreen.score	OK
+Game over!	Конец игры!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	Вы не можете возродиться в режиме Хардкор!	deathScreen.hardcoreInfo	OK
+You died!	Вы умерли!	deathScreen.title	OK
+No Effects	Без эффектов	potion.empty	OK
+Speed	Скорость	potion.moveSpeed	OK
+Slowness	Медлительность	potion.moveSlowdown	OK
+Haste	Ускорение	potion.digSpeed	OK
+Mining Fatigue	Утомление	potion.digSlowDown	OK
+Strength	Сила	potion.damageBoost	OK
+Weakness	Слабость	potion.weakness	OK
+Instant Health	Мгновенное лечение	potion.heal	OK
+Instant Damage	Моментальный урон	potion.harm	OK
+Jump Boost	Прыгучесть	potion.jump	OK
+Nausea	Тошнота	potion.confusion	OK
+Regeneration	Восстановление	potion.regeneration	OK
+Resistance	Сопротивление урону	potion.resistance	OK
+Fire Resistance	Огнестойкость	potion.fireResistance	OK
+Water Breathing	Дыхание под водой	potion.waterBreathing	OK
+Invisibility	Невидимость	potion.invisibility	OK
+Blindness	Слепота	potion.blindness	OK
+Night Vision	Ночное зрение	potion.nightVision	OK
+Hunger	Голод	potion.hunger	OK
+Poison	Отравление	potion.poison	OK
+Potion of Swiftness	Зелье стремительности	potion.moveSpeed.postfix	OK
+Potion of Slowness	Зелье замедления	potion.moveSlowdown.postfix	OK
+Potion of Haste	Зелье скорости	potion.digSpeed.postfix	OK
+Potion of Dullness	Зелье замешательства	potion.digSlowDown.postfix	OK
+Potion of Strength	Зелье силы	potion.damageBoost.postfix	OK
+Potion of Weakness	Зелье слабости	potion.weakness.postfix	OK
+Potion of Healing	Лечебное зелье	potion.heal.postfix	OK
+Potion of Harming	Зелье вреда	potion.harm.postfix	OK
+Potion of Leaping	Зелье прыгучести	potion.jump.postfix	OK
+Potion of Nausea	Зелье тошноты	potion.confusion.postfix	OK
+Potion of Regeneration	Зелье регенерации	potion.regeneration.postfix	OK
+Potion of Resistance	Зелье сопротивления	potion.resistance.postfix	OK
+Potion of Fire Resistance	Зелье огнестойкости	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Зелье подводного дыхания	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Зелье невидимости	potion.invisibility.postfix	OK
+Potion of Blindness	Зелье слепоты	potion.blindness.postfix	OK
+Potion of Night Vision	Зелье ночного зрения	potion.nightVision.postfix	OK
+Potion of Hunger	Зелье голода	potion.hunger.postfix	OK
+Potion of Poison	Зелье отравления	potion.poison.postfix	OK
+Splash	Взрывное	potion.prefix.grenade	OK
+Mundane	Мирское	potion.prefix.mundane	OK
+Uninteresting	Неинтересное	potion.prefix.uninteresting	OK
+Bland	Безвкусное	potion.prefix.bland	OK
+Clear	Ясное	potion.prefix.clear	OK
+Milky	Млечное	potion.prefix.milky	OK
+Diffuse	Рассеянное	potion.prefix.diffuse	OK
+Artless	Безыскусное	potion.prefix.artless	OK
+Thin	Жидкое	potion.prefix.thin	OK
+Awkward	Неловкое	potion.prefix.awkward	OK
+Flat	Плоское	potion.prefix.flat	OK
+Bulky	Громоздкое	potion.prefix.bulky	OK
+Bungling	Грязное	potion.prefix.bungling	OK
+Buttered	Масляное	potion.prefix.buttered	OK
+Smooth	Плавное	potion.prefix.smooth	OK
+Suave	Вкрадчивое	potion.prefix.suave	OK
+Debonair	Живое	potion.prefix.debonair	OK
+Thick	Густое	potion.prefix.thick	OK
+Elegant	Элегантное	potion.prefix.elegant	OK
+Charming	Прелестное	potion.prefix.charming	OK
+Dashing	Энергичное	potion.prefix.dashing	OK
+Refined	Изысканное	potion.prefix.refined	OK
+Cordial	Теплое	potion.prefix.cordial	OK
+Sparkling	Сверкающее	potion.prefix.sparkling	OK
+Potent	Мощное	potion.prefix.potent	OK
+Foul	Отвратительное	potion.prefix.foul	OK
+Odorless	Непахнущее	potion.prefix.odorless	OK
+Rank	Мерзкое	potion.prefix.rank	OK
+Harsh	Терпкое	potion.prefix.harsh	OK
+Acrid	Едкое	potion.prefix.acrid	OK
+Gross	Противное	potion.prefix.gross	OK
+Stinky	Вонючее	potion.prefix.stinky	OK
+Sharpness	Острота	enchantment.damage.all	OK
+Smite	Небесная кара	enchantment.damage.undead	OK
+Bane of Arthropods	Гибель насекомых	enchantment.damage.arthropods	OK
+Knockback	Отдача	enchantment.knockback	OK
+Fire Aspect	Заговор огня	enchantment.fire	OK
+Protection	Защита	enchantment.protect.all	OK
+Fire Protection	Огнеупорность	enchantment.protect.fire	OK
+Feather Falling	Невесомость	enchantment.protect.fall	OK
+Blast Protection	Взрывоустойчивость	enchantment.protect.explosion	OK
+Projectile Protection	Защита от снарядов	enchantment.protect.projectile	OK
+Respiration	Подводное дыхание	enchantment.oxygen	OK
+Aqua Affinity	Подводник	enchantment.waterWorker	OK
+Efficiency	Эффективность	enchantment.digging	OK
+Silk Touch	Шёлковое касание	enchantment.untouching	OK
+Unbreaking	Прочность	enchantment.durability	OK
+Looting	Добыча	enchantment.lootBonus	OK
+Fortune	Удача	enchantment.lootBonusDigger	OK
+Power	Сила	enchantment.arrowDamage	OK
+Flame	Горящая стрела	enchantment.arrowFire	OK
+Punch	Откидывание	enchantment.arrowKnockback	OK
+Infinity	Бесконечность	enchantment.arrowInfinite	OK
+Achievements	Достижения	gui.achievements	OK
+Statistics	Статистика	gui.stats	OK
+General	Основное	stat.generalButton	OK
+Blocks	Блоки	stat.blocksButton	OK
+Items	Предметы	stat.itemsButton	OK
+Times Used	Использовано	stat.used	OK
+Times Mined	Добыто	stat.mined	OK
+Times Depleted	Сломано	stat.depleted	OK
+Times Crafted	Создано	stat.crafted	OK
+Times played	Игр запущено	stat.startGame	OK
+Worlds played	Создано миров	stat.createWorld	OK
+Saves loaded	Загружено сохранений	stat.loadWorld	OK
+Multiplayer joins	Сыграно сетевых игр	stat.joinMultiplayer	OK
+Games quit	Выходов из игры	stat.leaveGame	OK
+Minutes Played	Проведено в игре	stat.playOneMinute	OK
+Distance Walked	Преодолено пешком	stat.walkOneCm	OK
+Distance Fallen	Преодолено в падении	stat.fallOneCm	OK
+Distance Swum	Преодолено вплавь	stat.swimOneCm	OK
+Distance Flown	Преодолено в полёте	stat.flyOneCm	OK
+Distance Climbed	Преодолено взбираясь	stat.climbOneCm	OK
+Distance Dove	Преодолено под водой	stat.diveOneCm	OK
+Distance by Minecart	Преодолено в вагонетке	stat.minecartOneCm	OK
+Distance by Boat	Преодолено на лодке	stat.boatOneCm	OK
+Distance by Pig	Преодолено верхом на свинье	stat.pigOneCm	OK
+Jumps	Прыжков	stat.jump	OK
+Items Dropped	Выброшено предметов	stat.drop	OK
+Damage Dealt	Нанесено урона	stat.damageDealt	OK
+Damage Taken	Получено урона	stat.damageTaken	OK
+Number of Deaths	Число смертей	stat.deaths	OK
+Mob Kills	Убито существ	stat.mobKills	OK
+Player Kills	Убито игроков	stat.playerKills	OK
+Fish Caught	Поймано рыбы	stat.fishCaught	OK
+%1$s Mined	%1$s добыто	stat.mineBlock	OK
+%1$s Crafted	%1$s создано	stat.craftItem	OK
+%1$s Used	%1$s использовано	stat.useItem	OK
+%1$s Depleted	%1$s сломано	stat.breakItem	OK
+Achievement get!	Новое достижение!	achievement.get	OK
+Taken!	Выполнено!	achievement.taken	OK
+Requires '%1$s'	Требуется '%1$s'	achievement.requires	OK
+Taking Inventory	Проверить карманы	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Нажмите '%1$s', чтобы открыть инвентарь	achievement.openInventory.desc	OK
+Getting Wood	Наломать дров	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Сломать дерево, чтобы получить бревно	achievement.mineWood.desc	OK
+Benchmarking	Рабочий стол	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Собрать верстак из четырёх досок	achievement.buildWorkBench.desc	OK
+Time to Mine!	Пора в шахту!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Смастерить кирку из досок и палок	achievement.buildPickaxe.desc	OK
+Hot Topic	Горячая штучка	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Сделать печь из восьми булыжников	achievement.buildFurnace.desc	OK
+Acquire Hardware	Куй железо, пока...	achievement.acquireIron	OK
+Smelt an iron ingot	Выплавить железный слиток	achievement.acquireIron.desc	OK
+Time to Farm!	Дачный сезон!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Смастерить мотыгу из досок и палок	achievement.buildHoe.desc	OK
+Bake Bread	Хлеб насущный	achievement.makeBread	OK
+Turn wheat into bread	Испечь хлеб из пшеницы	achievement.makeBread.desc	OK
+The Lie	Вот такие пироги!	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Пшеница, сахар, молоко и яйца!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Обновка!	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Сделать кирку попрочней	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Вкусная рыбка	achievement.cookFish	OK
+Catch and cook fish!	Поймать и пожарить рыбу!	achievement.cookFish.desc	OK
+On A Rail	Стук колёс	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Проехать в вагонетке не меньше километра за один раз	achievement.onARail.desc	OK
+Time to Strike!	К бою готов!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Смастерить меч из досок и палок	achievement.buildSword.desc	OK
+Monster Hunter	Охотник на монстров	achievement.killEnemy	OK
+Attack and destroy a monster	Напасть на монстра и уничтожить его	achievement.killEnemy.desc	OK
+Cow Tipper	Мясник	achievement.killCow	OK
+Harvest some leather	Добыть немного кожи	achievement.killCow.desc	OK
+When Pigs Fly	Орёл свинье не товарищ	achievement.flyPig	OK
+Fly a pig off a cliff	Прыгнуть со скалы верхом на свинье	achievement.flyPig.desc	OK
+Sniper Duel	Снайперская дуэль	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Убить скелета стрелой с расстояния более 50 метров	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	АЛМАЗЫ!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Добыть алмазы железной киркой	achievement.diamonds.desc	OK
+We Need to Go Deeper	В самое пекло	achievement.portal	OK
+Build a portal to the Nether	Построить портал в Незер	achievement.portal.desc	OK
+Return to Sender	Вернуть отправителю	achievement.ghast	OK
+Destroy a Ghast with a fireball	Убить гаста собственным файерболом	achievement.ghast.desc	OK
+Into Fire	В полымя	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Добыть огненный жезл	achievement.blazeRod.desc	OK
+Local Brewery	Местный зельевар	achievement.potion	OK
+Brew a potion	Сварить зелье	achievement.potion.desc	OK
+The End?	Конец?	achievement.theEnd	OK
+Locate the End	Найти измерение Энд	achievement.theEnd.desc	OK
+The End.	Конец.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Убить Эндер-дракона	achievement.theEnd2.desc	OK
+Enchanter	Чародей	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Собрать чародейский стол из обсидиана, книги и алмазов	achievement.enchantments.desc	OK
+Overkill	Смертельный удар	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	Нанесите урон в девять сердец за один удар	achievement.overkill.desc	OK
+Librarian	Библиотекарь	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Расставить книжные полки вокруг чародейского стола для усиления эффекта	achievement.bookcase.desc	OK
+Mods and Texture Packs	Текстуры	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK

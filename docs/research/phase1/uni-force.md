@@ -51,3 +51,12 @@ A/a/e nibble 全 0）→ force 态英文静默跳过=视觉无变化。剔除线
 - 直启活跑 `L10N|uni=force` banner 在场、单 premain、干净退出；
 - 用户实屏收口（2026-12-10"收口"点名）。
 - 挂账：amp/quad 带 force 态实屏未跑（本轮只 b1.7.3）；Phase 2 语言批首局顺带验。
+
+## 六、批注（㉖ 开局顺带账，2026-12-10）
+
+- run-live 日志/misslog 分语后缀（b173-fr 等）——此前欧语全落 -zh 混装账。
+- **agentJar 优先序红利实证**：旧进程=旧字节码，重跑即新（无 launcher 遮蔽时 dev 迭代
+  免拷贝）；"改了没变"先查进程新旧，再查代码。
+- fr 局两疑点判决：`Mods and Texture Packs`=漂移回填行（menu.mods 梯值×五语，zh 同制
+  已有行）；`Options...`=fr 官方同词 UNTRANSLATED 判定，显示即正确，非缺账。
+  **教训**：截图判读须重读原件，禁凭会话记忆构形（本窗"页签条"幻觉案）。

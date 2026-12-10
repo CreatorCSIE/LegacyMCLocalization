@@ -1,0 +1,674 @@
+en_value	target	src_keys	class
+English	日本語	language.name	OK
+US	日本	language.region	OK
+en_US	jpn_JP	language.code	OK
+Done	完了	gui.done;addServer.add	OK
+Cancel	キャンセル	gui.cancel	OK
+Back to title screen	サーバーリストへ戻る	gui.toMenu	OK
+Up	上	gui.up	OK
+Down	下	gui.down	OK
+Yes	はい	gui.yes	OK
+No	いいえ	gui.no	OK
+Singleplayer	シングルプレイ	menu.singleplayer	OK
+Multiplayer	マルチプレイ	menu.multiplayer	OK
+Texture Packs	テクスチャーパック	menu.mods	OK
+Options...	設定…	menu.options	OK
+Quit Game	終了	menu.quit	OK
+Save and Quit to Title	セーブしてタイトルへ戻る	menu.returnToMenu	OK
+Disconnect	切断	menu.disconnect	OK
+Back to Game	ゲームに戻る	menu.returnToGame	OK
+Switching level	ワールドを切り替え中	menu.switchingLevel	OK
+Generating level	ワールドを生成中	menu.generatingLevel	OK
+Loading level	ワールドを読み込み中	menu.loadingLevel	OK
+Building terrain	地形情報を生成中	menu.generatingTerrain	OK
+Simulating the world for a bit	ワールドを構成中	menu.simulating	OK
+Respawning	リスポーン中	menu.respawning	OK
+Select World	ワールドを選択	selectWorld.title	OK
+empty	未選択	selectWorld.empty;selectServer.empty	OK
+World	ワールド	selectWorld.world	OK
+Play Selected World	選択したワールドで遊ぶ	selectWorld.select	OK
+Create New World	ワールド新規作成	selectWorld.create	OK
+Play New Demo World	新しいデモワールドで遊ぶ	selectWorld.createDemo	OK
+Delete	削除	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	名前を変更	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	このワールドを削除しますか？	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	「%s」は完全に削除され、二度と元に戻せません！ | 「%s」は完全に削除され、復元ができなくなります。	selectWorld.deleteWarning;selectServer.deleteWarning	AMBIGUOUS
+Rename World	ワールド名の変更	selectWorld.renameTitle	OK
+Must be converted!	ワールドデータを変換する必要があります	selectWorld.conversion	OK
+World Name	ワールド名	selectWorld.enterName	OK
+Will be saved in:	保存先：	selectWorld.resultFolder	OK
+Seed for the World Generator	ワールド生成のシード値	selectWorld.enterSeed	OK
+Leave blank for a random seed	空白でランダムシード値	selectWorld.seedInfo	OK
+Survival Mode	サバイバルモード	gameMode.survival	OK
+Creative Mode	クリエイティブモード	gameMode.creative	OK
+Hardcore Mode!	ハードコアモード	gameMode.hardcore	OK
+Your game mode has been changed	ゲームモードが%sに変更されました	gameMode.changed	PLACEHOLDER-MISMATCH
+Game Mode:	ゲームモード	selectWorld.gameMode	OK
+Survival	サバイバル	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	資材を探し、道具を作り、レベルを	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	貯める必要があり、体力、空腹の要素がある	selectWorld.gameMode.survival.line2	OK
+Creative	クリエイティブ	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	アイテムが無制限、飛行可能で、	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	ブロックを瞬時に破壊できる	selectWorld.gameMode.creative.line2	OK
+Hardcore	ハードコア	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	サバイバルモードと同じですが、最高難易度に固定	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	されていて、命はたったひとつだけ	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	その他のワールド設定…	selectWorld.moreWorldOptions	OK
+Generate Structures:	構造物の生成	selectWorld.mapFeatures	OK
+Villages, dungeons etc	村、難破船など	selectWorld.mapFeatures.info	OK
+World Type:	ワールドタイプ	selectWorld.mapType	OK
+Normal	ノーマル | 普通 | 標準	selectWorld.mapType.normal;options.fov.min;options.renderDistance.normal;options.difficulty.normal;options.guiScale.normal	AMBIGUOUS
+Hardcore:	ハードコア : 	selectWorld.hardcoreMode	OK
+World is deleted upon death	死亡するとワールドが削除されます	selectWorld.hardcoreMode.info	OK
+Default	デフォルト	generator.default	OK
+Superflat	スーパーフラット	generator.flat	OK
+Select Server	サーバー選択	selectServer.title	OK
+Join Server	サーバーに接続	selectServer.select	OK
+Direct Connect	ダイレクト接続	selectServer.direct	OK
+Edit	編集	selectServer.edit	OK
+Add server	サーバーを追加	selectServer.add	OK
+Minecraft Server	Minecraftサーバー	selectServer.defaultName	OK
+Are you sure you want to remove this server?	このサーバーを削除しますか？	selectServer.deleteQuestion	OK
+Refresh	更新	selectServer.refresh	OK
+Edit Server Info	サーバー情報の編集	addServer.title	OK
+Server Name	サーバー名	addServer.enterName	OK
+Server Address	サーバーアドレス	addServer.enterIp	OK
+Play Multiplayer	マルチプレイで遊ぶ	multiplayer.title	OK
+Connect	接続	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Minecraftのマルチプレイは未完成の状態ですが、	multiplayer.info1	OK
+is some buggy early testing going on.	初期段階のテストが実施されています。	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	接続先のサーバーIPアドレスを入力してください：	multiplayer.ipinfo	OK
+Downloading terrain	地形情報を読み込み中…	multiplayer.downloadingTerrain	OK
+Leave Bed	ベッドから出る	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	デモ版では5日間ご利用いただけます。頑張ってください！	demo.day.1	OK
+Day Two	2日目	demo.day.2	OK
+Day Three	3日目	demo.day.3	OK
+Day Four	4日目	demo.day.4	OK
+This is your last day!	今日が最終日です！	demo.day.5	OK
+Your time is almost up!	もうすぐ時間切れです！	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	5日目が終了しました。作品のスクリーンショットを%sキーで撮ることができます。	demo.day.6	PLACEHOLDER-MISMATCH
+The demo time has expired, buy the game to continue or start a new world!	デモ版の期限が終了しました。ゲームを購入するか、新しくワールドを作成してください！	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	%1$s、%2$s、%3$s、%4$sキーとマウスで移動できます	demo.help.movement	OK
+Jump by pressing %1$s	%1$sキーでジャンプできます	demo.help.jump	OK
+Use %1$s to open your inventory	%1$sキーで所持品を確認できます	demo.help.inventory	OK
+Connecting to the server...	サーバーに接続中…	connect.connecting	OK
+Logging in...	ログイン中…	connect.authorizing	OK
+Failed to connect to the server	サーバーへの接続に失敗しました	connect.failed	OK
+Disconnected by Server	サーバーから切断されました	disconnect.disconnected	OK
+Connection Lost	接続を維持できません	disconnect.lost	OK
+Was kicked from the game	ゲームからキックされました	disconnect.kicked	OK
+Timed out	タイムアウトしました	disconnect.timeout	OK
+Connection closed	接続が終了しました	disconnect.closed	OK
+Failed to login	ログインに失敗しました	disconnect.loginFailed	OK
+Failed to login: %s	ログインに失敗しました：%s	disconnect.loginFailedInfo	OK
+Quitting	終了しています	disconnect.quitting	OK
+End of stream	接続が終了されました	disconnect.endOfStream	OK
+Buffer overflow	バッファオーバーフローが発生しました	disconnect.overflow	OK
+OFF	オフ	options.off	OK
+ON	オン	options.on	OK
+Options	設定	options.title	OK
+Controls...	操作設定…	options.controls	OK
+Video Settings...	ビデオ設定…	options.video	OK
+Language...	言語設定…	options.language	OK
+Language translations may not be 100% accurate	正確な翻訳が行われていない可能性があります。	options.languageWarning	OK
+Video Settings	ビデオ設定	options.videoTitle	OK
+Music	BGM	options.music	OK
+Sound	サウンド	options.sound	OK
+Invert Mouse	マウス操作の反転	options.invertMouse	OK
+FOV	視野	options.fov	OK
+Quake Pro	最大	options.fov.max	OK
+Brightness	明るさ	options.gamma	OK
+Moody	暗い	options.gamma.min	OK
+Bright	明るい	options.gamma.max	OK
+Sensitivity	マウス感度	options.sensitivity	OK
+*yawn*	*あくび*	options.sensitivity.min	OK
+HYPERSPEED!!!	猛スピード！！！	options.sensitivity.max	OK
+Render Distance	描画距離	options.renderDistance	OK
+Tiny	最短	options.renderDistance.tiny	OK
+Short	短い	options.renderDistance.short	OK
+Far	遠い	options.renderDistance.far	OK
+View Bobbing	画面の揺れ	options.viewBobbing	OK
+Smooth Lighting	スムースライティング	options.ao	OK
+3D Anaglyph	3D 表示	options.anaglyph	OK
+Performance	最大フレームレート	options.framerateLimit	OK
+Difficulty	難易度	options.difficulty	OK
+Peaceful	ピースフル	options.difficulty.peaceful	OK
+Easy	イージー	options.difficulty.easy	OK
+Hard	ハード	options.difficulty.hard	OK
+Graphics	グラフィックス	options.graphics	OK
+Fancy	描画優先 | 風変わりな	options.graphics.fancy;potion.prefix.fancy	AMBIGUOUS
+Fast	処理優先	options.graphics.fast	OK
+GUI Scale	GUIの大きさ	options.guiScale	OK
+Auto	自動	options.guiScale.auto	OK
+Small	小さい	options.guiScale.small	OK
+Large	大きい	options.guiScale.large	OK
+Clouds	雲の表示	options.renderClouds	OK
+A 64 bit Java installation is recommended	描画距離を「遠い」に設定する場合、64 ビット	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	版 Java をお勧めします（現在は 32 ビット版）	options.farWarning2	OK
+Particles	パーティクルの表示	options.particles	OK
+All	すべて	options.particles.all	OK
+Decreased	少し	options.particles.decreased	OK
+Minimal	最少	options.particles.minimal	OK
+Max FPS	最高	performance.max	OK
+Balanced	バランス	performance.balanced	OK
+Power saver	パワーセーブ	performance.powersaver	OK
+Controls	操作設定	controls.title	OK
+Forward	前進	key.forward	OK
+Left	左	key.left	OK
+Back	後退	key.back	OK
+Right	右	key.right	OK
+Jump	ジャンプ	key.jump	OK
+Inventory	インベントリの開閉	key.inventory	OK
+Drop	アイテムを捨てる	key.drop	OK
+Chat	チャットを開く	key.chat	OK
+Toggle Fog	視野の切り替え	key.fog	OK
+Sneak	スニーク	key.sneak	OK
+List Players	プレイヤーリストの表示	key.playerlist	OK
+Attack	攻撃する／壊す	key.attack	OK
+Use Item	アイテムの使用／ブロックの設置	key.use	OK
+Pick Block	ブロック選択	key.pickItem	OK
+Button %1$s	ボタン %1$s	key.mouseButton	OK
+Open texture pack folder	フォルダーを開く	texturePack.openFolder	OK
+Select Texture Pack	テクスチャーパック選択	texturePack.title	OK
+(Place texture pack files here)	(テクスチャーパックをここへ)	texturePack.folderInfo	OK
+Stone	石	tile.stone.name	OK
+Grass Block	草ブロック	tile.grass.name	OK
+Dirt	土	tile.dirt.name	OK
+Cobblestone	丸石	tile.stonebrick.name	OK
+Wooden Planks	木材	tile.wood.name	OK
+Sapling	苗木	tile.sapling.name	OK
+Dead Bush	枯れ木	tile.deadbush.name	OK
+Bedrock	岩盤	tile.bedrock.name	OK
+Water	水	tile.water.name	OK
+Lava	溶岩	tile.lava.name	OK
+Sand	砂	tile.sand.name	OK
+Sandstone	砂岩	tile.sandStone.name	OK
+Gravel	砂利	tile.gravel.name	OK
+Gold Ore	金鉱石	tile.oreGold.name	OK
+Iron Ore	鉄鉱石	tile.oreIron.name	OK
+Coal Ore	石炭鉱石	tile.oreCoal.name	OK
+Wood	原木	tile.log.name	OK
+Leaves	木の葉	tile.leaves.name;item.leaves.name	OK
+Grass	草	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	雑草	tile.tallgrass.shrub.name	OK
+Fern	シダ	tile.tallgrass.fern.name	OK
+Sponge	スポンジ	tile.sponge.name	OK
+Glass	ガラス	tile.glass.name	OK
+Glass Pane	板ガラス	tile.thinGlass.name	OK
+Wool	白色の羊毛 | 羊毛	tile.cloth.name;tile.cloth.white.name	AMBIGUOUS
+Flower	花	tile.flower.name	OK
+Rose	バラ	tile.rose.name	OK
+Mushroom	キノコ	tile.mushroom.name	OK
+Block of Gold	金ブロック	tile.blockGold.name	OK
+Block of Iron	鉄ブロック	tile.blockIron.name	OK
+Stone Slab	石ハーフブロック	tile.stoneSlab.stone.name	OK
+Sandstone Slab	砂岩ハーフブロック	tile.stoneSlab.sand.name	OK
+Wooden Slab	木材ハーフブロック	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	丸石ハーフブロック	tile.stoneSlab.cobble.name	OK
+Bricks Slab	レンガハーフブロック	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	石レンガハーフブロック	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	レンガ	tile.brick.name	OK
+Bookshelf	本棚	tile.bookshelf.name	OK
+Moss Stone	苔石	tile.stoneMoss.name	OK
+Obsidian	黒曜石	tile.obsidian.name	OK
+Torch	松明	tile.torch.name	OK
+Fire	炎	tile.fire.name	OK
+Monster Spawner	モンスタースポナー	tile.mobSpawner.name	OK
+Wooden Stairs	オークの木の階段	tile.stairsWood.name	OK
+Chest	チェスト	tile.chest.name	OK
+Redstone Dust	レッドストーンダスト	tile.redstoneDust.name	OK
+Diamond Ore	ダイヤモンド鉱石	tile.oreDiamond.name	OK
+Block of Diamond	ダイヤモンドブロック	tile.blockDiamond.name	OK
+Crafting Table	作業台	tile.workbench.name	OK
+Crops	作物	tile.crops.name	OK
+Farmland	耕地	tile.farmland.name	OK
+Furnace	かまど	tile.furnace.name	OK
+Sign	看板	tile.sign.name;item.sign.name	OK
+Wooden Door	木のドア	tile.doorWood.name;item.doorWood.name	OK
+Ladder	はしご	tile.ladder.name	OK
+Rail	レール	tile.rail.name	OK
+Powered Rail	パワードレール	tile.goldenRail.name	OK
+Detector Rail	ディテクターレール	tile.detectorRail.name	OK
+Stone Stairs	丸石の階段	tile.stairsStone.name	OK
+Lever	レバー	tile.lever.name	OK
+Pressure Plate	感圧板	tile.pressurePlate.name	OK
+Iron Door	鉄のドア	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	レッドストーン鉱石	tile.oreRedstone.name	OK
+Redstone Torch	レッドストーントーチ	tile.notGate.name	OK
+Button	ボタン	tile.button.name	OK
+Snow	雪	tile.snow.name	OK
+Ice	氷	tile.ice.name	OK
+Cactus	サボテン	tile.cactus.name	OK
+Clay	粘土	tile.clay.name;item.clay.name	OK
+Sugar cane	サトウキビ	tile.reeds.name	OK
+Jukebox	ジュークボックス	tile.jukebox.name	OK
+Fence	オークのフェンス	tile.fence.name	OK
+Fence Gate	オークのフェンスゲート	tile.fenceGate.name	OK
+Pumpkin	カボチャ	tile.pumpkin.name	OK
+Jack 'o' Lantern	ジャック・オ・ランタン	tile.litpumpkin.name	OK
+Netherrack	ネザーラック	tile.hellrock.name	OK
+Soul Sand	ソウルサンド	tile.hellsand.name	OK
+Glowstone	グロウストーン	tile.lightgem.name	OK
+Portal	ポータル	tile.portal.name	OK
+Black Wool	黒色の羊毛	tile.cloth.black.name	OK
+Red Wool	赤色の羊毛	tile.cloth.red.name	OK
+Green Wool	緑色の羊毛	tile.cloth.green.name	OK
+Brown Wool	茶色の羊毛	tile.cloth.brown.name	OK
+Blue Wool	青色の羊毛	tile.cloth.blue.name	OK
+Purple Wool	紫色の羊毛	tile.cloth.purple.name	OK
+Cyan Wool	水色の羊毛	tile.cloth.cyan.name	OK
+Light Gray Wool	薄灰色の羊毛	tile.cloth.silver.name	OK
+Gray Wool	灰色の羊毛	tile.cloth.gray.name	OK
+Pink Wool	桃色の羊毛	tile.cloth.pink.name	OK
+Lime Wool	黄緑色の羊毛	tile.cloth.lime.name	OK
+Yellow Wool	黄色の羊毛	tile.cloth.yellow.name	OK
+Light Blue Wool	空色の羊毛	tile.cloth.lightBlue.name	OK
+Magenta Wool	赤紫色の羊毛	tile.cloth.magenta.name	OK
+Orange Wool	橙色の羊毛	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	ラピスラズリ鉱石	tile.oreLapis.name	OK
+Lapis Lazuli Block	ラピスラズリブロック	tile.blockLapis.name	OK
+Dispenser	ディスペンサー	tile.dispenser.name	OK
+Note Block	音符ブロック	tile.musicBlock.name	OK
+Cake	ケーキ	tile.cake.name;item.cake.name	OK
+Bed	ベッド	tile.bed.name;item.bed.name	OK
+This bed is occupied	このベッドは既に使われています	tile.bed.occupied	OK
+You can only sleep at night	夜になるまで眠れません	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	モンスターが近くにいるため眠れません	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	ベッドが存在しないか、あるいは塞がれています	tile.bed.notValid	OK
+Locked chest	鍵のかかったチェスト	tile.lockedchest.name	OK
+Trapdoor	木のトラップドア	tile.trapdoor.name	OK
+Cobweb	クモの巣	tile.web.name	OK
+Stone Bricks	石レンガ	tile.stonebricksmooth.name	OK
+Piston	ピストン	tile.pistonBase.name	OK
+Sticky Piston	粘着ピストン	tile.pistonStickyBase.name	OK
+Iron Bars	鉄格子	tile.fenceIron.name	OK
+Melon	スイカ	tile.melon.name;item.melon.name	OK
+Brick Stairs	レンガの階段	tile.stairsBrick.name	OK
+Stone Brick Stairs	石レンガの階段	tile.stairsStoneBrickSmooth.name	OK
+Vines	ツタ	tile.vine.name	OK
+Nether Brick	ネザーレンガ	tile.netherBrick.name	OK
+Nether Brick Fence	ネザーレンガのフェンス	tile.netherFence.name	OK
+Nether Brick Stairs	ネザーレンガの階段	tile.stairsNetherBrick.name	OK
+Nether Wart	ネザーウォート	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	大釜	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	エンチャントテーブル	tile.enchantmentTable.name	OK
+End Stone	エンドストーン	tile.whiteStone.name	OK
+Mycelium	菌糸	tile.mycel.name	OK
+Lily Pad	スイレンの葉	tile.waterlily.name	OK
+Dragon Egg	ドラゴンの卵	tile.dragonEgg.name	OK
+Iron Shovel	鉄のシャベル	item.shovelIron.name	OK
+Iron Pickaxe	鉄のツルハシ	item.pickaxeIron.name	OK
+Iron Axe	鉄の斧	item.hatchetIron.name	OK
+Flint and Steel	火打石と打ち金	item.flintAndSteel.name	OK
+Apple	リンゴ	item.apple.name	OK
+Cookie	クッキー	item.cookie.name	OK
+Bow	弓	item.bow.name	OK
+Arrow	矢	item.arrow.name	OK
+Coal	石炭	item.coal.name	OK
+Charcoal	木炭	item.charcoal.name	OK
+Diamond	エメラルド	item.emerald.name	OK
+Iron Ingot	鉄インゴット	item.ingotIron.name	OK
+Gold Ingot	金インゴット	item.ingotGold.name	OK
+Iron Sword	鉄の剣	item.swordIron.name	OK
+Wooden Sword	木の剣	item.swordWood.name	OK
+Wooden Shovel	木のシャベル	item.shovelWood.name	OK
+Wooden Pickaxe	木のツルハシ	item.pickaxeWood.name	OK
+Wooden Axe	木の斧	item.hatchetWood.name	OK
+Stone Sword	石の剣	item.swordStone.name	OK
+Stone Shovel	石のシャベル	item.shovelStone.name	OK
+Stone Pickaxe	石のツルハシ	item.pickaxeStone.name	OK
+Stone Axe	石の斧	item.hatchetStone.name	OK
+Diamond Sword	ダイヤの剣	item.swordDiamond.name	OK
+Diamond Shovel	ダイヤのシャベル	item.shovelDiamond.name	OK
+Diamond Pickaxe	ダイヤのツルハシ	item.pickaxeDiamond.name	OK
+Diamond Axe	ダイヤの斧	item.hatchetDiamond.name	OK
+Stick	棒	item.stick.name	OK
+Bowl	ボウル	item.bowl.name	OK
+Mushroom Stew	キノコシチュー	item.mushroomStew.name	OK
+Golden Sword	金の剣	item.swordGold.name	OK
+Golden Shovel	金のシャベル	item.shovelGold.name	OK
+Golden Pickaxe	金のツルハシ	item.pickaxeGold.name	OK
+Golden Axe	金の斧	item.hatchetGold.name	OK
+String	糸	item.string.name	OK
+Feather	羽根	item.feather.name	OK
+Gunpowder	火薬	item.sulphur.name	OK
+Wooden Hoe	木のクワ	item.hoeWood.name	OK
+Stone Hoe	石のクワ	item.hoeStone.name	OK
+Iron Hoe	鉄のクワ	item.hoeIron.name	OK
+Diamond Hoe	ダイヤのクワ	item.hoeDiamond.name	OK
+Golden Hoe	金のクワ	item.hoeGold.name	OK
+Seeds	種	item.seeds.name	OK
+Pumpkin Seeds	カボチャの種	item.seeds_pumpkin.name	OK
+Melon Seeds	スイカの種	item.seeds_melon.name	OK
+Wheat	小麦	item.wheat.name	OK
+Bread	パン	item.bread.name	OK
+Leather Cap	革の帽子	item.helmetCloth.name	OK
+Leather Tunic	革の上着	item.chestplateCloth.name	OK
+Leather Pants	革のズボン	item.leggingsCloth.name	OK
+Leather Boots	革のブーツ	item.bootsCloth.name	OK
+Chain Helmet	チェーンヘルメット	item.helmetChain.name	OK
+Chain Chestplate	チェーンチェストプレート	item.chestplateChain.name	OK
+Chain Leggings	チェーンレギンス	item.leggingsChain.name	OK
+Chain Boots	チェーンブーツ	item.bootsChain.name	OK
+Iron Helmet	鉄のヘルメット	item.helmetIron.name	OK
+Iron Chestplate	鉄のチェストプレート	item.chestplateIron.name	OK
+Iron Leggings	鉄のレギンス	item.leggingsIron.name	OK
+Iron Boots	鉄のブーツ	item.bootsIron.name	OK
+Diamond Helmet	ダイヤのヘルメット	item.helmetDiamond.name	OK
+Diamond Chestplate	ダイヤのチェストプレート	item.chestplateDiamond.name	OK
+Diamond Leggings	ダイヤのレギンス	item.leggingsDiamond.name	OK
+Diamond Boots	ダイヤのブーツ	item.bootsDiamond.name	OK
+Golden Helmet	金のヘルメット	item.helmetGold.name	OK
+Golden Chestplate	金のチェストプレート	item.chestplateGold.name	OK
+Golden Leggings	金のレギンス	item.leggingsGold.name	OK
+Golden boots	金のブーツ	item.bootsGold.name	OK
+Flint	火打石	item.flint.name	OK
+Raw Porkchop	生の豚肉	item.porkchopRaw.name	OK
+Cooked Porkchop	焼き豚	item.porkchopCooked.name	OK
+Raw Chicken	生の鶏肉	item.chickenRaw.name	OK
+Cooked Chicken	焼き鳥	item.chickenCooked.name	OK
+Raw Beef	生の牛肉	item.beefRaw.name	OK
+Steak	ステーキ	item.beefCooked.name	OK
+Painting	絵画	item.painting.name;entity.Painting.name	OK
+Golden Apple	金のリンゴ	item.appleGold.name	OK
+Bucket	バケツ	item.bucket.name	OK
+Water Bucket	水入りバケツ	item.bucketWater.name	OK
+Lava bucket	溶岩入りバケツ	item.bucketLava.name	OK
+Minecart	トロッコ	item.minecart.name;entity.Minecart.name	OK
+Saddle	サドル	item.saddle.name	OK
+Redstone	レッドストーン	item.redstone.name	OK
+Snowball	雪玉	item.snowball.name;entity.Snowball.name	OK
+Boat	ボート	item.boat.name;entity.Boat.name	OK
+Leather	革	item.leather.name	OK
+Milk	牛乳	item.milk.name	OK
+Brick	レンガ	item.brick.name	OK
+Sugar Canes	サトウキビ	item.reeds.name	OK
+Paper	紙	item.paper.name	OK
+Book	本	item.book.name	OK
+Slimeball	スライムボール	item.slimeball.name	OK
+Minecart with Chest	チェスト付きトロッコ	item.minecartChest.name	OK
+Minecart with Furnace	かまど付きトロッコ	item.minecartFurnace.name	OK
+Egg	卵	item.egg.name	OK
+Compass	コンパス	item.compass.name	OK
+Fishing Rod	釣竿	item.fishingRod.name	OK
+Clock	時計	item.clock.name	OK
+Glowstone Dust	グロウストーンダスト	item.yellowDust.name	OK
+Raw Fish	生魚	item.fishRaw.name	OK
+Cooked Fish	焼き魚	item.fishCooked.name	OK
+Music Disc	レコード	item.record.name	OK
+Bone	骨	item.bone.name	OK
+Ink Sac	イカスミ	item.dyePowder.black.name	OK
+Rose Red	赤色の染料	item.dyePowder.red.name	OK
+Cactus Green	緑色の染料	item.dyePowder.green.name	OK
+Cocoa Beans	カカオ豆	item.dyePowder.brown.name	OK
+Lapis Lazuli	ラピスラズリ	item.dyePowder.blue.name	OK
+Purple Dye	紫色の染料	item.dyePowder.purple.name	OK
+Cyan Dye	水色の染料	item.dyePowder.cyan.name	OK
+Light Gray Dye	薄灰色の染料	item.dyePowder.silver.name	OK
+Gray Dye	灰色の染料	item.dyePowder.gray.name	OK
+Pink Dye	桃色の染料	item.dyePowder.pink.name	OK
+Lime Dye	黄緑色の染料	item.dyePowder.lime.name	OK
+Dandelion Yellow	黄色の染料	item.dyePowder.yellow.name	OK
+Light Blue Dye	空色の染料	item.dyePowder.lightBlue.name	OK
+Magenta Dye	赤紫色の染料	item.dyePowder.magenta.name	OK
+Orange Dye	橙色の染料	item.dyePowder.orange.name	OK
+Bone Meal	骨粉	item.dyePowder.white.name	OK
+Sugar	砂糖	item.sugar.name	OK
+Redstone Repeater	レッドストーンリピーター	item.diode.name	OK
+Map	地図	item.map.name	OK
+Shears	ハサミ	item.shears.name	OK
+Rotten Flesh	腐った肉	item.rottenFlesh.name	OK
+Ender Pearl	エンダーパール	item.enderPearl.name	OK
+Blaze Rod	ブレイズロッド	item.blazeRod.name	OK
+Ghast Tear	ガストの涙	item.ghastTear.name	OK
+Potion	ポーション	item.potion.name	OK
+Water Bottle	水入り瓶	item.emptyPotion.name	OK
+Gold Nugget	金塊	item.goldNugget.name	OK
+Glass Bottle	ガラス瓶	item.glassBottle.name	OK
+Spider Eye	クモの目	item.spiderEye.name	OK
+Fermented Spider Eye	発酵したクモの目	item.fermentedSpiderEye.name	OK
+Blaze Powder	ブレイズパウダー	item.blazePowder.name	OK
+Magma Cream	マグマクリーム	item.magmaCream.name	OK
+Brewing Stand	醸造台	item.brewingStand.name	OK
+Eye of Ender	エンダーアイ	item.eyeOfEnder.name	OK
+Glistering Melon	きらめくスイカ	item.speckledMelon.name	OK
+Spawn	スポーン	item.monsterPlacer.name	OK
+Item	アイテム	entity.Item.name	OK
+Experience Orb	経験値オーブ	entity.XPOrb.name	OK
+arrow	矢	entity.Arrow.name	OK
+Monster	モンスター	entity.Monster.name	OK
+Creeper	クリーパー	entity.Creeper.name	OK
+Skeleton	スケルトン	entity.Skeleton.name	OK
+Spider	クモ	entity.Spider.name	OK
+Giant	ジャイアント	entity.Giant.name	OK
+Zombie	ゾンビ	entity.Zombie.name	OK
+Slime	スライム	entity.Slime.name	OK
+Ghast	ガスト	entity.Ghast.name	OK
+Pig Zombie	ゾンビピッグマン	entity.PigZombie.name	OK
+Enderman	エンダーマン	entity.Enderman.name	OK
+Silverfish	シルバーフィッシュ	entity.Silverfish.name	OK
+Cave Spider	洞窟グモ	entity.CaveSpider.name	OK
+Blaze	ブレイズ	entity.Blaze.name	OK
+Magma Cube	マグマキューブ	entity.LavaSlime.name	OK
+Mooshroom	ムーシュルーム	entity.MushroomCow.name	OK
+Villager	村人	entity.Villager.name	OK
+Ender Dragon	エンダードラゴン	entity.EnderDragon.name	OK
+Pig	ブタ	entity.Pig.name	OK
+Sheep	ヒツジ	entity.Sheep.name	OK
+Cow	ウシ	entity.Cow.name	OK
+Chicken	ニワトリ	entity.Chicken.name	OK
+Squid	イカ	entity.Squid.name	OK
+Wolf	オオカミ	entity.Wolf.name	OK
+Block of TNT	TNTブロック	entity.PrimedTnt.name	OK
+Falling Block	落下中のブロック	entity.FallingSand.name	OK
+unknown	不明	entity.generic.name	OK
+%1$s went up in flames	%1$sは炎に巻かれてしまった	death.inFire	OK
+%1$s burned to death	%1$sはこんがりと焼けてしまった	death.onFire	OK
+%1$s tried to swim in lava	%1$sは溶岩風呂に漬かった	death.lava	OK
+%1$s suffocated in a wall	%1$sは壁に埋もれた	death.inWall	OK
+%1$s drowned	%1$sは溺れてしまった	death.drown	OK
+%1$s starved to death	%1$sは餓死した	death.starve	OK
+%1$s was pricked to death	%1$sはサボテンに貫かれてしまった	death.cactus	OK
+%1$s hit the ground too hard	%1$sは地面に激突した	death.fall	OK
+%1$s fell out of the world	%1$sは奈落の底へ落ちてしまった	death.outOfWorld	OK
+%1$s died	%1$sは死にました	death.generic	OK
+%1$s blew up	%1$sは爆発に巻き込まれた	death.explosion	OK
+%1$s was killed by magic	%1$sは魔法で殺された	death.magic	OK
+%1$s was slain by %2$s	%1$sは%2$sに殺された	death.mob;death.player	OK
+%1$s was shot by %2$s	%1$sは%2$sに撃たれた	death.arrow	OK
+%1$s was fireballed by %2$s	%1$sは%2$sに火だるまにされた	death.fireball	OK
+%1$s was pummeled by %2$s	%1$sは%2$sによってぺしゃんこにされた	death.thrown	OK
+%1$s was killed by %2$s	%1$sは%2$sに殺された	death.indirectMagic	OK
+Respawn	リスポーン	deathScreen.respawn	OK
+Delete world	ワールドを削除	deathScreen.deleteWorld	OK
+Title screen	タイトル画面	deathScreen.titleScreen	OK
+Score	スコア	deathScreen.score	OK
+Game over!	ゲームオーバー！	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	ハードコアモードではリスポーンできません！	deathScreen.hardcoreInfo	OK
+You died!	死んでしまった！	deathScreen.title	OK
+No Effects	効能なし	potion.empty	OK
+Speed	移動速度上昇	potion.moveSpeed	OK
+Slowness	移動速度低下	potion.moveSlowdown	OK
+Haste	採掘速度上昇	potion.digSpeed	OK
+Mining Fatigue	採掘速度低下	potion.digSlowDown	OK
+Strength	攻撃力上昇	potion.damageBoost	OK
+Weakness	弱体化	potion.weakness	OK
+Instant Health	即時回復	potion.heal	OK
+Instant Damage	ダメージ	potion.harm	OK
+Jump Boost	跳躍力上昇	potion.jump	OK
+Nausea	吐き気	potion.confusion	OK
+Regeneration	再生能力	potion.regeneration	OK
+Resistance	耐性	potion.resistance	OK
+Fire Resistance	火炎耐性	potion.fireResistance	OK
+Water Breathing	水中呼吸	potion.waterBreathing	OK
+Invisibility	透明化	potion.invisibility	OK
+Blindness	盲目	potion.blindness	OK
+Night Vision	暗視	potion.nightVision	OK
+Hunger	空腹	potion.hunger	OK
+Poison	毒	potion.poison	OK
+Potion of Swiftness	俊敏のポーション	potion.moveSpeed.postfix	OK
+Potion of Slowness	鈍化のポーション	potion.moveSlowdown.postfix	OK
+Potion of Haste	加速のポーション	potion.digSpeed.postfix	OK
+Potion of Dullness	疲労のポーション	potion.digSlowDown.postfix	OK
+Potion of Strength	力のポーション	potion.damageBoost.postfix	OK
+Potion of Weakness	弱化のポーション	potion.weakness.postfix	OK
+Potion of Healing	治癒のポーション	potion.heal.postfix	OK
+Potion of Harming	負傷のポーション	potion.harm.postfix	OK
+Potion of Leaping	跳躍のポーション	potion.jump.postfix	OK
+Potion of Nausea	吐き気のポーション	potion.confusion.postfix	OK
+Potion of Regeneration	再生のポーション	potion.regeneration.postfix	OK
+Potion of Resistance	防御のポーション	potion.resistance.postfix	OK
+Potion of Fire Resistance	耐火のポーション	potion.fireResistance.postfix	OK
+Potion of Water Breathing	水中呼吸のポーション	potion.waterBreathing.postfix	OK
+Potion of Invisibility	透明化のポーション	potion.invisibility.postfix	OK
+Potion of Blindness	盲目のポーション	potion.blindness.postfix	OK
+Potion of Night Vision	暗視のポーション	potion.nightVision.postfix	OK
+Potion of Hunger	空腹のポーション	potion.hunger.postfix	OK
+Potion of Poison	毒のポーション	potion.poison.postfix	OK
+Splash	スプラッシュ	potion.prefix.grenade	OK
+Mundane	ありふれた	potion.prefix.mundane	OK
+Uninteresting	何の変哲もない	potion.prefix.uninteresting	OK
+Bland	刺激のない	potion.prefix.bland	OK
+Clear	透明な	potion.prefix.clear	OK
+Milky	乳白色の	potion.prefix.milky	OK
+Diffuse	ぼんやりした	potion.prefix.diffuse	OK
+Artless	素朴な	potion.prefix.artless	OK
+Thin	希薄な	potion.prefix.thin	OK
+Awkward	奇妙な	potion.prefix.awkward	OK
+Flat	むらのない	potion.prefix.flat	OK
+Bulky	扱いにくい	potion.prefix.bulky	OK
+Bungling	不出来な	potion.prefix.bungling	OK
+Buttered	バター風味の	potion.prefix.buttered	OK
+Smooth	なめらかな	potion.prefix.smooth	OK
+Suave	口当たりのいい	potion.prefix.suave	OK
+Debonair	爽やかな	potion.prefix.debonair	OK
+Thick	濃厚な	potion.prefix.thick	OK
+Elegant	優雅な	potion.prefix.elegant	OK
+Charming	素敵な	potion.prefix.charming	OK
+Dashing	派手な	potion.prefix.dashing	OK
+Refined	純粋な	potion.prefix.refined	OK
+Cordial	強力な	potion.prefix.cordial	OK
+Sparkling	きらめく	potion.prefix.sparkling	OK
+Potent	効き目の強い	potion.prefix.potent	OK
+Foul	不潔な	potion.prefix.foul	OK
+Odorless	無臭の	potion.prefix.odorless	OK
+Rank	不味い	potion.prefix.rank	OK
+Harsh	不快な	potion.prefix.harsh	OK
+Acrid	刺激の強い	potion.prefix.acrid	OK
+Gross	気持ちの悪い	potion.prefix.gross	OK
+Stinky	臭い	potion.prefix.stinky	OK
+Sharpness	ダメージ増加	enchantment.damage.all	OK
+Smite	アンデッド特効	enchantment.damage.undead	OK
+Bane of Arthropods	虫特効	enchantment.damage.arthropods	OK
+Knockback	ノックバック	enchantment.knockback	OK
+Fire Aspect	火属性	enchantment.fire	OK
+Protection	ダメージ軽減	enchantment.protect.all	OK
+Fire Protection	火炎耐性	enchantment.protect.fire	OK
+Feather Falling	落下耐性	enchantment.protect.fall	OK
+Blast Protection	爆発耐性	enchantment.protect.explosion	OK
+Projectile Protection	飛び道具耐性	enchantment.protect.projectile	OK
+Respiration	水中呼吸	enchantment.oxygen	OK
+Aqua Affinity	水中採掘	enchantment.waterWorker	OK
+Efficiency	効率強化	enchantment.digging	OK
+Silk Touch	シルクタッチ	enchantment.untouching	OK
+Unbreaking	耐久力	enchantment.durability	OK
+Looting	ドロップ増加	enchantment.lootBonus	OK
+Fortune	幸運	enchantment.lootBonusDigger	OK
+Power	射撃ダメージ増加	enchantment.arrowDamage	OK
+Flame	フレイム	enchantment.arrowFire	OK
+Punch	パンチ	enchantment.arrowKnockback	OK
+Infinity	無限	enchantment.arrowInfinite	OK
+Achievements	実績	gui.achievements	OK
+Statistics	統計	gui.stats	OK
+General	一般	stat.generalButton	OK
+Blocks	ブロック	stat.blocksButton	OK
+Items	アイテム	stat.itemsButton	OK
+Times Used	使った回数	stat.used	OK
+Times Mined	採取した回数	stat.mined	OK
+Times Depleted	消耗した回数	stat.depleted	OK
+Times Crafted	作った回数	stat.crafted	OK
+Times played	ゲームを起動した回数	stat.startGame	OK
+Worlds played	ワールドを作成した回数	stat.createWorld	OK
+Saves loaded	ワールドを読み込んだ回数	stat.loadWorld	OK
+Multiplayer joins	マルチプレイで遊んだ回数	stat.joinMultiplayer	OK
+Games quit	ゲームを終了した回数	stat.leaveGame	OK
+Minutes Played	ゲームプレイ時間	stat.playOneMinute	OK
+Distance Walked	歩いた距離	stat.walkOneCm	OK
+Distance Fallen	落下した距離	stat.fallOneCm	OK
+Distance Swum	泳いだ距離	stat.swimOneCm	OK
+Distance Flown	空中を移動した距離	stat.flyOneCm	OK
+Distance Climbed	登った距離	stat.climbOneCm	OK
+Distance Dove	水中歩行した距離	stat.diveOneCm	OK
+Distance by Minecart	トロッコで移動した距離	stat.minecartOneCm	OK
+Distance by Boat	ボートで移動した距離	stat.boatOneCm	OK
+Distance by Pig	ブタで移動した距離	stat.pigOneCm	OK
+Jumps	ジャンプした回数	stat.jump	OK
+Items Dropped	アイテムを落とした回数	stat.drop	OK
+Damage Dealt	与えたダメージ	stat.damageDealt	OK
+Damage Taken	受けたダメージ	stat.damageTaken	OK
+Number of Deaths	死亡回数	stat.deaths	OK
+Mob Kills	Mob を倒した回数	stat.mobKills	OK
+Player Kills	プレイヤーを倒した回数	stat.playerKills	OK
+Fish Caught	魚を釣った回数	stat.fishCaught	OK
+%1$s Mined	%1$sを採取した回数	stat.mineBlock	OK
+%1$s Crafted	%1$sを作った回数	stat.craftItem	OK
+%1$s Used	%1$sを使った回数	stat.useItem	OK
+%1$s Depleted	%1$sを消耗した回数	stat.breakItem	OK
+Achievement get!	実績解除！	achievement.get	OK
+Taken!	獲得済！	achievement.taken	OK
+Requires '%1$s'	「%1$s」が必要です	achievement.requires	OK
+Taking Inventory	所持品の確認	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	「%1$s」を押してインベントリを開く	achievement.openInventory.desc	OK
+Getting Wood	木を手に入れる	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	アイテムになるまで木を叩く	achievement.mineWood.desc	OK
+Benchmarking	土台作り	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	木材を4つ使い、作業台を作る	achievement.buildWorkBench.desc	OK
+Time to Mine!	いざ採掘！	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	木材と棒を使い、木のツルハシを作る	achievement.buildPickaxe.desc	OK
+Hot Topic	ホットトピック	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	丸石を8つ使い、かまどを作る	achievement.buildFurnace.desc	OK
+Acquire Hardware	金属を手に入れる	achievement.acquireIron	OK
+Smelt an iron ingot	鉄鉱石を製錬し、鉄インゴットを手に入れる	achievement.acquireIron.desc	OK
+Time to Farm!	いざ農業！	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	木材と棒を使い、木のクワを作る	achievement.buildHoe.desc	OK
+Bake Bread	パンを焼く	achievement.makeBread	OK
+Turn wheat into bread	小麦からパンを作る	achievement.makeBread.desc	OK
+The Lie	the cake is a lie	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	小麦に砂糖、牛乳、それから卵！	achievement.bakeCake.desc	OK
+Getting an Upgrade	アップグレード	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	よりよいツルハシをつくる	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	美味しい魚	achievement.cookFish	OK
+Catch and cook fish!	魚を釣って焼く	achievement.cookFish.desc	OK
+On A Rail	世界のトロッコから	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	トロッコに乗って出発地点から1km以上移動する	achievement.onARail.desc	OK
+Time to Strike!	いざ突撃！	achievement.buildSword	OK
+Use planks and sticks to make a sword	木材と棒を使い、剣を作る	achievement.buildSword.desc	OK
+Monster Hunter	モンスターハンター	achievement.killEnemy	OK
+Attack and destroy a monster	モンスターを攻撃して倒す	achievement.killEnemy.desc	OK
+Cow Tipper	牛転がし	achievement.killCow	OK
+Harvest some leather	革を手に入れる	achievement.killCow.desc	OK
+When Pigs Fly	ブタさんの飛ぶ頃に	achievement.flyPig	OK
+Fly a pig off a cliff	ブタに乗って崖から落ちる	achievement.flyPig.desc	OK
+Sniper Duel	スナイパー対決	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	50m以上離れたスケルトンを矢で倒す	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	ダイヤモンド！	achievement.diamonds	OK
+Acquire diamonds with your iron tools	鉄の道具を使ってダイヤモンドを手に入れる	achievement.diamonds.desc	OK
+We Need to Go Deeper	さらなる深みへ	achievement.portal	OK
+Build a portal to the Nether	ネザーへのポータルを作る	achievement.portal.desc	OK
+Return to Sender	宛先不明	achievement.ghast	OK
+Destroy a Ghast with a fireball	火の玉をガストに打ち返す	achievement.ghast.desc	OK
+Into Fire	炎の中へ	achievement.blazeRod	OK
+Relieve a Blaze of its rod	ブレイズロッドを手に入れる	achievement.blazeRod.desc	OK
+Local Brewery	町の薬屋さん	achievement.potion	OK
+Brew a potion	ポーションを醸造する	achievement.potion.desc	OK
+The End?	おしまい？	achievement.theEnd	OK
+Locate the End	ジ・エンドを見つける	achievement.theEnd.desc	OK
+The End.	おしまい。	achievement.theEnd2	OK
+Defeat the Ender Dragon	エンダードラゴンを倒す	achievement.theEnd2.desc	OK
+Enchanter	エンチャントの使い手	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	本、黒曜石、ダイヤモンドを使ってエンチャントテーブルを作る	achievement.enchantments.desc	OK
+Overkill	やり過ぎ	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	一撃でハート9個分のダメージを与える	achievement.overkill.desc	OK
+Librarian	司書	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	本棚を置いてエンチャントテーブルを強化する	achievement.bookcase.desc	OK
+Mods and Texture Packs	テクスチャーパック	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
