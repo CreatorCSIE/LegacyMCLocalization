@@ -38,9 +38,12 @@ A/a/e nibble 全 0）→ force 态英文静默跳过=视觉无变化。剔除线
 3. `--l10n false` CLI 旗标未接线 context（cli.cjs props 键存在、launch 不读），
    dry-run 实证无效。
 
-**终态=直启腿**：`out/phase1/live/run-direct.ps1`（蓝本=launch --dry-run 全量
-命令行，剥 legacyfix+l10n 两 agentMount；s3 资源死链无害，进局内需补
-`-Dhttp.proxyHost/Port` 两参）。run-live.ps1 保留但注意其遮蔽雷。
+**终态=实例旁注腿**（用户方案，2026-12-10 实证优于直启）：run-live.ps1 每次启动前
+写临时实例 `launcher/instances/l10n-dev.txt`（`version=<id>`+`l10n=false`），
+`launch l10n-dev` 走 `context.l10n===false` 过滤 L10N quirk mount——**legacyfix
+链完整保留**（proxy/补丁/进局内登录可用），无重下载竞争。活跑验实：单 premain、
+`L10N|uni=force` banner、exit=0。`run-direct.ps1` 降级为无启动器兜底腿
+（剥两 agentMount；s3 死链无害、进局需手补代理参数）。
 
 ## 五、验证账
 
