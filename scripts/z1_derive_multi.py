@@ -33,7 +33,40 @@ DNT_KEYS = {
     'selectWorld.newWorld',
 }
 
-LANGS5 = ['fr_FR', 'de_DE', 'es_ES', 'pt_BR', 'ru_RU', 'ja_JP', 'ko_KR']
+LANGS5 = ['fr_FR', 'de_DE', 'es_ES', 'pt_BR', 'ru_RU', 'ja_JP', 'ko_KR', 'th_TH']
+
+# 裁决表（案卷㉘，2026-12-11）：AMBIG=zh ⑫ 先例键级镜像（首选键定上屏值）；
+# es empty=Vacío 用户点名定案。PH=占位符修正行（zh 先例形：deleteWarning=碎片尾行、
+# gameMode.changed=去目标短式、demo.day.6=%s→F2）。
+AMBIG_PICK = {
+    'Fancy': 'options.graphics.fancy',
+    'Normal': 'options.difficulty.normal',
+    'Wool': 'tile.cloth.name',
+    'Painting': 'item.painting.name',
+    'Clay': 'tile.clay.name',
+    'Melon': 'tile.melon.name',
+    'Wooden Door': 'tile.doorWood.name',
+    'empty': 'selectWorld.empty',
+    '%1$s was slain by %2$s': 'death.mob',
+    'will be lost forever! (A long time!)': 'selectWorld.deleteWarning',
+}
+PH_FIX = {
+    'will be lost forever! (A long time!)': ('selectWorld.deleteWarning', 'tail'),
+    'Your game mode has been changed': ('gameMode.changed', 'gm'),
+    'You have passed your fifth day, use F2 to save a screenshot of your creation': ('demo.day.6', 'f2'),
+}
+# gm 短式=介词位置逐语人工剥（zh=您的游戏模式已更改 先例）
+GM_SHORT = {
+    'fr_FR': 'Votre mode de jeu a été changé',
+    'de_DE': 'Dein Spielmodus wurde geändert',
+    'es_ES': 'Tu modo de juego ha cambiado',
+    'pt_BR': 'Seu modo de jogo foi alterado',
+    'ru_RU': 'Ваш режим игры изменён',
+    'ja_JP': 'ゲームモードが変更されました',
+    'ko_KR': '게임 모드가 갱신되었습니다',
+    'th_TH': 'โหมดเกมของคุณได้รับการอัปเดตแล้ว',
+}
+TAIL_STRIP_RE = re.compile(r'^["\'«「”„]?\s*%s\s*["\'»」”„]?\s*')
 
 # ── curated 裁决表（案卷㈖）：派生后、写盘前套用；复跑禁手改 tsv，一律走此表 ──
 # btn-fit：定宽按钮溢出裁定（2026-12-10 fr 实屏 texturePack.openFolder 222px>200px 按钮）。
@@ -187,7 +220,27 @@ def derive_one(lang, en, ladder_dicts):
             continue
         targets = {tv for _, tv in lst}
         keys = ';'.join(k for k, _ in lst)
+        kv = dict(lst)
+        # PH 修正行（案卷㉘）：源键值按模式剥/换占位符→OK
+        if ev in PH_FIX:
+            pkey, pmode = PH_FIX[ev]
+            src_v = kv.get(pkey)
+            if src_v is not None:
+                if pmode == 'tail':
+                    tv_fix = TAIL_STRIP_RE.sub('', src_v)
+                elif pmode == 'gm':
+                    tv_fix = GM_SHORT[lang]
+                else:  # f2
+                    tv_fix = src_v.replace('%s', 'F2')
+                rows.append((ev, tv_fix,
+                             '%s[curated:z1-ph-fix,案卷㉘]' % pkey, 'OK'))
+                continue
         if len(targets) > 1:
+            pick = AMBIG_PICK.get(ev)
+            if pick is not None and pick in kv:
+                rows.append((ev, kv[pick],
+                             '%s[curated:z1-ambig-pick,案卷㉘]' % pick, 'OK'))
+                continue
             cls = 'AMBIGUOUS'
             n_amb_groups += 1
             n_amb_keys += len(lst)
