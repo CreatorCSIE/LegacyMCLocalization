@@ -1,7 +1,7 @@
-# 🎉 LegacyMCLocalization v0.2.0 发布！
+# 🎉 LegacyMCLocalization v0.2.1 发布！
 
 > [!NOTE]
-> 本版为**多语大版**：Phase 2 首批七语（法/德/西/葡/俄/日/韩）入库 + 硬编码字节码轨多语补齐。升级=同目录**覆盖替换两个 jar** 即可，无数据迁移；zh 面行为不变（仅 +1 成就钮题行）。历史版本变更请看各 Release 页面（本文件只含本版增量）。
+> 本版四件事：**分发简化（fat jar 单构件）** + **七语裁决批收口（同词歧义/占位符修正全清零）** + **PC Gamer 试玩版硬编码面批（案卷㉙，九语 +56 行）与泰语面入包** + **八语面缺键回补批（案卷㉚，每面 +95~101 行）**。zh 面新增 demo 覆盖，其余行为不变。历史版本变更请看各 Release 页面（本文件只含本版增量）。
 
 ---
 
@@ -11,42 +11,45 @@
 
 * **运行前提**：需要 **JDK / JRE 8**（Windows / Linux / macOS 均可，agent 为纯 Java 构件）。
 
-* **版权与授权**：本 Release **不分发任何 Mojang 资产**。字形供给为内嵌 **Unifont 17.0.01**（OFL/GFDL 授权，许可证见本 Release 附件 `LICENSE.txt` 与 jar 内 `META-INF/licenses/UNIFONT.txt`）。
+* **版权与授权**：本 Release **不分发任何 Mojang 资产**。内嵌 **ASM 9.7**（BSD-3-Clause，随包分发合规）与 **Unifont 17.0.01** 字形（OFL/GFDL，许可证见 jar 内 `META-INF/licenses/UNIFONT.txt`）。
 
 ---
 
 ### 🛠️ 修复与更新内容 (Changelog)
 
-* **[新增]** **七种语言**：`lang=fr_FR|de_DE|es_ES|pt_BR|ru_RU|ja_JP|ko_KR` 直接可选。派生=1.1 键桥 + 官方译名权威回退梯（26.4→1.11.2→1.9.4→1.7.10→1.5.2→1.2.5），全梯对账见仓库 `docs/research/phase1/lang5-batch.md`。词典规模（entries）：fr 757 / de 759 / es 769 / pt 770 / ru 785 / ja 782 / ko 783。官方未译面（如 fr `Options...`、ja `Advanced OpenGL`）按官方口径保留英文=正确行为。
+* **[变更]** **fat jar 单构件分发**：`asm-9.7.jar` 不再需要单独下载——ASM 以嵌套资源（`/lib/asm-9.7.jar`）并入 `l10n-agent.jar`，premain 运行时注入 bootstrap 类搜索路径（与 LegacyFix 共存优先级和旧双构件方案一致）。**旧版"两 jar 并排"契约作废**：升级时删掉旁边的 `asm-9.7.jar` 亦可，保留亦无害。
 
-* **[新增]** **硬编码字节码轨多语化**：老版大量 UI 串不走 lang 文件（字节码/jar 自 lang 硬编码）——物品栏合成标签、退世界保存腿、暂停屏、OOM/存档冲突/未授权弹窗族、Indev 生成阶段串、Classic 菜单族等 zh 轨 115 行，本版为七语全量补齐：**值桥腿**（官方梯同键值）+**自译腿**（弹窗族按官方消息逐段连读重拆对齐 beta 预分行）。成就钮题时代形 `Gasp!`（b1.7.3 面，1.1 后已改名）8 面回填（含 zh，zh 面 890→891）。
+* **[新增]** **七语同词歧义（AMBIGUOUS）裁决清零**：22 组（法5/德5/西4/葡3/俄3/日4/韩4，涉及 55 键）全部按中文面案卷⑧/⑫先例做**键级镜像裁决**——如 `Fancy` 取图像品质键、`Normal` 取难度键、`Wool` 取通用羊毛键、西语 `empty` 取 `Vacío` 大写形。各组入行带 `curated:z1-ambig-pick` 审计标记。
 
-* **[新增]** **字形供给 133 页 / 33997 字形**：谚文整段（ac–d7 共 42 页）、西里尔（04 页）、假名（30 页）全量入包；agent jar 775KB。
+* **[新增]** **七语占位符失配（PLACEHOLDER-MISMATCH）修正清零**：3 键族×7 语——删世界警告取官方值剥占位短语的碎片尾行（zh 先例同制）、游戏模式提示取去目标短式（"Votre mode de jeu a été changé" 型）、演示第 6 天提示把官方 `%s` 键位占位符回填为 `F2` 字面。带 `curated:z1-ph-fix` 标记。
 
-* **[新增]** **定宽按钮溢出裁决（btn-fit）**：法/西语"打开材质包文件夹"按钮官方长文超框——fr 取 1.2.5 级官方短式、es 取 26.4 官方值桥，实屏复验收框。
+* **[新增]** **成就 toast 打字机面多语定案**：中文面案卷⑫/⑭ 的 DNT 裁决（逐帧 substring 天然不可覆、终帧已译=视觉正确）七语同制继承；TPL 模板引擎语无关，七语 desc 行自动建规则生效。
 
-* **[修复]** 活测链：misslog 按语言分文件（`misslog-<版本>-<语码>.txt`）；七语×b1.7.3 实屏全量圈形收口（全部干净退出）。
+* **[修复]** 硬编码轨补齐器自污染门：era 回填行（`Gasp!`）曾被复读为派生输入产生错误值桥行，已加输入排除标记行（`hardcoded_backfill.py`），七语 `Gasp!` 面回归唯一 era 自译形。
 
----
+* **[新增]** **PC Gamer 试玩版（b1.3-pcgamer_demo）硬编码面批**：该件全硬编码零 lang 键，本批按活跑 misslog 全钓 6062 条裁决入表——**53 基串 Z2 自译**（日 toast/购面弹窗/帮助连读族，逐语按行宽重拆连读成句）+ **2 截形行**（宝箱弹窗绘制路按盒宽裁尾再过钩的实见形）+ **1 SEG 行**（`Time remaining:` 冒号段译规则），九语面各 +56 行；DNT 9 枚（URL×2/数字碎片×4/标题水印/左上角版本串/标题闪烁标语——后两枚为用户裁定，走 DNT-brand 与 splash 族既有政策）。
 
-### 💡 小提示
+* **[新增]** **泰语 `th_TH` 面入包**：键桥派生 + 本批 demo 面同补，`lang=th_TH` 即可用（十面内置）。
 
-* 中文用户**无需任何改动**——zh 面默认行为零变化（`uni=force` 仍默认关）。
-* 非 zh 语言 **Unicode 强制字形自动开启**（v0.1.2 机制），全字符统一 Unifont 风格；`uni=off` 可显式关闭。
-* 本项目立项受 **Quanta Craft Launcher（QCL）** 中文补丁启发（独立实现，不依赖 QCL）；与 **LegacyFix** 共存已多局实测通过。
-* 已知挂账（下版处理）：多语成就 toast 打字机逐帧碎片面、同词歧义组（AMBIGUOUS 19 组）逐键裁决、词典未覆盖面（splash 彩蛋、版本水印、F3 调试面等）按设计保留英文；非 BMP 字符（emoji 等）不支持。
+* **[新增]** **八语面缺键回补批（案卷㉚）**：以 zh 面 947 行为基准对八面典做全量差集审计，四类缺口回补——**药水强度变体 57 枚/面**（`Blindness II`~`Weakness IV`：1.7.10 效果名梯值+罗马数字）、**药水前缀名族 32 枚/面**（`Acrid Potion` 等：1.1 实 jar 绘制腿实证"前缀+空格+名词"语序，逐面梯值定形复合）、**占位符面 3 枚/面**（成就 desc `%1$s`→E/I 回填、删世界警告短式碎片）+ 连接失败/玩家列表直补、**alpha 多人公告屏族与 `Limit Framerate` Z2 自译**（连读拆行制，TPL 服名锚点保形）。每面入行 95~101 行，带 `curated:gapface-*` 审计标记。
 
 ---
 
 ### 📦 构件下载与使用说明
 
-1. 下载附件中的 **`l10n-agent.jar`** 与 **`asm-9.7.jar`**，**并排放入同一目录**（启动器约定 `<root>\localization\`）——agent 的 manifest `Boot-Class-Path: asm-9.7.jar` 按同目录解析；⚠️ **勿把 asm 放进启动器库池**，也不要只下载单个 jar。
+1. 下载附件中的 **`l10n-agent.jar`**（单文件，本版起 ~1.1MB），放入启动器约定目录（如 `<root>\localization\`）即可——**不再需要 asm 伴生 jar**。
 2. 给游戏启动参数追加（要求 Java 8）：
 
    ```
-   -javaagent:<目录>\l10n-agent.jar=lang=ko_KR,mode=zh,log=<misslog输出路径>
+   -javaagent:<目录>\l10n-agent.jar=lang=fr_FR,mode=zh,log=<misslog输出路径>
    ```
 
-   `lang=` 现支持 `zh_CN|zh_TW|fr_FR|de_DE|es_ES|pt_BR|ru_RU|ja_JP|ko_KR` 九面；自有词典文件走 `dict=<tsv路径>`（优先于 `lang`）；`uni=force|off` 覆盖 Unicode 强制腿默认判；`diag=on` 开启字形层诊断遥测（默认关）；亦可 `config=<文件>` 键值配置（命令行参数优先）。
+   `lang=` 支持 `zh_CN|zh_TW|fr_FR|de_DE|es_ES|pt_BR|ru_RU|ja_JP|ko_KR|th_TH` 十面；zh_CN 面 947 行、zh_TW 面 890 行、其余八语面 917~948 行（本版裁决+demo+缺键回补批后，class=OK 口径）。其余参数键（`dict=`/`uni=`/`diag=`/`config=`）与上版一致。
 3. 校验：对照附件 **`pin-table.md`** 的 sha256/size（CI 构建产出）；启动后 banner 出现 `glyph=on`、`uni=force|native-ascii`、`entries=<对应面行数>` 与 `FR|<类名>|<profile>` 即注入成功。
 4. 卸载：删除该启动参数即恢复原状（游戏文件全程未被修改）。
+
+---
+
+### 💡 小提示
+
+* 已知挂账（下版处理）：Z2 自译面母语者复核（长期账）、六语硬编码轨面顺带活验、八语面缺键回补批的药水悬停/多人公告/删档警告面顺带活验、ru/ja 材质包页实屏、绘制路盒宽截形的通用前缀-fit 腿（任意窗宽截形面，本版只钉实测截形点集）、zh_TW 硬编码轨面。
