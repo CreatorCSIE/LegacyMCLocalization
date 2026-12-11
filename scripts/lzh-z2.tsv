@@ -1,0 +1,418 @@
+# lzh Z2 自译表（案卷㉛，v0.2.2）：en \t 文言 \t 注记。供 scripts/lzh_derive.py Z2 腿。
+Texture Packs	資囊	z2-lzh,案卷㉛
+Mods and Texture Packs	器物資囊	z2-lzh,案卷㉛
+Copyright Mojang AB. Do not distribute.	© Mojang AB 慎毋分發。	z2-lzh,案卷㉛
+Switching level	方徙生界	z2-lzh,案卷㉛
+Generating level	方成生界	z2-lzh,案卷㉛
+Loading level	方載生界	z2-lzh,案卷㉛
+Building terrain	方築地形	z2-lzh,案卷㉛
+Simulating the world for a bit	方演生界	z2-lzh,案卷㉛
+Respawning	方更生	z2-lzh,案卷㉛
+empty	空	z2-lzh,案卷㉛
+Play New Demo World	啟新預演界	z2-lzh,案卷㉛
+Rename	易名	z2-lzh,案卷㉛
+Delete world...	除生界...	z2-lzh,案卷㉛
+Rename World	易生界名	z2-lzh,案卷㉛
+Hardcore:	極限：	z2-lzh,案卷㉛
+World is deleted upon death	一死則生界除矣	z2-lzh,案卷㉛
+Select Server	擇伺服器	z2-lzh,案卷㉛
+Connect	連	z2-lzh,案卷㉛
+Minecraft Multiplayer is currently not finished, but there	礦藝眾戲今猶未成，然	z2-lzh,案卷㉛
+is some buggy early testing going on.	已有粗早之試，頗多舛錯。	z2-lzh,案卷㉛
+is some invite-only testing going on.	方有僅延賓客之試。	z2-lzh,案卷㉛
+Public (and buggy) testing is coming in a few weeks or so.	公開之試（亦多舛）旬月間當至。	z2-lzh,案卷㉛
+If you've received an invite code, enter the code below:	若已受邀碼，請書於下：	z2-lzh,案卷㉛
+is some very buggy early testing going on.	方有極粗早之試，謬甚。	z2-lzh,案卷㉛
+The server is almost never running, but if you want to	伺服器殆常不啟，然若欲	z2-lzh,案卷㉛
+try to connect, enter "%1$s" below:	試連，請書「%1$s」於下：	z2-lzh,案卷㉛
+Enter the IP of a server to connect to it:	書伺服器之 IP 以連之：	z2-lzh,案卷㉛
+This demo will last five game days, do your best!	預演維五日可戲矣。盡子之至！	z2-lzh,案卷㉛
+You have passed your fifth day, use F2 to save a screenshot of your creation	五日既終。擊F2以存所築。	z2-lzh,案卷㉛
+Disconnected by Server	為伺服器所斷	z2-lzh,案卷㉛
+Was kicked from the game	既見逐於戲	z2-lzh,案卷㉛
+Connection closed	連綫既閉	z2-lzh,案卷㉛
+Connection timed out: connect	連接逾時也	z2-lzh,案卷㉛
+Failed to login	登入未成	z2-lzh,案卷㉛
+Buffer overflow	緩衝既溢	z2-lzh,案卷㉛
+Limit Framerate	限幀率	z2-lzh,案卷㉛
+Sound	音效	z2-lzh,案卷㉛
+Tiny	至邇	z2-lzh,案卷㉛
+Short	近	z2-lzh,案卷㉛
+Far	遠	z2-lzh,案卷㉛
+3D Anaglyph	3D幻視	z2-lzh,案卷㉛
+Small	小	z2-lzh,案卷㉛
+Large	大	z2-lzh,案卷㉛
+Advanced OpenGL	高階 OpenGL	z2-lzh,案卷㉛
+A 64 bit Java installation is recommended	宜裝六十四位 Java	z2-lzh,案卷㉛
+for 'Far' render distance (you have 32 bit)	以啟「遠」繪距（今子三十二位也）	z2-lzh,案卷㉛
+Max FPS	幀數之極	z2-lzh,案卷㉛
+Balanced	權衡	z2-lzh,案卷㉛
+Power saver	省能	z2-lzh,案卷㉛
+Toggle Fog	切換霧距	z2-lzh,案卷㉛
+Open texture pack folder	啟資囊目錄	z2-lzh,案卷㉛
+Select Texture Pack	擇資囊	z2-lzh,案卷㉛
+(Place texture pack files here)	（置資囊於此）	z2-lzh,案卷㉛
+Wooden Planks	板材	z2-lzh,案卷㉛
+Sapling	樹秧	z2-lzh,案卷㉛
+Wood	木樁	z2-lzh,案卷㉛
+Leaves	樹葉	z2-lzh,案卷㉛
+Shrub	灌木	z2-lzh,案卷㉛
+Wool	羊毛	z2-lzh,案卷㉛
+Flower	蒲公英	z2-lzh,案卷㉛
+Rose	薔薇	z2-lzh,案卷㉛
+Mushroom	蕈	z2-lzh,案卷㉛
+Wooden Slab	木版	z2-lzh,案卷㉛
+Bricks Slab	磚版	z2-lzh,案卷㉛
+Stone Bricks Slab	石磚版	z2-lzh,案卷㉛
+Moss Stone	苔䃮	z2-lzh,案卷㉛
+Wooden Stairs	木階	z2-lzh,案卷㉛
+Crops	禾稼	z2-lzh,案卷㉛
+Wooden Door	木門	z2-lzh,案卷㉛
+Pressure Plate	踏板	z2-lzh,案卷㉛
+Sugar cane	蔗	z2-lzh,案卷㉛
+Fence	柵檻	z2-lzh,案卷㉛
+Fence Gate	柵扉	z2-lzh,案卷㉛
+Jack 'o' Lantern	南瓜燈	z2-lzh,案卷㉛
+Portal	結界門	z2-lzh,案卷㉛
+Lapis Lazuli Block	群青塊	z2-lzh,案卷㉛
+Bed	床	z2-lzh,案卷㉛
+You can only sleep at night	唯夜可寢	z2-lzh,案卷㉛
+You may not rest now, there are monsters nearby	今未可寢，側有怪物	z2-lzh,案卷㉛
+Your home bed was missing or obstructed	寢床已失抑或受阻	z2-lzh,案卷㉛
+Locked chest	錮箱	z2-lzh,案卷㉛
+Trapdoor	窖門	z2-lzh,案卷㉛
+Enchantment Table	淬靈案	z2-lzh,案卷㉛
+Seeds	麥種	z2-lzh,案卷㉛
+Chain Helmet	環鎖胄	z2-lzh,案卷㉛
+Chain Chestplate	環鎖鎧	z2-lzh,案卷㉛
+Chain Leggings	環鎖護腿	z2-lzh,案卷㉛
+Chain Boots	環鎖鞾	z2-lzh,案卷㉛
+Golden boots	金鞾	z2-lzh,案卷㉛
+Lava bucket	熔石桶	z2-lzh,案卷㉛
+Milk	牛乳	z2-lzh,案卷㉛
+Sugar Canes	蔗	z2-lzh,案卷㉛
+Raw Fish	生魚	z2-lzh,案卷㉛
+Cooked Fish	魚炙	z2-lzh,案卷㉛
+Rose Red	薔薇紅	z2-lzh,案卷㉛
+Cactus Green	仙人掌綠	z2-lzh,案卷㉛
+Dandelion Yellow	蒲公英黃	z2-lzh,案卷㉛
+Glistering Melon	爍瓜	z2-lzh,案卷㉛
+Spawn	孵靈卵	z2-lzh,案卷㉛
+Mob	生靈	z2-lzh,案卷㉛
+Monster	怪物	z2-lzh,案卷㉛
+Pig Zombie	屍豕靈	z2-lzh,案卷㉛
+Block of TNT	既燃灹藥	z2-lzh,案卷㉛
+Delete world	除生界	z2-lzh,案卷㉛
+Title menu	卷首	z2-lzh,案卷㉛
+You cannot respawn in hardcore mode!	極限之戲不可更生！	z2-lzh,案卷㉛
+Potion of Haste	急劑	z2-lzh,案卷㉛
+Potion of Dullness	疲劑	z2-lzh,案卷㉛
+Potion of Nausea	氣逆劑	z2-lzh,案卷㉛
+Potion of Resistance	堅劑	z2-lzh,案卷㉛
+Potion of Blindness	盲劑	z2-lzh,案卷㉛
+Potion of Hunger	飢劑	z2-lzh,案卷㉛
+Splash	噴	z2-lzh,案卷㉛
+Mundane	凡	z2-lzh,案卷㉛
+Uninteresting	無趣	z2-lzh,案卷㉛
+Bland	淡	z2-lzh,案卷㉛
+Milky	渾	z2-lzh,案卷㉛
+Diffuse	漫	z2-lzh,案卷㉛
+Artless	樸	z2-lzh,案卷㉛
+Thin	薄	z2-lzh,案卷㉛
+Awkward	粗	z2-lzh,案卷㉛
+Flat	單	z2-lzh,案卷㉛
+Bulky	重	z2-lzh,案卷㉛
+Bungling	拙	z2-lzh,案卷㉛
+Buttered	脂	z2-lzh,案卷㉛
+Smooth	滑	z2-lzh,案卷㉛
+Suave	雅	z2-lzh,案卷㉛
+Debonair	逸	z2-lzh,案卷㉛
+Thick	濃	z2-lzh,案卷㉛
+Elegant	秀	z2-lzh,案卷㉛
+Charming	媚	z2-lzh,案卷㉛
+Dashing	健	z2-lzh,案卷㉛
+Refined	精	z2-lzh,案卷㉛
+Cordial	摯	z2-lzh,案卷㉛
+Sparkling	熠	z2-lzh,案卷㉛
+Potent	猛	z2-lzh,案卷㉛
+Foul	穢	z2-lzh,案卷㉛
+Odorless	無臭	z2-lzh,案卷㉛
+Rank	腥	z2-lzh,案卷㉛
+Harsh	烈	z2-lzh,案卷㉛
+Acrid	辛	z2-lzh,案卷㉛
+Gross	噁	z2-lzh,案卷㉛
+Stinky	臭	z2-lzh,案卷㉛
+Achievements	勳績	z2-lzh,案卷㉛
+Times Depleted	器毀之數	z2-lzh,案卷㉛
+Times played	戲次	z2-lzh,案卷㉛
+Worlds played	歷界之數	z2-lzh,案卷㉛
+Saves loaded	載存之數	z2-lzh,案卷㉛
+Multiplayer joins	入眾戲數	z2-lzh,案卷㉛
+Games quit	去戲之數	z2-lzh,案卷㉛
+Minutes Played	戲時（分）	z2-lzh,案卷㉛
+Distance Dove	潛行之距	z2-lzh,案卷㉛
+%1$s Mined	鑿%1$s塊	z2-lzh,案卷㉛
+%1$s Crafted	製%1$s物	z2-lzh,案卷㉛
+%1$s Used	用%1$s物	z2-lzh,案卷㉛
+%1$s Depleted	毀%1$s器	z2-lzh,案卷㉛
+Achievement get!	既立功！	z2-lzh,案卷㉛
+Taken!	已得！	z2-lzh,案卷㉛
+Requires '%1$s'	先需「%1$s」	z2-lzh,案卷㉛
+Taking Inventory	啟囊	z2-lzh,案卷㉛
+Press '%1$s' to open your inventory.	擊「%1$s」鍵以解囊	z2-lzh,案卷㉛
+Press 'E' to open your inventory.	擊「E」鍵以解囊	z2-lzh,案卷㉛
+Press 'I' to open your inventory.	擊「I」鍵以解囊	z2-lzh,案卷㉛
+Getting Wood	得木	z2-lzh,案卷㉛
+Attack a tree until a block of wood pops out	擊木直至墜其材	z2-lzh,案卷㉛
+Benchmarking	此製物案乎！	z2-lzh,案卷㉛
+Craft a workbench with four blocks of planks	以板材四塊製物案	z2-lzh,案卷㉛
+Time to Mine!	可鑿矣！	z2-lzh,案卷㉛
+Use planks and sticks to make a pickaxe	以板材與棍製钁	z2-lzh,案卷㉛
+Hot Topic	熾論	z2-lzh,案卷㉛
+Construct a furnace out of eight stone blocks	以䃮八塊築爐	z2-lzh,案卷㉛
+Smelt an iron ingot	冶一鐵錠	z2-lzh,案卷㉛
+Time to Farm!	可耕矣！	z2-lzh,案卷㉛
+Use planks and sticks to make a hoe	以板材與棍製鋤	z2-lzh,案卷㉛
+Bake Bread	炊饢	z2-lzh,案卷㉛
+Turn wheat into bread	麥以為饢	z2-lzh,案卷㉛
+The Lie	詐也	z2-lzh,案卷㉛
+Wheat, sugar, milk and eggs!	麥、糖、乳、卵！	z2-lzh,案卷㉛
+Construct a better pickaxe	製更佳之钁	z2-lzh,案卷㉛
+Delicious Fish	嘉魚	z2-lzh,案卷㉛
+Catch and cook fish!	釣而炙之！	z2-lzh,案卷㉛
+On A Rail	循軌而行	z2-lzh,案卷㉛
+Travel by minecart at least 1 km from where you started 	乘礦車行距起點至少一公里	z2-lzh,案卷㉛
+Time to Strike!	可擊矣！	z2-lzh,案卷㉛
+Use planks and sticks to make a sword	以板材與棍製劍	z2-lzh,案卷㉛
+Attack and destroy a monster	擊滅一怪物	z2-lzh,案卷㉛
+Cow Tipper	仆牛	z2-lzh,案卷㉛
+Harvest some leather	取革	z2-lzh,案卷㉛
+When Pigs Fly	豕騰於天	z2-lzh,案卷㉛
+Fly a pig off a cliff	騎豕墜崖	z2-lzh,案卷㉛
+Kill a skeleton with an arrow from more than 50 meters	五十米外一矢斃骷髏	z2-lzh,案卷㉛
+DIAMONDS!	金剛石矣！	z2-lzh,案卷㉛
+Acquire diamonds with your iron tools	以鐵器掘金剛	z2-lzh,案卷㉛
+Build a portal to the Nether	築通焱界之門	z2-lzh,案卷㉛
+Brew a potion	煉一劑	z2-lzh,案卷㉛
+Locate the End	覓終界	z2-lzh,案卷㉛
+The End.	終矣。	z2-lzh,案卷㉛
+Defeat the Ender Dragon	殲終眇之龍	z2-lzh,案卷㉛
+Use a book, obsidian and diamonds to construct an enchantment table	以書、黑曜石、金剛製淬靈案	z2-lzh,案卷㉛
+Overkill	過殺	z2-lzh,案卷㉛
+Deal eight hearts of damage in a single hit	一擊傷八心	z2-lzh,案卷㉛
+Build some bookshelves to improve your enchantment table	築書櫥以強化淬靈案	z2-lzh,案卷㉛
+Acrid Potion	辛劑	z2-lzh,案卷㉛
+Artless Potion	樸劑	z2-lzh,案卷㉛
+Bland Potion	淡劑	z2-lzh,案卷㉛
+Bulky Potion	重劑	z2-lzh,案卷㉛
+Bungling Potion	拙劑	z2-lzh,案卷㉛
+Buttered Potion	脂劑	z2-lzh,案卷㉛
+Charming Potion	媚劑	z2-lzh,案卷㉛
+Clear Potion	清劑	z2-lzh,案卷㉛
+Cordial Potion	摯劑	z2-lzh,案卷㉛
+Dashing Potion	健劑	z2-lzh,案卷㉛
+Debonair Potion	逸劑	z2-lzh,案卷㉛
+Diffuse Potion	漫劑	z2-lzh,案卷㉛
+Elegant Potion	秀劑	z2-lzh,案卷㉛
+Fancy Potion	俏劑	z2-lzh,案卷㉛
+Flat Potion	單劑	z2-lzh,案卷㉛
+Foul Potion	穢劑	z2-lzh,案卷㉛
+Gross Potion	噁劑	z2-lzh,案卷㉛
+Harsh Potion	烈劑	z2-lzh,案卷㉛
+Milky Potion	渾劑	z2-lzh,案卷㉛
+Odorless Potion	無臭劑	z2-lzh,案卷㉛
+Potent Potion	猛劑	z2-lzh,案卷㉛
+Rank Potion	腥劑	z2-lzh,案卷㉛
+Refined Potion	精劑	z2-lzh,案卷㉛
+Smooth Potion	滑劑	z2-lzh,案卷㉛
+Sparkling Potion	熠劑	z2-lzh,案卷㉛
+Stinky Potion	臭劑	z2-lzh,案卷㉛
+Suave Potion	雅劑	z2-lzh,案卷㉛
+Thin Potion	薄劑	z2-lzh,案卷㉛
+Uninteresting Potion	無趣劑	z2-lzh,案卷㉛
+Nausea II	氣逆 II	z2-lzh,案卷㉛
+Nausea III	氣逆 III	z2-lzh,案卷㉛
+Nausea IV	氣逆 IV	z2-lzh,案卷㉛
+Strength II	力 II	z2-lzh,案卷㉛
+Strength III	力 III	z2-lzh,案卷㉛
+Strength IV	力 IV	z2-lzh,案卷㉛
+Mining Fatigue II	疲 II	z2-lzh,案卷㉛
+Mining Fatigue III	疲 III	z2-lzh,案卷㉛
+Mining Fatigue IV	疲 IV	z2-lzh,案卷㉛
+Haste II	急 II	z2-lzh,案卷㉛
+Haste III	急 III	z2-lzh,案卷㉛
+Haste IV	急 IV	z2-lzh,案卷㉛
+Instant Damage II	瞬傷 II	z2-lzh,案卷㉛
+Instant Damage III	瞬傷 III	z2-lzh,案卷㉛
+Instant Damage IV	瞬傷 IV	z2-lzh,案卷㉛
+Instant Health II	瞬療 II	z2-lzh,案卷㉛
+Instant Health III	瞬療 III	z2-lzh,案卷㉛
+Instant Health IV	瞬療 IV	z2-lzh,案卷㉛
+Jump Boost II	捷 II	z2-lzh,案卷㉛
+Jump Boost III	捷 III	z2-lzh,案卷㉛
+Jump Boost IV	捷 IV	z2-lzh,案卷㉛
+Slowness II	緩 II	z2-lzh,案卷㉛
+Slowness III	緩 III	z2-lzh,案卷㉛
+Slowness IV	緩 IV	z2-lzh,案卷㉛
+Speed II	速 II	z2-lzh,案卷㉛
+Speed III	速 III	z2-lzh,案卷㉛
+Speed IV	速 IV	z2-lzh,案卷㉛
+Item selection	擇物	z2-lzh,案卷㉛
+The default look of Minecraft	礦藝素貎	z2-lzh,案卷㉛
+Simulating world for a bit	方演生界	z2-lzh,案卷㉛
+Back to game	還於戲	z2-lzh,案卷㉛
+Save and quit to title	作記乃歸卷首	z2-lzh,案卷㉛
+Save and quit to title..	作記乃歸卷首..	z2-lzh,案卷㉛
+Game menu	戲單	z2-lzh,案卷㉛
+Saving level..	方存生界	z2-lzh,案卷㉛
+Now playing	方奏	z2-lzh,案卷㉛
+Minecraft has run out of memory.	Minecraft 記憶既盡。	z2-lzh,案卷㉛
+This could be caused by a bug in the game or by the	此或戲有舛，抑或	z2-lzh,案卷㉛
+Java Virtual Machine not being allocated enough	Java 虛機所分記憶	z2-lzh,案卷㉛
+memory. If you are playing in a web browser, try	未足所致。若戲於網覽器中，可試	z2-lzh,案卷㉛
+downloading the game and playing it offline.	先下戲而離線戲之。	z2-lzh,案卷㉛
+Please restart the game.	請重啟此戲。	z2-lzh,案卷㉛
+Level save conflict	生界存檔相軋	z2-lzh,案卷㉛
+Minecraft detected a conflict in the level save data.	Minecraft 察生界存檔有相軋者。	z2-lzh,案卷㉛
+This could be caused by two copies of the game	此或兩份同啟	z2-lzh,案卷㉛
+accessing the same level.	而共取一界所致。	z2-lzh,案卷㉛
+To prevent level corruption, the current game has quit.	為避生界毀損，今戲已退。	z2-lzh,案卷㉛
+Purchase the game to be able	賈戲乃可	z2-lzh,案卷㉛
+to save your levels online.	線上存子之生界。	z2-lzh,案卷㉛
+Purchase at minecraft.net	往 minecraft.net 賈之	z2-lzh,案卷㉛
+Copyright Mojang Specifications. Do not distribute.	© Mojang Specifications 慎毋分發。	z2-lzh,案卷㉛
+Edit sign message:	纂牌文：	z2-lzh,案卷㉛
+Deleting world	方除生界	z2-lzh,案卷㉛
+Bad message	訊不良	z2-lzh,案卷㉛
+Single player	獨戲	z2-lzh,案卷㉛
+Multi player	眾戲	z2-lzh,案卷㉛
+Quit game	離去	z2-lzh,案卷㉛
+Enter level name:	書生界之名：	z2-lzh,案卷㉛
+Generate new level	闢新生界	z2-lzh,案卷㉛
+Generate new level...	闢新生界...	z2-lzh,案卷㉛
+Save level	存界	z2-lzh,案卷㉛
+Save level..	存界..	z2-lzh,案卷㉛
+Load level	載界	z2-lzh,案卷㉛
+Load level..	載界..	z2-lzh,案卷㉛
+Size: Normal	度: 常	z2-lzh,案卷㉛
+Size: Small	度: 狹	z2-lzh,案卷㉛
+Size: Huge	度: 鉅	z2-lzh,案卷㉛
+Theme: Normal	題: 常	z2-lzh,案卷㉛
+Theme: Hell	題: 獄	z2-lzh,案卷㉛
+Theme: Paradise	題: 樂土	z2-lzh,案卷㉛
+Theme: Woods	題: 林	z2-lzh,案卷㉛
+Shape: Square	形: 方	z2-lzh,案卷㉛
+Shape: Long	形: 修	z2-lzh,案卷㉛
+Shape: Deep	形: 深	z2-lzh,案卷㉛
+Type: Island	類: 島	z2-lzh,案卷㉛
+Type: Original	類: 故	z2-lzh,案卷㉛
+Huge	鉅	z2-lzh,案卷㉛
+Reading..	讀..	z2-lzh,案卷㉛
+Saving level	方存生界	z2-lzh,案卷㉛
+Writing..	寫..	z2-lzh,案卷㉛
+Preparing level..	方治生界..	z2-lzh,案卷㉛
+Preparing entities..	方治生靈..	z2-lzh,案卷㉛
+Client error	客端之謬	z2-lzh,案卷㉛
+The game broke!	戲壞矣！	z2-lzh,案卷㉛
+Type: Inland	類: 陸	z2-lzh,案卷㉛
+Type: Floating	類: 浮	z2-lzh,案卷㉛
+Type: Flat	類: 平	z2-lzh,案卷㉛
+Soiling..	布土..	z2-lzh,案卷㉛
+Lighting..	布光..	z2-lzh,案卷㉛
+Carving..	雕鑿..	z2-lzh,案卷㉛
+Raising..	崇隆..	z2-lzh,案卷㉛
+Eroding..	剝蝕..	z2-lzh,案卷㉛
+Growing..	滋生..	z2-lzh,案卷㉛
+Planting..	藝植..	z2-lzh,案卷㉛
+Watering..	灌溉..	z2-lzh,案卷㉛
+Melting..	消融..	z2-lzh,案卷㉛
+Spawning..	出生..	z2-lzh,案卷㉛
+Building..	築造..	z2-lzh,案卷㉛
+Assembling..	組構..	z2-lzh,案卷㉛
+Post-processing..	後治..	z2-lzh,案卷㉛
+Calculating light..	算光..	z2-lzh,案卷㉛
+Singleplayer!	獨戲！	z2-lzh,案卷㉛
+Load file...	載檔...	z2-lzh,案卷㉛
+Save file...	存檔...	z2-lzh,案卷㉛
+Select block	擇塊	z2-lzh,案卷㉛
+- empty -	- 空 -	z2-lzh,案卷㉛
+Getting level list..	方取界列表..	z2-lzh,案卷㉛
+Selecting file..	方擇檔..	z2-lzh,案卷㉛
+Failed to load levels	生界載入未成	z2-lzh,案卷㉛
+Change world...	易生界...	z2-lzh,案卷㉛
+Play tutorial level	戲教學之界	z2-lzh,案卷㉛
+Connecting to	方連	z2-lzh,案卷㉛
+Select world	擇生界	z2-lzh,案卷㉛
+Invert mouse	反滑鼠	z2-lzh,案卷㉛
+Render distance	繪距	z2-lzh,案卷㉛
+View bobbing	搖視	z2-lzh,案卷㉛
+3d anaglyph	3D幻視	z2-lzh,案卷㉛
+Limit framerate	限幀率	z2-lzh,案卷㉛
+Toggle fog	切換霧距	z2-lzh,案卷㉛
+Show FPS	顯幀數	z2-lzh,案卷㉛
+FAR	遠	z2-lzh,案卷㉛
+FANCY	精	z2-lzh,案卷㉛
+TINY	至邇	z2-lzh,案卷㉛
+SHORT	近	z2-lzh,案卷㉛
+NORMAL	中	z2-lzh,案卷㉛
+FAST	簡	z2-lzh,案卷㉛
+(Or logged in from another location)	（抑或已於他處登入）	z2-lzh,案卷㉛
+Save location:	存地:	z2-lzh,案卷㉛
+Load location:	載地:	z2-lzh,案卷㉛
+Loading chunks	方載區塊	z2-lzh,案卷㉛
+Gasp!	喘矣！	z2-lzh,案卷㉛
+Play demo world	戲預演之界	z2-lzh,案卷㉛
+Reset demo world	更始預演之界	z2-lzh,案卷㉛
+The first day dawns!	首日破曉！	z2-lzh,案卷㉛
+The second day dawns!	二日破曉！	z2-lzh,案卷㉛
+The third day dawns!	三日破曉！	z2-lzh,案卷㉛
+The fourth day dawns!	四日破曉！	z2-lzh,案卷㉛
+The fifth day dawns!	五日破曉！	z2-lzh,案卷㉛
+The demo is over (day 6)	預演既畢（六日）	z2-lzh,案卷㉛
+there are only two more days remaining!	僅餘兩日矣！	z2-lzh,案卷㉛
+The final day has dawned, and the demo is	末日既至，預演	z2-lzh,案卷㉛
+about to expire!	將畢矣！	z2-lzh,案卷㉛
+Buy the full version of Minecraft to continue	賈全本礦藝以續	z2-lzh,案卷㉛
+playing this world!	戲此界！	z2-lzh,案卷㉛
+Purchase now!	立賈！	z2-lzh,案卷㉛
+Continue playing!	復戲之！	z2-lzh,案卷㉛
+Move by pressing W, A, S, D	擊 W、A、S、D 以行四方	z2-lzh,案卷㉛
+Open the inventory by pressing E	擊 E 鍵以解囊	z2-lzh,案卷㉛
+Press F1 to toggle the GUI	擊 F1 以易幕顯	z2-lzh,案卷㉛
+Press F2 to take a screenshot	擊 F2 以存畫	z2-lzh,案卷㉛
+To be able to mine rock or minerals, you need	欲鑿巖掘礦，先	z2-lzh,案卷㉛
+to craft a pickaxe. To do that, you need to	製一钁。欲製钁，先	z2-lzh,案卷㉛
+craft a workbench.	製物案。	z2-lzh,案卷㉛
+To craft something, try to "draw" the item	欲製一物，試以應材「摹」	z2-lzh,案卷㉛
+in the crafting area in your inventory or on	其形於製格——囊中或	z2-lzh,案卷㉛
+a workbench using the correct resources.	製物案上皆可。	z2-lzh,案卷㉛
+(A workbench is four blocks of wood)	（製物案者，木四塊也）	z2-lzh,案卷㉛
+p.s. Right click	附記：右擊	z2-lzh,案卷㉛
+to open!	則開！	z2-lzh,案卷㉛
+Have some stuff!	贈子嘉物！	z2-lzh,案卷㉛
+Have some stuff	贈子嘉物	z2-lzh,案卷㉛
+p.s. Right clic	附記：右擊	z2-lzh,案卷㉛
+Large chest	大箱	z2-lzh,案卷㉛
+In the full version of the game, you can:	全本戲中，子可：	z2-lzh,案卷㉛
+* Play for more than five days	* 戲逾五日	z2-lzh,案卷㉛
+* Play multiplayer with your friends	* 與友同眾戲	z2-lzh,案卷㉛
+* Create your own custom player texture	* 自定戲者之貎	z2-lzh,案卷㉛
+* Have multiple saves, and each new world	* 存檔非一，每新生界	z2-lzh,案卷㉛
+  is randomly generated and unique.	  皆隨機自成、獨一無二。	z2-lzh,案卷㉛
+So hurry up and build the best base you can,	故勉哉，營最佳之壘，	z2-lzh,案卷㉛
+This demo will last for five in-game days, or	預演維戲中五日，	z2-lzh,案卷㉛
+about 1 hour and 40 minutes of real time.	實時約一小時四十分。	z2-lzh,案卷㉛
+When the time has run out, you will still be able	期盡之後，子猶可	z2-lzh,案卷㉛
+to keep playing this world, keeping everything	戲此界不輟，凡所築	z2-lzh,案卷㉛
+you've built and all your items.	與諸物皆完存。	z2-lzh,案卷㉛
+When you purchase the game, you will be able	既賈此戲，子可	z2-lzh,案卷㉛
+to walk around and look at the world, but you	周覽此界，然	z2-lzh,案卷㉛
+won't be able to interact with the world.	莫能與之相動。	z2-lzh,案卷㉛
+You can restart the demo at any time from the	子可隨時自本選單	z2-lzh,案卷㉛
+main menu, but you can only have one world	重啟預演，然同時	z2-lzh,案卷㉛
+active at a time, so doing so will reset your	止行一界，重啟則前	z2-lzh,案卷㉛
+progress.	功盡棄。	z2-lzh,案卷㉛
+Here's what other players have made:	試觀他人所築：	z2-lzh,案卷㉛
+Read about Minecraft on PCGamer.com:	閱礦藝報導於 PCGamer.com：	z2-lzh,案卷㉛
+For further hints and spoilers:	更求提示與劇透請見：	z2-lzh,案卷㉛
+Time remaining:	餘時:	z2-lzh,案卷㉛

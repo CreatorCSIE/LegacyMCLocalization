@@ -189,7 +189,7 @@ public final class L10n {
         // uni 腿解析（字段注释=Phase 2 裁决账）：dict= 显式路径无 lang 时按 zh 默认处理
         String uni = cfg.get("uni");
         boolean force = "force".equals(uni) || "on".equals(uni)
-                || (uni == null && lang != null && !lang.startsWith("zh"));
+                || (uni == null && lang != null && !lang.startsWith("zh") && !"lzh".equals(lang));
         if ("off".equals(uni)) force = false;
         uniForce = force;
         banner("uni=" + (force ? "force" : "native-ascii"));
@@ -209,7 +209,9 @@ public final class L10n {
         for (Map.Entry<String, String> en : m.entrySet()) {
             String k = en.getKey(), v = en.getValue();
             // ㉓ 简繁双形：药水后缀按词典字形（zh_CN=药水 / zh_TW=藥水），alias 携后缀交接拼接腿
-            String psuf = v.endsWith("藥水") ? "藥水" : (v.endsWith("药水") ? "药水" : null);
+            // ㉛ 文言面：lzh 词系=劑（26.x X劑/X噴劑），同腿纳入。
+            String psuf = v.endsWith("藥水") ? "藥水" : (v.endsWith("药水") ? "药水"
+                    : (v.endsWith("劑") ? "劑" : null));
             if (k.startsWith("Potion of ") && psuf != null && k.length() > 10)
                 palias.put(k.substring(10), new String[]{v.substring(0, v.length() - psuf.length()), psuf});
             if (k.indexOf('%') < 0 || v.indexOf('%') < 0) continue;
@@ -481,6 +483,8 @@ public final class L10n {
             String[] al = POTION_ALIAS.get(base);
             if (al != null) {
                 boolean splash = cut == 17;
+                // ㉛ lzh 词系=中缀：X噴劑（26.x splash_potion.effect 值形 力噴劑/抗火噴劑）
+                if (splash && "劑".equals(al[1])) return al[0] + "噴" + al[1] + lvl;
                 String pfx = !splash ? "" : ("藥水".equals(al[1]) ? "飛濺" : "喷溅型");
                 return pfx + al[0] + al[1] + lvl;
             }

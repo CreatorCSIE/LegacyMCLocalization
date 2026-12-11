@@ -1,0 +1,948 @@
+en_value	target	src_keys	class
+English	文言	K:language.name	OK
+US	華夏	K:language.region	OK
+en_US	lzh	K:language.code	OK
+Done	畢	K:gui.done	OK
+Cancel	罷	K:gui.cancel	OK
+Back to title screen	歸伺服器之列	K:gui.toMenu	OK
+Up	上	K:gui.up	OK
+Down	下	K:gui.down	OK
+Yes	然	K:gui.yes	OK
+No	否	K:gui.no	OK
+Singleplayer	獨戲	K:menu.singleplayer	OK
+Multiplayer	眾戲	K:menu.multiplayer	OK
+Texture Packs	資囊	menu.mods[curated:z2-lzh,案卷㉛]	OK
+Mods and Texture Packs	器物資囊	menu.mods[curated:z2-lzh,案卷㉛]	OK
+Options...	置設⋯	K:menu.options	OK
+Quit Game	離去	K:menu.quit	OK
+Copyright Mojang AB. Do not distribute!	魔贊持權，不得轉洩！	V:title.credits	OK
+Copyright Mojang AB. Do not distribute.	© Mojang AB 慎毋分發。	hardcoded:标题屏版权行[curated:z2-lzh,案卷㉛]	OK
+Save and Quit to Title	作記乃歸卷首	K:menu.returnToMenu	OK
+Disconnect	去	K:menu.disconnect	OK
+Back to Game	還於戲	K:menu.returnToGame	OK
+Switching level	方徙生界	menu.switchingLevel[curated:z2-lzh,案卷㉛]	OK
+Generating level	方成生界	menu.generatingLevel[curated:z2-lzh,案卷㉛]	OK
+Loading level	方載生界	menu.loadingLevel[curated:z2-lzh,案卷㉛]	OK
+Building terrain	方築地形	menu.generatingTerrain[curated:z2-lzh,案卷㉛]	OK
+Simulating the world for a bit	方演生界	menu.simulating[curated:z2-lzh,案卷㉛]	OK
+Respawning	方更生	menu.respawning[curated:z2-lzh,案卷㉛]	OK
+Select World	擇生界	K:selectWorld.title	OK
+empty	空	selectWorld.empty;selectServer.empty[curated:z2-lzh,案卷㉛]	OK
+World	生界	K:selectWorld.world	OK
+Play Selected World	入所選	K:selectWorld.select	OK
+Create New World	闢新生界	K:selectWorld.create	OK
+Play New Demo World	啟新預演界	selectWorld.createDemo[curated:z2-lzh,案卷㉛]	OK
+Delete	除	K:selectWorld.delete	OK
+Rename	易名	selectWorld.rename;selectWorld.renameButton[curated:z2-lzh,案卷㉛]	OK
+Are you sure you want to delete this world?	確除此生界乎？	K:selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	世將永世消弭！（甚久！）	selectWorld.deleteWarning[curated:tail-strip,案卷㉛]	OK
+will be lost forever!	世將永世消弭！	selectWorld.deleteWarning[curated:tail-strip,案卷㉛]	OK
+Delete world...	除生界...	hardcoded:删世界确认屏标题[curated:z2-lzh,案卷㉛]	OK
+Rename World	易生界名	selectWorld.renameTitle[curated:z2-lzh,案卷㉛]	OK
+Must be converted!	必轉換而戲！	K:selectWorld.conversion	OK
+World Name	生界之名	K:selectWorld.enterName	OK
+Will be saved in:	將記於：	K:selectWorld.resultFolder	OK
+Seed for the World Generator	創世之種	K:selectWorld.enterSeed	OK
+Leave blank for a random seed	闕則依天數	K:selectWorld.seedInfo	OK
+Survival Mode	生	K:gameMode.survival	OK
+Creative Mode	創	K:gameMode.creative	OK
+Hardcore Mode!	極	K:gameMode.hardcore	OK
+Your game mode has been changed	嬉遊之法既更	gameMode.changed[curated:gm-short,案卷㉛]	OK
+Game Mode:	嬉遊之法	K:selectWorld.gameMode	OK
+Survival	生	K:selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	獵貨、製物、升品、	K:selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	存命、充飢	K:selectWorld.gameMode.survival.line2	OK
+Creative	創	K:selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	資藉豪富、無束而飛，	K:selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	破方石於彈指	K:selectWorld.gameMode.creative.line2	OK
+Hardcore	極	K:selectWorld.gameMode.hardcore	OK
+Same as survival mode, locked at hardest 	同乎生，然極難，	K:selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	僅一命也	K:selectWorld.gameMode.hardcore.line2	OK
+More World Options...	生界選項之餘者⋯	K:selectWorld.moreWorldOptions	OK
+Generate Structures:	天工生構	K:selectWorld.mapFeatures	OK
+Villages, dungeons etc	鄉、沈舟等	K:selectWorld.mapFeatures.info	OK
+World Type:	生界之類	K:selectWorld.mapType	OK
+Normal	凡	K:options.difficulty.normal	OK
+Hardcore:	極限：	selectWorld.hardcoreMode[curated:z2-lzh,案卷㉛]	OK
+World is deleted upon death	一死則生界除矣	selectWorld.hardcoreMode.info[curated:z2-lzh,案卷㉛]	OK
+Default	預置	V:dataPack.vanilla.name	OK
+Superflat	平川	V:generator.minecraft.flat	OK
+Select Server	擇伺服器	selectServer.title[curated:z2-lzh,案卷㉛]	OK
+Join Server	入伺服器	K:selectServer.select	OK
+Direct Connect	直連	K:selectServer.direct	OK
+Edit	纂	K:selectServer.edit	OK
+Add server	添伺服器	K:selectServer.add	OK
+Minecraft Server	礦藝伺服器	K:selectServer.defaultName	OK
+Are you sure you want to remove this server?	確除此伺服器乎？	K:selectServer.deleteQuestion	OK
+Refresh	重整	K:selectServer.refresh	OK
+Edit Server Info	更伺服器之訊	K:addServer.title	OK
+Server Name	伺服器之名	K:addServer.enterName	OK
+Server Address	伺服器之址	K:addServer.enterIp	OK
+Play Multiplayer	眾戲	K:multiplayer.title	OK
+Connect	連	multiplayer.connect[curated:z2-lzh,案卷㉛]	OK
+Minecraft Multiplayer is currently not finished, but there	礦藝眾戲今猶未成，然	multiplayer.info1[curated:z2-lzh,案卷㉛]	OK
+is some buggy early testing going on.	已有粗早之試，頗多舛錯。	multiplayer.info2[curated:z2-lzh,案卷㉛]	OK
+is some invite-only testing going on.	方有僅延賓客之試。	multiplayer.info2-alpha[curated:z2-lzh,案卷㉛]	OK
+Public (and buggy) testing is coming in a few weeks or so.	公開之試（亦多舛）旬月間當至。	multiplayer.info3-alpha[curated:z2-lzh,案卷㉛]	OK
+If you've received an invite code, enter the code below:	若已受邀碼，請書於下：	multiplayer.inviteCode-alpha[curated:z2-lzh,案卷㉛]	OK
+is some very buggy early testing going on.	方有極粗早之試，謬甚。	multiplayer.info2-a1014[curated:z2-lzh,案卷㉛]	OK
+The server is almost never running, but if you want to	伺服器殆常不啟，然若欲	multiplayer.serverNote-a1014[curated:z2-lzh,案卷㉛]	OK
+try to connect, enter "%1$s" below:	試連，請書「%1$s」於下：	multiplayer.serverNote2-a1014[curated:z2-lzh,案卷㉛]	OK
+Enter the IP of a server to connect to it:	書伺服器之 IP 以連之：	multiplayer.ipinfo[curated:z2-lzh,案卷㉛]	OK
+Downloading terrain	方載地勢⋯	K:multiplayer.downloadingTerrain	OK
+Leave Bed	寤	K:multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	預演維五日可戲矣。盡子之至！	demo.day.1[curated:z2-lzh,案卷㉛]	OK
+Day Two	翌日	V:demo.day.2	OK
+Day Three	三日	V:demo.day.3	OK
+Day Four	四日	V:demo.day.4	OK
+This is your last day!	今乃試法之末日！	V:demo.day.5	OK
+Your time is almost up!	汝期將盡！	K:demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	五日既終。擊F2以存所築。	demo.day.6[curated:z2-lzh,案卷㉛]	OK
+The demo time has expired, buy the game to continue or start a new world!	試日畢，賈戲以續抑闢新生界！	K:demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	以%1$s、%2$s、%3$s、%4$s、滑鼠者遊四方	K:demo.help.movement	OK
+Jump by pressing %1$s	擊「%1$s」鍵以躍	K:demo.help.jump	OK
+Use %1$s to open your inventory	擊「%1$s」鍵以解囊	K:demo.help.inventory	OK
+Connecting to the server...	方連伺服器⋯	K:connect.connecting	OK
+Logging in...	方登入⋯	K:connect.authorizing	OK
+Failed to connect to the server	伺服器連綫未果	K:connect.failed	OK
+Failed to connect	伺服器連綫未果	K:connect.failed	OK
+Disconnected by Server	為伺服器所斷	disconnect.disconnected[curated:z2-lzh,案卷㉛]	OK
+Connection Lost	連綫失也	K:disconnect.lost	OK
+Was kicked from the game	既見逐於戲	disconnect.kicked[curated:z2-lzh,案卷㉛]	OK
+Timed out	連接逾時也	K:disconnect.timeout	OK
+Connection closed	連綫既閉	disconnect.closed[curated:z2-lzh,案卷㉛]	OK
+Connection timed out: connect	連接逾時也	hardcoded:mp[curated:z2-lzh,案卷㉛]	OK
+Failed to login	登入未成	disconnect.loginFailed[curated:z2-lzh,案卷㉛]	OK
+Failed to login: %s	登入未成，蓋因%s	K:disconnect.loginFailedInfo	OK
+Quitting	方去	V:multiplayer.status.quitting	OK
+End of stream	傳輸終矣	K:disconnect.endOfStream	OK
+Buffer overflow	緩衝既溢	disconnect.overflow[curated:z2-lzh,案卷㉛]	OK
+OFF	關	K:options.off	OK
+ON	開	K:options.on	OK
+Limit Framerate	限幀率	options.limitFramerate[curated:z2-lzh,案卷㉛]	OK
+Options	置設	K:options.title	OK
+Controls...	控⋯	K:options.controls	OK
+Video Settings...	成像置設⋯	K:options.video	OK
+Language...	文⋯	K:options.language	OK
+Language translations may not be 100% accurate	文之所譯，未必悉準。	K:options.languageWarning	OK
+Video Settings	成像置設	K:options.videoTitle	OK
+Music	伴樂	V:soundCategory.music	OK
+Sound	音效	options.sound[curated:z2-lzh,案卷㉛]	OK
+Invert Mouse	反置滑鼠	K:options.invertMouse	OK
+FOV	視界	K:options.fov	OK
+Quake Pro	超視	K:options.fov.max	OK
+Brightness	明度	K:options.gamma	OK
+Moody	暗	K:options.gamma.min	OK
+Bright	明	K:options.gamma.max	OK
+Sensitivity	敏度	K:options.sensitivity	OK
+*yawn*	欠	K:options.sensitivity.min	OK
+HYPERSPEED!!!	亢速！！！	K:options.sensitivity.max	OK
+Render Distance	繪距	K:options.renderDistance	OK
+Tiny	至邇	options.renderDistance.tiny[curated:z2-lzh,案卷㉛]	OK
+Short	近	options.renderDistance.short[curated:z2-lzh,案卷㉛]	OK
+Far	遠	options.renderDistance.far[curated:z2-lzh,案卷㉛]	OK
+View Bobbing	視綫之搖	K:options.viewBobbing	OK
+Smooth Lighting	潤光	K:options.ao	OK
+3D Anaglyph	3D幻視	options.anaglyph[curated:z2-lzh,案卷㉛]	OK
+Performance	極幀	K:options.framerateLimit	OK
+Difficulty	難易	K:options.difficulty	OK
+Peaceful	和	K:options.difficulty.peaceful	OK
+Easy	易	K:options.difficulty.easy	OK
+Hard	難	K:options.difficulty.hard	OK
+Graphics	畫質	K:options.graphics	OK
+Fancy	佳	K:options.graphics.fancy	OK
+Fast	暢	K:options.graphics.fast	OK
+GUI Scale	介面置設	K:options.guiScale	OK
+Auto	從宜	K:options.guiScale.auto	OK
+Small	小	options.guiScale.small[curated:z2-lzh,案卷㉛]	OK
+Large	大	options.guiScale.large[curated:z2-lzh,案卷㉛]	OK
+Advanced OpenGL	高階 OpenGL	options.advancedOpengl[curated:z2-lzh,案卷㉛]	OK
+Clouds	雲	K:options.renderClouds	OK
+A 64 bit Java installation is recommended	宜裝六十四位 Java	options.farWarning1[curated:z2-lzh,案卷㉛]	OK
+for 'Far' render distance (you have 32 bit)	以啟「遠」繪距（今子三十二位也）	options.farWarning2[curated:z2-lzh,案卷㉛]	OK
+Particles	粒	K:options.particles	OK
+All	皆有	K:options.particles.all	OK
+Decreased	少	K:options.particles.decreased	OK
+Minimal	微	K:options.particles.minimal	OK
+Max FPS	幀數之極	performance.max[curated:z2-lzh,案卷㉛]	OK
+Balanced	權衡	performance.balanced[curated:z2-lzh,案卷㉛]	OK
+Power saver	省能	performance.powersaver[curated:z2-lzh,案卷㉛]	OK
+Controls	控	K:controls.title	OK
+Forward	進	K:key.forward	OK
+Left	左行	K:key.left	OK
+Back	退	K:key.back	OK
+Right	右行	K:key.right	OK
+Jump	躍	K:key.jump	OK
+Inventory	解囊與收囊	K:key.inventory	OK
+Drop	棄所擇	K:key.drop	OK
+Chat	議	K:key.chat	OK
+Toggle Fog	切換霧距	key.fog[curated:z2-lzh,案卷㉛]	OK
+Sneak	潛伏	K:key.sneak	OK
+List Players	列戲者之名	K:key.playerlist	OK
+List players	列戲者之名	K:key.playerlist	OK
+Attack	擊與破	K:key.attack	OK
+Use Item	用與置	K:key.use	OK
+Pick Block	擇塊	K:key.pickItem	OK
+Button %1$s	鍵 %1$s	V:key.mouse	OK
+Open texture pack folder	啟資囊目錄	texturePack.openFolder[curated:z2-lzh,案卷㉛]	OK
+Select Texture Pack	擇資囊	texturePack.title[curated:z2-lzh,案卷㉛]	OK
+(Place texture pack files here)	（置資囊於此）	texturePack.folderInfo[curated:z2-lzh,案卷㉛]	OK
+Stone	石	M:block.minecraft.stone	OK
+Grass Block	艸	M:block.minecraft.grass	OK
+Dirt	土	M:block.minecraft.dirt	OK
+Cobblestone	䃮	V:block.minecraft.cobblestone	OK
+Wooden Planks	板材	tile.wood.name[curated:z2-lzh,案卷㉛]	OK
+Sapling	樹秧	tile.sapling.name[curated:z2-lzh,案卷㉛]	OK
+Dead Bush	枯木	V:block.minecraft.dead_bush	OK
+Bedrock	基石	M:block.minecraft.bedrock	OK
+Water	水	M:block.minecraft.water	OK
+Lava	熔石	M:block.minecraft.lava	OK
+Sand	沙	M:block.minecraft.sand	OK
+Sandstone	砂	V:block.minecraft.sandstone	OK
+Gravel	礫	M:block.minecraft.gravel	OK
+Gold Ore	金礦	V:block.minecraft.gold_ore	OK
+Iron Ore	鐵礦	V:block.minecraft.iron_ore	OK
+Coal Ore	石炭礦	V:block.minecraft.coal_ore	OK
+Wood	木樁	tile.log.name[curated:z2-lzh,案卷㉛]	OK
+Leaves	樹葉	tile.leaves.name;item.leaves.name[curated:z2-lzh,案卷㉛]	OK
+Grass	艸	V:block.minecraft.grass	OK
+Shrub	灌木	tile.tallgrass.shrub.name[curated:z2-lzh,案卷㉛]	OK
+Fern	蕨	V:block.minecraft.fern	OK
+Sponge	海綿	M:block.minecraft.sponge	OK
+Glass	琉璃	M:block.minecraft.glass	OK
+Glass Pane	琉璃嵌板	V:block.minecraft.glass_pane	OK
+Wool	羊毛	tile.cloth.name;tile.cloth.white.name[curated:z2-lzh,案卷㉛]	OK
+Flower	蒲公英	tile.flower.name[curated:z2-lzh,案卷㉛]	OK
+Rose	薔薇	tile.rose.name[curated:z2-lzh,案卷㉛]	OK
+Mushroom	蕈	tile.mushroom.name[curated:z2-lzh,案卷㉛]	OK
+Block of Gold	金塊	V:block.minecraft.gold_block	OK
+Block of Iron	鐵塊	V:block.minecraft.iron_block	OK
+Stone Slab	石版	V:block.minecraft.stone_slab	OK
+Sandstone Slab	砂版	V:block.minecraft.sandstone_slab	OK
+Wooden Slab	木版	tile.stoneSlab.wood.name[curated:z2-lzh,案卷㉛]	OK
+Cobblestone Slab	䃮版	V:block.minecraft.cobblestone_slab	OK
+Bricks Slab	磚版	tile.stoneSlab.brick.name[curated:z2-lzh,案卷㉛]	OK
+Stone Bricks Slab	石磚版	tile.stoneSlab.smoothStoneBrick.name[curated:z2-lzh,案卷㉛]	OK
+Bricks	磚塊	V:block.minecraft.bricks	OK
+Bookshelf	書櫥	M:block.minecraft.bookshelf	OK
+Moss Stone	苔䃮	tile.stoneMoss.name[curated:z2-lzh,案卷㉛]	OK
+Obsidian	黑曜石	M:block.minecraft.obsidian	OK
+Torch	炬	M:block.minecraft.torch	OK
+Fire	火	M:block.minecraft.fire	OK
+Monster Spawner	孳衍籠	V:block.minecraft.spawner	OK
+Wooden Stairs	木階	tile.stairsWood.name[curated:z2-lzh,案卷㉛]	OK
+Chest	箱	M:block.minecraft.chest	OK
+Redstone Dust	赤石末	V:item.minecraft.redstone	OK
+Diamond Ore	金剛石礦	V:block.minecraft.diamond_ore	OK
+Block of Diamond	金剛石塊	V:block.minecraft.diamond_block	OK
+Crafting Table	製物案	V:block.minecraft.crafting_table	OK
+Crafting	製	V:container.crafting	OK
+Crops	禾稼	tile.crops.name[curated:z2-lzh,案卷㉛]	OK
+Farmland	疇	M:block.minecraft.farmland	OK
+Furnace	爐	M:block.minecraft.furnace	OK
+Sign	牌	M:item.minecraft.sign	OK
+Wooden Door	木門	tile.doorWood.name;item.doorWood.name[curated:z2-lzh,案卷㉛]	OK
+Ladder	梯	M:block.minecraft.ladder	OK
+Rail	軌	M:block.minecraft.rail	OK
+Powered Rail	速軌	V:block.minecraft.powered_rail	OK
+Detector Rail	測軌	V:block.minecraft.detector_rail	OK
+Stone Stairs	石階	V:block.minecraft.stone_stairs	OK
+Lever	閘刀	M:block.minecraft.lever	OK
+Pressure Plate	踏板	tile.pressurePlate.name[curated:z2-lzh,案卷㉛]	OK
+Iron Door	鐵門	V:block.minecraft.iron_door	OK
+Redstone Ore	赤石礦	V:block.minecraft.redstone_ore	OK
+Redstone Torch	赤石炬	V:block.minecraft.redstone_torch	OK
+Button	鍵	V:mco.gui.button	OK
+Snow	雪	M:block.minecraft.snow	OK
+Ice	冰	M:block.minecraft.ice	OK
+Cactus	仙人掌	M:block.minecraft.cactus	OK
+Clay	埴	M:block.minecraft.clay	OK
+Sugar cane	蔗	tile.reeds.name[curated:z2-lzh,案卷㉛]	OK
+Jukebox	留聲機	M:block.minecraft.jukebox	OK
+Fence	柵檻	tile.fence.name[curated:z2-lzh,案卷㉛]	OK
+Fence Gate	柵扉	tile.fenceGate.name[curated:z2-lzh,案卷㉛]	OK
+Pumpkin	南瓜	M:block.minecraft.pumpkin	OK
+Jack 'o' Lantern	南瓜燈	tile.litpumpkin.name[curated:z2-lzh,案卷㉛]	OK
+Netherrack	焱界石	V:block.minecraft.netherrack	OK
+Soul Sand	魂沙	V:block.minecraft.soul_sand	OK
+Glowstone	硄	V:block.minecraft.glowstone	OK
+Portal	結界門	tile.portal.name[curated:z2-lzh,案卷㉛]	OK
+Black Wool	黑羊毛	V:block.minecraft.black_wool	OK
+Red Wool	赤羊毛	V:block.minecraft.red_wool	OK
+Green Wool	綠羊毛	V:block.minecraft.green_wool	OK
+Brown Wool	褐羊毛	V:block.minecraft.brown_wool	OK
+Blue Wool	靛羊毛	V:block.minecraft.blue_wool	OK
+Purple Wool	紫羊毛	V:block.minecraft.purple_wool	OK
+Cyan Wool	黛羊毛	V:block.minecraft.cyan_wool	OK
+Light Gray Wool	蒼羊毛	V:block.minecraft.light_gray_wool	OK
+Gray Wool	灰羊毛	V:block.minecraft.gray_wool	OK
+Pink Wool	紅羊毛	V:block.minecraft.pink_wool	OK
+Lime Wool	翠羊毛	V:block.minecraft.lime_wool	OK
+Yellow Wool	黃羊毛	V:block.minecraft.yellow_wool	OK
+Light Blue Wool	縹羊毛	V:block.minecraft.light_blue_wool	OK
+Magenta Wool	赬羊毛	V:block.minecraft.magenta_wool	OK
+Orange Wool	橙羊毛	V:block.minecraft.orange_wool	OK
+Lapis Lazuli Ore	群青礦	V:block.minecraft.lapis_ore	OK
+Lapis Lazuli Block	群青塊	tile.blockLapis.name[curated:z2-lzh,案卷㉛]	OK
+Dispenser	射械	M:block.minecraft.dispenser	OK
+Note Block	絲竹匣	V:block.minecraft.note_block	OK
+Cake	洋糕	M:block.minecraft.cake	OK
+Bed	床	tile.bed.name;item.bed.name[curated:z2-lzh,案卷㉛]	OK
+This bed is occupied	是床見佔	V:block.minecraft.bed.occupied	OK
+You can only sleep at night	唯夜可寢	tile.bed.noSleep[curated:z2-lzh,案卷㉛]	OK
+You may not rest now, there are monsters nearby	今未可寢，側有怪物	tile.bed.notSafe[curated:z2-lzh,案卷㉛]	OK
+Your home bed was missing or obstructed	寢床已失抑或受阻	tile.bed.notValid[curated:z2-lzh,案卷㉛]	OK
+Locked chest	錮箱	tile.lockedchest.name[curated:z2-lzh,案卷㉛]	OK
+Trapdoor	窖門	tile.trapdoor.name[curated:z2-lzh,案卷㉛]	OK
+Cobweb	蛛網	V:block.minecraft.cobweb	OK
+Stone Bricks	石磚	V:block.minecraft.stone_bricks	OK
+Piston	鞲鞴	V:block.minecraft.piston	OK
+Sticky Piston	黏膠鞲鞴	V:block.minecraft.sticky_piston	OK
+Iron Bars	鐵檻	V:block.minecraft.iron_bars	OK
+Melon	西瓜	M:block.minecraft.melon	OK
+Brick Stairs	磚階	V:block.minecraft.brick_stairs	OK
+Stone Brick Stairs	石磚階	V:block.minecraft.stone_brick_stairs	OK
+Vines	藤	M:block.minecraft.vine	OK
+Nether Brick	焱界磚	V:item.minecraft.nether_brick	OK
+Nether Brick Fence	焱界磚檻	V:block.minecraft.nether_brick_fence	OK
+Nether Brick Stairs	焱界磚階	V:block.minecraft.nether_brick_stairs	OK
+Nether Wart	焱界疣	V:block.minecraft.nether_wart	OK
+Cauldron	釜	M:block.minecraft.cauldron	OK
+Enchantment Table	淬靈案	tile.enchantmentTable.name[curated:z2-lzh,案卷㉛]	OK
+End Stone	終界石	V:block.minecraft.end_stone	OK
+Mycelium	蕈土	V:block.minecraft.mycelium	OK
+Lily Pad	睡蓮	V:block.minecraft.lily_pad	OK
+Dragon Egg	龍卵	V:block.minecraft.dragon_egg	OK
+Iron Shovel	鐵鍬	V:item.minecraft.iron_shovel	OK
+Iron Pickaxe	鐵钁	V:item.minecraft.iron_pickaxe	OK
+Iron Axe	鐵斧	V:item.minecraft.iron_axe	OK
+Flint and Steel	燧鐮	V:item.minecraft.flint_and_steel	OK
+Apple	林檎	M:item.minecraft.apple	OK
+Cookie	餠	M:item.minecraft.cookie	OK
+Bow	弓	M:item.minecraft.bow	OK
+Arrow	矢	M:item.minecraft.arrow	OK
+Coal	石炭	M:item.minecraft.coal	OK
+Charcoal	木炭	M:item.minecraft.charcoal	OK
+Diamond	祖母綠	M:item.minecraft.emerald	OK
+Iron Ingot	鐵錠	V:item.minecraft.iron_ingot	OK
+Gold Ingot	金錠	V:item.minecraft.gold_ingot	OK
+Iron Sword	鐵劍	V:item.minecraft.iron_sword	OK
+Wooden Sword	木劍	V:item.minecraft.wooden_sword	OK
+Wooden Shovel	木鍬	V:item.minecraft.wooden_shovel	OK
+Wooden Pickaxe	木钁	V:item.minecraft.wooden_pickaxe	OK
+Wooden Axe	木斧	V:item.minecraft.wooden_axe	OK
+Stone Sword	石劍	V:item.minecraft.stone_sword	OK
+Stone Shovel	石鍬	V:item.minecraft.stone_shovel	OK
+Stone Pickaxe	石钁	V:item.minecraft.stone_pickaxe	OK
+Stone Axe	石斧	V:item.minecraft.stone_axe	OK
+Diamond Sword	金剛劍	V:item.minecraft.diamond_sword	OK
+Diamond Shovel	金剛鍬	V:item.minecraft.diamond_shovel	OK
+Diamond Pickaxe	金剛钁	V:item.minecraft.diamond_pickaxe	OK
+Diamond Axe	金剛斧	V:item.minecraft.diamond_axe	OK
+Stick	棍	M:item.minecraft.stick	OK
+Bowl	椀	M:item.minecraft.bowl	OK
+Mushroom Stew	蕈羹	V:item.minecraft.mushroom_stew	OK
+Golden Sword	金劍	V:item.minecraft.golden_sword	OK
+Golden Shovel	金鍬	V:item.minecraft.golden_shovel	OK
+Golden Pickaxe	金钁	V:item.minecraft.golden_pickaxe	OK
+Golden Axe	金斧	V:item.minecraft.golden_axe	OK
+String	綫	M:item.minecraft.string	OK
+Feather	羽	M:item.minecraft.feather	OK
+Gunpowder	火藥	V:item.minecraft.gunpowder	OK
+Wooden Hoe	木鋤	V:item.minecraft.wooden_hoe	OK
+Stone Hoe	石鋤	V:item.minecraft.stone_hoe	OK
+Iron Hoe	鐵鋤	V:item.minecraft.iron_hoe	OK
+Diamond Hoe	金剛鋤	V:item.minecraft.diamond_hoe	OK
+Golden Hoe	金鋤	V:item.minecraft.golden_hoe	OK
+Seeds	麥種	item.seeds.name[curated:z2-lzh,案卷㉛]	OK
+Pumpkin Seeds	南瓜種	V:item.minecraft.pumpkin_seeds	OK
+Melon Seeds	西瓜種	V:item.minecraft.melon_seeds	OK
+Wheat	麥	M:item.minecraft.wheat	OK
+Bread	饢	M:item.minecraft.bread	OK
+Leather Cap	革帽	V:item.minecraft.leather_helmet	OK
+Leather Tunic	革衣	V:item.minecraft.leather_chestplate	OK
+Leather Pants	革褲	V:item.minecraft.leather_leggings	OK
+Leather Boots	革鞾	V:item.minecraft.leather_boots	OK
+Chain Helmet	環鎖胄	item.helmetChain.name[curated:z2-lzh,案卷㉛]	OK
+Chain Chestplate	環鎖鎧	item.chestplateChain.name[curated:z2-lzh,案卷㉛]	OK
+Chain Leggings	環鎖護腿	item.leggingsChain.name[curated:z2-lzh,案卷㉛]	OK
+Chain Boots	環鎖鞾	item.bootsChain.name[curated:z2-lzh,案卷㉛]	OK
+Iron Helmet	鐵胄	V:item.minecraft.iron_helmet	OK
+Iron Chestplate	鐵鎧	V:item.minecraft.iron_chestplate	OK
+Iron Leggings	鐵護腿	V:item.minecraft.iron_leggings	OK
+Iron Boots	鐵鞾	V:item.minecraft.iron_boots	OK
+Diamond Helmet	金剛胄	V:item.minecraft.diamond_helmet	OK
+Diamond Chestplate	金剛鎧	V:item.minecraft.diamond_chestplate	OK
+Diamond Leggings	金剛護腿	V:item.minecraft.diamond_leggings	OK
+Diamond Boots	金剛鞾	V:item.minecraft.diamond_boots	OK
+Golden Helmet	金胄	V:item.minecraft.golden_helmet	OK
+Golden Chestplate	金鎧	V:item.minecraft.golden_chestplate	OK
+Golden Leggings	金護腿	V:item.minecraft.golden_leggings	OK
+Golden boots	金鞾	item.bootsGold.name[curated:z2-lzh,案卷㉛]	OK
+Flint	燧石	M:item.minecraft.flint	OK
+Raw Porkchop	生豕肉	V:item.minecraft.porkchop	OK
+Cooked Porkchop	豕炙	V:item.minecraft.cooked_porkchop	OK
+Raw Chicken	生雞肉	V:item.minecraft.chicken	OK
+Cooked Chicken	雞炙	V:item.minecraft.cooked_chicken	OK
+Raw Beef	生牛肉	V:item.minecraft.beef	OK
+Steak	牛炙	V:item.minecraft.cooked_beef	OK
+Painting	畫	M:item.minecraft.painting	OK
+Golden Apple	金林檎	V:item.minecraft.golden_apple	OK
+Bucket	桶	M:item.minecraft.bucket	OK
+Water Bucket	水桶	V:item.minecraft.water_bucket	OK
+Lava bucket	熔石桶	item.bucketLava.name[curated:z2-lzh,案卷㉛]	OK
+Minecart	礦車	M:item.minecraft.minecart	OK
+Saddle	鞍	M:item.minecraft.saddle	OK
+Redstone	赤石末	M:item.minecraft.redstone	OK
+Snowball	雪團	M:item.minecraft.snowball	OK
+Boat	舟	M:entity.minecraft.boat	OK
+Leather	革	M:item.minecraft.leather	OK
+Milk	牛乳	item.milk.name[curated:z2-lzh,案卷㉛]	OK
+Brick	磚	M:item.minecraft.brick	OK
+Sugar Canes	蔗	item.reeds.name[curated:z2-lzh,案卷㉛]	OK
+Paper	紙	M:item.minecraft.paper	OK
+Book	書	M:item.minecraft.book	OK
+Slimeball	黏膠團	V:item.minecraft.slime_ball	OK
+Minecart with Chest	箱礦車	V:entity.minecraft.chest_minecart	OK
+Minecart with Furnace	爐礦車	V:entity.minecraft.furnace_minecart	OK
+Egg	雞卵	M:item.minecraft.egg	OK
+Compass	司南	M:item.minecraft.compass	OK
+Fishing Rod	漁竿	V:item.minecraft.fishing_rod	OK
+Clock	晷漏	M:item.minecraft.clock	OK
+Glowstone Dust	硄砂	V:item.minecraft.glowstone_dust	OK
+Raw Fish	生魚	item.fishRaw.name[curated:z2-lzh,案卷㉛]	OK
+Cooked Fish	魚炙	item.fishCooked.name[curated:z2-lzh,案卷㉛]	OK
+Music Disc	留聲盤	V:item.minecraft.music_disc_5	OK
+Bone	骨	M:item.minecraft.bone	OK
+Ink Sac	墨膽	V:item.minecraft.ink_sac	OK
+Rose Red	薔薇紅	item.dyePowder.red.name[curated:z2-lzh,案卷㉛]	OK
+Cactus Green	仙人掌綠	item.dyePowder.green.name[curated:z2-lzh,案卷㉛]	OK
+Cocoa Beans	可可荳	V:item.minecraft.cocoa_beans	OK
+Lapis Lazuli	群青	V:item.minecraft.lapis_lazuli	OK
+Purple Dye	紫染	V:item.minecraft.purple_dye	OK
+Cyan Dye	黛染	V:item.minecraft.cyan_dye	OK
+Light Gray Dye	蒼染	V:item.minecraft.light_gray_dye	OK
+Gray Dye	灰染	V:item.minecraft.gray_dye	OK
+Pink Dye	紅染	V:item.minecraft.pink_dye	OK
+Lime Dye	翠染	V:item.minecraft.lime_dye	OK
+Dandelion Yellow	蒲公英黃	item.dyePowder.yellow.name[curated:z2-lzh,案卷㉛]	OK
+Light Blue Dye	縹染	V:item.minecraft.light_blue_dye	OK
+Magenta Dye	赬染	V:item.minecraft.magenta_dye	OK
+Orange Dye	橙染	V:item.minecraft.orange_dye	OK
+Bone Meal	骨塵	V:item.minecraft.bone_meal	OK
+Sugar	糖	M:item.minecraft.sugar	OK
+Redstone Repeater	續赫儀	V:block.minecraft.repeater	OK
+Map	空圖	M:item.minecraft.map	OK
+Shears	鉸	M:item.minecraft.shears	OK
+Rotten Flesh	胔	V:item.minecraft.rotten_flesh	OK
+Ender Pearl	終眇玥	V:item.minecraft.ender_pearl	OK
+Blaze Rod	炎靈桿	V:item.minecraft.blaze_rod	OK
+Ghast Tear	魄淚	V:item.minecraft.ghast_tear	OK
+Potion	藥劑	M:item.minecraft.potion	OK
+Water Bottle	水甁	V:item.minecraft.potion.effect.water	OK
+Gold Nugget	金粒	V:item.minecraft.gold_nugget	OK
+Glass Bottle	琉璃甁	V:item.minecraft.glass_bottle	OK
+Spider Eye	蛛目	V:item.minecraft.spider_eye	OK
+Fermented Spider Eye	酵化蛛目	V:item.minecraft.fermented_spider_eye	OK
+Blaze Powder	炎靈粉	V:item.minecraft.blaze_powder	OK
+Magma Cream	火漿膏	V:item.minecraft.magma_cream	OK
+Brewing Stand	煉藥臺	V:block.minecraft.brewing_stand	OK
+Eye of Ender	終眇眼	V:entity.minecraft.eye_of_ender	OK
+Glistering Melon	爍瓜	item.speckledMelon.name[curated:z2-lzh,案卷㉛]	OK
+Spawn	孵靈卵	item.monsterPlacer.name[curated:z2-lzh,案卷㉛]	OK
+Item	物	M:entity.minecraft.item	OK
+Experience Orb	經驗珠	V:entity.minecraft.experience_orb	OK
+arrow	矢	M:entity.minecraft.arrow	OK
+Mob	生靈	entity.Mob.name[curated:z2-lzh,案卷㉛]	OK
+Monster	怪物	entity.Monster.name[curated:z2-lzh,案卷㉛]	OK
+Creeper	伏臨	M:entity.minecraft.creeper	OK
+Skeleton	骷髏	M:entity.minecraft.skeleton	OK
+Spider	蛛	M:entity.minecraft.spider	OK
+Giant	巨人	M:entity.minecraft.giant	OK
+Zombie	殭屍	M:entity.minecraft.zombie	OK
+Slime	黏膠魔	M:entity.minecraft.slime	OK
+Ghast	魄	M:entity.minecraft.ghast	OK
+Pig Zombie	屍豕靈	entity.PigZombie.name[curated:z2-lzh,案卷㉛]	OK
+Enderman	終眇使	M:entity.minecraft.enderman	OK
+Silverfish	蟫	M:entity.minecraft.silverfish	OK
+Cave Spider	穴蛛	V:entity.minecraft.cave_spider	OK
+Blaze	炎靈	M:entity.minecraft.blaze	OK
+Magma Cube	火漿魔	V:entity.minecraft.magma_cube	OK
+Mooshroom	牟蕈	V:entity.minecraft.mooshroom	OK
+Villager	鄉民	M:entity.minecraft.villager	OK
+Ender Dragon	終眇龍	V:entity.minecraft.ender_dragon	OK
+Pig	豕	M:entity.minecraft.pig	OK
+Sheep	綿羊	M:entity.minecraft.sheep	OK
+Cow	牛	M:entity.minecraft.cow	OK
+Chicken	雞	M:entity.minecraft.chicken	OK
+Squid	鰂	M:entity.minecraft.squid	OK
+Wolf	狼	M:entity.minecraft.wolf	OK
+Block of TNT	既燃灹藥	entity.PrimedTnt.name[curated:z2-lzh,案卷㉛]	OK
+Falling Block	墜塊	V:entity.minecraft.falling_block	OK
+unknown	不明	V:recover_world.state_entry.unknown	OK
+%1$s went up in flames	%1$s浴火焚身	V:death.attack.inFire	OK
+%1$s burned to death	%1$s灼斃	V:death.attack.onFire	OK
+%1$s tried to swim in lava	%1$s融於熔石	V:death.attack.lava	OK
+%1$s suffocated in a wall	%1$s窒於壁	V:death.attack.inWall	OK
+%1$s drowned	%1$s溺斃	V:death.attack.drown	OK
+%1$s starved to death	%1$s飢斃	V:death.attack.starve	OK
+%1$s was pricked to death	%1$s爲仙人掌所刺斃	V:death.attack.cactus	OK
+%1$s hit the ground too hard	%1$s墜斃	V:death.attack.fall	OK
+%1$s fell out of the world	%1$s墜離是世	V:death.attack.outOfWorld	OK
+%1$s died	%1$s既斃	V:death.attack.generic	OK
+%1$s blew up	%1$s爆斃	V:death.attack.explosion	OK
+%1$s was killed by magic	%1$s斃於神法	V:death.attack.magic	OK
+%1$s was slain by %2$s	%1$s爲%2$s所殺	V:death.attack.mob	OK
+%1$s was shot by %2$s	%1$s爲%2$s所射殺	V:death.attack.arrow	OK
+%1$s was fireballed by %2$s	%1$s爲%2$s以火丸射殺	V:death.attack.fireball	OK
+%1$s was pummeled by %2$s	%1$s爲%2$s所擲殺	V:death.attack.thrown	OK
+%1$s was killed by %2$s	%1$s爲%2$s所殺	V:death.attack.badRespawnPoint.message	OK
+Respawn	更生	K:deathScreen.respawn	OK
+Delete world	除生界	deathScreen.deleteWorld[curated:z2-lzh,案卷㉛]	OK
+Title screen	卷首	K:deathScreen.titleScreen	OK
+Title menu	卷首	hardcoded:b1.8死亡屏按钮[curated:z2-lzh,案卷㉛]	OK
+Score	分數	K:deathScreen.score	OK
+Game over!	戲終！	K:deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	極限之戲不可更生！	deathScreen.hardcoreInfo[curated:z2-lzh,案卷㉛]	OK
+You died!	子歿矣！	K:deathScreen.title	OK
+No Effects	無	V:effect.none	OK
+Speed	緩急	V:attribute.name.generic.movement_speed	OK
+Slowness	緩	V:effect.minecraft.slowness	OK
+Haste	急	V:effect.minecraft.haste	OK
+Mining Fatigue	疲	V:effect.minecraft.mining_fatigue	OK
+Strength	力	V:effect.minecraft.strength	OK
+Weakness	虛	M:effect.minecraft.weakness	OK
+Instant Health	瞬療	V:effect.minecraft.instant_health	OK
+Instant Damage	瞬傷	V:effect.minecraft.instant_damage	OK
+Jump Boost	躍昇	V:effect.minecraft.jump_boost	OK
+Nausea	氣逆	V:effect.minecraft.nausea	OK
+Regeneration	復甦	M:effect.minecraft.regeneration	OK
+Resistance	堅	M:effect.minecraft.resistance	OK
+Fire Resistance	抗火	M:effect.minecraft.fire_resistance	OK
+Water Breathing	水肺	M:effect.minecraft.water_breathing	OK
+Invisibility	隱	M:effect.minecraft.invisibility	OK
+Blindness	盲	M:effect.minecraft.blindness	OK
+Night Vision	夜視	M:effect.minecraft.night_vision	OK
+Hunger	飢	M:effect.minecraft.hunger	OK
+Poison	毒	M:effect.minecraft.poison	OK
+Potion of Swiftness	速劑	V:item.minecraft.potion.effect.swiftness	OK
+Potion of Slowness	緩劑	V:item.minecraft.potion.effect.slowness	OK
+Potion of Haste	急劑	potion.digSpeed.postfix[curated:z2-lzh,案卷㉛]	OK
+Potion of Dullness	疲劑	potion.digSlowDown.postfix[curated:z2-lzh,案卷㉛]	OK
+Potion of Strength	力劑	V:item.minecraft.potion.effect.strength	OK
+Potion of Weakness	虛劑	V:item.minecraft.potion.effect.weakness	OK
+Potion of Healing	瞬療劑	V:item.minecraft.potion.effect.healing	OK
+Potion of Harming	瞬傷劑	V:item.minecraft.potion.effect.harming	OK
+Potion of Leaping	捷劑	V:item.minecraft.potion.effect.leaping	OK
+Potion of Nausea	氣逆劑	potion.confusion.postfix[curated:z2-lzh,案卷㉛]	OK
+Potion of Regeneration	甦劑	V:item.minecraft.potion.effect.regeneration	OK
+Potion of Resistance	堅劑	potion.resistance.postfix[curated:z2-lzh,案卷㉛]	OK
+Potion of Fire Resistance	抗火劑	V:item.minecraft.potion.effect.fire_resistance	OK
+Potion of Water Breathing	水肺劑	V:item.minecraft.potion.effect.water_breathing	OK
+Potion of Invisibility	隱劑	V:item.minecraft.potion.effect.invisibility	OK
+Potion of Blindness	盲劑	potion.blindness.postfix[curated:z2-lzh,案卷㉛]	OK
+Potion of Night Vision	夜視劑	V:item.minecraft.potion.effect.night_vision	OK
+Potion of Hunger	飢劑	potion.hunger.postfix[curated:z2-lzh,案卷㉛]	OK
+Potion of Poison	毒劑	V:item.minecraft.potion.effect.poison	OK
+Splash	噴	potion.prefix.grenade[curated:z2-lzh,案卷㉛]	OK
+Mundane	凡	potion.prefix.mundane[curated:z2-lzh,案卷㉛]	OK
+Uninteresting	無趣	potion.prefix.uninteresting[curated:z2-lzh,案卷㉛]	OK
+Bland	淡	potion.prefix.bland[curated:z2-lzh,案卷㉛]	OK
+Clear	清	V:key.keyboard.clear	OK
+Milky	渾	potion.prefix.milky[curated:z2-lzh,案卷㉛]	OK
+Diffuse	漫	potion.prefix.diffuse[curated:z2-lzh,案卷㉛]	OK
+Artless	樸	potion.prefix.artless[curated:z2-lzh,案卷㉛]	OK
+Thin	薄	potion.prefix.thin[curated:z2-lzh,案卷㉛]	OK
+Awkward	粗	potion.prefix.awkward[curated:z2-lzh,案卷㉛]	OK
+Flat	單	potion.prefix.flat[curated:z2-lzh,案卷㉛]	OK
+Bulky	重	potion.prefix.bulky[curated:z2-lzh,案卷㉛]	OK
+Bungling	拙	potion.prefix.bungling[curated:z2-lzh,案卷㉛]	OK
+Buttered	脂	potion.prefix.buttered[curated:z2-lzh,案卷㉛]	OK
+Smooth	滑	potion.prefix.smooth[curated:z2-lzh,案卷㉛]	OK
+Suave	雅	potion.prefix.suave[curated:z2-lzh,案卷㉛]	OK
+Debonair	逸	potion.prefix.debonair[curated:z2-lzh,案卷㉛]	OK
+Thick	濃	potion.prefix.thick[curated:z2-lzh,案卷㉛]	OK
+Elegant	秀	potion.prefix.elegant[curated:z2-lzh,案卷㉛]	OK
+Charming	媚	potion.prefix.charming[curated:z2-lzh,案卷㉛]	OK
+Dashing	健	potion.prefix.dashing[curated:z2-lzh,案卷㉛]	OK
+Refined	精	potion.prefix.refined[curated:z2-lzh,案卷㉛]	OK
+Cordial	摯	potion.prefix.cordial[curated:z2-lzh,案卷㉛]	OK
+Sparkling	熠	potion.prefix.sparkling[curated:z2-lzh,案卷㉛]	OK
+Potent	猛	potion.prefix.potent[curated:z2-lzh,案卷㉛]	OK
+Foul	穢	potion.prefix.foul[curated:z2-lzh,案卷㉛]	OK
+Odorless	無臭	potion.prefix.odorless[curated:z2-lzh,案卷㉛]	OK
+Rank	腥	potion.prefix.rank[curated:z2-lzh,案卷㉛]	OK
+Harsh	烈	potion.prefix.harsh[curated:z2-lzh,案卷㉛]	OK
+Acrid	辛	potion.prefix.acrid[curated:z2-lzh,案卷㉛]	OK
+Gross	噁	potion.prefix.gross[curated:z2-lzh,案卷㉛]	OK
+Stinky	臭	potion.prefix.stinky[curated:z2-lzh,案卷㉛]	OK
+Sharpness	銳	V:enchantment.minecraft.sharpness	OK
+Smite	剋亡	V:enchantment.minecraft.smite	OK
+Bane of Arthropods	剋蟲	V:enchantment.minecraft.bane_of_arthropods	OK
+Knockback	叩退	M:enchantment.minecraft.knockback	OK
+Fire Aspect	附焰	V:enchantment.minecraft.fire_aspect	OK
+Protection	護	V:enchantment.minecraft.protection	OK
+Fire Protection	禦焱	V:enchantment.minecraft.fire_protection	OK
+Feather Falling	羽落	V:enchantment.minecraft.feather_falling	OK
+Blast Protection	禦爆	V:enchantment.minecraft.blast_protection	OK
+Projectile Protection	禦彈	V:enchantment.minecraft.projectile_protection	OK
+Respiration	鰓	V:enchantment.minecraft.respiration	OK
+Aqua Affinity	習流	V:enchantment.minecraft.aqua_affinity	OK
+Efficiency	速	V:enchantment.minecraft.efficiency	OK
+Silk Touch	完璧	V:enchantment.minecraft.silk_touch	OK
+Unbreaking	耐久	V:enchantment.minecraft.unbreaking	OK
+Looting	奪	V:enchantment.minecraft.looting	OK
+Fortune	運	V:enchantment.minecraft.fortune	OK
+Power	強弓	V:enchantment.minecraft.power	OK
+Flame	焰矢	V:enchantment.minecraft.flame	OK
+Punch	勁弓	V:enchantment.minecraft.punch	OK
+Infinity	無盡	V:enchantment.minecraft.infinity	OK
+Achievements	勳績	gui.achievements[curated:z2-lzh,案卷㉛]	OK
+Statistics	計	K:gui.stats	OK
+General	常	K:stat.generalButton	OK
+Blocks	塊方	V:recipe_book_category.minecraft.blast_furnace_blocks	OK
+Items	物	K:stat.itemsButton	OK
+Times Used	用數	V:stat_type.minecraft.used	OK
+Times Mined	掘數	V:stat_type.minecraft.mined	OK
+Times Depleted	器毀之數	stat.depleted[curated:z2-lzh,案卷㉛]	OK
+Times Crafted	製物數	V:stat_type.minecraft.crafted	OK
+Times played	戲次	stat.startGame[curated:z2-lzh,案卷㉛]	OK
+Worlds played	歷界之數	stat.createWorld[curated:z2-lzh,案卷㉛]	OK
+Saves loaded	載存之數	stat.loadWorld[curated:z2-lzh,案卷㉛]	OK
+Multiplayer joins	入眾戲數	stat.joinMultiplayer[curated:z2-lzh,案卷㉛]	OK
+Games quit	去戲之數	stat.leaveGame[curated:z2-lzh,案卷㉛]	OK
+Minutes Played	戲時（分）	stat.playOneMinute[curated:z2-lzh,案卷㉛]	OK
+Distance Walked	行距	V:stat.minecraft.walk_one_cm	OK
+Distance Fallen	墜距	V:stat.minecraft.fall_one_cm	OK
+Distance Swum	游距	V:stat.minecraft.swim_one_cm	OK
+Distance Flown	翔距	V:stat.minecraft.fly_one_cm	OK
+Distance Climbed	攀距	V:stat.minecraft.climb_one_cm	OK
+Distance Dove	潛行之距	stat.diveOneCm[curated:z2-lzh,案卷㉛]	OK
+Distance by Minecart	礦車行距	V:stat.minecraft.minecart_one_cm	OK
+Distance by Boat	舟行距	V:stat.minecraft.boat_one_cm	OK
+Distance by Pig	馭豕之距	V:stat.minecraft.pig_one_cm	OK
+Jumps	躍數	V:stat.minecraft.jump	OK
+Items Dropped	棄數	V:stat.minecraft.drop	OK
+Damage Dealt	施傷之總	V:stat.minecraft.damage_dealt	OK
+Damage Taken	總受傷	V:stat.minecraft.damage_taken	OK
+Number of Deaths	斃數	V:stat.minecraft.deaths	OK
+Mob Kills	殺生數	V:stat.minecraft.mob_kills	OK
+Player Kills	殺戲者數	V:stat.minecraft.player_kills	OK
+Fish Caught	漁獲	V:stat.minecraft.fish_caught	OK
+%1$s Mined	鑿%1$s塊	stat.mineBlock[curated:z2-lzh,案卷㉛]	OK
+%1$s Crafted	製%1$s物	stat.craftItem[curated:z2-lzh,案卷㉛]	OK
+%1$s Used	用%1$s物	stat.useItem[curated:z2-lzh,案卷㉛]	OK
+%1$s Depleted	毀%1$s器	stat.breakItem[curated:z2-lzh,案卷㉛]	OK
+Achievement get!	既立功！	achievement.get[curated:z2-lzh,案卷㉛]	OK
+Taken!	已得！	achievement.taken[curated:z2-lzh,案卷㉛]	OK
+Requires '%1$s'	先需「%1$s」	achievement.requires[curated:z2-lzh,案卷㉛]	OK
+Taking Inventory	啟囊	achievement.openInventory[curated:z2-lzh,案卷㉛]	OK
+Press '%1$s' to open your inventory.	擊「%1$s」鍵以解囊	achievement.openInventory.desc[curated:z2-lzh,案卷㉛]	OK
+Press 'E' to open your inventory.	擊「E」鍵以解囊	achievement.openInventory.desc[curated:z2-lzh,案卷㉛]	OK
+Press 'I' to open your inventory.	擊「I」鍵以解囊	achievement.openInventory.desc[curated:z2-lzh,案卷㉛]	OK
+Getting Wood	得木	achievement.mineWood[curated:z2-lzh,案卷㉛]	OK
+Attack a tree until a block of wood pops out	擊木直至墜其材	achievement.mineWood.desc[curated:z2-lzh,案卷㉛]	OK
+Benchmarking	此製物案乎！	achievement.buildWorkBench[curated:z2-lzh,案卷㉛]	OK
+Craft a workbench with four blocks of planks	以板材四塊製物案	achievement.buildWorkBench.desc[curated:z2-lzh,案卷㉛]	OK
+Time to Mine!	可鑿矣！	achievement.buildPickaxe[curated:z2-lzh,案卷㉛]	OK
+Use planks and sticks to make a pickaxe	以板材與棍製钁	achievement.buildPickaxe.desc[curated:z2-lzh,案卷㉛]	OK
+Hot Topic	熾論	achievement.buildFurnace[curated:z2-lzh,案卷㉛]	OK
+Construct a furnace out of eight stone blocks	以䃮八塊築爐	achievement.buildFurnace.desc[curated:z2-lzh,案卷㉛]	OK
+Acquire Hardware	鐵藝	V:advancements.story.smelt_iron.title	OK
+Smelt an iron ingot	冶一鐵錠	achievement.acquireIron.desc[curated:z2-lzh,案卷㉛]	OK
+Time to Farm!	可耕矣！	achievement.buildHoe[curated:z2-lzh,案卷㉛]	OK
+Use planks and sticks to make a hoe	以板材與棍製鋤	achievement.buildHoe.desc[curated:z2-lzh,案卷㉛]	OK
+Bake Bread	炊饢	achievement.makeBread[curated:z2-lzh,案卷㉛]	OK
+Turn wheat into bread	麥以為饢	achievement.makeBread.desc[curated:z2-lzh,案卷㉛]	OK
+The Lie	詐也	achievement.bakeCake[curated:z2-lzh,案卷㉛]	OK
+Wheat, sugar, milk and eggs!	麥、糖、乳、卵！	achievement.bakeCake.desc[curated:z2-lzh,案卷㉛]	OK
+Getting an Upgrade	更上層樓	V:advancements.story.upgrade_tools.title	OK
+Construct a better pickaxe	製更佳之钁	achievement.buildBetterPickaxe.desc[curated:z2-lzh,案卷㉛]	OK
+Delicious Fish	嘉魚	achievement.cookFish[curated:z2-lzh,案卷㉛]	OK
+Catch and cook fish!	釣而炙之！	achievement.cookFish.desc[curated:z2-lzh,案卷㉛]	OK
+On A Rail	循軌而行	achievement.onARail[curated:z2-lzh,案卷㉛]	OK
+Travel by minecart at least 1 km from where you started 	乘礦車行距起點至少一公里	achievement.onARail.desc[curated:z2-lzh,案卷㉛]	OK
+Time to Strike!	可擊矣！	achievement.buildSword[curated:z2-lzh,案卷㉛]	OK
+Use planks and sticks to make a sword	以板材與棍製劍	achievement.buildSword.desc[curated:z2-lzh,案卷㉛]	OK
+Monster Hunter	小試牛刀	V:advancements.adventure.kill_a_mob.title	OK
+Attack and destroy a monster	擊滅一怪物	achievement.killEnemy.desc[curated:z2-lzh,案卷㉛]	OK
+Cow Tipper	仆牛	achievement.killCow[curated:z2-lzh,案卷㉛]	OK
+Harvest some leather	取革	achievement.killCow.desc[curated:z2-lzh,案卷㉛]	OK
+When Pigs Fly	豕騰於天	achievement.flyPig[curated:z2-lzh,案卷㉛]	OK
+Fly a pig off a cliff	騎豕墜崖	achievement.flyPig.desc[curated:z2-lzh,案卷㉛]	OK
+Sniper Duel	佻身飛鏃	V:advancements.adventure.sniper_duel.title	OK
+Kill a skeleton with an arrow from more than 50 meters	五十米外一矢斃骷髏	achievement.snipeSkeleton.desc[curated:z2-lzh,案卷㉛]	OK
+DIAMONDS!	金剛石矣！	achievement.diamonds[curated:z2-lzh,案卷㉛]	OK
+Acquire diamonds with your iron tools	以鐵器掘金剛	achievement.diamonds.desc[curated:z2-lzh,案卷㉛]	OK
+We Need to Go Deeper	業火填膺	V:advancements.story.enter_the_nether.title	OK
+Build a portal to the Nether	築通焱界之門	achievement.portal.desc[curated:z2-lzh,案卷㉛]	OK
+Return to Sender	悉數奉還	V:advancements.nether.return_to_sender.title	OK
+Destroy a Ghast with a fireball	以火丸殺魄	V:advancements.nether.return_to_sender.description	OK
+Into Fire	赴湯蹈火	V:advancements.nether.obtain_blaze_rod.title	OK
+Relieve a Blaze of its rod	奪炎靈之桿	V:advancements.nether.obtain_blaze_rod.description	OK
+Local Brewery	靈丹妙藥	V:advancements.nether.brew_potion.title	OK
+Brew a potion	煉一劑	achievement.potion.desc[curated:z2-lzh,案卷㉛]	OK
+The End?	終焉？	V:advancements.story.enter_the_end.title	OK
+Locate the End	覓終界	achievement.theEnd.desc[curated:z2-lzh,案卷㉛]	OK
+The End.	終矣。	achievement.theEnd2[curated:z2-lzh,案卷㉛]	OK
+Defeat the Ender Dragon	殲終眇之龍	achievement.theEnd2.desc[curated:z2-lzh,案卷㉛]	OK
+Enchanter	淬靈祖師	V:advancements.story.enchant_item.title	OK
+Use a book, obsidian and diamonds to construct an enchantment table	以書、黑曜石、金剛製淬靈案	achievement.enchantments.desc[curated:z2-lzh,案卷㉛]	OK
+Overkill	過殺	achievement.overkill[curated:z2-lzh,案卷㉛]	OK
+Deal eight hearts of damage in a single hit	一擊傷八心	achievement.overkill.desc[curated:z2-lzh,案卷㉛]	OK
+Librarian	學士	V:entity.minecraft.villager.librarian	OK
+Build some bookshelves to improve your enchantment table	築書櫥以強化淬靈案	achievement.bookcase.desc[curated:z2-lzh,案卷㉛]	OK
+Acrid Potion	辛劑	potion.prefix.acrid[curated:z2-lzh,案卷㉛]	OK
+Artless Potion	樸劑	potion.prefix.artless[curated:z2-lzh,案卷㉛]	OK
+Awkward Potion	粗劑	V:item.minecraft.potion.effect.awkward	OK
+Bland Potion	淡劑	potion.prefix.bland[curated:z2-lzh,案卷㉛]	OK
+Bulky Potion	重劑	potion.prefix.bulky[curated:z2-lzh,案卷㉛]	OK
+Bungling Potion	拙劑	potion.prefix.bungling[curated:z2-lzh,案卷㉛]	OK
+Buttered Potion	脂劑	potion.prefix.buttered[curated:z2-lzh,案卷㉛]	OK
+Charming Potion	媚劑	potion.prefix.charming[curated:z2-lzh,案卷㉛]	OK
+Clear Potion	清劑	potion.prefix.clear[curated:z2-lzh,案卷㉛]	OK
+Cordial Potion	摯劑	potion.prefix.cordial[curated:z2-lzh,案卷㉛]	OK
+Dashing Potion	健劑	potion.prefix.dashing[curated:z2-lzh,案卷㉛]	OK
+Debonair Potion	逸劑	potion.prefix.debonair[curated:z2-lzh,案卷㉛]	OK
+Diffuse Potion	漫劑	potion.prefix.diffuse[curated:z2-lzh,案卷㉛]	OK
+Elegant Potion	秀劑	potion.prefix.elegant[curated:z2-lzh,案卷㉛]	OK
+Fancy Potion	俏劑	potion.prefix.fancy[curated:z2-lzh,案卷㉛]	OK
+Flat Potion	單劑	potion.prefix.flat[curated:z2-lzh,案卷㉛]	OK
+Foul Potion	穢劑	potion.prefix.foul[curated:z2-lzh,案卷㉛]	OK
+Gross Potion	噁劑	potion.prefix.gross[curated:z2-lzh,案卷㉛]	OK
+Harsh Potion	烈劑	potion.prefix.harsh[curated:z2-lzh,案卷㉛]	OK
+Milky Potion	渾劑	potion.prefix.milky[curated:z2-lzh,案卷㉛]	OK
+Mundane Potion	凡劑	V:item.minecraft.potion.effect.mundane	OK
+Odorless Potion	無臭劑	potion.prefix.odorless[curated:z2-lzh,案卷㉛]	OK
+Potent Potion	猛劑	potion.prefix.potent[curated:z2-lzh,案卷㉛]	OK
+Rank Potion	腥劑	potion.prefix.rank[curated:z2-lzh,案卷㉛]	OK
+Refined Potion	精劑	potion.prefix.refined[curated:z2-lzh,案卷㉛]	OK
+Smooth Potion	滑劑	potion.prefix.smooth[curated:z2-lzh,案卷㉛]	OK
+Sparkling Potion	熠劑	potion.prefix.sparkling[curated:z2-lzh,案卷㉛]	OK
+Stinky Potion	臭劑	potion.prefix.stinky[curated:z2-lzh,案卷㉛]	OK
+Suave Potion	雅劑	potion.prefix.suave[curated:z2-lzh,案卷㉛]	OK
+Thick Potion	濁劑	V:item.minecraft.potion.effect.thick	OK
+Thin Potion	薄劑	potion.prefix.thin[curated:z2-lzh,案卷㉛]	OK
+Uninteresting Potion	無趣劑	potion.prefix.uninteresting[curated:z2-lzh,案卷㉛]	OK
+Blindness II	盲	M:effect.minecraft.blindness	OK
+Blindness III	盲	M:effect.minecraft.blindness	OK
+Blindness IV	盲	M:effect.minecraft.blindness	OK
+Nausea II	氣逆 II	potion.confusion[curated:z2-lzh,案卷㉛]	OK
+Nausea III	氣逆 III	potion.confusion[curated:z2-lzh,案卷㉛]	OK
+Nausea IV	氣逆 IV	potion.confusion[curated:z2-lzh,案卷㉛]	OK
+Strength II	力 II	potion.damageBoost[curated:z2-lzh,案卷㉛]	OK
+Strength III	力 III	potion.damageBoost[curated:z2-lzh,案卷㉛]	OK
+Strength IV	力 IV	potion.damageBoost[curated:z2-lzh,案卷㉛]	OK
+Mining Fatigue II	疲 II	potion.digSlowDown[curated:z2-lzh,案卷㉛]	OK
+Mining Fatigue III	疲 III	potion.digSlowDown[curated:z2-lzh,案卷㉛]	OK
+Mining Fatigue IV	疲 IV	potion.digSlowDown[curated:z2-lzh,案卷㉛]	OK
+Haste II	急 II	potion.digSpeed[curated:z2-lzh,案卷㉛]	OK
+Haste III	急 III	potion.digSpeed[curated:z2-lzh,案卷㉛]	OK
+Haste IV	急 IV	potion.digSpeed[curated:z2-lzh,案卷㉛]	OK
+Fire Resistance II	抗火	M:effect.minecraft.fire_resistance	OK
+Fire Resistance III	抗火	M:effect.minecraft.fire_resistance	OK
+Fire Resistance IV	抗火	M:effect.minecraft.fire_resistance	OK
+Instant Damage II	瞬傷 II	potion.harm[curated:z2-lzh,案卷㉛]	OK
+Instant Damage III	瞬傷 III	potion.harm[curated:z2-lzh,案卷㉛]	OK
+Instant Damage IV	瞬傷 IV	potion.harm[curated:z2-lzh,案卷㉛]	OK
+Instant Health II	瞬療 II	potion.heal[curated:z2-lzh,案卷㉛]	OK
+Instant Health III	瞬療 III	potion.heal[curated:z2-lzh,案卷㉛]	OK
+Instant Health IV	瞬療 IV	potion.heal[curated:z2-lzh,案卷㉛]	OK
+Hunger II	飢	M:effect.minecraft.hunger	OK
+Hunger III	飢	M:effect.minecraft.hunger	OK
+Hunger IV	飢	M:effect.minecraft.hunger	OK
+Invisibility II	隱	M:effect.minecraft.invisibility	OK
+Invisibility III	隱	M:effect.minecraft.invisibility	OK
+Invisibility IV	隱	M:effect.minecraft.invisibility	OK
+Jump Boost II	捷 II	potion.jump[curated:z2-lzh,案卷㉛]	OK
+Jump Boost III	捷 III	potion.jump[curated:z2-lzh,案卷㉛]	OK
+Jump Boost IV	捷 IV	potion.jump[curated:z2-lzh,案卷㉛]	OK
+Slowness II	緩 II	potion.moveSlowdown[curated:z2-lzh,案卷㉛]	OK
+Slowness III	緩 III	potion.moveSlowdown[curated:z2-lzh,案卷㉛]	OK
+Slowness IV	緩 IV	potion.moveSlowdown[curated:z2-lzh,案卷㉛]	OK
+Speed II	速 II	potion.moveSpeed[curated:z2-lzh,案卷㉛]	OK
+Speed III	速 III	potion.moveSpeed[curated:z2-lzh,案卷㉛]	OK
+Speed IV	速 IV	potion.moveSpeed[curated:z2-lzh,案卷㉛]	OK
+Night Vision II	夜視	M:effect.minecraft.night_vision	OK
+Night Vision III	夜視	M:effect.minecraft.night_vision	OK
+Night Vision IV	夜視	M:effect.minecraft.night_vision	OK
+Poison II	毒	M:effect.minecraft.poison	OK
+Poison III	毒	M:effect.minecraft.poison	OK
+Poison IV	毒	M:effect.minecraft.poison	OK
+Regeneration II	復甦	M:effect.minecraft.regeneration	OK
+Regeneration III	復甦	M:effect.minecraft.regeneration	OK
+Regeneration IV	復甦	M:effect.minecraft.regeneration	OK
+Resistance II	堅	M:effect.minecraft.resistance	OK
+Resistance III	堅	M:effect.minecraft.resistance	OK
+Resistance IV	堅	M:effect.minecraft.resistance	OK
+Water Breathing II	水肺	M:effect.minecraft.water_breathing	OK
+Water Breathing III	水肺	M:effect.minecraft.water_breathing	OK
+Water Breathing IV	水肺	M:effect.minecraft.water_breathing	OK
+Weakness II	虛	M:effect.minecraft.weakness	OK
+Weakness III	虛	M:effect.minecraft.weakness	OK
+Weakness IV	虛	M:effect.minecraft.weakness	OK
+Item selection	擇物	hardcoded:rd.<init>[curated:z2-lzh,案卷㉛]	OK
+The default look of Minecraft	礦藝素貎	hardcoded:texturePack-default[curated:z2-lzh,案卷㉛]	OK
+Saving chunks	區塊方存	V:menu.savingChunks	OK
+Simulating world for a bit	方演生界	hardcoded:loading[curated:z2-lzh,案卷㉛]	OK
+Back to game	還於戲	hardcoded:kb[curated:z2-lzh,案卷㉛]	OK
+Save and quit to title	作記乃歸卷首	hardcoded:kb[curated:z2-lzh,案卷㉛]	OK
+Save and quit to title..	作記乃歸卷首..	hardcoded:kb[curated:z2-lzh,案卷㉛]	OK
+Game menu	戲單	hardcoded:kb[curated:z2-lzh,案卷㉛]	OK
+Saving level..	方存生界	hardcoded:loading[curated:z2-lzh,案卷㉛]	OK
+Now playing	方奏	hardcoded:afn[curated:z2-lzh,案卷㉛]	OK
+Enchant	淬靈	V:container.enchant	OK
+Out of memory!	憶殫！	V:outOfMemory.title	OK
+Minecraft has run out of memory.	Minecraft 記憶既盡。	hardcoded:OOM弹窗[curated:z2-lzh,案卷㉛]	OK
+This could be caused by a bug in the game or by the	此或戲有舛，抑或	hardcoded:OOM弹窗[curated:z2-lzh,案卷㉛]	OK
+Java Virtual Machine not being allocated enough	Java 虛機所分記憶	hardcoded:OOM弹窗[curated:z2-lzh,案卷㉛]	OK
+memory. If you are playing in a web browser, try	未足所致。若戲於網覽器中，可試	hardcoded:OOM弹窗[curated:z2-lzh,案卷㉛]	OK
+downloading the game and playing it offline.	先下戲而離線戲之。	hardcoded:OOM弹窗[curated:z2-lzh,案卷㉛]	OK
+Please restart the game.	請重啟此戲。	hardcoded:OOM弹窗[curated:z2-lzh,案卷㉛]	OK
+Level save conflict	生界存檔相軋	hardcoded:存档冲突弹窗[curated:z2-lzh,案卷㉛]	OK
+Minecraft detected a conflict in the level save data.	Minecraft 察生界存檔有相軋者。	hardcoded:存档冲突弹窗[curated:z2-lzh,案卷㉛]	OK
+This could be caused by two copies of the game	此或兩份同啟	hardcoded:存档冲突弹窗[curated:z2-lzh,案卷㉛]	OK
+accessing the same level.	而共取一界所致。	hardcoded:存档冲突弹窗[curated:z2-lzh,案卷㉛]	OK
+To prevent level corruption, the current game has quit.	為避生界毀損，今戲已退。	hardcoded:存档冲突/OOM弹窗[curated:z2-lzh,案卷㉛]	OK
+Purchase the game to be able	賈戲乃可	hardcoded:未授权弹窗[curated:z2-lzh,案卷㉛]	OK
+to save your levels online.	線上存子之生界。	hardcoded:未授权弹窗[curated:z2-lzh,案卷㉛]	OK
+Purchase at minecraft.net	往 minecraft.net 賈之	hardcoded:未授权水印[curated:z2-lzh,案卷㉛]	OK
+Copyright Mojang Specifications. Do not distribute.	© Mojang Specifications 慎毋分發。	hardcoded:标题屏版权行[curated:z2-lzh,案卷㉛]	OK
+Edit sign message:	纂牌文：	hardcoded:告示牌编辑屏[curated:z2-lzh,案卷㉛]	OK
+Deleting world	方除生界	hardcoded:删世界loading[curated:z2-lzh,案卷㉛]	OK
+Bad message	訊不良	hardcoded:聊天坏包面[curated:z2-lzh,案卷㉛]	OK
+Single player	獨戲	hardcoded:标题菜单era变体[curated:z2-lzh,案卷㉛]	OK
+Multi player	眾戲	hardcoded:标题菜单era变体[curated:z2-lzh,案卷㉛]	OK
+Quit game	離去	hardcoded:菜单按钮era变体[curated:z2-lzh,案卷㉛]	OK
+Enter level name:	書生界之名：	hardcoded:建世界屏[curated:z2-lzh,案卷㉛]	OK
+Generate new level	闢新生界	hardcoded:Classic/Infdev菜单[curated:z2-lzh,案卷㉛]	OK
+Generate new level...	闢新生界...	hardcoded:Classic/Infdev菜单[curated:z2-lzh,案卷㉛]	OK
+Save level	存界	hardcoded:Classic/Infdev菜单[curated:z2-lzh,案卷㉛]	OK
+Save level..	存界..	hardcoded:Classic/Infdev菜单[curated:z2-lzh,案卷㉛]	OK
+Load level	載界	hardcoded:Classic/Infdev菜单[curated:z2-lzh,案卷㉛]	OK
+Load level..	載界..	hardcoded:Classic/Infdev菜单[curated:z2-lzh,案卷㉛]	OK
+Create	建	V:mco.create.world	OK
+Size: Normal	度: 常	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Size: Small	度: 狹	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Size: Huge	度: 鉅	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Theme: Normal	題: 常	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Theme: Hell	題: 獄	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Theme: Paradise	題: 樂土	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Theme: Woods	題: 林	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Shape: Square	形: 方	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Shape: Long	形: 修	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Shape: Deep	形: 深	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Type: Island	類: 島	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Type: Original	類: 故	hardcoded:0.31-dev选关Type首值[curated:z2-lzh,案卷㉛]	OK
+Huge	鉅	hardcoded:Classic 0.28_01活跑MISS实面[curated:z2-lzh,案卷㉛]	OK
+Reading..	讀..	hardcoded:Classic存读屏阶段串[curated:z2-lzh,案卷㉛]	OK
+Saving level	方存生界	hardcoded:Indev保存腿串[curated:z2-lzh,案卷㉛]	OK
+Writing..	寫..	hardcoded:Indev保存阶段串[curated:z2-lzh,案卷㉛]	OK
+Preparing level..	方治生界..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Preparing entities..	方治生靈..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Client error	客端之謬	hardcoded:崩溃对话框标题[curated:z2-lzh,案卷㉛]	OK
+The game broke!	戲壞矣！	hardcoded:崩溃对话框正文[curated:z2-lzh,案卷㉛]	OK
+Type: Inland	類: 陸	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Type: Floating	類: 浮	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Type: Flat	類: 平	hardcoded:Indev选关循环钮[curated:z2-lzh,案卷㉛]	OK
+Soiling..	布土..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Lighting..	布光..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Carving..	雕鑿..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Raising..	崇隆..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Eroding..	剝蝕..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Growing..	滋生..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Planting..	藝植..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Watering..	灌溉..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Melting..	消融..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Spawning..	出生..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Building..	築造..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Assembling..	組構..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Post-processing..	後治..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Calculating light..	算光..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Singleplayer!	獨戲！	hardcoded:Indev主菜单钮[curated:z2-lzh,案卷㉛]	OK
+Load file...	載檔...	hardcoded:文件对话框[curated:z2-lzh,案卷㉛]	OK
+Save file...	存檔...	hardcoded:文件对话框[curated:z2-lzh,案卷㉛]	OK
+Select block	擇塊	hardcoded:Classic选块屏[curated:z2-lzh,案卷㉛]	OK
+- empty -	- 空 -	hardcoded:Classic列表占位[curated:z2-lzh,案卷㉛]	OK
+Getting level list..	方取界列表..	hardcoded:Classic存档加载[curated:z2-lzh,案卷㉛]	OK
+Selecting file..	方擇檔..	hardcoded:文件对话框[curated:z2-lzh,案卷㉛]	OK
+Failed to load levels	生界載入未成	hardcoded:存档列表失败面[curated:z2-lzh,案卷㉛]	OK
+Change world...	易生界...	hardcoded:alpha菜单[curated:z2-lzh,案卷㉛]	OK
+Play tutorial level	戲教學之界	hardcoded:pre6暂停屏[curated:z2-lzh,案卷㉛]	OK
+Save	存	hardcoded:文件对话框按钮[curated:V歧义裁定,案卷㉛]	OK
+Connecting to	方連	hardcoded:连接屏[curated:z2-lzh,案卷㉛]	OK
+Select world	擇生界	hardcoded:世界列表屏标题[curated:z2-lzh,案卷㉛]	OK
+Invert mouse	反滑鼠	hardcoded:alpha选项屏[curated:z2-lzh,案卷㉛]	OK
+Render distance	繪距	hardcoded:alpha选项屏[curated:z2-lzh,案卷㉛]	OK
+View bobbing	搖視	hardcoded:alpha选项屏[curated:z2-lzh,案卷㉛]	OK
+3d anaglyph	3D幻視	hardcoded:alpha选项屏[curated:z2-lzh,案卷㉛]	OK
+Limit framerate	限幀率	hardcoded:alpha选项屏[curated:z2-lzh,案卷㉛]	OK
+Toggle fog	切換霧距	hardcoded:alpha键位屏[curated:z2-lzh,案卷㉛]	OK
+Show FPS	顯幀數	hardcoded:alpha选项屏独有行[curated:z2-lzh,案卷㉛]	OK
+FAR	遠	hardcoded:alpha选项值大写形[curated:z2-lzh,案卷㉛]	OK
+FANCY	精	hardcoded:alpha选项值大写形[curated:z2-lzh,案卷㉛]	OK
+TINY	至邇	hardcoded:alpha选项值大写形[curated:z2-lzh,案卷㉛]	OK
+SHORT	近	hardcoded:alpha选项值大写形[curated:z2-lzh,案卷㉛]	OK
+NORMAL	中	hardcoded:alpha能见度值大写形[curated:z2-lzh,案卷㉛]	OK
+FAST	簡	hardcoded:alpha图像值大写形[curated:z2-lzh,案卷㉛]	OK
+(Or logged in from another location)	（抑或已於他處登入）	hardcoded:未授权弹窗副行[curated:z2-lzh,案卷㉛]	OK
+Save location:	存地:	hardcoded:Infdev存读屏[curated:z2-lzh,案卷㉛]	OK
+Load location:	載地:	hardcoded:Infdev存读屏[curated:z2-lzh,案卷㉛]	OK
+Loading chunks	方載區塊	hardcoded:Infdev加载屏[curated:z2-lzh,案卷㉛]	OK
+Gasp!	喘矣！	hardcoded:成就钮题[curated:z2-lzh,案卷㉛]	OK
+Play demo world	戲預演之界	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Reset demo world	更始預演之界	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+The first day dawns!	首日破曉！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+The second day dawns!	二日破曉！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+The third day dawns!	三日破曉！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+The fourth day dawns!	四日破曉！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+The fifth day dawns!	五日破曉！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+The demo is over (day 6)	預演既畢（六日）	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+there are only two more days remaining!	僅餘兩日矣！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+The final day has dawned, and the demo is	末日既至，預演	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+about to expire!	將畢矣！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Buy the full version of Minecraft to continue	賈全本礦藝以續	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+playing this world!	戲此界！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Purchase now!	立賈！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Continue playing!	復戲之！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Move by pressing W, A, S, D	擊 W、A、S、D 以行四方	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Look around using the mouse	以滑鼠視四方	V:demo.help.movementMouse	OK
+Open the inventory by pressing E	擊 E 鍵以解囊	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Press F1 to toggle the GUI	擊 F1 以易幕顯	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Press F2 to take a screenshot	擊 F2 以存畫	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+To be able to mine rock or minerals, you need	欲鑿巖掘礦，先	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+to craft a pickaxe. To do that, you need to	製一钁。欲製钁，先	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+craft a workbench.	製物案。	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+To craft something, try to "draw" the item	欲製一物，試以應材「摹」	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+in the crafting area in your inventory or on	其形於製格——囊中或	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+a workbench using the correct resources.	製物案上皆可。	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+(A workbench is four blocks of wood)	（製物案者，木四塊也）	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+p.s. Right click	附記：右擊	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+to open!	則開！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Have some stuff!	贈子嘉物！	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Have some stuff	贈子嘉物	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+p.s. Right clic	附記：右擊	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Large chest	大箱	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+In the full version of the game, you can:	全本戲中，子可：	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+* Play for more than five days	* 戲逾五日	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+* Play multiplayer with your friends	* 與友同眾戲	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+* Create your own custom player texture	* 自定戲者之貎	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+* Have multiple saves, and each new world	* 存檔非一，每新生界	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+  is randomly generated and unique.	  皆隨機自成、獨一無二。	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+So hurry up and build the best base you can,	故勉哉，營最佳之壘，	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+This demo will last for five in-game days, or	預演維戲中五日，	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+about 1 hour and 40 minutes of real time.	實時約一小時四十分。	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+When the time has run out, you will still be able	期盡之後，子猶可	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+to keep playing this world, keeping everything	戲此界不輟，凡所築	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+you've built and all your items.	與諸物皆完存。	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+When you purchase the game, you will be able	既賈此戲，子可	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+to walk around and look at the world, but you	周覽此界，然	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+won't be able to interact with the world.	莫能與之相動。	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+You can restart the demo at any time from the	子可隨時自本選單	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+main menu, but you can only have one world	重啟預演，然同時	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+active at a time, so doing so will reset your	止行一界，重啟則前	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+progress.	功盡棄。	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Here's what other players have made:	試觀他人所築：	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Read about Minecraft on PCGamer.com:	閱礦藝報導於 PCGamer.com：	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+For further hints and spoilers:	更求提示與劇透請見：	hardcoded:PCG演示[curated:z2-lzh,案卷㉛]	OK
+Time remaining:	餘時:	hardcoded:PCG演示计时[curated:z2-lzh,案卷㉛]	OK
