@@ -944,3 +944,9 @@ Water Breathing IV	水中呼吸 IV	potion.waterBreathing[curated:gapface-vb,梯�
 Weakness II	弱体化 II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
 Weakness III	弱体化 III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
 Weakness IV	弱体化 IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Steve社 補給クレート	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	これを開放するにはSteve社補給クレートの	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	鍵が必要です。Minecraftストアで	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	入手できます。	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	あとで	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	ストアへ移動	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK

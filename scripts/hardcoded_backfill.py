@@ -25,7 +25,8 @@ import z1_derive_multi as zdm
 REPO = zdm.REPO
 LANGS = zdm.LANGS5  # 七语
 MARKS = ('curated:hardcoded-backfill', 'curated:hardcoded-z2', 'curated:era-backfill',
-         'curated:demo-z2', 'curated:gapface-vb', 'curated:gapface-ph', 'curated:gapface-z2')
+         'curated:demo-z2', 'curated:gapface-vb', 'curated:gapface-ph', 'curated:gapface-z2',
+         'curated:b14-static')
 
 KEY_RE = re.compile(r'[a-z][A-Za-z0-9]*(?:\.[a-zA-Z][A-Za-z0-9]*)+')
 
@@ -560,6 +561,64 @@ GAP_Z2_KEYS = {
 
 STRENGTH_RE = re.compile(r'^(.*) (II|III|IV)$')
 
+# b1.4 crate 弹窗静态补键批（案卷㉛续账，2026-12-12 用户裁定）：
+#  - 面=sv.class（b1.4/b1.4-1/b1.4-1634 在场，b1.4_01 起移除；用户实屏截图=live 证据）；
+#  - 正文=单词条常量经 ox.a(String;IIII) word-wrap 逐行回调 ox.b（钩点=(String,III)V 核，
+#    钩侧所见=截图三碎片精确形，钉死）；
+#  - `Steve Co.` 判词=**Steve公司**（用户裁定，非保真品牌）；
+#  - 不入账裁定：`Happy birthday, Notch!/ez!`、`Merry X-mas!`、`Happy new year!`
+#    =**闪烁标语族 DNT**（用户裁定 2026-12-12，missingno 案同制）；`Score: &e`（bp 无
+#    可达面）、F3 调试行（Allocated/Used memory，infdev 局历史 MISS=调试面既有挂账制）、
+#    版本串 DNT、`?` 单字符 overlay=DNT:empty/1ch。
+B14_TABLE = {
+ 'Steve Co. Supply Crate': {
+  'zh_CN': 'Steve公司补给箱',
+  'fr_FR': 'Caisse de ravitaillement Steve Co.', 'de_DE': 'Steve Co.-Nachschubkiste',
+  'es_ES': 'Caja de suministros de Steve Co.', 'pt_BR': 'Caixa de Suprimentos da Steve Co.',
+  'ru_RU': 'Ящик припасов Steve Co.', 'ja_JP': 'Steve社 補給クレート',
+  'ko_KR': 'Steve사 보급 상자', 'th_TH': 'หีบเสบียง Steve Co.'},
+ 'You need a Steve Co. Supply Crate Key to': {
+  'zh_CN': '打开此箱需要一把Steve公司补给箱',
+  'fr_FR': 'Pour ouvrir ceci, il vous faut une clé de',
+  'de_DE': 'Du brauchst einen Nachschubkisten-',
+  'es_ES': 'Necesitas una llave de caja de suministros',
+  'pt_BR': 'Você precisa de uma chave da caixa de',
+  'ru_RU': 'Чтобы открыть это, нужен ключ от ящика',
+  'ja_JP': 'これを開放するにはSteve社補給クレートの',
+  'ko_KR': '이것을 열려면 Steve사 보급 상자 열쇠가',
+  'th_TH': 'คุณต้องกุญแจหีบเสบียง Steve Co. เพื่อ'},
+ 'open this. You can pick one up at the': {
+  'zh_CN': '钥匙。你可以前往',
+  'fr_FR': 'caisse de ravitaillement Steve Co. Vous',
+  'de_DE': 'schlüssel von Steve Co., um dies zu öffnen.',
+  'es_ES': 'de Steve Co. para abrir esto. Puedes',
+  'pt_BR': 'suprimentos da Steve Co. para abrir isto.',
+  'ru_RU': 'припасов Steve Co. Вы можете получить',
+  'ja_JP': '鍵が必要です。Minecraftストアで',
+  'ko_KR': '필요합니다. 마인크래프트 상점에서',
+  'th_TH': 'เปิดสิ่งนี้ คุณสามารถหากุญแจได้'},
+ 'Minecraft store.': {
+  'zh_CN': 'Minecraft商店获取。',
+  'fr_FR': 'pouvez en obtenir une à la boutique Minecraft.',
+  'de_DE': 'Du kannst einen im Minecraft-Shop bekommen.',
+  'es_ES': 'conseguir una en la tienda de Minecraft.',
+  'pt_BR': 'Consiga uma na loja do Minecraft.',
+  'ru_RU': 'его в магазине Minecraft.',
+  'ja_JP': '入手できます。',
+  'ko_KR': '구할 수 있습니다.',
+  'th_TH': 'ที่ร้านค้า Minecraft'},
+ 'Not now': {
+  'zh_CN': '暂不',
+  'fr_FR': 'Pas maintenant', 'de_DE': 'Nicht jetzt', 'es_ES': 'Ahora no',
+  'pt_BR': 'Agora não', 'ru_RU': 'Не сейчас', 'ja_JP': 'あとで',
+  'ko_KR': '나중에', 'th_TH': 'ทีหลัง'},
+ 'Go to store': {
+  'zh_CN': '前往商店',
+  'fr_FR': 'Aller à la boutique', 'de_DE': 'Zum Shop gehen', 'es_ES': 'Ir a la tienda',
+  'pt_BR': 'Ir à loja', 'ru_RU': 'Перейти в магазин', 'ja_JP': 'ストアへ移動',
+  'ko_KR': '상점으로 이동', 'th_TH': 'ไปร้านค้า'},
+}
+
 
 def zh_all_rows():
     p = os.path.join(REPO, 'dicts', 'en-zh_CN.tsv')
@@ -585,7 +644,9 @@ def build_gap_rows(ladders, gap_report):
             next(f)
             for line in f:
                 parts = line.rstrip('\n').split('\t')
-                if len(parts) >= 4:
+                # 幂等门：写盘段会先剥 MARKS 旧行，此处视图必须同构（㉛复跑教训：
+                # 剥前视图会把本批将产行当"已在面"全跳→gap=0 假账+旧行被剥丢失）
+                if len(parts) >= 4 and not any(m in parts[2] for m in MARKS):
                     d[parts[0]] = parts
         face_rows[lang] = d
     for lang in LANGS:
@@ -812,6 +873,13 @@ def main():
         for lang, tv in per_lang.items():
             demo_rows[lang].append((en, tv, '%s[%s,案卷㉙]' % (face, note), 'OK'))
 
+    # b1.4 crate 弹窗批（案卷㉛续账，九面单表驱动；zh 面同补）
+    b14_rows = {lang: [] for lang in list(LANGS) + ['zh_CN']}
+    for en, per_lang in B14_TABLE.items():
+        for lang, tv in per_lang.items():
+            b14_rows[lang].append((en, tv, 'hardcoded:sv弹窗[curated:b14-static,'
+                                           'b1.4 crate弹窗,案卷㉛]', 'OK'))
+
     # 案卷㉚：八面缺键回补行（值桥/前缀定形/占位回填/Z2）
     gap_report = ['# 案卷㉚ 八面缺键回补账（gapface；逐面入行统计行 + 异常明细行混排）', '']
     gap = build_gap_rows(ladders, gap_report)
@@ -827,22 +895,24 @@ def main():
         header, keep = lines[0], [l for l in lines[1:]
                                   if not any(m in l for m in MARKS)]
         # 同 en 值旧行去重（backfill 行覆盖派生/回填同键面）
-        new_ens = {r[0] for r in new_rows[lang] + era_rows[lang] + demo_rows[lang] + gap[lang]}
+        new_ens = {r[0] for r in new_rows[lang] + era_rows[lang] + demo_rows[lang] + gap[lang]
+                   + b14_rows[lang]}
         keep = [l for l in keep if l.split('\t')[0] not in new_ens]
         with io.open(p, 'w', encoding='utf-8', newline='\n') as f:
             f.write(header + '\n')
             for l in keep:
                 f.write(l + '\n')
             for ev, tv, keys, cls in (new_rows[lang] + era_rows[lang] + demo_rows[lang]
-                                       + gap[lang]):
+                                       + gap[lang] + b14_rows[lang]):
                 f.write('%s\t%s\t%s\t%s\n' % (
                     ev.replace('\t', ' '), tv.replace('\t', ' '), keys, cls))
-        print('写出 en-%s.tsv: +%d 行（保留 %d，gap %d）' % (
-            lang, len(new_rows[lang]) + len(era_rows[lang]) + len(demo_rows[lang]) + len(gap[lang]),
-            len(keep), len(gap[lang])))
+        print('写出 en-%s.tsv: +%d 行（保留 %d，gap %d，b14 %d）' % (
+            lang, len(new_rows[lang]) + len(era_rows[lang]) + len(demo_rows[lang])
+            + len(gap[lang]) + len(b14_rows[lang]), len(keep), len(gap[lang]),
+            len(b14_rows[lang])))
 
     # zh era+demo 行追加（era=Gasp! 类+demo=㉙ 批，其余不动）
-    zh_extra = era_rows['zh_CN'] + demo_rows['zh_CN']
+    zh_extra = era_rows['zh_CN'] + demo_rows['zh_CN'] + b14_rows['zh_CN']
     if zh_extra:
         p = os.path.join(REPO, 'dicts', 'en-zh_CN.tsv')
         with io.open(p, encoding='utf-8') as f:

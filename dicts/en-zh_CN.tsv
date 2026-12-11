@@ -121,7 +121,7 @@ End of stream	数据流终止	disconnect.endOfStream	OK
 Buffer overflow	缓冲区溢出	disconnect.overflow	OK
 OFF	关	options.off	OK
 ON	开	options.on	OK
-Limit Framerate	限制帧率	options.limitFramerate[curated:b1.0~b1.5选项屏活证整串MISS,R1标签腿接OFF/ON值腿;梯值=1.7.10官方(本地1.1/v11无此键)]	OK
+Limit Framerate	限制帧率	options.limitFramerate[curated:b1.0~b1.5选项屏活证整串MISS,R1标签腿接OFF/ON值腿;梯值缺(㉛复扫:1.11.2/1.9.4/1.7.10 zh .lang+1.5.2/1.2.5 jar+26.4 全 ABSENT,26.4 仅 framerateLimit=最大帧率异键),值=自译]	OK
 Options	选项	options.title	OK
 Controls...	按键控制...	options.controls	OK
 Video Settings...	视频设置...	options.video	OK
@@ -954,3 +954,9 @@ Here's what other players have made:	来看看其他玩家的杰作：	hardcoded
 Read about Minecraft on PCGamer.com:	在 PCGamer.com 上阅读 Minecraft 报道：	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
 For further hints and spoilers:	更多提示与剧透请见：	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
 Time remaining:	剩余时间:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+Steve Co. Supply Crate	Steve公司补给箱	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	打开此箱需要一把Steve公司补给箱	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	钥匙。你可以前往	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	Minecraft商店获取。	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	暂不	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	前往商店	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
