@@ -898,3 +898,59 @@ Save location:	保存位置:	hardcoded:Infdev存读屏[curated:⑱活跑MISS;Z2�
 Load location:	加载位置:	hardcoded:Infdev存读屏[curated:⑱活跑MISS;Z2自译,era=Load level 加载系同词;SEG规则1前缀标签,键名字母透传]	OK
 Loading chunks	加载区块中	hardcoded:Infdev加载屏[curated:⑱之补 用户点名0327形态(save chunks 前形态);镜像L784 Saving chunks=保存区块中 同族,Load level 加载系同词]	OK
 Gasp!	喘口气！	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	进入试玩世界	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	重置试玩世界	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	第一天破晓！	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	第二天破晓！	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	第三天破晓！	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	第四天破晓！	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	第五天破晓！	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	试玩已结束（第6天）	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	只剩下两天了！	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	最后一天到来了，试玩即将	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	结束！	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	购买 Minecraft 完整版，继续	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	游玩此世界！	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	即刻购买！	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	继续游戏！	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	通过按下 W、A、S、D 来移动	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	使用鼠标来环顾四周	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	按下 E 键打开物品栏	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	按 F1 切换界面显示	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	按 F2 来截图留念	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	要挖掘岩石或矿物，你需要合成	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	一把镐。而要合成镐，你需要	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	先合成一个工作台。	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	想合成物品，试着在物品栏或工作台的	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	合成区里，用正确的材料"画"出	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	该物品。	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	（工作台由四块木材合成）	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	附注：点击右键	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	即可打开！	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	送你点好东西！	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	送你点好东西！	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	附注：点击右键	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	大箱子	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	在完整版游戏中，你可以：	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* 游玩超过五天	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* 与好友联机游玩	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* 制作自定义玩家皮肤	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* 拥有多个存档，每个新世界	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  都是随机生成、独一无二的。	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	所以抓紧造出你最好的基地吧，	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	本试玩版将持续游戏内五天，	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	约合现实时间 1 小时 40 分钟。	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	时间用完后，你仍可继续游玩此世界，	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	保留你所建造的	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	一切和所有物品。	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	购买游戏后，你将能够	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	在世界各地漫步观光，但你	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	无法与世界互动。	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	你可以随时从主菜单重启试玩，	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	但同时只能有一个世界	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	处于活动状态，所以这样做会重置	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	你的进度。	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	来看看其他玩家的杰作：	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	在 PCGamer.com 上阅读 Minecraft 报道：	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	更多提示与剧透请见：	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	剩余时间:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK

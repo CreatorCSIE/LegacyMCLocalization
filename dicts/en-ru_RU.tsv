@@ -32,7 +32,7 @@ Play New Demo World	Демонстрационная игра	selectWorld.create
 Delete	Удалить	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
 Rename	Переименовать	selectWorld.rename;selectWorld.renameButton	OK
 Are you sure you want to delete this world?	Вы действительно хотите удалить этот мир?	selectWorld.deleteQuestion	OK
-will be lost forever! (A long time!)	«%s» будет удалён навсегда! (Безвозвратно!)	selectWorld.deleteWarning;selectServer.deleteWarning	PLACEHOLDER-MISMATCH
+will be lost forever! (A long time!)	будет удалён навсегда! (Безвозвратно!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
 Rename World	Переименовать мир	selectWorld.renameTitle	OK
 Must be converted!	Требуется конвертация!	selectWorld.conversion	OK
 World Name	Название мира	selectWorld.enterName	OK
@@ -42,7 +42,7 @@ Leave blank for a random seed	Оставьте пустым для случай�
 Survival Mode	Режим выживания	gameMode.survival	OK
 Creative Mode	Творческий режим	gameMode.creative	OK
 Hardcore Mode!	Хардкор	gameMode.hardcore	OK
-Your game mode has been changed	Ваш режим игры изменён на %s	gameMode.changed	PLACEHOLDER-MISMATCH
+Your game mode has been changed	Ваш режим игры изменён	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
 Game Mode:	Режим игры	selectWorld.gameMode	OK
 Survival	Выживание	selectWorld.gameMode.survival	OK
 Search for resources, crafting, gain	Ищите ресурсы, мастерите, поднимайте свой	selectWorld.gameMode.survival.line1	OK
@@ -57,7 +57,7 @@ More World Options...	Настройки мира...	selectWorld.moreWorldOption
 Generate Structures:	Генерация строений	selectWorld.mapFeatures	OK
 Villages, dungeons etc	Деревни, клады и т. п.	selectWorld.mapFeatures.info	OK
 World Type:	Тип мира	selectWorld.mapType	OK
-Normal	Нормальная | Нормально | Нормальный | Обычный	selectWorld.mapType.normal;options.fov.min;options.renderDistance.normal;options.difficulty.normal;options.guiScale.normal	AMBIGUOUS
+Normal	Нормальная	options.difficulty.normal[curated:z1-ambig-pick,案卷㉘]	OK
 Hardcore:	Хардкор:	selectWorld.hardcoreMode	OK
 World is deleted upon death	Мир удаляется после смерти	selectWorld.hardcoreMode.info	OK
 Default	По умолчанию	generator.default	OK
@@ -86,7 +86,7 @@ Day Three	День третий	demo.day.3	OK
 Day Four	День четвёртый	demo.day.4	OK
 This is your last day!	Это последний день!	demo.day.5	OK
 Your time is almost up!	Ваше время почти вышло!	demo.day.warning	OK
-You have passed your fifth day, use F2 to save a screenshot of your creation	Пятый день завершён. Нажмите %s, чтобы сохранить скриншот своего творения.	demo.day.6	PLACEHOLDER-MISMATCH
+You have passed your fifth day, use F2 to save a screenshot of your creation	Пятый день завершён. Нажмите F2, чтобы сохранить скриншот своего творения.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
 The demo time has expired, buy the game to continue or start a new world!	Время демонстрации вышло. Чтобы продолжить играть, купите игру или создайте новый мир!	demo.reminder	OK
 Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Используйте %1$s, %2$s, %3$s, %4$s и мышь для передвижения	demo.help.movement	OK
 Jump by pressing %1$s	Для прыжка нажимайте %1$s	demo.help.jump	OK
@@ -136,7 +136,7 @@ Peaceful	Мирная	options.difficulty.peaceful	OK
 Easy	Лёгкая	options.difficulty.easy	OK
 Hard	Сложная	options.difficulty.hard	OK
 Graphics	Графика	options.graphics	OK
-Fancy	Детально | Красивое	options.graphics.fancy;potion.prefix.fancy	AMBIGUOUS
+Fancy	Детально	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
 Fast	Быстро	options.graphics.fast	OK
 GUI Scale	Интерфейс	options.guiScale	OK
 Auto	Авто	options.guiScale.auto	OK
@@ -196,7 +196,7 @@ Fern	Папоротник	tile.tallgrass.fern.name	OK
 Sponge	Губка	tile.sponge.name	OK
 Glass	Стекло	tile.glass.name	OK
 Glass Pane	Стеклянная панель	tile.thinGlass.name	OK
-Wool	Белая шерсть | Шерсть	tile.cloth.name;tile.cloth.white.name	AMBIGUOUS
+Wool	Шерсть	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
 Flower	Цветок	tile.flower.name	OK
 Rose	Роза	tile.rose.name	OK
 Mushroom	Гриб	tile.mushroom.name	OK
@@ -790,3 +790,160 @@ Load location:	Место загрузки:	hardcoded:Infdev存读屏[curated:ha
 Loading chunks	Загрузка чанков	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
 Copyright Mojang Specifications. Do not distribute.	© Mojang Specifications. Распространение запрещено!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
 Gasp!	Ох!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Играть демо-мир	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Сбросить демо-мир	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	Наступает первый день!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	Наступает второй день!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	Наступает третий день!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	Наступает четвёртый день!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	Наступает пятый день!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	Демо завершено (день 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	Осталось всего два дня!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	Наступил последний день, и демо	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	скоро завершится!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Купите полную версию Minecraft,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	чтобы продолжить игру в этом мире!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Купить!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Играть!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Передвигайтесь, нажимая W, A, S, D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Осматривайтесь, используя мышь	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Используйте E для просмотра инвентаря	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	Нажмите F1, чтобы показать или скрыть интерфейс	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	Нажмите F2, чтобы сделать снимок экрана	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	Чтобы добывать камень или руду, вам нужно	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	создать кирку. Для этого нужно создать	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	верстак.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	Чтобы создать предмет, «нарисуйте» его	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	в области создания в инвентаре или	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	на верстаке из нужных ресурсов.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Верстак — это четыре деревянных блока)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	P.S. Щёлкните правой	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	кнопкой, чтобы открыть!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Держите, кое-что есть!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Держите, кое-что есть!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	P.S. Щёлкните правой	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Большой сундук	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	В полной версии игры вы можете:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Играть больше пяти дней	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Играть по сети с друзьями	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Создать собственную текстуру игрока	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Иметь несколько сохранений, и каждый новый мир	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  создаётся случайно и неповторим.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Так что поторопитесь и постройте лучшую базу,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Демо длится пять игровых дней,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	или около 1 часа 40 минут реального времени.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Когда время выйдет, вы всё ещё сможете	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	играть в этом мире, сохранив всё,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	что построили, и все свои предметы.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	После покупки игры вы сможете	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	гулять и осматривать мир, но не	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	сможете взаимодействовать с ним.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Вы можете перезапустить демо в любой момент	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	из главного меню, но только один мир	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	может быть активен одновременно, поэтому	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	прогресс будет сброшен.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Вот что построили другие игроки:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Читайте о Minecraft на PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	Больше подсказок и спойлеров:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Оставшееся время:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	будет удалён навсегда!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	идёт тестирование по приглашениям.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Публичное (и с багами) тестирование начнётся примерно через несколько недель.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Если вы получили код приглашения, введите его ниже:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	идёт раннее тестирование, полное багов.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	Сервер почти никогда не запущен, но если вы хотите	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	попробовать подключиться, введите ниже "%1$s":	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Не удалось подключиться к серверу	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Ограничить частоту кадров	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Список игроков	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Нажмите 'E', чтобы открыть инвентарь	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Нажмите 'I', чтобы открыть инвентарь	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Едкое Зелье	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Безыскусное Зелье	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Неловкое Зелье	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Безвкусное Зелье	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Громоздкое Зелье	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Грязное Зелье	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Масляное Зелье	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Прелестное Зелье	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Ясное Зелье	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Теплое Зелье	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Энергичное Зелье	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Живое Зелье	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Рассеянное Зелье	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Элегантное Зелье	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Красивое Зелье	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Плоское Зелье	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Отвратительное Зелье	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Противное Зелье	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Терпкое Зелье	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Млечное Зелье	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Мирское Зелье	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Непахнущее Зелье	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Мощное Зелье	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Мерзкое Зелье	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Изысканное Зелье	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Плавное Зелье	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Сверкающее Зелье	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Вонючее Зелье	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Вкрадчивое Зелье	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Густое Зелье	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Жидкое Зелье	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Неинтересное Зелье	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Слепота II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Слепота III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Слепота IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Тошнота II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Тошнота III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Тошнота IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Сила II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Сила III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Сила IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Утомление II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Утомление III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Утомление IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Ускорение II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Ускорение III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Ускорение IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Огнестойкость II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Огнестойкость III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Огнестойкость IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Моментальный урон II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Моментальный урон III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Моментальный урон IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Мгновенное лечение II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Мгновенное лечение III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Мгновенное лечение IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Голод II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Голод III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Голод IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Невидимость II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Невидимость III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Невидимость IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Прыгучесть II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Прыгучесть III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Прыгучесть IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Медлительность II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Медлительность III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Медлительность IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Скорость II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Скорость III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Скорость IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Ночное зрение II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Ночное зрение III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Ночное зрение IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Отравление II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Отравление III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Отравление IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Восстановление II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Восстановление III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Восстановление IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Сопротивление урону II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Сопротивление урону III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Сопротивление урону IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Дыхание под водой II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Дыхание под водой III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Дыхание под водой IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Слабость II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Слабость III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Слабость IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK

@@ -23,7 +23,7 @@ Building terrain	Generando terreno	menu.generatingTerrain	OK
 Simulating the world for a bit	Simulando el mundo por un momento	menu.simulating	OK
 Respawning	Reapareciendo	menu.respawning	OK
 Select World	Seleccionar mundo	selectWorld.title	OK
-empty	Vacío | vacío	selectWorld.empty;selectServer.empty	AMBIGUOUS
+empty	vacío	selectWorld.empty[curated:z1-ambig-pick,案卷㉘]	OK
 World	Mundo	selectWorld.world	OK
 Play Selected World	Jugar al mundo seleccionado	selectWorld.select	OK
 Create New World	Crear un mundo nuevo	selectWorld.create	OK
@@ -31,7 +31,7 @@ Play New Demo World	Jugar un nuevo mundo de demostración	selectWorld.createDemo
 Delete	Eliminar	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
 Rename	Renombrar	selectWorld.rename;selectWorld.renameButton	OK
 Are you sure you want to delete this world?	¿Seguro que quieres eliminar este mundo?	selectWorld.deleteQuestion	OK
-will be lost forever! (A long time!)	«%s» desaparecerá... ¡para siempre! (¡mucho tiempo!)	selectWorld.deleteWarning;selectServer.deleteWarning	PLACEHOLDER-MISMATCH
+will be lost forever! (A long time!)	desaparecerá... ¡para siempre! (¡mucho tiempo!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
 Rename World	Renombrar el mundo	selectWorld.renameTitle	OK
 Must be converted!	¡Debe ser convertido!	selectWorld.conversion	OK
 World Name	Nombre del mundo	selectWorld.enterName	OK
@@ -41,7 +41,7 @@ Leave blank for a random seed	Déjalo en blanco para una semilla aleatoria	selec
 Survival Mode	Modo supervivencia	gameMode.survival	OK
 Creative Mode	Modo creativo	gameMode.creative	OK
 Hardcore Mode!	Modo extremo	gameMode.hardcore	OK
-Your game mode has been changed	Tu modo de juego ha cambiado a %s	gameMode.changed	PLACEHOLDER-MISMATCH
+Your game mode has been changed	Tu modo de juego ha cambiado	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
 Game Mode:	Modo	selectWorld.gameMode	OK
 Survival	Supervivencia	selectWorld.gameMode.survival	OK
 Search for resources, crafting, gain	Busca recursos, fabrica herramientas,	selectWorld.gameMode.survival.line1	OK
@@ -84,7 +84,7 @@ Day Three	Tercer día	demo.day.3	OK
 Day Four	Cuarto día	demo.day.4	OK
 This is your last day!	¡Último día!	demo.day.5	OK
 Your time is almost up!	¡Tu tiempo se acaba!	demo.day.warning	OK
-You have passed your fifth day, use F2 to save a screenshot of your creation	El quinto día ha acabado, usa %s para guardar una captura de pantalla de tu creación.	demo.day.6	PLACEHOLDER-MISMATCH
+You have passed your fifth day, use F2 to save a screenshot of your creation	El quinto día ha acabado, usa F2 para guardar una captura de pantalla de tu creación.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
 The demo time has expired, buy the game to continue or start a new world!	¡La demostración se ha acabado, compra el juego para continuar o crea un mundo nuevo!	demo.reminder	OK
 Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Usa %1$s,%2$s, %3$s, %4$s para moverte y el ratón para mirar	demo.help.movement	OK
 Jump by pressing %1$s	Pulsa %1$s para saltar	demo.help.jump	OK
@@ -134,7 +134,7 @@ Peaceful	Pacífico	options.difficulty.peaceful	OK
 Easy	Fácil	options.difficulty.easy	OK
 Hard	Difícil	options.difficulty.hard	OK
 Graphics	Gráficos	options.graphics	OK
-Fancy	Detallados | Lujosa	options.graphics.fancy;potion.prefix.fancy	AMBIGUOUS
+Fancy	Detallados	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
 Fast	Rápidos	options.graphics.fast	OK
 GUI Scale	Tamaño de interfaz	options.guiScale	OK
 Auto	Auto.	options.guiScale.auto	OK
@@ -193,7 +193,7 @@ Fern	Helecho	tile.tallgrass.fern.name	OK
 Sponge	Esponja	tile.sponge.name	OK
 Glass	Cristal	tile.glass.name	OK
 Glass Pane	Panel de cristal	tile.thinGlass.name	OK
-Wool	Lana | Lana blanca	tile.cloth.name;tile.cloth.white.name	AMBIGUOUS
+Wool	Lana	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
 Flower	Flor	tile.flower.name	OK
 Rose	Rosa	tile.rose.name	OK
 Mushroom	Champiñón	tile.mushroom.name	OK
@@ -237,7 +237,7 @@ Redstone Torch	Antorcha de redstone	tile.notGate.name	OK
 Button	Botón	tile.button.name	OK
 Snow	Nieve	tile.snow.name	OK
 Ice	Hielo	tile.ice.name	OK
-Clay	Arcilla | Bloque de arcilla	tile.clay.name;item.clay.name	AMBIGUOUS
+Clay	Bloque de arcilla	tile.clay.name[curated:z1-ambig-pick,案卷㉘]	OK
 Sugar cane	Caña de azúcar	tile.reeds.name	OK
 Jukebox	Tocadiscos	tile.jukebox.name	OK
 Fence	Valla de madera de roble	tile.fence.name	OK
@@ -775,3 +775,160 @@ Load location:	Ubicación de carga:	hardcoded:Infdev存读屏[curated:hardcoded-
 Loading chunks	Cargando chunks	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
 Copyright Mojang Specifications. Do not distribute.	Copyright Mojang Specifications. ¡No distribuir!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
 Gasp!	¡Vaya!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Jugar mundo de la demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Restablecer mundo de la demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	¡Amanece el primer día!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	¡Amanece el segundo día!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	¡Amanece el tercer día!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	¡Amanece el cuarto día!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	¡Amanece el quinto día!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	Demo terminada (día 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	¡Solo quedan dos días!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	El último día ha amanecido, y la demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	está a punto de terminar!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Compra la versión completa de Minecraft	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	para seguir jugando en este mundo!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	¡Cómpralo ya!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	¡Seguir jugando!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Muévete con W, A, S y D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Usa el ratón para mirar a tu alrededor	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Pulsa E para abrir el inventario	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	Pulsa F1 para mostrar u ocultar la interfaz	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	Pulsa F2 para hacer una captura de pantalla	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	Para poder picar piedra o minerales, necesitas	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	fabricar un pico. Para eso, necesitas	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	fabricar una mesa de trabajo.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	Para fabricar algo, intenta "dibujar" el objeto	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	en el área de fabricación de tu inventario o	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	de una mesa de trabajo con los recursos correctos.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Una mesa de trabajo son cuatro bloques de madera)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	P.D.: clic derecho	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	para abrirlo!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	¡Toma unas cosillas!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	¡Toma unas cosillas!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	P.D.: clic derecho	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Cofre grande	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	En la versión completa del juego puedes:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Jugar durante más de cinco días	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Jugar en multijugador con tus amigos	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Crear tu propia textura de jugador	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Tener varias partidas, y cada mundo nuevo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  se genera al azar y es único.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Así que date prisa y construye la mejor base que puedas,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Esta demo durará cinco días de juego,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	es decir, 1 hora y 40 minutos de tiempo real.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Cuando se acabe el tiempo, podrás seguir	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	jugando en este mundo, conservando todo lo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	que has construido y todos tus objetos.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	Cuando compres el juego, podrás	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	caminar y mirar el mundo, pero no	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	podrás interactuar con él.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Puedes reiniciar la demo cuando quieras desde	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	el menú principal, pero solo puede	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	haber un mundo activo a la vez, así que	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	perderás tu progreso.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Esto es lo que han creado otros jugadores:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Lee sobre Minecraft en PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	Para más pistas y spoilers:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Tiempo restante:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	desaparecerá... ¡para siempre!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	pero ya hay pruebas solo con invitación.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Las pruebas públicas (y con errores) llegarán en unas semanas.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Si has recibido un código de invitación, escríbelo abajo:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	aún hay pruebas iniciales con muchos errores.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	El servidor casi nunca está activo, pero si quieres	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	intentar conectar, introduce "%1$s" abajo:	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Error al conectar con el servidor	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Limitar tasa de fotogramas	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Lista de jugadores	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Pulsa "E" para abrir tu inventario	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Pulsa "I" para abrir tu inventario	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Acre Poción	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Cándida Poción	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Rara Poción	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Sosa Poción	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Voluminosa Poción	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Torpe Poción	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Grasienta Poción	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Encantadora Poción	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Clara Poción	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Cordial Poción	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Gallarda Poción	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Cortés Poción	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Difusa Poción	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Elegante Poción	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Lujosa Poción	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Sin gas Poción	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Repugnante Poción	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Recia Poción	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Aspereza Poción	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Láctea Poción	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Vulgar Poción	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Inodora Poción	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Potente Poción	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Fétida Poción	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Refinada Poción	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Suave Poción	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Chispeante Poción	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Apestosa Poción	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Afable Poción	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Espesa Poción	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Fina Poción	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Banal Poción	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Ceguera II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Ceguera III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Ceguera IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Náusea II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Náusea III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Náusea IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Fuerza II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Fuerza III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Fuerza IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Fatiga al picar II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Fatiga al picar III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Fatiga al picar IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Prisa II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Prisa III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Prisa IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Cuerpo ignífugo II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Cuerpo ignífugo III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Cuerpo ignífugo IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Daño instantáneo II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Daño instantáneo III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Daño instantáneo IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Curación instantánea II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Curación instantánea III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Curación instantánea IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Hambre II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Hambre III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Hambre IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Invisibilidad II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Invisibilidad III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Invisibilidad IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Salto elevado II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Salto elevado III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Salto elevado IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Lentitud II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Lentitud III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Lentitud IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Velocidad II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Velocidad III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Velocidad IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Visión nocturna II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Visión nocturna III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Visión nocturna IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Veneno II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Veneno III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Veneno IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Regeneración II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Regeneración III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Regeneración IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Resistencia II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Resistencia III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Resistencia IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Respiración acuática II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Respiración acuática III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Respiración acuática IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Debilidad II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Debilidad III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Debilidad IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK

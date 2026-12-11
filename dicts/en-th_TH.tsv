@@ -1,0 +1,935 @@
+en_value	target	src_keys	class
+English	ไทย	language.name	OK
+US	ประเทศไทย	language.region	OK
+en_US	tha_TH	language.code	OK
+Done	เสร็จสิ้น	gui.done;addServer.add	OK
+Cancel	ยกเลิก	gui.cancel	OK
+Back to title screen	กลับไปยังรายการเซิร์ฟเวอร์	gui.toMenu	OK
+Up	ขึ้น	gui.up	OK
+Down	ลง	gui.down	OK
+Yes	ใช่	gui.yes	OK
+No	ไม่	gui.no	OK
+Singleplayer	ผู้เล่นคนเดียว	menu.singleplayer	OK
+Multiplayer	ผู้เล่นหลายคน	menu.multiplayer	OK
+Texture Packs	เทคเจอร์แพค	menu.mods	OK
+Options...	ตัวเลือก...	menu.options	OK
+Quit Game	ออกจากเกม	menu.quit	OK
+Save and Quit to Title	บันทึกและออกไปยังเมนูหลัก	menu.returnToMenu	OK
+Disconnect	ตัดการเชื่อมต่อ	menu.disconnect	OK
+Back to Game	กลับสู่เกม	menu.returnToGame	OK
+Switching level	เปลี่ยนเวืลด์	menu.switchingLevel	OK
+Generating level	กำลังสร้างโลก	menu.generatingLevel	OK
+Loading level	กำลังโหลดโลก	menu.loadingLevel	OK
+Building terrain	กำลังสร้างภูมิประเทศ	menu.generatingTerrain	OK
+Simulating the world for a bit	จำลองโลกอีกนิดหน่อย	menu.simulating	OK
+Respawning	กำลังเกิดใหม่	menu.respawning	OK
+Select World	เลือกโลก	selectWorld.title	OK
+empty	ว่าง	selectWorld.empty;selectServer.empty	OK
+World	โลก	selectWorld.world	OK
+Play Selected World	เล่นโลกที่เลือก	selectWorld.select	OK
+Create New World	สร้างโลกใหม่	selectWorld.create	OK
+Play New Demo World	สร้างโลกทดลองเล่นใหม่	selectWorld.createDemo	OK
+Delete	ลบ	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	เปลี่ยนชื่อ	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	คุณแน่ใจหรือไม่ว่าคุณต้องการลบโลกนี้?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	จะหายไปตลอดกาล! (นานมาก!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	เปลี่ยนชื่อโลก	selectWorld.renameTitle	OK
+Must be converted!	ต้องทำการแปลงไฟล์ก่อน	selectWorld.conversion	OK
+World Name	ชื่อโลก	selectWorld.enterName	OK
+Will be saved in:	จะถูกบันทึกไว้ใน:	selectWorld.resultFolder	OK
+Seed for the World Generator	ซีดสำหรับการสร้างโลก	selectWorld.enterSeed	OK
+Leave blank for a random seed	เว้นว่างไว้ เพื่อสร้างโลกแบบสุ่มซีด	selectWorld.seedInfo	OK
+Survival Mode	โหมดเอาชีวิตรอด	gameMode.survival	OK
+Creative Mode	โหมดสร้างสรรค์	gameMode.creative	OK
+Hardcore Mode!	โหมดฮาร์ดคอร์	gameMode.hardcore	OK
+Your game mode has been changed	โหมดเกมของคุณได้รับการอัปเดตแล้ว	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	โหมดเกม	selectWorld.gameMode	OK
+Survival	เอาชีวิตรอด	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	หาทรัพยากร, คราฟต์, เก็บ	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	เลเวล, มีพลังชีวิต และมีแถบความหิว	selectWorld.gameMode.survival.line2	OK
+Creative	สร้างสรรค์	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	ทรัพยากรไม่จำกัด, บินอย่างอิสระ และ	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	ทำลายบล็อกได้ทันที	selectWorld.gameMode.creative.line2	OK
+Hardcore	ฮาร์ดคอร์	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	เหมือนกับโหมดเอาชีวิตรอด แต่จะล็อกระดับความยากไว้ที่ยากที่สุด	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	และมีแค่ชีวิตเดียวเท่านั้น	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	ตัวเลือกของโลกเพิ่มเติม...	selectWorld.moreWorldOptions	OK
+Generate Structures:	กำเนิดโครงสร้าง	selectWorld.mapFeatures	OK
+Villages, dungeons etc	หมู่บ้าน ซากเรืออับปาง และอื่น ๆ	selectWorld.mapFeatures.info	OK
+World Type:	ประเภทโลก	selectWorld.mapType	OK
+Normal	ปกติ	options.difficulty.normal[curated:z1-ambig-pick,案卷㉘]	OK
+Hardcore:	ฮาร์ดคอร์:	selectWorld.hardcoreMode	OK
+World is deleted upon death	เวิลด์จะถูกลบเมื่อผู้เล่นตาย	selectWorld.hardcoreMode.info	OK
+Default	ค่าเริ่มต้น	generator.default	OK
+Superflat	แบนราบ	generator.flat	OK
+Select Server	เลือกเซิร์ฟเวอร์	selectServer.title	OK
+Join Server	เข้าร่วมเซิร์ฟเวอร์	selectServer.select	OK
+Direct Connect	การเชื่อมต่อโดยตรง	selectServer.direct	OK
+Edit	แก้ไข	selectServer.edit	OK
+Add server	เพิ่มเซิร์ฟเวอร์	selectServer.add	OK
+Minecraft Server	เซิร์ฟเวอร์ Minecraft	selectServer.defaultName	OK
+Are you sure you want to remove this server?	คุณแน่ใจหรือไม่ว่าคุณต้องการลบเซิร์ฟเวอร์นี้?	selectServer.deleteQuestion	OK
+Refresh	รีเฟรช	selectServer.refresh	OK
+Edit Server Info	แก้ไขข้อมูลเซิร์ฟเวอร์	addServer.title	OK
+Server Name	ชื่อเซิร์ฟเวอร์	addServer.enterName	OK
+Server Address	ที่อยู่เซิร์ฟเวอร์	addServer.enterIp	OK
+Play Multiplayer	เล่นแบบผู้เล่นหลายคน	multiplayer.title	OK
+Connect	เชื่อมต่อ	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	ระบบผู้เล่นหลายคนของ Minecraft ยังไม่สมบูรณ์	multiplayer.info1	OK
+is some buggy early testing going on.	ดังนั้นจึงยังมีข้อผิดพลาดบ้าง	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	ระบุ IP ของเซิร์ฟเวอร์เพื่อทำการเชื่อมต่อ:	multiplayer.ipinfo	OK
+Downloading terrain	กำลังโหลดภูมิประเทศ...	multiplayer.downloadingTerrain	OK
+Leave Bed	ลุกออกจากเตียง	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	การทดลองเล่นนี้จะมีเวลาให้ 5 วันในเกม ขอให้สนุก!	demo.day.1	OK
+Day Two	วันที่สอง	demo.day.2	OK
+Day Three	วันที่สาม	demo.day.3	OK
+Day Four	วันที่สี่	demo.day.4	OK
+This is your last day!	วันนี้เป็นวันสุดท้ายแล้ว!	demo.day.5	OK
+Your time is almost up!	จะหมดเวลาแล้ว!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	คุณได้ผ่านวันที่ 5 แล้ว ใช้ F2 เพื่อบันทึกภาพหน้าจอของผลงานของคุณ	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	หมดระยะเวลาทดลองเล่นแล้ว กรุณาซื้อเกมเพื่อเล่นต่อ หรือสร้างโลกเพื่อเริ่มเล่นใหม่!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	ใช้ปุ่ม %1$s, %2$s, %3$s, %4$s และเมาส์ เพื่อเคลื่อนที่ไปรอบ ๆ	demo.help.movement	OK
+Jump by pressing %1$s	กระโดดโดยการกดปุ่ม %1$s	demo.help.jump	OK
+Use %1$s to open your inventory	ใช้คีย์ %1$s เพื่อเปิดช่องเก็บของของคุณ	demo.help.inventory	OK
+Connecting to the server...	กำลังเชื่อมต่อไปยังเซิร์ฟเวอร์...	connect.connecting	OK
+Logging in...	กำลังเข้าสู่ระบบ...	connect.authorizing	OK
+Failed to connect to the server	ไม่สามารถเชื่อมต่อไปยังเซิร์ฟเวอร์ได้	connect.failed	OK
+Disconnected by Server	ถูกตัดการเชื่อมต่อโดยเซิร์ฟเวอร์	disconnect.disconnected	OK
+Connection Lost	การเชื่อมต่อสูญหาย	disconnect.lost	OK
+Was kicked from the game	ถูกเตะออกจากเกม	disconnect.kicked	OK
+Timed out	หมดเวลาการเชื่อมต่อ	disconnect.timeout	OK
+Connection closed	การเชื่อมต่อถูกปิด	disconnect.closed	OK
+Failed to login	การเข้าสู่ระบบล้มเหลว	disconnect.loginFailed	OK
+Failed to login: %s	ล้มเหลวในการเข้าสู่ระบบ: %s	disconnect.loginFailedInfo	OK
+Quitting	กำลังออกจากเกม	disconnect.quitting	OK
+End of stream	การรับส่งข้อมูลขาดตอน	disconnect.endOfStream	OK
+Buffer overflow	ข้อมูลล้น	disconnect.overflow	OK
+OFF	ปิด	options.off	OK
+ON	เปิด	options.on	OK
+Options	ตัวเลือก	options.title	OK
+Controls...	การควบคุม...	options.controls	OK
+Video Settings...	การตั้งค่าการแสดงผล...	options.video	OK
+Language...	ภาษา...	options.language	OK
+Language translations may not be 100% accurate	การแปลภาษาอาจไม่ถูกต้อง 100%%	options.languageWarning	OK
+Video Settings	การตั้งค่าการแสดงผล	options.videoTitle	OK
+Music	เพลง	options.music	OK
+Sound	เสียง	options.sound	OK
+Invert Mouse	สลับทิศทางการเคลื่อนที่ของเมาส์	options.invertMouse	OK
+FOV	ขอบเขตการมองเห็น	options.fov	OK
+Quake Pro	สะเทือนมือโปร	options.fov.max	OK
+Brightness	ความสว่าง	options.gamma	OK
+Moody	สลัว	options.gamma.min	OK
+Bright	สว่าง	options.gamma.max	OK
+Sensitivity	ความไว	options.sensitivity	OK
+*yawn*	*หาว*	options.sensitivity.min	OK
+HYPERSPEED!!!	ความเร็วสูงสุด!!!	options.sensitivity.max	OK
+Render Distance	ระยะการมองเห็น	options.renderDistance	OK
+Tiny	ใกล้มาก	options.renderDistance.tiny	OK
+Short	ใกล้	options.renderDistance.short	OK
+Far	ไกล	options.renderDistance.far	OK
+View Bobbing	ภาพไหวขึ้นลง	options.viewBobbing	OK
+Smooth Lighting	แสงนวล	options.ao	OK
+3D Anaglyph	โหมด 3 มิติ	options.anaglyph	OK
+Performance	อัตราเฟรมสูงสุด	options.framerateLimit	OK
+Difficulty	ระดับความยาก	options.difficulty	OK
+Peaceful	ปลอดภัย	options.difficulty.peaceful	OK
+Easy	ง่าย	options.difficulty.easy	OK
+Hard	ยาก	options.difficulty.hard	OK
+Graphics	กราฟิก	options.graphics	OK
+Fancy	สวยงาม	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
+Fast	เร็ว	options.graphics.fast	OK
+GUI Scale	มาตราส่วน GUI	options.guiScale	OK
+Auto	อัตโนมัติ	options.guiScale.auto	OK
+Small	เล็ก	options.guiScale.small	OK
+Large	ขนาดใหญ่	options.guiScale.large	OK
+Advanced OpenGL	OpenGL ขั้นสูง	options.advancedOpengl	OK
+Clouds	เมฆ	options.renderClouds	OK
+A 64 bit Java installation is recommended	แนะนำให้ติดตั้ง Java แบบ 64 bit	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	สำหรับระยะมองเห็นแบบไกล (คุณมี 32 bit)	options.farWarning2	OK
+Particles	อนุภาค	options.particles	OK
+All	ทั้งหมด	options.particles.all	OK
+Decreased	ลดลง	options.particles.decreased	OK
+Minimal	น้อยสุด	options.particles.minimal	OK
+Max FPS	FPS สูงสุด	performance.max	OK
+Balanced	สมดุล	performance.balanced	OK
+Power saver	ประหยัดพลังงาน	performance.powersaver	OK
+Controls	การควบคุม	controls.title	OK
+Forward	เดินไปข้างหน้า	key.forward	OK
+Left	เดินไปทางซ้าย	key.left	OK
+Back	เดินถอยหลัง	key.back	OK
+Right	เดินไปทางขวา	key.right	OK
+Jump	กระโดด	key.jump	OK
+Inventory	เปิด/ปิด ช่องเก็บของ	key.inventory	OK
+Drop	ดรอปไอเทมที่เลือก	key.drop	OK
+Chat	เปิดแชต	key.chat	OK
+Toggle Fog	ระยะหมอก	key.fog	OK
+Sneak	ย่อง	key.sneak	OK
+List Players	รายชื่อผู้เล่น	key.playerlist	OK
+Attack	โจมตี/ทำลาย	key.attack	OK
+Use Item	ใช้ไอเทม/วางบล็อก	key.use	OK
+Pick Block	เลือกบล็อก	key.pickItem	OK
+Button %1$s	ปุ่ม %1$s	key.mouseButton	OK
+Open texture pack folder	เปิดโฟลเดอร์ เทคเจอร์แพค	texturePack.openFolder	OK
+Select Texture Pack	เลือก เทคเจอร์แพค	texturePack.title	OK
+(Place texture pack files here)	(วางไฟล์เทคเจอร์แพคไว้ที่นี่)	texturePack.folderInfo	OK
+Stone	หิน	tile.stone.name	OK
+Grass Block	บล็อกหญ้า	tile.grass.name	OK
+Dirt	ดิน	tile.dirt.name	OK
+Cobblestone	หินหยาบ	tile.stonebrick.name	OK
+Wooden Planks	ไม้แปรรูป	tile.wood.name	OK
+Sapling	ต้นกล้า	tile.sapling.name	OK
+Dead Bush	พุ่มไม้แห้ง	tile.deadbush.name	OK
+Bedrock	หินดาน	tile.bedrock.name	OK
+Water	น้ำ	tile.water.name	OK
+Lava	ลาวา	tile.lava.name	OK
+Sand	ทราย	tile.sand.name	OK
+Sandstone	หินทราย	tile.sandStone.name	OK
+Gravel	กรวด	tile.gravel.name	OK
+Gold Ore	แร่ทองคำ	tile.oreGold.name	OK
+Iron Ore	แร่เหล็ก	tile.oreIron.name	OK
+Coal Ore	แร่ถ่านหิน	tile.oreCoal.name	OK
+Wood	ไม้	tile.log.name	OK
+Leaves	ใบไม้	tile.leaves.name;item.leaves.name	OK
+Grass	หญ้า	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	พุ่มไม้	tile.tallgrass.shrub.name	OK
+Fern	เฟิร์น	tile.tallgrass.fern.name	OK
+Sponge	ฟองน้ำ	tile.sponge.name	OK
+Glass	กระจก	tile.glass.name	OK
+Glass Pane	แผ่นกระจก	tile.thinGlass.name	OK
+Wool	ขนแกะ	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	ดอกไม้	tile.flower.name	OK
+Rose	ดอกกุหลาบ	tile.rose.name	OK
+Mushroom	เห็ด	tile.mushroom.name	OK
+Block of Gold	บล็อกทองคำ	tile.blockGold.name	OK
+Block of Iron	บล็อกเหล็ก	tile.blockIron.name	OK
+Stone Slab	แผ่นหิน	tile.stoneSlab.stone.name	OK
+Sandstone Slab	แผ่นหินทราย	tile.stoneSlab.sand.name	OK
+Wooden Slab	แผ่นไม้	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	แผ่นหินหยาบ	tile.stoneSlab.cobble.name	OK
+Bricks Slab	แผ่นอิฐ	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	แผ่นอิฐหิน	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	อิฐ	tile.brick.name	OK
+Bookshelf	ชั้นหนังสือ	tile.bookshelf.name	OK
+Moss Stone	หินมอส	tile.stoneMoss.name	OK
+Obsidian	หินออบซิเดียน	tile.obsidian.name	OK
+Torch	คบเพลิง	tile.torch.name	OK
+Fire	ไฟ	tile.fire.name	OK
+Monster Spawner	เครื่องเกิดมอนสเตอร์	tile.mobSpawner.name	OK
+Wooden Stairs	บันไดไม้โอ๊ก	tile.stairsWood.name	OK
+Chest	หีบ	tile.chest.name	OK
+Redstone Dust	ผงเรดสโตน	tile.redstoneDust.name	OK
+Diamond Ore	แร่เพชร	tile.oreDiamond.name	OK
+Block of Diamond	บล็อกเพชร	tile.blockDiamond.name	OK
+Crafting Table	โต๊ะงานช่าง	tile.workbench.name	OK
+Crops	พืชผล	tile.crops.name	OK
+Farmland	พื้นที่เกษตรกรรม	tile.farmland.name	OK
+Furnace	เตาเผา	tile.furnace.name	OK
+Sign	ป้าย	tile.sign.name;item.sign.name	OK
+Wooden Door	ประตูไม้	tile.doorWood.name;item.doorWood.name	OK
+Ladder	บันไดลิง	tile.ladder.name	OK
+Rail	รางรถไฟ	tile.rail.name	OK
+Powered Rail	รางรถไฟฟ้า	tile.goldenRail.name	OK
+Detector Rail	รางตรวจจับ	tile.detectorRail.name	OK
+Stone Stairs	บันไดหินหยาบ	tile.stairsStone.name	OK
+Lever	คันโยก	tile.lever.name	OK
+Pressure Plate	แป้นเหยียบ	tile.pressurePlate.name	OK
+Iron Door	ประตูเหล็ก	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	แร่หินแดง	tile.oreRedstone.name	OK
+Redstone Torch	คบเพลิงเรดสโตน	tile.notGate.name	OK
+Button	ปุ่มกด	tile.button.name	OK
+Snow	หิมะ	tile.snow.name	OK
+Ice	น้ำแข็ง	tile.ice.name	OK
+Cactus	กระบองเพชร	tile.cactus.name	OK
+Clay	ดินเหนียว	tile.clay.name;item.clay.name	OK
+Sugar cane	อ้อย	tile.reeds.name	OK
+Jukebox	ตู้เพลง	tile.jukebox.name	OK
+Fence	รั้วไม้โอ๊ก	tile.fence.name	OK
+Fence Gate	ประตูรั้วไม้โอ๊ก	tile.fenceGate.name	OK
+Pumpkin	ฟักทอง	tile.pumpkin.name	OK
+Jack 'o' Lantern	โคมไฟฟักทอง	tile.litpumpkin.name	OK
+Netherrack	หินเนเธอร์	tile.hellrock.name	OK
+Soul Sand	ทรายวิญญาณ	tile.hellsand.name	OK
+Glowstone	หินเรืองแสง	tile.lightgem.name	OK
+Portal	ประตูมิติ	tile.portal.name	OK
+Black Wool	ขนแกะสีดำ	tile.cloth.black.name	OK
+Red Wool	ขนแกะสีแดง	tile.cloth.red.name	OK
+Green Wool	ขนแกะสีเขียว	tile.cloth.green.name	OK
+Brown Wool	ขนแกะสีน้ำตาล	tile.cloth.brown.name	OK
+Blue Wool	ขนแกะสีน้ำเงิน	tile.cloth.blue.name	OK
+Purple Wool	ขนแกะสีม่วง	tile.cloth.purple.name	OK
+Cyan Wool	ขนแกะสีฟ้าคราม	tile.cloth.cyan.name	OK
+Light Gray Wool	ขนแกะสีเทาอ่อน	tile.cloth.silver.name	OK
+Gray Wool	ขนแกะสีเทา	tile.cloth.gray.name	OK
+Pink Wool	ขนแกะสีชมพู	tile.cloth.pink.name	OK
+Lime Wool	ขนแกะสีเขียวอ่อน	tile.cloth.lime.name	OK
+Yellow Wool	ขนแกะสีเหลือง	tile.cloth.yellow.name	OK
+Light Blue Wool	ขนแกะสีฟ้า	tile.cloth.lightBlue.name	OK
+Magenta Wool	ขนแกะสีบานเย็น	tile.cloth.magenta.name	OK
+Orange Wool	ขนแกะสีส้ม	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	แร่แลพิสแลซูลี	tile.oreLapis.name	OK
+Lapis Lazuli Block	บล็อกแลพิสแลซูลี	tile.blockLapis.name	OK
+Dispenser	เครื่องยิง	tile.dispenser.name	OK
+Note Block	กล่องตัวโน้ต	tile.musicBlock.name	OK
+Cake	เค้ก	tile.cake.name;item.cake.name	OK
+Bed	เตียง	tile.bed.name;item.bed.name	OK
+This bed is occupied	เตียงนี้ถูกใช้งานอยู่	tile.bed.occupied	OK
+You can only sleep at night	คุณสามารถนอนได้เฉพาะตอนกลางคืนเท่านั้น	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	ไม่สามารถนอนได้เพราะมีมอนสเตอร์อยู่ใกล้ๆ	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	เตียงของคุณทำลายหรือถูกกีดขวาง	tile.bed.notValid	OK
+Locked chest	หีบที่ถูกล็อค	tile.lockedchest.name	OK
+Trapdoor	ประตูกับดักไม้	tile.trapdoor.name	OK
+Cobweb	ใยแมงมุม	tile.web.name	OK
+Stone Bricks	อิฐบล็อก	tile.stonebricksmooth.name	OK
+Piston	ลูกสูบ	tile.pistonBase.name	OK
+Sticky Piston	ลูกสูบเหนียว	tile.pistonStickyBase.name	OK
+Iron Bars	ลูกกรงเหล็ก	tile.fenceIron.name	OK
+Melon	แตงโม	tile.melon.name;item.melon.name	OK
+Brick Stairs	บันไดอิฐ	tile.stairsBrick.name	OK
+Stone Brick Stairs	บันไดอิฐบล็อก	tile.stairsStoneBrickSmooth.name	OK
+Vines	เถาวัลย์	tile.vine.name	OK
+Nether Brick	อิฐเนเธอร์	tile.netherBrick.name	OK
+Nether Brick Fence	รั้วอิฐเนเธอร์	tile.netherFence.name	OK
+Nether Brick Stairs	บันไดอิฐเนเธอร์	tile.stairsNetherBrick.name	OK
+Nether Wart	หูดเนเธอร์	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	หม้อปรุงยา	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	โต๊ะร่ายมนต์	tile.enchantmentTable.name	OK
+End Stone	หินเอนด์	tile.whiteStone.name	OK
+Mycelium	ใยเชื้อรา	tile.mycel.name	OK
+Lily Pad	ใบบัว	tile.waterlily.name	OK
+Dragon Egg	ไข่มังกร	tile.dragonEgg.name	OK
+Iron Shovel	พลั่วเหล็ก	item.shovelIron.name	OK
+Iron Pickaxe	ที่ขุดเหล็ก	item.pickaxeIron.name	OK
+Iron Axe	ขวานเหล็ก	item.hatchetIron.name	OK
+Flint and Steel	ที่จุดไฟ	item.flintAndSteel.name	OK
+Apple	แอปเปิ้ล	item.apple.name	OK
+Cookie	คุกกี้	item.cookie.name	OK
+Bow	คันธนู	item.bow.name	OK
+Arrow	ลูกธนู	item.arrow.name	OK
+Coal	ถ่านหิน	item.coal.name	OK
+Charcoal	ถ่านไม้	item.charcoal.name	OK
+Diamond	มรกต	item.emerald.name	OK
+Iron Ingot	เหล็กแท่ง	item.ingotIron.name	OK
+Gold Ingot	แท่งทอง	item.ingotGold.name	OK
+Iron Sword	ดาบเหล็ก	item.swordIron.name	OK
+Wooden Sword	ดาบไม้	item.swordWood.name	OK
+Wooden Shovel	พลั่วไม้	item.shovelWood.name	OK
+Wooden Pickaxe	อีเต้อไม้	item.pickaxeWood.name	OK
+Wooden Axe	ขวานไม้	item.hatchetWood.name	OK
+Stone Sword	ดาบหิน	item.swordStone.name	OK
+Stone Shovel	พลั่วหิน	item.shovelStone.name	OK
+Stone Pickaxe	อีเต้อหิน	item.pickaxeStone.name	OK
+Stone Axe	ขวานหิน	item.hatchetStone.name	OK
+Diamond Sword	ดาบเพชร	item.swordDiamond.name	OK
+Diamond Shovel	พลั่วเพชร	item.shovelDiamond.name	OK
+Diamond Pickaxe	อีเต้อเพชร	item.pickaxeDiamond.name	OK
+Diamond Axe	ขวานเพชร	item.hatchetDiamond.name	OK
+Stick	แท่งไม้	item.stick.name	OK
+Bowl	ชาม	item.bowl.name	OK
+Mushroom Stew	สตูว์เห็ด	item.mushroomStew.name	OK
+Golden Sword	ดาบทอง	item.swordGold.name	OK
+Golden Shovel	พลั่วทอง	item.shovelGold.name	OK
+Golden Pickaxe	อีเต้อทอง	item.pickaxeGold.name	OK
+Golden Axe	ขวานทอง	item.hatchetGold.name	OK
+String	เส้นใย	item.string.name	OK
+Feather	ขนนก	item.feather.name	OK
+Gunpowder	ดินปืน	item.sulphur.name	OK
+Wooden Hoe	จอบไม้	item.hoeWood.name	OK
+Stone Hoe	จอบหิน	item.hoeStone.name	OK
+Iron Hoe	จอบเหล็ก	item.hoeIron.name	OK
+Diamond Hoe	จอบเพชร	item.hoeDiamond.name	OK
+Golden Hoe	จอบทองคำ	item.hoeGold.name	OK
+Seeds	เมล็ดข้าวสาลี	item.seeds.name	OK
+Pumpkin Seeds	เมล็ดฟักทอง	item.seeds_pumpkin.name	OK
+Melon Seeds	เมล็ดแตงโม	item.seeds_melon.name	OK
+Wheat	ข้าวสาลี	item.wheat.name	OK
+Bread	ขนมปัง	item.bread.name	OK
+Leather Cap	หมวกหนัง	item.helmetCloth.name	OK
+Leather Tunic	เสื้อคลุมหนัง	item.chestplateCloth.name	OK
+Leather Pants	กางเกงหนัง	item.leggingsCloth.name	OK
+Leather Boots	รองเท้าหนัง	item.bootsCloth.name	OK
+Chain Helmet	หมวกเกราะโซ่	item.helmetChain.name	OK
+Chain Chestplate	เสื้อเกราะโซ่	item.chestplateChain.name	OK
+Chain Leggings	กางเกงโซ่	item.leggingsChain.name	OK
+Chain Boots	รองเท้าโซ่	item.bootsChain.name	OK
+Iron Helmet	หมวกเหล็ก	item.helmetIron.name	OK
+Iron Chestplate	เสื้อเกราะเหล็ก	item.chestplateIron.name	OK
+Iron Leggings	กางเกงเหล็ก	item.leggingsIron.name	OK
+Iron Boots	รองเท้าเหล็ก	item.bootsIron.name	OK
+Diamond Helmet	หมวกเพรช	item.helmetDiamond.name	OK
+Diamond Chestplate	เสื้อเกราะเพชร	item.chestplateDiamond.name	OK
+Diamond Leggings	กางเกงเพชร	item.leggingsDiamond.name	OK
+Diamond Boots	รองเท้าเพชร	item.bootsDiamond.name	OK
+Golden Helmet	หมวกทอง	item.helmetGold.name	OK
+Golden Chestplate	เสื้อเกราะทองคำ	item.chestplateGold.name	OK
+Golden Leggings	กางเกงทองคำ	item.leggingsGold.name	OK
+Golden boots	รองเท้าทอง	item.bootsGold.name	OK
+Flint	หินเหล็กไฟ	item.flint.name	OK
+Raw Porkchop	เนื้อหมูดิบ	item.porkchopRaw.name	OK
+Cooked Porkchop	เนื้อหมูย่าง	item.porkchopCooked.name	OK
+Raw Chicken	เนื้อไก่ดิบ	item.chickenRaw.name	OK
+Cooked Chicken	ไก่ย่าง	item.chickenCooked.name	OK
+Raw Beef	เนื้อวัวดิบ	item.beefRaw.name	OK
+Steak	สเต็ก	item.beefCooked.name	OK
+Painting	ภาพวาด	item.painting.name;entity.Painting.name	OK
+Golden Apple	แอปเปิ้ลทองคำ	item.appleGold.name	OK
+Bucket	ถัง	item.bucket.name	OK
+Water Bucket	ถังน้ำ	item.bucketWater.name	OK
+Lava bucket	ถังลาวา	item.bucketLava.name	OK
+Minecart	รถราง	item.minecart.name;entity.Minecart.name	OK
+Saddle	อาน	item.saddle.name	OK
+Redstone	หินแดง	item.redstone.name	OK
+Snowball	บอลหิมะ	item.snowball.name;entity.Snowball.name	OK
+Boat	เรือ	item.boat.name;entity.Boat.name	OK
+Leather	หนังสัตว์	item.leather.name	OK
+Milk	นม	item.milk.name	OK
+Brick	อิฐ	item.brick.name	OK
+Sugar Canes	อ้อย	item.reeds.name	OK
+Paper	กระดาษ	item.paper.name	OK
+Book	หนังสือ	item.book.name	OK
+Slimeball	ลูกเมือก	item.slimeball.name	OK
+Minecart with Chest	รถรางพร้อมหีบ	item.minecartChest.name	OK
+Minecart with Furnace	รถรางพร้อมเตาเผา	item.minecartFurnace.name	OK
+Egg	ไข่ไก่	item.egg.name	OK
+Compass	เข็มทิศ	item.compass.name	OK
+Fishing Rod	คันเบ็ดตกปลา	item.fishingRod.name	OK
+Clock	นาฬิกา	item.clock.name	OK
+Glowstone Dust	ผงหินเรืองแสง	item.yellowDust.name	OK
+Raw Fish	ปลาดิบ	item.fishRaw.name	OK
+Cooked Fish	ปลาย่าง	item.fishCooked.name	OK
+Music Disc	แผ่นเสียง	item.record.name	OK
+Bone	กระดูก	item.bone.name	OK
+Ink Sac	หมึกดำ	item.dyePowder.black.name	OK
+Rose Red	สีย้อมสีแดง	item.dyePowder.red.name	OK
+Cactus Green	สีย้อมสีเขียว	item.dyePowder.green.name	OK
+Cocoa Beans	เมล็ดโกโก้	item.dyePowder.brown.name	OK
+Lapis Lazuli	ลาพิสลาซูไล	item.dyePowder.blue.name	OK
+Purple Dye	สีย้อมสีม่วง	item.dyePowder.purple.name	OK
+Cyan Dye	สีย้อมสีฟ้า	item.dyePowder.cyan.name	OK
+Light Gray Dye	สีย้อมสีเทาอ่อน	item.dyePowder.silver.name	OK
+Gray Dye	สียอมสีเทา	item.dyePowder.gray.name	OK
+Pink Dye	สีย้อมสีชมพู	item.dyePowder.pink.name	OK
+Lime Dye	สีย้อมสีเขียวมะนาว	item.dyePowder.lime.name	OK
+Dandelion Yellow	สีย้อมสีเหลือง	item.dyePowder.yellow.name	OK
+Light Blue Dye	สีย้อมสีฟ้า	item.dyePowder.lightBlue.name	OK
+Magenta Dye	สีย้อมสีม่วงแดง	item.dyePowder.magenta.name	OK
+Orange Dye	สีย้อมสีส้ม	item.dyePowder.orange.name	OK
+Bone Meal	ผงกระดูก	item.dyePowder.white.name	OK
+Sugar	น้ำตาล	item.sugar.name	OK
+Redstone Repeater	เครื่องทวนสัญญาณ	item.diode.name	OK
+Map	แผนที่	item.map.name	OK
+Shears	กรรไกร	item.shears.name	OK
+Rotten Flesh	เนื้อเน่า	item.rottenFlesh.name	OK
+Ender Pearl	ไข่มุกเอ็นเดอร์	item.enderPearl.name	OK
+Blaze Rod	แท่งเบลช	item.blazeRod.name	OK
+Ghast Tear	น้ำตาแก๊ซ	item.ghastTear.name	OK
+Potion	น้ำยา	item.potion.name	OK
+Water Bottle	ขวดน้ำ	item.emptyPotion.name	OK
+Gold Nugget	เศษทอง	item.goldNugget.name	OK
+Glass Bottle	ขวดแก้ว	item.glassBottle.name	OK
+Spider Eye	ตาแมงมุม	item.spiderEye.name	OK
+Fermented Spider Eye	ตาแมงมุมดอง	item.fermentedSpiderEye.name	OK
+Blaze Powder	ผงปิศาจไฟ	item.blazePowder.name	OK
+Magma Cream	ครีมแมกม่า	item.magmaCream.name	OK
+Brewing Stand	แท่นปรุงยา	item.brewingStand.name	OK
+Eye of Ender	ดวงตาแห่งเอนเดอร์	item.eyeOfEnder.name	OK
+Glistering Melon	แตงโมประภัสสร	item.speckledMelon.name	OK
+Spawn	เกิด	item.monsterPlacer.name	OK
+Item	ไอเท็ม	entity.Item.name	OK
+Experience Orb	ค่าประสบการณ์	entity.XPOrb.name	OK
+arrow	ลูกธนู	entity.Arrow.name	OK
+Mob	สิ่งมีชีวิต	entity.Mob.name	OK
+Monster	มอนสเตอร์	entity.Monster.name	OK
+Creeper	ครีปเปอร์	entity.Creeper.name	OK
+Skeleton	โครงกระดูก	entity.Skeleton.name	OK
+Spider	แมงมุม	entity.Spider.name	OK
+Giant	ยักษ์	entity.Giant.name	OK
+Zombie	ซอมบี้	entity.Zombie.name	OK
+Slime	สไลม์	entity.Slime.name	OK
+Ghast	ภูติปีศาจ	entity.Ghast.name	OK
+Pig Zombie	หมูซอมบี้	entity.PigZombie.name	OK
+Enderman	เอนเดอร์แมน	entity.Enderman.name	OK
+Silverfish	แมลงสามง่าม	entity.Silverfish.name	OK
+Cave Spider	แมงมุมถ้ำ	entity.CaveSpider.name	OK
+Blaze	แบลซ	entity.Blaze.name	OK
+Magma Cube	สไลม์ไฟ	entity.LavaSlime.name	OK
+Mooshroom	มูชรูม	entity.MushroomCow.name	OK
+Villager	ชาวบ้าน	entity.Villager.name	OK
+Ender Dragon	มังกรแห่งเอนเดอร์	entity.EnderDragon.name	OK
+Pig	หมู	entity.Pig.name	OK
+Sheep	แกะ	entity.Sheep.name	OK
+Cow	วัว	entity.Cow.name	OK
+Chicken	ไก่	entity.Chicken.name	OK
+Squid	หมึก	entity.Squid.name	OK
+Wolf	หมาป่า	entity.Wolf.name	OK
+Block of TNT	TNT	entity.PrimedTnt.name	OK
+Falling Block	บล็อคหล่น	entity.FallingSand.name	OK
+unknown	ไม่รู้จัก	entity.generic.name	OK
+%1$s went up in flames	%1$s ลุกเป็นไฟ	death.inFire	OK
+%1$s burned to death	%1$s โดนเผาตาย	death.onFire	OK
+%1$s tried to swim in lava	%1$s ลงไปว่ายในลาวา	death.lava	OK
+%1$s suffocated in a wall	%1$s ติดในกำแพงตาย	death.inWall	OK
+%1$s drowned	%1$s จมน้ำตาย	death.drown	OK
+%1$s starved to death	%1$s หิวตาย	death.starve	OK
+%1$s was pricked to death	%1$s โดนหนามตำตาย	death.cactus	OK
+%1$s hit the ground too hard	%1$s ตกจากที่สูงตาย	death.fall	OK
+%1$s fell out of the world	%1$s หลุดออกจากโลก	death.outOfWorld	OK
+%1$s died	%1$s ตาย	death.generic	OK
+%1$s blew up	%1$s โดนระเบิด	death.explosion	OK
+%1$s was killed by magic	%1$s ถูกฆ่าโดยเวทย์มนตร์	death.magic	OK
+%1$s was slain by %2$s	%1$s ถูก %2$s ฆ่าตาย	death.mob;death.player	OK
+%1$s was shot by %2$s	%1$s ถูก %2$s ยิง	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s โดนลูกไฟของ %2$s	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s ถูก %2$s โยนทิ้ง	death.thrown	OK
+%1$s was killed by %2$s	%1$s ถูกฆ่าโดย %2$s	death.indirectMagic	OK
+Respawn	เกิดใหม่	deathScreen.respawn	OK
+Delete world	ลบโลก	deathScreen.deleteWorld	OK
+Title screen	หน้าหลัก	deathScreen.titleScreen	OK
+Score	คะแนน	deathScreen.score	OK
+Game over!	เกมโอเวอร์!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	คุณไม่สามารถเกิดใหม่ได้ ในโหมด ฮาร์ดคอร์!	deathScreen.hardcoreInfo	OK
+You died!	คุณตายแล้ว!	deathScreen.title	OK
+No Effects	ไม่มีผล	potion.empty	OK
+Speed	เคลื่อนไหวรวดเร็ว	potion.moveSpeed	OK
+Slowness	เชื่องช้า	potion.moveSlowdown	OK
+Haste	ขุดแร่เร็ว	potion.digSpeed	OK
+Mining Fatigue	ขุดแร่ช้า	potion.digSlowDown	OK
+Strength	แข็งแกร่ง	potion.damageBoost	OK
+Weakness	อ่อนแอ	potion.weakness	OK
+Instant Health	ฟื้นฟูทันที	potion.heal	OK
+Instant Damage	เจ็บปวดทันที	potion.harm	OK
+Jump Boost	กระโดดสูง	potion.jump	OK
+Nausea	สับสน	potion.confusion	OK
+Regeneration	ฟื้นฟู	potion.regeneration	OK
+Resistance	ทนทาน	potion.resistance	OK
+Fire Resistance	ทนไฟ	potion.fireResistance	OK
+Water Breathing	หายใจในน้ำ	potion.waterBreathing	OK
+Invisibility	หายตัว	potion.invisibility	OK
+Blindness	ตาบอด	potion.blindness	OK
+Night Vision	มองกลางคืน	potion.nightVision	OK
+Hunger	หิวเร็ว	potion.hunger	OK
+Poison	ยาพิษ	potion.poison	OK
+Potion of Swiftness	ยาแห่งความคล่องแคล่ว	potion.moveSpeed.postfix	OK
+Potion of Slowness	ยาแห่งความหน่วง	potion.moveSlowdown.postfix	OK
+Potion of Haste	ยาแห่งความรวดเร็ว	potion.digSpeed.postfix	OK
+Potion of Dullness	ยาแห่งความขี้เกียจ	potion.digSlowDown.postfix	OK
+Potion of Strength	ยาแห่งพลกำลัง	potion.damageBoost.postfix	OK
+Potion of Weakness	ยาแห่งความอ่อนแอ	potion.weakness.postfix	OK
+Potion of Healing	ยาแห่งการเยียวยา	potion.heal.postfix	OK
+Potion of Harming	ยาแห่งความเจ็บปวด	potion.harm.postfix	OK
+Potion of Leaping	ยาแห่งการก้าวกระโดด	potion.jump.postfix	OK
+Potion of Nausea	ยาแห่งความสับสน	potion.confusion.postfix	OK
+Potion of Regeneration	ยาแห่งการฟื้นฟู	potion.regeneration.postfix	OK
+Potion of Resistance	ยาแห่งภูมิคุ้มกัน	potion.resistance.postfix	OK
+Potion of Fire Resistance	ยาแห่งการทนไฟ	potion.fireResistance.postfix	OK
+Potion of Water Breathing	ยาแห่งการหายใจ	potion.waterBreathing.postfix	OK
+Potion of Invisibility	ยาล่องหน	potion.invisibility.postfix	OK
+Potion of Blindness	ยาแห่งความมืดมิด	potion.blindness.postfix	OK
+Potion of Night Vision	ยาแห่งการทัศนะในความมืด	potion.nightVision.postfix	OK
+Potion of Hunger	ยาแห่งความหิวโหย	potion.hunger.postfix	OK
+Potion of Poison	ยาพิษ	potion.poison.postfix	OK
+II	๒	potion.potency.1;enchantment.level.2	OK
+III	๓	potion.potency.2;enchantment.level.3	OK
+IV	๔	potion.potency.3;enchantment.level.4	OK
+Splash	กระจาย	potion.prefix.grenade	OK
+Mundane	เจือจาง	potion.prefix.mundane	OK
+Uninteresting	ไร้จุดเด่น	potion.prefix.uninteresting	OK
+Bland	จืดชืด	potion.prefix.bland	OK
+Clear	ใสแจ๋ว	potion.prefix.clear	OK
+Milky	ขุ่นมัว	potion.prefix.milky	OK
+Diffuse	กระจัดกระจาย	potion.prefix.diffuse	OK
+Artless	ไร้ศิลป์	potion.prefix.artless	OK
+Thin	บาง	potion.prefix.thin	OK
+Awkward	งุ่มง่าม	potion.prefix.awkward	OK
+Flat	แบนราบ	potion.prefix.flat	OK
+Bulky	เทอะทะ	potion.prefix.bulky	OK
+Bungling	ไร้สมรรถภาพ	potion.prefix.bungling	OK
+Buttered	ประจบ	potion.prefix.buttered	OK
+Smooth	นุ่ม	potion.prefix.smooth	OK
+Suave	สุภาพ	potion.prefix.suave	OK
+Debonair	มีเสน่ห์	potion.prefix.debonair	OK
+Thick	หนา	potion.prefix.thick	OK
+Elegant	สง่า	potion.prefix.elegant	OK
+Charming	เย้ายวน	potion.prefix.charming	OK
+Dashing	พุ่ง	potion.prefix.dashing	OK
+Refined	ขัดเกลา	potion.prefix.refined	OK
+Cordial	บำรุงหัวใจ	potion.prefix.cordial	OK
+Sparkling	เปล่งประกาย	potion.prefix.sparkling	OK
+Potent	เข้มแข็ง	potion.prefix.potent	OK
+Foul	สกปรก	potion.prefix.foul	OK
+Odorless	ไร้กลิ่น	potion.prefix.odorless	OK
+Rank	อันดับ	potion.prefix.rank	OK
+Harsh	กระด้าง	potion.prefix.harsh	OK
+Acrid	ฉุน	potion.prefix.acrid	OK
+Gross	น่าสะอิดสะเอียน	potion.prefix.gross	OK
+Stinky	เหม็น	potion.prefix.stinky	OK
+Sharpness	ความคม	enchantment.damage.all	OK
+Smite	โจมตีศักดิ์สิทธิ์	enchantment.damage.undead	OK
+Bane of Arthropods	กีฏสังหาร	enchantment.damage.arthropods	OK
+Knockback	กระเด็นกลับ	enchantment.knockback	OK
+Fire Aspect	ธาตุไฟ	enchantment.fire	OK
+Protection	การป้องกัน	enchantment.protect.all	OK
+Fire Protection	กันไฟ	enchantment.protect.fire	OK
+Feather Falling	เบาดุจขนนก	enchantment.protect.fall	OK
+Blast Protection	กันแรงระเบิด	enchantment.protect.explosion	OK
+Projectile Protection	กันอาวุธไกล	enchantment.protect.projectile	OK
+Respiration	การหายใจ	enchantment.oxygen	OK
+Aqua Affinity	ธาตุน้ำ	enchantment.waterWorker	OK
+Efficiency	มีประสิทธิภาพ	enchantment.digging	OK
+Silk Touch	นุ่มนวล	enchantment.untouching	OK
+Unbreaking	คงทน	enchantment.durability	OK
+Looting	ฉกชิง	enchantment.lootBonus	OK
+Fortune	โชคลาภ	enchantment.lootBonusDigger	OK
+Power	พลัง	enchantment.arrowDamage	OK
+Flame	เปลวไฟ	enchantment.arrowFire	OK
+Punch	กระเด็น	enchantment.arrowKnockback	OK
+Infinity	ไม่จำกัด	enchantment.arrowInfinite	OK
+I	๑	enchantment.level.1	OK
+V	๕	enchantment.level.5	OK
+VI	๖	enchantment.level.6	OK
+VII	๗	enchantment.level.7	OK
+VIII	๘	enchantment.level.8	OK
+IX	๙	enchantment.level.9	OK
+X	๑๐	enchantment.level.10	OK
+Achievements	ความสำเร็จ	gui.achievements	OK
+Statistics	สถิติ	gui.stats	OK
+General	ทั่วไป	stat.generalButton	OK
+Blocks	บล็อก	stat.blocksButton	OK
+Items	ไอเทม	stat.itemsButton	OK
+Times Used	จำนวนครั้งที่ใช้	stat.used	OK
+Times Mined	จำนวนครั้งที่ขุดได้	stat.mined	OK
+Times Depleted	จำนวนครั้งที่ทำเครื่องมือพัง	stat.depleted	OK
+Times Crafted	จำนวนครั้งที่ผลิต	stat.crafted	OK
+Times played	จำนวนเวลาที่เล่น	stat.startGame	OK
+Worlds played	โลกถูกสร้างเรียบร้อยแล้ว	stat.createWorld	OK
+Saves loaded	จำนวนครั้งที่โหลดเซฟ	stat.loadWorld	OK
+Multiplayer joins	จำนวนครั้งที่เข้าร่วมเล่นหลายคน	stat.joinMultiplayer	OK
+Games quit	จำนวนครั้งที่ออกจากเกม	stat.leaveGame	OK
+Minutes Played	จำนวนเวลาที่เล่น	stat.playOneMinute	OK
+Distance Walked	ระยะทางที่เดิน	stat.walkOneCm	OK
+Distance Fallen	ระยะห่างที่ร่วงหล่น	stat.fallOneCm	OK
+Distance Swum	ระยะทางที่ว่ายน้ำ	stat.swimOneCm	OK
+Distance Flown	ระยะทางที่บิน	stat.flyOneCm	OK
+Distance Climbed	ระยะทางที่ปีนบันได	stat.climbOneCm	OK
+Distance Dove	ระยะทางที่ดำน้ำ	stat.diveOneCm	OK
+Distance by Minecart	ระยะทางที่นั่งรถราง	stat.minecartOneCm	OK
+Distance by Boat	ระยะทางที่นั่งเรือ	stat.boatOneCm	OK
+Distance by Pig	ระยะทางที่ขี่หมู	stat.pigOneCm	OK
+Jumps	จำนวนครั้งที่กระโดด	stat.jump	OK
+Items Dropped	ไอเทมตกพื้น	stat.drop	OK
+Damage Dealt	ความเสียหายทั้งหมดที่กระทำ	stat.damageDealt	OK
+Damage Taken	ความเสียหายทั้งหมดที่ได้รับ	stat.damageTaken	OK
+Number of Deaths	จำนวนครั้งที่ตาย	stat.deaths	OK
+Mob Kills	จำนวนสัตว์ที่ฆ่า	stat.mobKills	OK
+Player Kills	จำนวนผู้เล่นที่ฆ่า	stat.playerKills	OK
+Fish Caught	จำนวนปลาที่ตกได้	stat.fishCaught	OK
+%1$s Mined	ขุด %1$s ได้	stat.mineBlock	OK
+%1$s Crafted	%1$s ผลิต	stat.craftItem	OK
+%1$s Used	%1$s ที่ใช้	stat.useItem	OK
+%1$s Depleted	%1$s เสียหาย	stat.breakItem	OK
+Achievement get!	บรรลุเป้าหมาย!	achievement.get	OK
+Taken!	พิชิต!	achievement.taken	OK
+Requires '%1$s'	ต้องการ '%1$s'	achievement.requires	OK
+Press '%1$s' to open your inventory.	กดปุ่ม '%1$s' เพื่อเปิดกระเป๋าเก็บของ	achievement.openInventory.desc	OK
+Getting Wood	ได้ไม้	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	ตีต้นไม้จนกว่าจะได้บล็อกไม้มาหนึ่งก้อน	achievement.mineWood.desc	OK
+Craft a workbench with four blocks of planks	สร้างโต๊ะงานช่างด้วยไม้แปรรูปสี่ชิ้น	achievement.buildWorkBench.desc	OK
+Time to Mine!	ได้เวลาทำเหมืองแล้ว!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	นำไม้แปรรูปและแท่งไม้มาทำเป็นอีเต้อ	achievement.buildPickaxe.desc	OK
+Construct a furnace out of eight stone blocks	สร้างเตาจากหินหยาบแปดบล็อก	achievement.buildFurnace.desc	OK
+Smelt an iron ingot	หลอมแร่เหล็ก	achievement.acquireIron.desc	OK
+Use planks and sticks to make a hoe	ใช้ไม้กระดานและแท่งไม้เพื่อสร้างจอบ	achievement.buildHoe.desc	OK
+Turn wheat into bread	นำข้าวสาลีมาทำเป็นขนมปัง	achievement.makeBread.desc	OK
+The Lie	นักโกหก	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	ข้าวสาลี, นม, น้ำตาล และ ไข่ไก่!	achievement.bakeCake.desc	OK
+Construct a better pickaxe	สร้างที่ขุดด้วยวัสดุที่ดีกว่า	achievement.buildBetterPickaxe.desc	OK
+Catch and cook fish!	จับปลามาย่างกิน!	achievement.cookFish.desc	OK
+Travel by minecart at least 1 km from where you started 	การเดินทางโดย minecart อย่างน้อย 1 กิโลเมตรอยู่ห่างจากสถานที่ซึ่งท่านเริ่มต้น	achievement.onARail.desc	OK
+Use planks and sticks to make a sword	นำไม้แปรรูปและก้านไม้มาทำเป็นดาบ	achievement.buildSword.desc	OK
+Attack and destroy a monster	ฆ่ามอนสเตอร์ได้	achievement.killEnemy.desc	OK
+Harvest some leather	เก็บหนังสัตว์	achievement.killCow.desc	OK
+Fly a pig off a cliff	ขี่หมูบินลงเขา	achievement.flyPig.desc	OK
+Kill a skeleton with an arrow from more than 50 meters	ฆ่าโครงกระดูกด้วยการยิงธนูจากระยะ 50 เมตร ขึ้นไป	achievement.snipeSkeleton.desc	OK
+Acquire diamonds with your iron tools	ขุดแร่เพชรด้วยเครื่องมือเหล็ก	achievement.diamonds.desc	OK
+Build a portal to the Nether	สร้างประตูมิติสู่เนเธอร์	achievement.portal.desc	OK
+Destroy a Ghast with a fireball	ฆ่าภูติปิศาจด้วยลูกไฟของมันเอง	achievement.ghast.desc	OK
+Relieve a Blaze of its rod	ชิงแท่งไฟจากปีศาจไฟ	achievement.blazeRod.desc	OK
+Brew a potion	ปรุงยา	achievement.potion.desc	OK
+Locate the End	ค้นหา โลกเอนด์	achievement.theEnd.desc	OK
+Defeat the Ender Dragon	ฆ่ามังกรเอ็นเดอร์	achievement.theEnd2.desc	OK
+Enchanter	นักร่ายมนต์	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	ใช้หนังสือ, หินออบซิเดียน และ เพชรสร้างโต๊ะร่ายมนต์	achievement.enchantments.desc	OK
+Deal eight hearts of damage in a single hit	สร้างความเสียหายระดับ 9 หัวใจ จากการโจมตีครั้งเดียว	achievement.overkill.desc	OK
+Build some bookshelves to improve your enchantment table	สร้างชั้นวางหนังสือเพื่อเพิ่มประสิทธภาพของโต๊ะลงมนต์	achievement.bookcase.desc	OK
+Mods and Texture Packs	เทคเจอร์แพค	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Copyright Mojang AB. Do not distribute!	ลิขสิทธิ์ Mojang AB. ห้ามแจกจ่าย!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Copyright Mojang AB. Do not distribute.	ลิขสิทธิ์ Mojang AB. ห้ามแจกจ่าย!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Delete world...	ลบโลก	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	ไม่สามารถเชื่อมต่อไปยังเซิร์ฟเวอร์ได้	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	การคราฟต์	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	หน้าหลัก	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	เสกของ	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	รูปลักษณ์เริ่มต้นของ Minecraft	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	กำลังบันทึกชังก์	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	จำลองโลกอีกนิดหน่อย	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	กลับสู่เกม	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	บันทึกและออกไปยังเมนูหลัก	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	บันทึกและออกไปยังเมนูหลัก	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	เมนูเกม	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	กำลังบันทึกโลก..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	กำลังเล่น	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	ร่ายมนตร์	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	หน่วยความจำเต็ม!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	Minecraft ใช้หน่วยความจำหมดแล้ว	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	อาจเกิดจากบั๊กในเกม หรือ Java Virtual Machine	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	ไม่ได้รับการจัดสรรหน่วยความจำ	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	เพียงพอ หากคุณเล่นในเบราว์เซอร์ ลอง	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	ดาวน์โหลดเกมแล้วเล่นออฟไลน์	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	โปรดเริ่มเกมใหม่	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	ความขัดแย้งของการบันทึกโลก	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	Minecraft ตรวจพบความขัดแย้งในข้อมูลบันทึกของโลก	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	อาจเกิดจากเกมสองสำเนาเข้าถึง	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	โลกเดียวกันพร้อมกัน	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	เพื่อป้องกันข้อมูลโลกเสียหาย เกมปัจจุบันจะถูกปิด	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	ซื้อเกมเพื่อสามารถ	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	บันทึกโลกของคุณออนไลน์ได้	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	ซื้อที่ minecraft.net	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	ป้าย	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	ลบโลก	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	ข้อความไม่ถูกต้อง	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	ผู้เล่นคนเดียว	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	ผู้เล่นหลายคน	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	ออกจากเกม	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	ใส่ชื่อโลก:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	กำลังสร้างโลก	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	สร้างโลกใหม่...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	บันทึกโลก	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	บันทึกโลก..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	กำลังโหลดโลก	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	โหลดโลก..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	สร้างโลกใหม่	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	ขนาด: ปกติ	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	ขนาด: เล็ก	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	ขนาด: มหึมา	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	ธีม: ปกติ	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	ธีม: นรก	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	ธีม: สวรรค์	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	ธีม: ป่า	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	รูปทรง: จัตุรัส	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	รูปทรง: ยาว	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	รูปทรง: ลึก	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	ประเภท: เกาะ	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	ประเภท: ดั้งเดิม	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	มหึมา	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	กำลังอ่าน..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	บันทึกเกมแล้ว	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	กำลังเขียน..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	กำลังเตรียมสำหรับการสร้างโลก...	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	กำลังเตรียมสิ่งมีชีวิต..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	ข้อผิดพลาดฝั่งไคลเอนต์	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	เกมพังแล้ว!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	ประเภท: ในแผ่นดิน	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	ประเภท: ลอย	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	ประเภท: แบน	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	กำลังกลบหน้าดิน..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	กำลังให้แสง..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	กำลังขุด..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	กำลังยกพื้นที่..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	กำลังกัดเซาะ..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	กำลังเติบโต..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	กำลังปลูก..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	กำลังรดน้ำ..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	กำลังละลาย..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	กำลังเกิดสิ่งมีชีวิต..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	กำลังก่อสร้าง..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	กำลังประกอบ..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	กำลังประมวลผลต่อ..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	กำลังคำนวณแสง..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	ผู้เล่นคนเดียว!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	โหลดไฟล์...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	บันทึกไฟล์...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	เลือกบล็อก	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- ว่าง -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	กำลังดึงรายการโลก..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	กำลังเลือกไฟล์..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	โหลดโลกไม่สำเร็จ	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	เปลี่ยนโลก...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	เล่นโลกสอน	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	บันทึก	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	กำลังเชื่อมต่อไปยังเซิร์ฟเวอร์...	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	เลือกโลก	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	สลับทิศทางการเคลื่อนที่ของเมาส์	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	ระยะการมองเห็น	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	ภาพไหวขึ้นลงขณะเคลื่อนที่	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	โหมด 3 มิติ	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	จำกัดอัตราเฟรม	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	ระยะหมอก	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	FPS สูงสุด	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	ไกล	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	สวยงาม	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	ใกล้มาก	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	ใกล้	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	ปานกลาง	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	เร็ว	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(หรือเข้าสู่ระบบจากที่อื่น)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	ตำแหน่งบันทึก:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	ตำแหน่งโหลด:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	กำลังโหลดชังก์	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	ลิขสิทธิ์ Mojang Specifications. ห้ามแจกจ่าย!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
+Gasp!	อุ๊ย!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	เล่นโลกทดลอง	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	รีเซ็ตโลกทดลอง	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	รุ่งสางวันที่หนึ่งแล้ว!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	รุ่งสางวันที่สองแล้ว!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	รุ่งสางวันที่สามแล้ว!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	รุ่งสางวันที่สี่แล้ว!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	รุ่งสางวันที่ห้าแล้ว!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	หมดเวลาทดลองเล่นแล้ว (วันที่ 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	เหลือเวลาอีกแค่สองวัน!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	รุ่งขึ้นวันสุดท้าย และเวลาทดลองเล่น	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	กำลังจะหมดลง!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	ซื้อ Minecraft ฉบับเต็มเพื่อเล่นโลกนี้	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	ต่อได้เลย!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	ซื้อเลย!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	เล่นต่อ!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	เคลื่อนที่โดยการกดปุ่ม W, A, S, D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	มองไปรอบ ๆ โดยใช้เมาส์	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	ใช้คีย์ E เพื่อเปิดช่องเก็บของของคุณ	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	ใช้คีย์ F1 เพื่อแสดงหรือซ่อน GUI	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	ใช้คีย์ F2 เพื่อจับภาพหน้าจอ	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	จะขุดหินหรือแร่ได้ต้องมีขวานเหมือง แต่	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	จะสร้างขวานเหมืองได้ต้องมี	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	โต๊ะคราฟต์	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	อยากสร้างของ ลอง "วาด" รูปของชิ้นนั้น	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	ในช่องสร้างในช่องเก็บของหรือโต๊ะคราฟต์	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	ด้วยทรัพยากรที่ถูกต้อง	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(โต๊ะคราฟต์ทำจากท่อนไม้ 4 บล็อก)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	ปล. คลิกขวา	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	เพื่อเปิด!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	รับของไปหน่อยสิ!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	รับของไปหน่อยสิ!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	ปล. คลิกขวา	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	หีบใหญ่	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	ในเกมฉบับเต็ม คุณสามารถ:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* เล่นได้เกินห้าวัน	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* เล่นมัลติเพลเยอร์กับเพื่อน	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* สร้างเท็กซ์เจอร์ผู้เล่นของคุณเอง	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* มีหลายเซฟ และโลกใหม่ทุกโลก	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  ถูกสุ่มสร้างไม่ซ้ำกันเลย	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	รีบไปสร้างฐานให้ดีที่สุดเลย,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	เดโมนี้จะอยู่ได้ห้าวันในเกม	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	หรือราว 1 ชั่วโมง 40 นาทีในโลกจริง	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	เมื่อหมดเวลา คุณยังเล่นโลกนี้ต่อได้	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	พร้อมเก็บทุกอย่างที่สร้าง	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	และของทั้งหมดไว้	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	เมื่อซื้อเกมแล้ว คุณจะเดิน	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	เที่ยวชมโลกได้ แต่	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	มีปฏิสัมพันธ์กับโลกไม่ได้	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	เริ่มเดโมใหม่เมื่อไหร่ก็ได้จากเมนูหลัก	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	แต่มีโลกใช้งานได้	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	ทีละหนึ่ง ดังนั้นการเริ่มใหม่	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	จะรีเซ็ตความคืบหน้า	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	นี่คือสิ่งที่ผู้เล่นอื่นสร้างไว้:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	อ่านเรื่อง Minecraft ได้ที่ PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	เคล็ดลับและเรื่องราวล่วงหน้า:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	เวลาที่เหลืออยู่:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	จะหายไปตลอดกาล!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	แต่มีการทดสอบเฉพาะผู้ได้รับเชิญ	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	การทดสอบสาธารณะ (ที่มีบั๊ก) จะมาในอีกไม่กี่สัปดาห์	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	หากคุณได้รับรหัสเชิญ กรุณากรอกรหัสด้านล่าง:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	จึงมีการทดสอบระยะแรกที่มีบั๊กมากมาย	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	เซิร์ฟเวอร์แทบไม่ได้เปิดเลย แต่ถ้าคุณต้องการ	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	ลองเชื่อมต่อ ให้พิมพ์ "%1$s" ด้านล่าง:	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	ไม่สามารถเชื่อมต่อไปยังเซิร์ฟเวอร์ได้	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	จำกัดอัตราเฟรม	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	รายชื่อผู้เล่น	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	กดปุ่ม 'E' เพื่อเปิดกระเป๋าเก็บของ	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	กดปุ่ม 'I' เพื่อเปิดกระเป๋าเก็บของ	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	ฉุนน้ำยา	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	ไร้ศิลป์น้ำยา	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	งุ่มง่ามน้ำยา	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	จืดชืดน้ำยา	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	เทอะทะน้ำยา	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	ไร้สมรรถภาพน้ำยา	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	ประจบน้ำยา	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	เย้ายวนน้ำยา	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	ใสแจ๋วน้ำยา	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	บำรุงหัวใจน้ำยา	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	พุ่งน้ำยา	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	มีเสน่ห์น้ำยา	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	กระจัดกระจายน้ำยา	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	สง่าน้ำยา	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	เพ้อฝันน้ำยา	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	แบนราบน้ำยา	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	สกปรกน้ำยา	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	น่าสะอิดสะเอียนน้ำยา	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	กระด้างน้ำยา	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	ขุ่นมัวน้ำยา	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	เจือจางน้ำยา	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	ไร้กลิ่นน้ำยา	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	เข้มแข็งน้ำยา	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	อันดับน้ำยา	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	ขัดเกลาน้ำยา	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	นุ่มน้ำยา	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	เปล่งประกายน้ำยา	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	เหม็นน้ำยา	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	สุภาพน้ำยา	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	หนาน้ำยา	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	บางน้ำยา	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	ไร้จุดเด่นน้ำยา	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	ตาบอด II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	ตาบอด III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	ตาบอด IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	สับสน II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	สับสน III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	สับสน IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	แข็งแกร่ง II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	แข็งแกร่ง III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	แข็งแกร่ง IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	ขุดแร่ช้า II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	ขุดแร่ช้า III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	ขุดแร่ช้า IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	ขุดแร่เร็ว II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	ขุดแร่เร็ว III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	ขุดแร่เร็ว IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	ทนไฟ II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	ทนไฟ III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	ทนไฟ IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	เจ็บปวดทันที II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	เจ็บปวดทันที III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	เจ็บปวดทันที IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	ฟื้นฟูทันที II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	ฟื้นฟูทันที III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	ฟื้นฟูทันที IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	หิวเร็ว II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	หิวเร็ว III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	หิวเร็ว IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	หายตัว II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	หายตัว III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	หายตัว IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	กระโดดสูง II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	กระโดดสูง III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	กระโดดสูง IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	เชื่องช้า II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	เชื่องช้า III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	เชื่องช้า IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	เคลื่อนไหวรวดเร็ว II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	เคลื่อนไหวรวดเร็ว III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	เคลื่อนไหวรวดเร็ว IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	มองกลางคืน II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	มองกลางคืน III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	มองกลางคืน IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	ยาพิษ II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	ยาพิษ III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	ยาพิษ IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	ฟื้นฟู II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	ฟื้นฟู III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	ฟื้นฟู IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	ทนทาน II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	ทนทาน III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	ทนทาน IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	หายใจในน้ำ II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	หายใจในน้ำ III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	หายใจในน้ำ IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	อ่อนแอ II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	อ่อนแอ III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	อ่อนแอ IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
