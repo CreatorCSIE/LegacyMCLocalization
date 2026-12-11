@@ -1,8 +1,9 @@
 ﻿# LegacyMCLocalization 原型 agent 构建（JDK8 javac+jar，无 Maven/Gradle，续 MCWorldAgent 纪律）
 # 产物：out/agent/l10n-agent.jar（out/ 为 gitignore 区）。可复跑。
-# -Release: plan-B dual-artifact layout -- manifest Boot-Class-Path resolves asm-9.7.jar
-#   from the SAME dir (launcher drops agent + asm side by side under <root>/localization/),
-#   stages out/dist/{l10n-agent.jar,asm-9.7.jar} and prints sha256+size pin rows.
+# ASM supply = fat jar (user ruling 2026-12-11: single-artifact distribution). ASM ships as
+#   nested /lib/asm-9.7.jar resource; premain injects it to bootstrap via
+#   appendToBootstrapClassLoaderSearch (dual-jar precedence semantics preserved, agent classes
+#   stay system-CL). Staged out/dist/{l10n-agent.jar} + sha256/size pin rows.
 #   Dev layout (no switch) keeps the repo-relative path; NEVER ship the dev jar.
 param([switch]$Release)
 $ErrorActionPreference = "Stop"
@@ -30,14 +31,17 @@ New-Item -ItemType Directory -Force "$Out\classes" | Out-Null
 & $Javac -encoding UTF-8 -source 8 -target 8 -cp "$Asm;$Lwjgl" -d "$Out\classes" $Src
 if ($LASTEXITCODE -ne 0) { throw "javac failed" }
 
-# ASM supply = plan B (dual artifact). Dev jar: repo-relative Boot-Class-Path (no copy).
-# Release jar: Boot-Class-Path "asm-9.7.jar" (same-dir), asm staged beside it in out/dist.
-if ($Release) { $Bcp = "asm-9.7.jar" } else { $Bcp = "../../java/agent/libs/asm-9.7.jar" }
+# ASM supply = fat jar (nested-jar pattern): asm-9.7.jar embedded as /lib/ resource, NOT unpacked
+# to the class tree; premain extracts it to temp and appendToBootstrapClassLoaderSearch (see
+# L10nAgent). Boot-Class-Path self-reference = whole agent falls to bootstrap = game classes
+# (LWJGL) invisible = GL11 NoClassDefFoundError (fr live-fire 2026-12-11). No Bcp line at all.
+if (Test-Path "$Out\classes\org") { Remove-Item -Recurse -Force "$Out\classes\org" }  # stale unpacked ASM
+New-Item -ItemType Directory -Force "$Out\classes\lib" | Out-Null
+Copy-Item $Asm "$Out\classes\lib\asm-9.7.jar" -Force
 Set-Content -Path "$Out\manifest.txt" -Encoding ASCII -Value @(
     "Manifest-Version: 1.0",
     "Premain-Class: com.legacymc.l10n.L10nAgent",
-    "Can-Retransform-Classes: true",
-    "Boot-Class-Path: $Bcp"
+    "Can-Retransform-Classes: true"
 )
 # Bundle dicts into jar resources: agent arg lang=<code> loads /dicts/en-<code>.tsv (L10n.init)
 $DictSrc = "$RepoRoot\dicts"
@@ -78,17 +82,10 @@ Write-Output "BUILD-OK|$TargetJar"
 & $Jar tf "$TargetJar"
 
 if ($Release) {
-    Copy-Item $Asm "$Dist\asm-9.7.jar" -Force
-    Write-Output "=== plan-B dist pin rows (sha256 + size) ==="
-    foreach ($f in @("$Dist\l10n-agent.jar","$Dist\asm-9.7.jar")) {
+    Write-Output "=== fat-jar dist pin rows (sha256 + size) ==="
+    foreach ($f in @("$Dist\l10n-agent.jar")) {
         $h = (Get-FileHash $f -Algorithm SHA256).Hash.ToLower()
         $sz = (Get-Item $f).Length
         Write-Output ("{0}`tsha256={1}`tsize={2}" -f (Split-Path $f -Leaf), $h, $sz)
     }
-    Write-Output "=== verify release manifest Boot-Class-Path ==="
-    Push-Location $Out
-    & $Jar xf "$Dist\l10n-agent.jar" "META-INF/MANIFEST.MF"
-    Pop-Location
-    $tmp = "$Out\META-INF\MANIFEST.MF"
-    if (Test-Path $tmp) { Get-Content $tmp | Select-String "Boot-Class-Path"; Remove-Item -Recurse -Force "$Out\META-INF" }
 }

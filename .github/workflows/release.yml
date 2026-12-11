@@ -45,12 +45,12 @@ jobs:
           {
             echo "| artifact | sha256 | size |"
             echo "|---|---|---|"
-            for f in l10n-agent.jar asm-9.7.jar; do
+            for f in l10n-agent.jar; do
               echo "| $f | $(sha256sum $f | cut -d' ' -f1) | $(stat -c%s $f) |"
             done
           } > pin-table.md
           cat pin-table.md
           cd "$GITHUB_WORKSPACE"
-          gh release create "$TAG" out/dist/l10n-agent.jar out/dist/asm-9.7.jar out/dist/pin-table.md \
+          gh release create "$TAG" out/dist/l10n-agent.jar out/dist/pin-table.md \
             third_party/unifont/LICENSE.txt \
             --title "$TAG" --notes-file docs/release-notes.md

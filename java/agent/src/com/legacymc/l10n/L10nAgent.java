@@ -19,6 +19,24 @@ public final class L10nAgent {
 
     public static void premain(String args, Instrumentation inst) {
         try {
+            // fat jar ASM 腿（v0.2.1）：内嵌 /lib/asm-9.7.jar 解temp→appendToBootstrapClassLoaderSearch。
+            // 语义=旧双构件方案（bootstrap ASM 优先于 legacyfix 系统 CL 副本）；agent 类自身留
+            // 系统 CL 可见游戏类。**禁 Boot-Class-Path 自引用**——那会把整个 agent 落 bootstrap，
+            // GlyphEngine→GL11 NoClassDefFoundError 实弹教训（fr 局 2026-12-11）。
+            try {
+                java.io.InputStream ain = L10nAgent.class.getResourceAsStream("/lib/asm-9.7.jar");
+                if (ain != null) {
+                    java.io.File tmp = java.io.File.createTempFile("l10n-asm-", ".jar");
+                    tmp.deleteOnExit();
+                    java.io.FileOutputStream fo = new java.io.FileOutputStream(tmp);
+                    try {
+                        byte[] b = new byte[65536];
+                        int n;
+                        while ((n = ain.read(b)) > 0) fo.write(b, 0, n);
+                    } finally { fo.close(); ain.close(); }
+                    inst.appendToBootstrapClassLoaderSearch(new JarFile(tmp));
+                }
+            } catch (Throwable a) { /* ASM 注入失败=transformer 构造失败走 fatal fail-open */ }
             Map<String, String> cfg = parse(args);
             String cfgPath = cfg.get("config");
             if (cfgPath != null && !cfgPath.isEmpty()) {
