@@ -288,6 +288,8 @@ for _lbl, _lv in _HC_LABEL.items():
     for _val, _vv in _HC_VALUE.items():
         Z2_TABLE.setdefault('%s: %s' % (_lbl, _val), {})
         for _i, _lang in enumerate(LANGS):
+            if _i >= len(_lv):
+                break  # 三批十面不在旧元组内=Phase C 附表扩列（缺面走 pending 记账）
             if _lang == 'th_TH':
                 continue  # 泰语走 _TH_* 附表（8 语扩表不改旧元组）
             Z2_TABLE['%s: %s' % (_lbl, _val)][_lang] = '%s: %s' % (_lv[_i], _vv[_i])
@@ -308,7 +310,7 @@ _HC_STAGE = {
  'Post-processing..': ('Post-traitement..', 'Nachbearbeitung..', 'Posprocesado..', 'Pós-processamento..', 'Постобработка..', '後処理..', '후처리..'),
  'Calculating light..': ('Calcul de la lumière..', 'Lichtberechnung..', 'Calculando luz..', 'Calculando luz..', 'Расчёт освещения..', '光計算..', '빛 계산..')}
 for _k, _vs in _HC_STAGE.items():
-    Z2_TABLE[_k] = {l: _vs[i] for i, l in enumerate(LANGS) if l != 'th_TH'}
+    Z2_TABLE[_k] = {l: _vs[i] for i, l in enumerate(LANGS) if l != 'th_TH' and i < len(_vs)}
 # 泰语扩表（8 语批入表，案卷㉘续账）：复合钮标签/值+阶段串+Z2 全列
 _TH_LABEL = {'Size': 'ขนาด', 'Theme': 'ธีม', 'Shape': 'รูปทรง', 'Type': 'ประเภท'}
 _TH_VALUE = {'Normal': 'ปกติ', 'Small': 'เล็ก', 'Huge': 'มหึมา', 'Hell': 'นรก',
@@ -461,7 +463,9 @@ DEMO_TABLE = {
 # 前缀置首单空格；hl.b(I) 枚举 32 枚 prefix 键全在场）。CJK 粘连面照 zh 先例剥空格
 # （zh=辛辣的药水，键差集批注记"名=1.1zh前缀+药水(语序同构)"）；ko 分写保空格。
 GAP_PREFIX_SEP = {'fr_FR': ' ', 'de_DE': ' ', 'es_ES': ' ', 'pt_BR': ' ', 'ru_RU': ' ',
-                  'ja_JP': '', 'ko_KR': ' ', 'th_TH': ''}
+                  'ja_JP': '', 'ko_KR': ' ', 'th_TH': '',
+                  'it_IT': ' ', 'pl_PL': ' ', 'nl_NL': ' ', 'tr_TR': ' ', 'vi_VN': ' ',
+                  'cs_CZ': ' ', 'sv_SE': ' ', 'da_DK': ' ', 'uk_UA': ' ', 'el_GR': ' '}
 
 # deleteWarning 短式碎片逐语定形：从各面现行全值行剥尾饰括（ko 이(가) 系格助词变体非
 # 尾括，保留；ja 官方无尾括）；zh 先例=将会永久失去!（b1.0 局活证短式无尾括+名前置融合）。
@@ -620,6 +624,11 @@ B14_TABLE = {
 }
 
 
+# 案卷㉜：三批十面人工译表（单源=scripts/lang10_tables.py，复跑改译一律走该表）
+import lang10_tables
+lang10_tables.apply(Z2_TABLE, ERA_TABLE, DEMO_TABLE, B14_TABLE, GAP_Z2, GAP_DELW)
+
+
 def zh_all_rows():
     p = os.path.join(REPO, 'dicts', 'en-zh_CN.tsv')
     rows = []
@@ -667,7 +676,11 @@ def build_gap_rows(ladders, gap_report):
             key = mk.group(0) if mk else None
             tv = note = None
             if en in GAP_Z2:
-                tv = GAP_Z2[en][lang]
+                tv = GAP_Z2[en].get(lang)
+                if tv is None:
+                    gap_report.append('- %s | `%s` | GAP-Z2 待译（Phase C）' % (lang, en))
+                    n_untra += 1
+                    continue
                 if '[TPL:' in GAP_Z2_KEYS[en]:
                     keys = GAP_Z2_KEYS[en] + ',curated:gapface-z2,连读拆行,案卷㉚]'
                 else:
@@ -682,7 +695,11 @@ def build_gap_rows(ladders, gap_report):
                 lv, tv = ladder_get(ladders[lang], 'connect.failed')
                 keys = 'connect.failed[curated:gapface-vb,%s,案卷㉚]' % lv
             elif en == 'will be lost forever!':
-                tv = GAP_DELW[lang]
+                tv = GAP_DELW.get(lang)
+                if tv is None:
+                    gap_report.append('- %s | `%s` | GAP-DELW 待译（Phase C）' % (lang, en))
+                    n_untra += 1
+                    continue
                 keys = 'selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]'
             elif en.startswith("Press 'E' to") or en.startswith("Press 'I' to"):
                 lv, v = ladder_get(ladders[lang], 'achievement.openInventory.desc')
@@ -806,10 +823,15 @@ def main():
                     floor = zdm.LADDER_NAMES.index(lv)
         row_note = []
         for lang in LANGS:
-            if en in Z2_TABLE and lang in Z2_TABLE[en]:
-                tv = Z2_TABLE[en][lang]
-                new_rows[lang].append((en, tv, '%s[curated:hardcoded-z2,案卷㉗]' % face, 'OK'))
-                n_z2 += 1
+            if en in Z2_TABLE:
+                if lang in Z2_TABLE[en]:
+                    tv = Z2_TABLE[en][lang]
+                    new_rows[lang].append((en, tv, '%s[curated:hardcoded-z2,案卷㉗]' % face, 'OK'))
+                    n_z2 += 1
+                else:
+                    # Z2 面=人工轨（桥不可靠定案）：缺语列禁走值桥兜底，显式挂账
+                    z2_pending.append((en, zh_val, face, src, lang, 'Z2 缺语列（Phase C）'))
+                    n_noz2 += 1
                 continue
             if anchor:
                 lv, tv = ladder_get(ladders[lang], anchor, floor=floor)
@@ -823,8 +845,15 @@ def main():
                     row_note.append('%s:UNTRA' % lang)
                     n_untra += 1
                 else:
-                    new_rows[lang].append((en, tv, '%s[curated:hardcoded-backfill,%s@%s,案卷㉗]'
-                                           % (face, anchor, lv), 'OK'))
+                    # ㉜用户裁决：公司名时代对齐——en硬编码=Mojang AB代形而梯值漂Studios
+                    # （晚出场面，如uk全梯无AB形）→ 换形回AB，与版本硬编码语义一致
+                    # （Specifications腿同制）；注记显式换形。
+                    tag = '案卷㉗'
+                    if 'Mojang AB' in en and 'Mojang Studios' in tv:
+                        tv = tv.replace('Mojang Studios', 'Mojang AB')
+                        tag = 'Studios→AB,案卷㉜'
+                    new_rows[lang].append((en, tv, '%s[curated:hardcoded-backfill,%s@%s,%s]'
+                                           % (face, anchor, lv, tag), 'OK'))
                     row_note.append('%s:OK@%s' % (lang, lv))
                     n_bridge += 1
             else:
@@ -842,10 +871,23 @@ def main():
     SPEC_EN = 'Copyright Mojang Specifications. Do not distribute.'
     for lang in LANGS:
         lv, tv = ladder_get(ladders[lang], 'title.credits')
+        if not (tv and 'Mojang AB' in tv):
+            # ㉜ uk：26.4 官方已漂为 Mojang Studios=时代漂移，AB 代形回梯级逐层搜
+            for _lv, _d in ladders[lang]:
+                _v = (_d or {}).get('title.credits', '').strip()
+                if 'Mojang AB' in _v:
+                    lv, tv = _lv, _v
+                    break
         if tv and 'Mojang AB' in tv:
             sv = tv.replace('Mojang AB', 'Mojang Specifications')
             new_rows[lang].append((SPEC_EN, sv,
                 'hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@%s+AB-swap,案卷㉗]' % lv, 'OK'))
+            n_bridge += 1
+        elif tv and 'Mojang Studios' in tv:
+            # ㉜ uk：全梯无 AB 代形（晚出场面）=现代官方形换公司名兜（换形注记显式）
+            sv = tv.replace('Mojang Studios', 'Mojang Specifications')
+            new_rows[lang].append((SPEC_EN, sv,
+                'hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@%s+Studios-swap,案卷㉜]' % lv, 'OK'))
             n_bridge += 1
 
     # era-drift 回填（zh 典无此行，单表驱动；zh 面同补）

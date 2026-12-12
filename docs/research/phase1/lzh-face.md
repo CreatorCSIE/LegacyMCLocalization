@@ -109,3 +109,17 @@ achievement/stat 系、b1.x 双点形）+ 硬编码轨全族（Classic/Indev/Inf
   文件视图判"已在面"，二次运行 gap 全跳=0 且写盘剥旧 MARKS 行 ⇒ ㉚ gapface 面一度丢失。
   已修：face 视图构造同构剥 MARKS（脚本内注释钉死）。**复跑后 `gap 97~101` 与 ㉚ 账对榫**为
   回归哨兵，后续批次必查此计数行。
+
+## 八、b1.7.3 文言活测收账（2026-12-12，用户裁定通过）
+
+- 构件=**v0.2.2 发布件 e97f75d1**（CI 权威构建，非本地陈旧类 jar）；`run-live.ps1 b1.7.3 -Lang lzh`
+  （tag 分流 bug 已修：lzh 含 zh 子串曾误撞 -zh 账）。
+- 终账：calls=5.62M / **distinct-miss=2/2 全设计内 DNT**（`Full of stars!` splash、
+  `Minecraft Beta 1.7.3` 版本串）；distinct-hit=15（标题屏族+置設屏族+**材质包屏 Z2 面全族**
+  +版权行——勘：版权行系典面有行非 DNT，§六前注口径笔误）；SEG=5 形全中
+  （Difficulty:/Invert Mouse:/Music:/Sensitivity:/Sound: 标签腿+值腿）；tpl=0 无误触。
+- **挂账清账（用户口头裁定"通过，不用再测了"，显式非静默）**：建界屏连读/药水悬停劑·噴·力 II/
+  附魔/死亡屏/方奏 SEG/多人屏六面不再补活测；账面=静态对账+烟雾+本局实屏三证。
+- **同批 v0.2.3 裁决入账**：uni 强制腿改** inclusion 制**——仅拉丁字母面（fr/de/es/pt）默认开，
+  非拉丁面全默认 native-ascii（用户依据：官方 26.4 字体补面=拉丁字母，nonlatin_european.png）；
+  `L10n.isLatinFace` 已落，clean 重建+ALL-SMOKE-PASS。

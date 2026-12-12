@@ -187,9 +187,12 @@ public final class L10n {
         dictValues = new HashSet<String>(m.values());
         segEnabled = !"off".equals(cfg.get("seg"));
         // uni 腿解析（字段注释=Phase 2 裁决账）：dict= 显式路径无 lang 时按 zh 默认处理
+        // v0.2.3 裁决（用户定案 2026-12-12）：强制 unifont 腿仅拉丁字母面默认开——
+        // 官方 26.4 字体补面=拉丁字母（nonlatin_european.png 取证），非拉丁面
+        // （zh 族/ru/ja/ko/th/uk/el）位图页劣于系统字体，默认 native-ascii。
         String uni = cfg.get("uni");
         boolean force = "force".equals(uni) || "on".equals(uni)
-                || (uni == null && lang != null && !lang.startsWith("zh") && !"lzh".equals(lang));
+                || (uni == null && lang != null && isLatinFace(lang));
         if ("off".equals(uni)) force = false;
         uniForce = force;
         banner("uni=" + (force ? "force" : "native-ascii"));
@@ -277,6 +280,17 @@ public final class L10n {
                         : "|glyph=off");
         BANNER.add(line);
         System.out.println(line);
+    }
+
+    /** v0.2.3 uni 裁决（案卷㉜十面批扩列）：拉丁面=fr/de/es/pt+it/pl/nl/tr/vi/cs/sv/da
+     *  （前缀判）；非拉丁（zh 族/ru/ja/ko/th/uk/el）=native-ascii。 */
+    private static boolean isLatinFace(String lang) {
+        return lang.startsWith("fr") || lang.startsWith("de")
+                || lang.startsWith("es") || lang.startsWith("pt")
+                || lang.startsWith("it") || lang.startsWith("pl")
+                || lang.startsWith("nl") || lang.startsWith("tr")
+                || lang.startsWith("vi") || lang.startsWith("cs")
+                || lang.startsWith("sv") || lang.startsWith("da");
     }
 
     /** Unicode 强制腿（Phase 2 裁决 2026-12-10，对位原版 forceUnicodeFont 遗制）：

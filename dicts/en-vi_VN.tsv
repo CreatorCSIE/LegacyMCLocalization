@@ -1,0 +1,952 @@
+en_value	target	src_keys	class
+English	Tiếng Việt	language.name	OK
+US	Việt Nam	language.region	OK
+en_US	vie_VN	language.code	OK
+Done	Xong	gui.done;addServer.add	OK
+Cancel	Huỷ	gui.cancel	OK
+Back to title screen	Quay về danh sách máy chủ	gui.toMenu	OK
+Up	Lên	gui.up	OK
+Down	Xuống	gui.down	OK
+Yes	Có	gui.yes	OK
+No	Không	gui.no	OK
+Singleplayer	Chơi đơn	menu.singleplayer	OK
+Multiplayer	Chơi mạng	menu.multiplayer	OK
+Texture Packs	Gói giao diện	menu.mods	OK
+Options...	Tuỳ chọn...	menu.options	OK
+Quit Game	Thoát trò chơi	menu.quit	OK
+Save and Quit to Title	Lưu & trở về màn hình chính	menu.returnToMenu	OK
+Disconnect	Ngắt kết nối	menu.disconnect	OK
+Back to Game	Trở lại trò chơi	menu.returnToGame	OK
+Switching level	Đang thay đổi thế giới	menu.switchingLevel	OK
+Generating level	Đang khởi tạo thế giới	menu.generatingLevel	OK
+Loading level	Đang nạp thế giới	menu.loadingLevel	OK
+Building terrain	Đang xây địa hình	menu.generatingTerrain	OK
+Simulating the world for a bit	Đang mô phỏng thế giới một chút	menu.simulating	OK
+Respawning	Đang hồi sinh	menu.respawning	OK
+Select World	Chọn thế giới	selectWorld.title	OK
+empty	trống	selectWorld.empty;selectServer.empty	OK
+World	Thế giới	selectWorld.world	OK
+Play Selected World	Chơi thế giới đã chọn	selectWorld.select	OK
+Create New World	Tạo thế giới mới	selectWorld.create	OK
+Play New Demo World	Chơi thế giới thử nghiệm mới	selectWorld.createDemo	OK
+Delete	Xoá	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Đổi tên	selectWorld.rename[curated:z1-ambig-pick,案卷㉘]	OK
+Are you sure you want to delete this world?	Bạn vẫn chắc chắn muốn xoá thế giới này chứ?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	sẽ bị mất vĩnh viễn! (Một thời gian dài!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	Đặt lại tên thế giới	selectWorld.renameTitle	OK
+Must be converted!	Phải được chuyển hóa!	selectWorld.conversion	OK
+World Name	Tên thế giới	selectWorld.enterName	OK
+Will be saved in:	Sẽ được lưu trong:	selectWorld.resultFolder	OK
+Seed for the World Generator	Hạt giống để tạo thế giới	selectWorld.enterSeed	OK
+Leave blank for a random seed	Bỏ trống để dùng hạt giống ngẫu nhiên	selectWorld.seedInfo	OK
+Survival Mode	Chế độ sinh tồn	gameMode.survival	OK
+Creative Mode	Chế độ sáng tạo	gameMode.creative	OK
+Hardcore Mode!	Chế độ siêu khó	gameMode.hardcore	OK
+Your game mode has been changed	Chế độ chơi của bạn đã thay đổi	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	Chế độ chơi	selectWorld.gameMode	OK
+Survival	Sinh tồn	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Tìm kiếm tài nguyên, chế tạo, tăng	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	cấp độ, sinh lực và đói	selectWorld.gameMode.survival.line2	OK
+Creative	Sáng tạo	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Vô hạn tài nguyên, bay tự do và	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	có thể phá huỷ các khối ngay tức thì	selectWorld.gameMode.creative.line2	OK
+Hardcore	Siêu khó	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	Giống như Chế độ sinh tồn, khoá ở độ khó	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	cao nhất, và chỉ có một mạng sống	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Tuỳ chọn thế giới khác...	selectWorld.moreWorldOptions	OK
+Generate Structures:	Tạo cấu trúc	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Làng mạc, tàu đắm, v.v.	selectWorld.mapFeatures.info	OK
+World Type:	Loại thế giới	selectWorld.mapType	OK
+Normal	Bình thường	options.difficulty.normal[curated:z1-ambig-pick,案卷㉘]	OK
+Hardcore:	Siêu khó:	selectWorld.hardcoreMode	OK
+World is deleted upon death	Thế giới bị xóa sau khi chết	selectWorld.hardcoreMode.info	OK
+Default	Mặc định	generator.default	OK
+Superflat	Siêu phẳng	generator.flat	OK
+Select Server	Lựa chọn máy chủ	selectServer.title	OK
+Join Server	Tham gia máy chủ	selectServer.select	OK
+Direct Connect	Kết nối trực tiếp	selectServer.direct	OK
+Edit	Chỉnh sửa	selectServer.edit	OK
+Add server	Thêm máy chủ	selectServer.add	OK
+Minecraft Server	Máy chủ Minecraft	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Bạn vẫn chắc chắn muốn loại bỏ máy chủ này chứ?	selectServer.deleteQuestion	OK
+Refresh	Làm mới	selectServer.refresh	OK
+Edit Server Info	Chỉnh sửa thông tin máy chủ	addServer.title	OK
+Server Name	Tên máy chủ	addServer.enterName	OK
+Server Address	Địa chỉ máy chủ	addServer.enterIp	OK
+Play Multiplayer	Chơi mạng	multiplayer.title	OK
+Connect	Kết nối	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Minecraft Nhiều người chơi hiện chưa hoàn thiện, nhưng có	multiplayer.info1	OK
+is some buggy early testing going on.	một chút thử nghiệm các lỗi đang diễn ra.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Nhập địa chỉ IP của một máy chủ để kết nối tới nó:	multiplayer.ipinfo	OK
+Downloading terrain	Đang tải địa hình...	multiplayer.downloadingTerrain	OK
+Leave Bed	Rời khỏi giường	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Bản chơi thử này sẽ kéo dài năm ngày trong trò chơi. Hãy làm hết sức có thể!	demo.day.1	OK
+Day Two	Ngày thứ hai	demo.day.2	OK
+Day Three	Ngày thứ ba	demo.day.3	OK
+Day Four	Ngày thứ tư	demo.day.4	OK
+This is your last day!	Đây là ngày cuối cùng của bạn!	demo.day.5	OK
+Your time is almost up!	Bạn sắp hết thời gian rồi!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Bạn đã vượt qua ngày thứ năm. Hãy dùng F2 để lưu một tấm ảnh chụp màn hình tác phẩm của bạn.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	Thời gian chơi thử đã hết. Hãy mua trò chơi để tiếp tục hoặc bắt đầu một thế giới mới!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Nhấn %1$s, %2$s, %3$s, %4$s và di chuột để di chuyển xung quanh	demo.help.movement	OK
+Jump by pressing %1$s	Nhảy bằng cách nhấn phím %1$s	demo.help.jump	OK
+Use %1$s to open your inventory	Nhấn %1$s để mở túi đồ của bạn	demo.help.inventory	OK
+Connecting to the server...	Đang kết nối đến máy chủ...	connect.connecting	OK
+Logging in...	Đang đăng nhập...	connect.authorizing	OK
+Failed to connect to the server	Không thể kết nối đến máy chủ	connect.failed	OK
+Disconnected by Server	Bị ngắt kết nối bởi máy chủ	disconnect.disconnected	OK
+Connection Lost	Mất kết nối	disconnect.lost	OK
+Was kicked from the game	Đã bị đá ra khỏi trò chơi	disconnect.kicked	OK
+Timed out	Đã hết thời gian	disconnect.timeout	OK
+Connection closed	Kết nối kết thúc	disconnect.closed	OK
+Failed to login	Không thể đăng nhập	disconnect.loginFailed	OK
+Failed to login: %s	Không thể đăng nhập: %s	disconnect.loginFailedInfo	OK
+Quitting	Đang thoát ra	disconnect.quitting	OK
+End of stream	Ngừng kết nối	disconnect.endOfStream	OK
+Buffer overflow	Lỗi tràn bộ nhớ đệm	disconnect.overflow	OK
+OFF	Tắt	options.off	OK
+ON	Bật	options.on	OK
+Options	Tuỳ chọn	options.title	OK
+Controls...	Điều khiển...	options.controls	OK
+Video Settings...	Cài đặt hình ảnh...	options.video	OK
+Language...	Ngôn ngữ...	options.language	OK
+Language translations may not be 100% accurate	Bản dịch ngôn ngữ có thể không chính xác 100%%.	options.languageWarning	OK
+Video Settings	Cài đặt hình ảnh	options.videoTitle	OK
+Music	Nhạc	options.music	OK
+Sound	Âm thanh	options.sound	OK
+Invert Mouse	Đảo ngược chuột	options.invertMouse	OK
+FOV	Phạm vi quan sát	options.fov	OK
+Quake Pro	Cao nhất	options.fov.max	OK
+Brightness	Độ sáng	options.gamma	OK
+Moody	U ám	options.gamma.min	OK
+Bright	Sáng	options.gamma.max	OK
+Sensitivity	Độ nhạy	options.sensitivity	OK
+*yawn*	*ngáp*	options.sensitivity.min	OK
+HYPERSPEED!!!	SIÊU TỐC!!!	options.sensitivity.max	OK
+Render Distance	Kh.cách kết xuất	options.renderDistance	OK
+Tiny	Nhỏ	options.renderDistance.tiny	OK
+Short	Ngắn	options.renderDistance.short	OK
+Far	Xa	options.renderDistance.far	OK
+View Bobbing	Lay động tầm nhìn	options.viewBobbing	OK
+Smooth Lighting	Phối sáng đều	options.ao	OK
+3D Anaglyph	Hiệu ứng 3D	options.anaglyph	OK
+Performance	FPS tối đa	options.framerateLimit	OK
+Difficulty	Độ khó	options.difficulty	OK
+Peaceful	Bình yên	options.difficulty.peaceful	OK
+Easy	Dễ	options.difficulty.easy	OK
+Hard	Khó	options.difficulty.hard	OK
+Graphics	Đồ hoạ	options.graphics	OK
+Fancy	Đẹp	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
+Fast	Nhanh	options.graphics.fast	OK
+GUI Scale	Quy mô giao diện	options.guiScale	OK
+Auto	Tự động	options.guiScale.auto	OK
+Small	Nhỏ	options.guiScale.small	OK
+Large	Lớn	options.guiScale.large	OK
+Advanced OpenGL	OpenGL nâng cao	options.advancedOpengl	OK
+Clouds	Mây	options.renderClouds	OK
+A 64 bit Java installation is recommended	Bạn được đề xuất cài đặt Java 64 bit	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	để có tầm nhìn 'Xa' (bạn có 32 bit)	options.farWarning2	OK
+Particles	Hạt hiệu ứng	options.particles	OK
+All	Tất cả	options.particles.all	OK
+Decreased	Lược bớt	options.particles.decreased	OK
+Minimal	Tối thiểu	options.particles.minimal	OK
+Max FPS	Hiệu suất tối đa	performance.max	OK
+Balanced	Cân bằng	performance.balanced	OK
+Power saver	Tiết kiệm năng lượng	performance.powersaver	OK
+Controls	Điều khiển	controls.title	OK
+Forward	Tiến lên phía trước	key.forward	OK
+Left	Bước ngang sang trái	key.left	OK
+Back	Lùi về phía sau	key.back	OK
+Right	Bước ngang sang phải	key.right	OK
+Jump	Nhảy	key.jump	OK
+Inventory	Mở/Đóng túi đồ	key.inventory	OK
+Drop	Thả vật phẩm được chọn	key.drop	OK
+Chat	Mở trò chuyện	key.chat	OK
+Toggle Fog	Tắt/Bật sương mù	key.fog	OK
+Sneak	Đi rón rén	key.sneak	OK
+List Players	Hiển thị danh sách người chơi	key.playerlist	OK
+Attack	Tấn công/Phá huỷ	key.attack	OK
+Use Item	Dùng vật phẩm/Đặt khối	key.use	OK
+Pick Block	Lựa chọn khối	key.pickItem	OK
+Button %1$s	Chuột %1$s	key.mouseButton	OK
+Open texture pack folder	Mở thư mục gói giao diện	texturePack.openFolder	OK
+Select Texture Pack	Lựa chọn gói giao diện	texturePack.title	OK
+(Place texture pack files here)	(Đặt các thư mục gói giao diện vào đây)	texturePack.folderInfo	OK
+Stone	Đá	tile.stone.name	OK
+Grass Block	Khối cỏ	tile.grass.name	OK
+Dirt	Đất	tile.dirt.name	OK
+Cobblestone	Đá cuội	tile.stonebrick.name	OK
+Wooden Planks	Ván gỗ	tile.wood.name	OK
+Sapling	Mầm cây	tile.sapling.name	OK
+Dead Bush	Bụi cây khô	tile.deadbush.name	OK
+Bedrock	Đá nền	tile.bedrock.name	OK
+Water	Nước	tile.water.name	OK
+Lava	Dung nham	tile.lava.name	OK
+Sand	Cát	tile.sand.name	OK
+Sandstone	Cát kết	tile.sandStone.name	OK
+Gravel	Sỏi	tile.gravel.name	OK
+Gold Ore	Quặng vàng	tile.oreGold.name	OK
+Iron Ore	Quặng sắt	tile.oreIron.name	OK
+Coal Ore	Quặng than	tile.oreCoal.name	OK
+Wood	Gỗ	tile.log.name	OK
+Leaves	Lá cây	tile.leaves.name;item.leaves.name	OK
+Grass	Cỏ	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Bụi cây	tile.tallgrass.shrub.name	OK
+Fern	Dương xỉ	tile.tallgrass.fern.name	OK
+Sponge	Miếng bọt biển	tile.sponge.name	OK
+Glass	Thủy tinh	tile.glass.name	OK
+Glass Pane	Tấm thủy tinh	tile.thinGlass.name	OK
+Wool	Len	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	Hoa	tile.flower.name	OK
+Rose	Hoa hồng	tile.rose.name	OK
+Mushroom	Nấm	tile.mushroom.name	OK
+Block of Gold	Khối vàng	tile.blockGold.name	OK
+Block of Iron	Khối sắt	tile.blockIron.name	OK
+Stone Slab	Phiến đá	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Phiến cát kết	tile.stoneSlab.sand.name	OK
+Wooden Slab	Phiến gỗ	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Phiến đá cuội	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Phiến gạch	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Phiến gạch đá	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Gạch	tile.brick.name	OK
+Bookshelf	Kệ sách	tile.bookshelf.name	OK
+Moss Stone	Đá phủ rêu	tile.stoneMoss.name	OK
+Obsidian	Hắc diện thạch	tile.obsidian.name	OK
+Torch	Đuốc	tile.torch.name	OK
+Fire	Lửa	tile.fire.name	OK
+Monster Spawner	Lồng triệu hồi quái vật	tile.mobSpawner.name	OK
+Wooden Stairs	Cầu thang gỗ sồi	tile.stairsWood.name	OK
+Chest	Rương	tile.chest.name	OK
+Redstone Dust	Bột Redstone	tile.redstoneDust.name	OK
+Diamond Ore	Quặng kim cương	tile.oreDiamond.name	OK
+Block of Diamond	Khối kim cương	tile.blockDiamond.name	OK
+Crafting Table	Bàn chế tạo	tile.workbench.name	OK
+Crops	Cây trồng	tile.crops.name	OK
+Farmland	Đất ruộng	tile.farmland.name	OK
+Furnace	Lò nung	tile.furnace.name	OK
+Sign	Tấm biển	tile.sign.name;item.sign.name	OK
+Wooden Door	Cửa gỗ	tile.doorWood.name;item.doorWood.name	OK
+Ladder	Thang	tile.ladder.name	OK
+Rail	Đường ray	tile.rail.name	OK
+Powered Rail	Đường ray tăng tốc	tile.goldenRail.name	OK
+Detector Rail	Đường ray cảm biến	tile.detectorRail.name	OK
+Stone Stairs	Cầu thang đá cuội	tile.stairsStone.name	OK
+Lever	Cần gạt	tile.lever.name	OK
+Pressure Plate	Tấm áp lực	tile.pressurePlate.name	OK
+Iron Door	Cửa sắt	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Quặng Redstone	tile.oreRedstone.name	OK
+Redstone Torch	Đuốc Redstone	tile.notGate.name	OK
+Button	Nút bấm	tile.button.name	OK
+Snow	Tuyết	tile.snow.name	OK
+Ice	Băng	tile.ice.name	OK
+Cactus	Cây xương rồng	tile.cactus.name	OK
+Clay	Đất sét	tile.clay.name;item.clay.name	OK
+Sugar cane	Cây mía	tile.reeds.name	OK
+Jukebox	Hộp chơi nhạc	tile.jukebox.name	OK
+Fence	Hàng rào gỗ sồi	tile.fence.name	OK
+Fence Gate	Cổng rào gỗ sồi	tile.fenceGate.name	OK
+Pumpkin	Bí ngô	tile.pumpkin.name	OK
+Jack 'o' Lantern	Đèn bí ngô	tile.litpumpkin.name	OK
+Netherrack	Đá Nether	tile.hellrock.name	OK
+Soul Sand	Cát linh hồn	tile.hellsand.name	OK
+Glowstone	Đá phát sáng	tile.lightgem.name	OK
+Portal	Cổng	tile.portal.name	OK
+Black Wool	Len đen	tile.cloth.black.name	OK
+Red Wool	Len đỏ	tile.cloth.red.name	OK
+Green Wool	Len xanh lá cây	tile.cloth.green.name	OK
+Brown Wool	Len nâu	tile.cloth.brown.name	OK
+Blue Wool	Len xanh nước biển	tile.cloth.blue.name	OK
+Purple Wool	Len tím	tile.cloth.purple.name	OK
+Cyan Wool	Len lục lam	tile.cloth.cyan.name	OK
+Light Gray Wool	Len xám nhạt	tile.cloth.silver.name	OK
+Gray Wool	Len xám	tile.cloth.gray.name	OK
+Pink Wool	Len hồng	tile.cloth.pink.name	OK
+Lime Wool	Len xanh lá mạ	tile.cloth.lime.name	OK
+Yellow Wool	Len vàng	tile.cloth.yellow.name	OK
+Light Blue Wool	Len xanh nhạt	tile.cloth.lightBlue.name	OK
+Magenta Wool	Len đỏ sậm	tile.cloth.magenta.name	OK
+Orange Wool	Len cam	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Quặng ngọc lưu ly	tile.oreLapis.name	OK
+Lapis Lazuli Block	Khối ngọc lưu ly	tile.blockLapis.name	OK
+Dispenser	Máy phân phát	tile.dispenser.name	OK
+Note Block	Khối nốt nhạc	tile.musicBlock.name	OK
+Cake	Bánh ngọt	tile.cake.name;item.cake.name	OK
+Bed	Giường	tile.bed.name;item.bed.name	OK
+This bed is occupied	Giường đã có người nằm	tile.bed.occupied	OK
+You can only sleep at night	Bạn chỉ có thể ngủ vào buổi tối	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Bạn không thể nghỉ ngơi bây giờ, có quái vật đang ở gần	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Giường ở nhà bạn bị mất hoặc bị cản trở	tile.bed.notValid	OK
+Locked chest	Rương bị khóa	tile.lockedchest.name	OK
+Trapdoor	Cửa sập gỗ	tile.trapdoor.name	OK
+Cobweb	Mạng nhện	tile.web.name	OK
+Stone Bricks	Gạch đá	tile.stonebricksmooth.name	OK
+Piston	Pít-tông	tile.pistonBase.name	OK
+Sticky Piston	Pít-tông dính	tile.pistonStickyBase.name	OK
+Iron Bars	Hàng rào sắt	tile.fenceIron.name	OK
+Melon	Dưa hấu	tile.melon.name[curated:z1-ambig-pick,案卷㉘]	OK
+Brick Stairs	Cầu thang gạch	tile.stairsBrick.name	OK
+Stone Brick Stairs	Cầu thang gạch đá	tile.stairsStoneBrickSmooth.name	OK
+Vines	Dây leo	tile.vine.name	OK
+Nether Brick	Gạch Nether	tile.netherBrick.name	OK
+Nether Brick Fence	Hàng rào gạch Nether	tile.netherFence.name	OK
+Nether Brick Stairs	Cầu thang gạch Nether	tile.stairsNetherBrick.name	OK
+Nether Wart	Bướu Nether	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Vạc	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Bàn phù phép	tile.enchantmentTable.name	OK
+End Stone	Đá End	tile.whiteStone.name	OK
+Mycelium	Khuẩn ty thể	tile.mycel.name	OK
+Lily Pad	Lá súng	tile.waterlily.name	OK
+Dragon Egg	Trứng rồng	tile.dragonEgg.name	OK
+Iron Shovel	Xẻng sắt	item.shovelIron.name	OK
+Iron Pickaxe	Cúp sắt	item.pickaxeIron.name	OK
+Iron Axe	Rìu sắt	item.hatchetIron.name	OK
+Flint and Steel	Dụng cụ đánh lửa	item.flintAndSteel.name	OK
+Apple	Táo	item.apple.name	OK
+Cookie	Bánh quy	item.cookie.name	OK
+Bow	Cung	item.bow.name	OK
+Arrow	Mũi tên	item.arrow.name	OK
+Coal	Than	item.coal.name	OK
+Charcoal	Than gỗ	item.charcoal.name	OK
+Diamond	Ngọc lục bảo	item.emerald.name	OK
+Iron Ingot	Phôi sắt	item.ingotIron.name	OK
+Gold Ingot	Phôi vàng	item.ingotGold.name	OK
+Iron Sword	Kiếm sắt	item.swordIron.name	OK
+Wooden Sword	Kiếm gỗ	item.swordWood.name	OK
+Wooden Shovel	Xẻng gỗ	item.shovelWood.name	OK
+Wooden Pickaxe	Cúp gỗ	item.pickaxeWood.name	OK
+Wooden Axe	Rìu gỗ	item.hatchetWood.name	OK
+Stone Sword	Kiếm đá	item.swordStone.name	OK
+Stone Shovel	Xẻng đá	item.shovelStone.name	OK
+Stone Pickaxe	Cúp đá	item.pickaxeStone.name	OK
+Stone Axe	Rìu đá	item.hatchetStone.name	OK
+Diamond Sword	Kiếm kim cương	item.swordDiamond.name	OK
+Diamond Shovel	Xẻng kim cương	item.shovelDiamond.name	OK
+Diamond Pickaxe	Cúp kim cương	item.pickaxeDiamond.name	OK
+Diamond Axe	Rìu kim cương	item.hatchetDiamond.name	OK
+Stick	Gậy	item.stick.name	OK
+Bowl	Cái bát	item.bowl.name	OK
+Mushroom Stew	Súp nấm	item.mushroomStew.name	OK
+Golden Sword	Kiếm vàng	item.swordGold.name	OK
+Golden Shovel	Xẻng vàng	item.shovelGold.name	OK
+Golden Pickaxe	Cúp vàng	item.pickaxeGold.name	OK
+Golden Axe	Rìu vàng	item.hatchetGold.name	OK
+String	Sợi chỉ	item.string.name	OK
+Feather	Lông	item.feather.name	OK
+Gunpowder	Thuốc súng	item.sulphur.name	OK
+Wooden Hoe	Cuốc gỗ	item.hoeWood.name	OK
+Stone Hoe	Cuốc đá	item.hoeStone.name	OK
+Iron Hoe	Cuốc sắt	item.hoeIron.name	OK
+Diamond Hoe	Cuốc kim cương	item.hoeDiamond.name	OK
+Golden Hoe	Cuốc vàng	item.hoeGold.name	OK
+Seeds	Hạt giống	item.seeds.name	OK
+Pumpkin Seeds	Hạt bí ngô	item.seeds_pumpkin.name	OK
+Melon Seeds	Hạt dưa hấu	item.seeds_melon.name	OK
+Wheat	Lúa mì	item.wheat.name	OK
+Bread	Bánh mì	item.bread.name	OK
+Leather Cap	Mũ da	item.helmetCloth.name	OK
+Leather Tunic	Áo da	item.chestplateCloth.name	OK
+Leather Pants	Quần da	item.leggingsCloth.name	OK
+Leather Boots	Ủng da	item.bootsCloth.name	OK
+Chain Helmet	Mũ xích	item.helmetChain.name	OK
+Chain Chestplate	Áo xích	item.chestplateChain.name	OK
+Chain Leggings	Quần xích	item.leggingsChain.name	OK
+Chain Boots	Ủng xích	item.bootsChain.name	OK
+Iron Helmet	Mũ sắt	item.helmetIron.name	OK
+Iron Chestplate	Áo sắt	item.chestplateIron.name	OK
+Iron Leggings	Quần sắt	item.leggingsIron.name	OK
+Iron Boots	Ủng sắt	item.bootsIron.name	OK
+Diamond Helmet	Mũ kim cương	item.helmetDiamond.name	OK
+Diamond Chestplate	Áo kim cương	item.chestplateDiamond.name	OK
+Diamond Leggings	Quần kim cương	item.leggingsDiamond.name	OK
+Diamond Boots	Ủng kim cương	item.bootsDiamond.name	OK
+Golden Helmet	Mũ vàng	item.helmetGold.name	OK
+Golden Chestplate	Áo vàng	item.chestplateGold.name	OK
+Golden Leggings	Quần vàng	item.leggingsGold.name	OK
+Golden boots	Ủng vàng	item.bootsGold.name	OK
+Flint	Đá lửa	item.flint.name	OK
+Raw Porkchop	Thịt heo sống	item.porkchopRaw.name	OK
+Cooked Porkchop	Thịt heo chín	item.porkchopCooked.name	OK
+Raw Chicken	Thịt gà sống	item.chickenRaw.name	OK
+Cooked Chicken	Thịt gà chín	item.chickenCooked.name	OK
+Raw Beef	Thịt bò sống	item.beefRaw.name	OK
+Steak	Bít tết	item.beefCooked.name	OK
+Painting	Tranh vẽ	item.painting.name;entity.Painting.name	OK
+Golden Apple	Táo vàng	item.appleGold.name	OK
+Bucket	Xô	item.bucket.name	OK
+Water Bucket	Xô nước	item.bucketWater.name	OK
+Lava bucket	Xô dung nham	item.bucketLava.name	OK
+Minecart	Xe mỏ	item.minecart.name;entity.Minecart.name	OK
+Saddle	Yên cưỡi	item.saddle.name	OK
+Snowball	Bóng tuyết	item.snowball.name;entity.Snowball.name	OK
+Boat	Thuyền	item.boat.name;entity.Boat.name	OK
+Leather	Da thuộc	item.leather.name	OK
+Milk	Sữa	item.milk.name	OK
+Brick	Viên gạch	item.brick.name	OK
+Sugar Canes	Cây mía đường	item.reeds.name	OK
+Paper	Giấy	item.paper.name	OK
+Book	Quyển sách	item.book.name	OK
+Slimeball	Bóng nhờn	item.slimeball.name	OK
+Minecart with Chest	Xe mỏ có rương	item.minecartChest.name	OK
+Minecart with Furnace	Xe mỏ có lò nung	item.minecartFurnace.name	OK
+Egg	Trứng	item.egg.name	OK
+Compass	La bàn	item.compass.name	OK
+Fishing Rod	Cần câu cá	item.fishingRod.name	OK
+Clock	Đồng hồ	item.clock.name	OK
+Glowstone Dust	Bột đá phát sáng	item.yellowDust.name	OK
+Raw Fish	Thịt cá sống	item.fishRaw.name	OK
+Cooked Fish	Thịt cá chín	item.fishCooked.name	OK
+Music Disc	Đĩa nhạc	item.record.name	OK
+Bone	Xương	item.bone.name	OK
+Ink Sac	Túi mực	item.dyePowder.black.name	OK
+Rose Red	Bột nhuộm đỏ	item.dyePowder.red.name	OK
+Cactus Green	Bột nhuộm xanh lá cây	item.dyePowder.green.name	OK
+Cocoa Beans	Hạt ca cao	item.dyePowder.brown.name	OK
+Lapis Lazuli	Ngọc lưu ly	item.dyePowder.blue.name	OK
+Purple Dye	Bột nhuộm tím	item.dyePowder.purple.name	OK
+Cyan Dye	Bột nhuộm lục lam	item.dyePowder.cyan.name	OK
+Light Gray Dye	Bột nhuộm xám nhạt	item.dyePowder.silver.name	OK
+Gray Dye	Bột nhuộm xám	item.dyePowder.gray.name	OK
+Pink Dye	Bột nhuộm hồng	item.dyePowder.pink.name	OK
+Lime Dye	Bột nhuộm xanh lá mạ	item.dyePowder.lime.name	OK
+Dandelion Yellow	Bột nhuộm vàng	item.dyePowder.yellow.name	OK
+Light Blue Dye	Bột nhuộm xanh nhạt	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Bột nhuộm đỏ sậm	item.dyePowder.magenta.name	OK
+Orange Dye	Bột nhuộm cam	item.dyePowder.orange.name	OK
+Bone Meal	Bột xương	item.dyePowder.white.name	OK
+Sugar	Đường	item.sugar.name	OK
+Redstone Repeater	Bộ lặp Redstone	item.diode.name	OK
+Map	Bản đồ	item.map.name	OK
+Shears	Kéo tỉa	item.shears.name	OK
+Rotten Flesh	Thịt thối rữa	item.rottenFlesh.name	OK
+Ender Pearl	Ngọc Ender	item.enderPearl.name	OK
+Blaze Rod	Que của quỷ lửa	item.blazeRod.name	OK
+Ghast Tear	Nước mắt ma địa ngục	item.ghastTear.name	OK
+Potion	Thuốc	item.potion.name	OK
+Water Bottle	Chai nước	item.emptyPotion.name	OK
+Gold Nugget	Hạt vàng	item.goldNugget.name	OK
+Glass Bottle	Chai thủy tinh	item.glassBottle.name	OK
+Spider Eye	Mắt nhện	item.spiderEye.name	OK
+Fermented Spider Eye	Mắt nhện được lên men	item.fermentedSpiderEye.name	OK
+Blaze Powder	Bột quỷ lửa	item.blazePowder.name	OK
+Magma Cream	Kem dung nham	item.magmaCream.name	OK
+Brewing Stand	Gian pha thuốc	item.brewingStand.name	OK
+Eye of Ender	Mắt của Ender	item.eyeOfEnder.name	OK
+Glistering Melon	Dưa hấu lấp lánh	item.speckledMelon.name	OK
+Spawn	Sinh ra	item.monsterPlacer.name	OK
+Item	Vật phẩm	entity.Item.name	OK
+Experience Orb	Quả cầu kinh nghiệm	entity.XPOrb.name	OK
+arrow	Mũi tên	entity.Arrow.name	OK
+Mob	Quái thú	entity.Mob.name	OK
+Monster	Quái vật	entity.Monster.name	OK
+Skeleton	Bộ xương	entity.Skeleton.name	OK
+Spider	Nhện	entity.Spider.name	OK
+Giant	Người khổng lồ	entity.Giant.name	OK
+Zombie	Thây ma	entity.Zombie.name	OK
+Slime	Quái vật chất nhờn	entity.Slime.name	OK
+Ghast	Ma địa ngục	entity.Ghast.name	OK
+Pig Zombie	Người lợn thây ma	entity.PigZombie.name	OK
+Enderman	Người Ender	entity.Enderman.name	OK
+Silverfish	Con nhậy bạc	entity.Silverfish.name	OK
+Cave Spider	Nhện hang	entity.CaveSpider.name	OK
+Blaze	Quỷ lửa	entity.Blaze.name	OK
+Magma Cube	Khối dung nham	entity.LavaSlime.name	OK
+Mooshroom	Bò nấm	entity.MushroomCow.name	OK
+Villager	Dân làng	entity.Villager.name	OK
+Ender Dragon	Rồng Ender	entity.EnderDragon.name	OK
+Pig	Con heo	entity.Pig.name	OK
+Sheep	Con cừu	entity.Sheep.name	OK
+Cow	Con bò	entity.Cow.name	OK
+Chicken	Con gà	entity.Chicken.name	OK
+Squid	Con mực	entity.Squid.name	OK
+Wolf	Chó sói	entity.Wolf.name	OK
+Block of TNT	Khối TNT	entity.PrimedTnt.name	OK
+Falling Block	Khối bị rơi	entity.FallingSand.name	OK
+unknown	không rõ	entity.generic.name	OK
+%1$s went up in flames	%1$s đã bốc cháy	death.inFire	OK
+%1$s burned to death	%1$s đã chết cháy	death.onFire	OK
+%1$s tried to swim in lava	%1$s đã thử bơi trong dung nham	death.lava	OK
+%1$s suffocated in a wall	%1$s đã chết ngạt trong một bức tường	death.inWall	OK
+%1$s drowned	%1$s đã chết đuối	death.drown	OK
+%1$s starved to death	%1$s đã chết đói	death.starve	OK
+%1$s was pricked to death	%1$s đã bị đâm chích đến chết	death.cactus	OK
+%1$s hit the ground too hard	%1$s đã rơi xuống đất quá mạnh	death.fall	OK
+%1$s fell out of the world	%1$s đã rơi ra khỏi thế giới	death.outOfWorld	OK
+%1$s died	%1$s đã chết	death.generic	OK
+%1$s blew up	%1$s đã nổ tung	death.explosion	OK
+%1$s was killed by magic	%1$s đã bị giết bởi pháp thuật	death.magic	OK
+%1$s was slain by %2$s	%1$s đã bị giết bởi %2$s	death.mob;death.player	OK
+%1$s was shot by %2$s	%1$s đã bị bắn bởi %2$s	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s bị đánh bằng quả cầu lửa bởi %2$s	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s đã bị đánh đập bởi %2$s	death.thrown	OK
+%1$s was killed by %2$s	%1$s đã bị giết bởi %2$s	death.indirectMagic	OK
+Respawn	Hồi sinh	deathScreen.respawn	OK
+Delete world	Xóa thế giới	deathScreen.deleteWorld	OK
+Title screen	Màn hình chính	deathScreen.titleScreen	OK
+Score	Điểm số	deathScreen.score	OK
+Game over!	Trò chơi kết thúc!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	Bạn không thể hồi sinh ở chế độ siêu khó!	deathScreen.hardcoreInfo	OK
+You died!	Bạn đã chết!	deathScreen.title	OK
+No Effects	Không có tác dụng	potion.empty	OK
+Speed	Tốc độ	potion.moveSpeed	OK
+Slowness	Sự chậm rãi	potion.moveSlowdown	OK
+Haste	Vội vàng	potion.digSpeed	OK
+Mining Fatigue	Sự mệt mỏi từ việc khai thác	potion.digSlowDown	OK
+Strength	Sức mạnh	potion.damageBoost	OK
+Weakness	Gây yếu	potion.weakness	OK
+Instant Health	Hồi máu tức thời	potion.heal	OK
+Instant Damage	Sát thương tức thời	potion.harm	OK
+Jump Boost	Tăng khả năng nhảy	potion.jump	OK
+Nausea	Buồn nôn	potion.confusion	OK
+Regeneration	Hồi phục máu	potion.regeneration	OK
+Resistance	Đề kháng	potion.resistance	OK
+Fire Resistance	Kháng lửa	potion.fireResistance	OK
+Water Breathing	Thở dưới nước	potion.waterBreathing	OK
+Invisibility	Tàng hình	potion.invisibility	OK
+Blindness	Mù quáng	potion.blindness	OK
+Night Vision	Nhìn trong bóng tối	potion.nightVision	OK
+Hunger	Đói	potion.hunger	OK
+Poison	Độc	potion.poison	OK
+Potion of Swiftness	Thuốc tăng tốc	potion.moveSpeed.postfix	OK
+Potion of Slowness	Thuốc giảm tốc	potion.moveSlowdown.postfix	OK
+Potion of Haste	Thuốc tăng tốc	potion.digSpeed.postfix	OK
+Potion of Dullness	Thuốc giảm tốc độ	potion.digSlowDown.postfix	OK
+Potion of Strength	Thuốc tăng sức mạnh	potion.damageBoost.postfix	OK
+Potion of Weakness	Thuốc giảm sức mạnh	potion.weakness.postfix	OK
+Potion of Healing	Thuốc hồi máu	potion.heal.postfix	OK
+Potion of Harming	Thuốc gây hại	potion.harm.postfix	OK
+Potion of Leaping	Thuốc nhảy cao	potion.jump.postfix	OK
+Potion of Nausea	Thuốc gây buồn nôn	potion.confusion.postfix	OK
+Potion of Regeneration	Thuốc hồi phục sinh lực	potion.regeneration.postfix	OK
+Potion of Resistance	Thuốc đề kháng	potion.resistance.postfix	OK
+Potion of Fire Resistance	Thuốc kháng lửa	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Thuốc để thở dưới nước	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Thuốc tàng hình	potion.invisibility.postfix	OK
+Potion of Blindness	Thuốc gây mù	potion.blindness.postfix	OK
+Potion of Night Vision	Thuốc nhìn trong bóng tối	potion.nightVision.postfix	OK
+Potion of Hunger	Thuốc gây đói	potion.hunger.postfix	OK
+Potion of Poison	Thuốc độc tố	potion.poison.postfix	OK
+Splash	Văng	potion.prefix.grenade	OK
+Mundane	Trần tục	potion.prefix.mundane	OK
+Uninteresting	Nhàm chán	potion.prefix.uninteresting	OK
+Bland	Nhạt	potion.prefix.bland	OK
+Clear	Trong suốt	potion.prefix.clear	OK
+Milky	Giống sữa	potion.prefix.milky	OK
+Diffuse	Khuếch tán	potion.prefix.diffuse	OK
+Artless	Chất phác	potion.prefix.artless	OK
+Thin	Mỏng	potion.prefix.thin	OK
+Awkward	Vụng về	potion.prefix.awkward	OK
+Flat	Phẳng	potion.prefix.flat	OK
+Bulky	Cồng kềnh	potion.prefix.bulky	OK
+Bungling	Không khôn khéo	potion.prefix.bungling	OK
+Buttered	Có bơ	potion.prefix.buttered	OK
+Smooth	Mịn màng	potion.prefix.smooth	OK
+Suave	Ngọt ngào	potion.prefix.suave	OK
+Debonair	Vui vẻ	potion.prefix.debonair	OK
+Thick	Dày đặc	potion.prefix.thick	OK
+Elegant	Thanh lịch	potion.prefix.elegant	OK
+Charming	Duyên dáng	potion.prefix.charming	OK
+Dashing	Hăng hái	potion.prefix.dashing	OK
+Refined	Tinh chế	potion.prefix.refined	OK
+Cordial	Thân mật	potion.prefix.cordial	OK
+Sparkling	Lấp lánh	potion.prefix.sparkling	OK
+Potent	Mạnh	potion.prefix.potent	OK
+Foul	Hôi	potion.prefix.foul	OK
+Odorless	Không mùi	potion.prefix.odorless	OK
+Rank	Cấp bậc	potion.prefix.rank	OK
+Harsh	Khắc nghiệt	potion.prefix.harsh	OK
+Acrid	Chua cay	potion.prefix.acrid	OK
+Gross	Kinh tởm	potion.prefix.gross	OK
+Stinky	Hôi thối	potion.prefix.stinky	OK
+Sharpness	Sắc bén	enchantment.damage.all	OK
+Smite	Hại thây ma	enchantment.damage.undead	OK
+Bane of Arthropods	Hại loài chân đốt	enchantment.damage.arthropods	OK
+Knockback	Đánh bật lùi	enchantment.knockback	OK
+Fire Aspect	Gây cháy	enchantment.fire	OK
+Protection	Bảo vệ	enchantment.protect.all	OK
+Fire Protection	Bảo vệ khỏi lửa	enchantment.protect.fire	OK
+Feather Falling	Bảo vệ khỏi sát thương khi rơi	enchantment.protect.fall	OK
+Blast Protection	Bảo vệ khỏi vụ nổ	enchantment.protect.explosion	OK
+Projectile Protection	Bảo vệ khỏi vật được bắn	enchantment.protect.projectile	OK
+Respiration	Hô hấp	enchantment.oxygen	OK
+Aqua Affinity	Đào nhanh dưới nước	enchantment.waterWorker	OK
+Efficiency	Hiệu suất	enchantment.digging	OK
+Silk Touch	Chạm nhẹ nhàng	enchantment.untouching	OK
+Unbreaking	Chậm hỏng	enchantment.durability	OK
+Looting	Nhặt	enchantment.lootBonus	OK
+Fortune	Gia tài	enchantment.lootBonusDigger	OK
+Power	Sức mạnh	enchantment.arrowDamage	OK
+Flame	Lửa	enchantment.arrowFire	OK
+Punch	Bật lùi	enchantment.arrowKnockback	OK
+Infinity	Vô hạn	enchantment.arrowInfinite	OK
+Achievements	Thành tựu	gui.achievements	OK
+Statistics	Số liệu	gui.stats	OK
+General	Tổng quát	stat.generalButton	OK
+Blocks	Khối	stat.blocksButton	OK
+Items	Vật phẩm	stat.itemsButton	OK
+Times Used	Số lần dùng	stat.used	OK
+Times Mined	Số lần khai thác	stat.mined	OK
+Times Depleted	Số lần dùng đến lúc hỏng	stat.depleted	OK
+Times Crafted	Số lần chế tạo	stat.crafted	OK
+Times played	Số lần chơi	stat.startGame	OK
+Worlds played	Số thế giới đã tạo	stat.createWorld	OK
+Saves loaded	Số lần lưu được nạp	stat.loadWorld	OK
+Multiplayer joins	Số lần chơi mạng	stat.joinMultiplayer	OK
+Games quit	Số lần thoát khỏi trò chơi	stat.leaveGame	OK
+Minutes Played	Số phút đã chơi	stat.playOneMinute	OK
+Distance Walked	Tổng quãng đường đã đi bộ	stat.walkOneCm	OK
+Distance Fallen	Tổng quãng đường đã rơi	stat.fallOneCm	OK
+Distance Swum	Tổng quãng đường đã bơi	stat.swimOneCm	OK
+Distance Flown	Tổng quãng đường đã bay	stat.flyOneCm	OK
+Distance Climbed	Tổng độ cao đã trèo	stat.climbOneCm	OK
+Distance Dove	Tổng độ sâu đã lặn	stat.diveOneCm	OK
+Distance by Minecart	Tổng quãng đường đã đi bằng xe mỏ	stat.minecartOneCm	OK
+Distance by Boat	Tổng quãng đường đã đi bằng thuyền	stat.boatOneCm	OK
+Distance by Pig	Tổng quãng đường đã cưỡi heo để đi	stat.pigOneCm	OK
+Jumps	Số lần nhảy	stat.jump	OK
+Items Dropped	Số vật phẩm đã thả	stat.drop	OK
+Damage Dealt	Sát thương đã được gây ra	stat.damageDealt	OK
+Damage Taken	Sát thương đã phải nhận	stat.damageTaken	OK
+Number of Deaths	Số lần chết	stat.deaths	OK
+Mob Kills	Số quái thú đã giết	stat.mobKills	OK
+Player Kills	Số người chơi đã giết	stat.playerKills	OK
+Fish Caught	Số cá đã bắt	stat.fishCaught	OK
+%1$s Mined	%1$s lần khai thác	stat.mineBlock	OK
+%1$s Crafted	%1$s lần chế tạo	stat.craftItem	OK
+%1$s Used	%1$s lần dùng vật phẩm	stat.useItem	OK
+%1$s Depleted	%1$s lần dùng đồ đến mức hỏng	stat.breakItem	OK
+Achievement get!	Đã nhận được thành tựu!	achievement.get	OK
+Taken!	Hoàn thành!	achievement.taken	OK
+Requires '%1$s'	Yêu cầu '%1$s'	achievement.requires	OK
+Taking Inventory	Mở túi đồ	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Nhấn '%1$s' để mở túi đồ của bạn	achievement.openInventory.desc	OK
+Getting Wood	Kiếm lấy gỗ	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Tấn công một cái cây đến khi một khối gỗ bật ra	achievement.mineWood.desc	OK
+Benchmarking	Bắt đầu chế tạo	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Chế tạo một bàn làm việc với bốn khối tấm ván	achievement.buildWorkBench.desc	OK
+Time to Mine!	Đi khai mỏ nào!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Sử dụng các tấm ván và gậy để tạo ra một cái cúp	achievement.buildPickaxe.desc	OK
+Hot Topic	Nóng như lò bát quái	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Tạo ra một cái lò nung từ tám khối đá cuội	achievement.buildFurnace.desc	OK
+Acquire Hardware	Mình đồng da sắt	achievement.acquireIron	OK
+Smelt an iron ingot	Nấu chảy một phôi sắt	achievement.acquireIron.desc	OK
+Time to Farm!	Đi cày nào!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Sử dụng các tấm ván và gậy để tạo ra một cái cuốc	achievement.buildHoe.desc	OK
+Bake Bread	Nướng bánh mì	achievement.makeBread	OK
+Turn wheat into bread	Biến lúa mì thành bánh mì	achievement.makeBread.desc	OK
+The Lie	Lời nói dối	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Lúa mì, đường, sữa và trứng!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Nâng cấp	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Chế tạo một cái cúp tốt hơn	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Cá ngon	achievement.cookFish	OK
+Catch and cook fish!	Bắt và nấu lấy cá!	achievement.cookFish.desc	OK
+On A Rail	Lăn bánh	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Đi bằng xe mỏ ít nhất 1 km từ nơi bạn khởi đầu	achievement.onARail.desc	OK
+Time to Strike!	Chém!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Sử dụng các tấm ván và gậy để tạo ra một thanh kiếm	achievement.buildSword.desc	OK
+Monster Hunter	Thợ săn quái vật	achievement.killEnemy	OK
+Attack and destroy a monster	Tấn công và tiêu diệt một con quái vật	achievement.killEnemy.desc	OK
+Cow Tipper	Săn bò	achievement.killCow	OK
+Harvest some leather	Thu hoạch một chút da thuộc	achievement.killCow.desc	OK
+When Pigs Fly	Khi lợn biết bay	achievement.flyPig	OK
+Fly a pig off a cliff	Cưỡi lợn bay xuống một vách đá	achievement.flyPig.desc	OK
+Sniper Duel	Xạ thủ	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Giết một bộ xương bằng một mũi tên từ khoảng cách hơn 50 mét	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	KIM CƯƠNG!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Kiếm lấy kim cương bằng các công cụ sắt của bạn	achievement.diamonds.desc	OK
+We Need to Go Deeper	Chúng ta cần tiến sâu hơn	achievement.portal	OK
+Build a portal to the Nether	Xây một cánh cổng dẫn tới vùng Nether	achievement.portal.desc	OK
+Return to Sender	Trả lại cho người gửi	achievement.ghast	OK
+Destroy a Ghast with a fireball	Giết một con ma địa ngục bằng một quả cầu lửa	achievement.ghast.desc	OK
+Into Fire	Chữa cháy	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Tước đoạt cái que của một con quỷ lửa	achievement.blazeRod.desc	OK
+Local Brewery	Nhà máy ủ địa phương	achievement.potion	OK
+Brew a potion	Pha một lọ thuốc	achievement.potion.desc	OK
+The End?	Kết thúc ư?	achievement.theEnd	OK
+Locate the End	Tìm lấy vùng End	achievement.theEnd.desc	OK
+The End.	Kết thúc.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Hạ gục con rồng Ender	achievement.theEnd2.desc	OK
+Enchanter	Người phù phép	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Sử dụng một quyển sách, hắc diện thạch và kim cương để chế tạo một cái bàn phù phép	achievement.enchantments.desc	OK
+Overkill	Khát máu	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	Gây sát thương tám trái tim trong một lần đánh	achievement.overkill.desc	OK
+Librarian	Thủ thư	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Xây một vài kệ sách để cải thiện bàn phù phép của bạn	achievement.bookcase.desc	OK
+Mods and Texture Packs	Gói giao diện	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Copyright Mojang AB. Do not distribute!	© Mojang AB. Không phân phối!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Copyright Mojang AB. Do not distribute.	© Mojang AB. Không phân phối!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Delete world...	Xóa thế giới	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	Không thể kết nối đến máy chủ	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	Chế tạo	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	Màn hình chính	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	Lựa chọn vật phẩm	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	Giao diện mặc định của Minecraft	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	Đang lưu chunk	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	Đang mô phỏng thế giới một chút	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	Trở lại trò chơi	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	Lưu & trở về màn hình chính	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	Lưu & trở về màn hình chính	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	Menu trò chơi	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	Đang lưu thế giới..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	Đang phát	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	Phù phép	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	Hết bộ nhớ!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	Minecraft đã hết bộ nhớ.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	Nguyên nhân có thể là lỗi trò chơi hoặc máy ảo	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	Java không được cấp đủ	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	bộ nhớ. Nếu bạn chơi trên trình duyệt, hãy	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	tải game về và chơi ngoại tuyến.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	Vui lòng khởi động lại trò chơi.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	Xung đột lưu thế giới	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	Minecraft phát hiện xung đột trong dữ liệu lưu thế giới.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	Có thể hai bản sao trò chơi cùng truy cập	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	một thế giới.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	Để tránh hỏng thế giới, trò chơi hiện tại đã thoát.	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	Mua trò chơi để có thể	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	lưu thế giới trực tuyến.	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	Mua tại minecraft.net	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	Tấm biển	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	Xóa thế giới	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	Tin nhắn không hợp lệ	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	Chơi đơn	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	Chơi mạng	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	Thoát trò chơi	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	Nhập tên thế giới:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	Đang khởi tạo thế giới	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	Tạo thế giới mới...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	Lưu thế giới	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	Đang lưu thế giới..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	Đang nạp thế giới	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	Đang tải thế giới..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	Tạo thế giới mới	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	Kích thước: Bình thường	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	Kích thước: Nhỏ	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	Kích thước: Khổng lồ	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	Chủ đề: Bình thường	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	Chủ đề: Địa ngục	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	Chủ đề: Thiên đường	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	Chủ đề: Rừng	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	Hình dạng: Vuông	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	Hình dạng: Dài	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	Hình dạng: Sâu	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	Loại: Đảo	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	Loại: Nguyên bản	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	Khổng lồ	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	Đang đọc..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	Đã lưu trò chơi	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	Đang ghi..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	Đang chuẩn bị tạo thế giới...	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	Đang chuẩn bị thực thể..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	Lỗi máy khách	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	Trò chơi bị hỏng!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	Loại: Nội địa	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	Loại: Nổi	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	Loại: Phẳng	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	Lấp đất..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	Chiếu sáng..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	Đục khoét..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	Nâng địa hình..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	Xói mòn..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	Sinh trưởng..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	Trồng cây..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	Tưới nước..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	Nóng chảy..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	Sinh quái..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	Xây dựng..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	Lắp ráp..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	Hậu xử lý..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	Tính ánh sáng..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	Một người chơi!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	Tải tệp...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	Lưu tệp...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	Chọn khối	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- trống -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	Đang lấy danh sách thế giới..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	Đang chọn tệp..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	Không tải được thế giới	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	Đổi thế giới...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	Chơi thế giới hướng dẫn	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	Lưu	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	Đang kết nối đến máy chủ...	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	Lựa chọn thế giới	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	Đảo ngược chuột	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	Tầm nhìn	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	Lay động tầm nhìn	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	Hiệu ứng 3D	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	Giới hạn FPS	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	Tắt/Bật sương mù	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	Hiệu suất tối đa	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	Xa	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	Sang trọng	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	Nhỏ	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	Ngắn	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	Bình thường	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	Nhanh	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(hoặc đã đăng nhập từ nơi khác)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	Nơi lưu:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	Nơi tải:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	Đang tải chunk	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	© Mojang Specifications. Không phân phối!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
+Gasp!	Ôi!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Chơi thế giới demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Đặt lại thế giới demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	Ngày thứ nhất đang lên!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	Ngày thứ hai đang lên!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	Ngày thứ ba đang lên!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	Ngày thứ tư đang lên!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	Ngày thứ năm đang lên!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	Bản demo đã kết thúc (ngày 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	chỉ còn lại hai ngày nữa!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	Ngày cuối cùng đã đến, và bản demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	sắp hết hạn!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Hãy mua bản đầy đủ Minecraft để tiếp tục	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	chơi thế giới này!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Mua ngay!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Tiếp tục chơi!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Di chuyển bằng phím W, A, S, D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Quan sát xung quanh bằng chuột	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Nhấn E để mở túi đồ	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	Nhấn F1 để bật/tắt giao diện	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	Nhấn F2 để chụp màn hình	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	Để đào đá hoặc khoáng vật, bạn cần	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	chế tạo một cái cuốc. Muốn vậy, bạn phải	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	chế tạo một bàn chế tạo.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	Để chế tạo món đồ, hãy thử "vẽ" món đồ	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	trong ô chế tạo ở túi đồ hoặc trên	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	bàn chế tạo bằng đúng nguyên liệu.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Bàn chế tạo gồm bốn khối gỗ)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	tái bút: Chuột phải	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	để mở!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Tặng bạn ít đồ!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Tặng bạn ít đồ!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	tái bút: Chuột phải	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Rương lớn	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	Trong bản đầy đủ, bạn có thể:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Chơi hơn năm ngày	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Chơi nhiều người với bạn bè	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Tạo vỏ giao diện người chơi riêng	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Có nhiều bản lưu, mỗi thế giới mới	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  được tạo ngẫu nhiên và độc nhất.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Nhanh tay xây căn cứ tốt nhất có thể,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Bản demo kéo dài năm ngày trong game, tức	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	khoảng 1 giờ 40 phút ngoài đời.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Khi hết thời gian, bạn vẫn có thể	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	tiếp tục chơi thế giới này, giữ nguyên mọi thứ	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	bạn đã xây và toàn bộ đồ đạc.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	Khi mua game, bạn sẽ có thể	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	đi dạo và ngắm thế giới, nhưng bạn	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	sẽ không tương tác được với thế giới.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Bạn có thể khởi động lại demo bất cứ lúc nào từ	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	menu chính, nhưng chỉ có một thế giới	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	hoạt động tại một thời điểm, nên làm vậy sẽ đặt lại	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	tiến trình của bạn.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Đây là những gì người chơi khác đã tạo:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Đọc về Minecraft trên PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	Để biết thêm mẹo và tiết lộ:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Thời gian còn lại:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	sẽ mất vĩnh viễn!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	nhưng đang có đợt thử nghiệm dành cho khách được mời.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Thử nghiệm công khai (nhiều lỗi) sẽ diễn ra trong vài tuần nữa.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Nếu bạn nhận được mã mời, hãy nhập mã bên dưới:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	nhưng đang là đợt thử nghiệm sơ khai còn rất nhiều lỗi.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	Máy chủ gần như không bao giờ bật, nhưng nếu bạn muốn	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	thử kết nối, hãy nhập "%1$s" bên dưới:	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Không thể kết nối đến máy chủ	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Giới hạn FPS	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Hiển thị danh sách người chơi	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Nhấn 'E' để mở túi đồ của bạn	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Nhấn 'I' để mở túi đồ của bạn	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Chua cay Thuốc	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Chất phác Thuốc	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Vụng về Thuốc	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Nhạt Thuốc	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Cồng kềnh Thuốc	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Không khôn khéo Thuốc	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Có bơ Thuốc	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Duyên dáng Thuốc	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Trong suốt Thuốc	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Thân mật Thuốc	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Hăng hái Thuốc	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Vui vẻ Thuốc	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Khuếch tán Thuốc	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Thanh lịch Thuốc	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Sang trọng Thuốc	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Phẳng Thuốc	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Hôi Thuốc	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Kinh tởm Thuốc	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Khắc nghiệt Thuốc	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Giống sữa Thuốc	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Trần tục Thuốc	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Không mùi Thuốc	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Mạnh Thuốc	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Cấp bậc Thuốc	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Tinh chế Thuốc	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Mịn màng Thuốc	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Lấp lánh Thuốc	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Hôi thối Thuốc	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Ngọt ngào Thuốc	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Dày đặc Thuốc	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Mỏng Thuốc	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Nhàm chán Thuốc	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Mù quáng II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Mù quáng III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Mù quáng IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Buồn nôn II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Buồn nôn III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Buồn nôn IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Sức mạnh II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Sức mạnh III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Sức mạnh IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Sự mệt mỏi từ việc khai thác II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Sự mệt mỏi từ việc khai thác III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Sự mệt mỏi từ việc khai thác IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Vội vàng II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Vội vàng III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Vội vàng IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Kháng lửa II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Kháng lửa III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Kháng lửa IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Sát thương tức thời II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Sát thương tức thời III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Sát thương tức thời IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Hồi máu tức thời II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Hồi máu tức thời III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Hồi máu tức thời IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Đói II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Đói III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Đói IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Tàng hình II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Tàng hình III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Tàng hình IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Tăng khả năng nhảy II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Tăng khả năng nhảy III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Tăng khả năng nhảy IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Sự chậm rãi II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Sự chậm rãi III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Sự chậm rãi IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Tốc độ II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Tốc độ III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Tốc độ IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Nhìn trong bóng tối II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Nhìn trong bóng tối III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Nhìn trong bóng tối IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Độc II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Độc III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Độc IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Hồi phục máu II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Hồi phục máu III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Hồi phục máu IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Đề kháng II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Đề kháng III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Đề kháng IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Thở dưới nước II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Thở dưới nước III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Thở dưới nước IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Gây yếu II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Gây yếu III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Gây yếu IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Hộp tiếp tế Steve Co.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	Bạn cần Chìa khóa Hộp tiếp tế Steve Co. để	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	mở vật này. Bạn có thể nhận chìa khóa tại	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	cửa hàng Minecraft.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	Để sau	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	Đến cửa hàng	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK

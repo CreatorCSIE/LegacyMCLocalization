@@ -1,0 +1,926 @@
+en_value	target	src_keys	class
+English	Dansk	language.name	OK
+US	Danmark	language.region	OK
+en_US	dan_DK	language.code	OK
+Done	Færdig	gui.done;addServer.add	OK
+Cancel	Annuller	gui.cancel	OK
+Back to title screen	Tilbage til serverlisten	gui.toMenu	OK
+Up	Op	gui.up	OK
+Down	Ned	gui.down	OK
+Yes	Ja	gui.yes	OK
+No	Nej	gui.no	OK
+Texture Packs	Teksturpakker	menu.mods	OK
+Options...	Indstillinger...	menu.options	OK
+Quit Game	Afslut spil	menu.quit	OK
+Save and Quit to Title	Gem og gå til hovedmenuen	menu.returnToMenu	OK
+Disconnect	Afbryd	menu.disconnect	OK
+Back to Game	Tilbage til spillet	menu.returnToGame	OK
+Switching level	Skifter verden	menu.switchingLevel	OK
+Generating level	Genererer verden	menu.generatingLevel	OK
+Loading level	Indlæser verden	menu.loadingLevel	OK
+Building terrain	Opbygger terræn	menu.generatingTerrain	OK
+Simulating the world for a bit	Simulerer verden for et øjeblik	menu.simulating	OK
+Respawning	Genopstår	menu.respawning	OK
+Select World	Vælg verden	selectWorld.title	OK
+empty	tom	selectWorld.empty;selectServer.empty	OK
+World	Verden	selectWorld.world	OK
+Play Selected World	Spil den valgte verden	selectWorld.select	OK
+Create New World	Skab en ny verden	selectWorld.create	OK
+Play New Demo World	Spil ny demo-verden	selectWorld.createDemo	OK
+Delete	Slet	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Omdøb	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Er du sikker på, at du vil slette denne verden?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	vil være tabt for evigt! (Meget lang tid!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	Omdøb verden	selectWorld.renameTitle	OK
+Must be converted!	Skal konverteres!	selectWorld.conversion	OK
+World Name	Verdenens navn	selectWorld.enterName	OK
+Will be saved in:	Vil blive gemt i:	selectWorld.resultFolder	OK
+Seed for the World Generator	Seed til verdensgeneratoren	selectWorld.enterSeed	OK
+Leave blank for a random seed	Efterlad tomt for at få et tilfældigt seed	selectWorld.seedInfo	OK
+Survival Mode	Overlevelse	gameMode.survival	OK
+Creative Mode	Kreativ	gameMode.creative	OK
+Hardcore Mode!	Hardcore	gameMode.hardcore	OK
+Your game mode has been changed	Din spilletilstand er ændret	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	Spiltilstand	selectWorld.gameMode	OK
+Survival	Overlevelse	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Søg efter ressourcer, fremstil, opnå	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	niveauer, helbred og sult	selectWorld.gameMode.survival.line2	OK
+Creative	Kreativ	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Ubegrænsede ressourcer, fri flyvning og	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	ødelæg blokke øjeblikkeligt	selectWorld.gameMode.creative.line2	OK
+Same as survival mode, locked at hardest 	Samme som overlevelse, låst på den sværeste	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	sværhedsgrad, og kun ét liv	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Flere verdensindstillinger...	selectWorld.moreWorldOptions	OK
+Generate Structures:	Generer strukturer	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Landsbyer, skibsvrag osv.	selectWorld.mapFeatures.info	OK
+World Type:	Verdenstype	selectWorld.mapType	OK
+World is deleted upon death	Verdenen slettes ved dødsfald	selectWorld.hardcoreMode.info	OK
+Default	Standard	generator.default	OK
+Superflat	Helt flad	generator.flat	OK
+Select Server	Vælg server	selectServer.title	OK
+Join Server	Deltag i serveren	selectServer.select	OK
+Direct Connect	Direkte forbindelse	selectServer.direct	OK
+Edit	Rediger	selectServer.edit	OK
+Add server	Tilføj server	selectServer.add	OK
+Minecraft Server	Minecraft-server	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Er du sikker på, at du vil slette denne server?	selectServer.deleteQuestion	OK
+Refresh	Opdater	selectServer.refresh	OK
+Edit Server Info	Rediger serverinformation	addServer.title	OK
+Server Name	Servernavn	addServer.enterName	OK
+Server Address	Serveradresse	addServer.enterIp	OK
+Play Multiplayer	Spil multiplayer	multiplayer.title	OK
+Connect	Forbind	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Minecraft Multiplayer er i øjeblikket ikke færdig, men der	multiplayer.info1	OK
+is some buggy early testing going on.	er lige nu nogle tidlige fejltestninger.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Indtast IP'en til den server du vil forbindes til:	multiplayer.ipinfo	OK
+Downloading terrain	Indlæser terræn...	multiplayer.downloadingTerrain	OK
+Leave Bed	Forlad seng	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Denne demo vil vare fem spildage. Gør dit bedste!	demo.day.1	OK
+Day Two	Dag to	demo.day.2	OK
+Day Three	Dag tre	demo.day.3	OK
+Day Four	Dag fire	demo.day.4	OK
+This is your last day!	Dette er din sidste dag!	demo.day.5	OK
+Your time is almost up!	Din tid er næsten opbrugt!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Du har passeret din femte dag. Tryk F2 for at gemme et skærmbillede af din kreation.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	Demoens tid er udløbet. Køb spillet for at fortsætte eller start en ny verden!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Brug %1$s, %2$s, %3$s, %4$s og musen til at bevæge dig rundt	demo.help.movement	OK
+Jump by pressing %1$s	Tryk %1$s for at hoppe	demo.help.jump	OK
+Use %1$s to open your inventory	Brug %1$s til at åbne din taske	demo.help.inventory	OK
+Connecting to the server...	Forbinder til serveren...	connect.connecting	OK
+Logging in...	Logger ind...	connect.authorizing	OK
+Failed to connect to the server	Kunne ikke forbinde til serveren	connect.failed	OK
+Disconnected by Server	Forbindelse afbrudt af serveren	disconnect.disconnected	OK
+Connection Lost	Forbindelse tabt	disconnect.lost	OK
+Was kicked from the game	Blev smidt ud af spillet	disconnect.kicked	OK
+Timed out	Udløbet	disconnect.timeout	OK
+Connection closed	Forbindelse lukkede	disconnect.closed	OK
+Failed to login	Fejl ved login	disconnect.loginFailed	OK
+Failed to login: %s	Kunne ikke logge ind: %s	disconnect.loginFailedInfo	OK
+Quitting	Afslutter	disconnect.quitting	OK
+End of stream	Datastrøm sluttede	disconnect.endOfStream	OK
+Buffer overflow	Bufferoverløb	disconnect.overflow	OK
+OFF	FRA	options.off	OK
+ON	TIL	options.on	OK
+Options	Indstillinger	options.title	OK
+Controls...	Styring...	options.controls	OK
+Video Settings...	Videoindstillinger...	options.video	OK
+Language...	Sprog...	options.language	OK
+Language translations may not be 100% accurate	Sprogoversættelser er muligvis ikke 100%% nøjagtige.	options.languageWarning	OK
+Video Settings	Videoindstillinger	options.videoTitle	OK
+Music	Musik	options.music	OK
+Sound	Lyd	options.sound	OK
+Invert Mouse	Spejlvend mus	options.invertMouse	OK
+FOV	Synsfelt	options.fov	OK
+Brightness	Lysstyrke	options.gamma	OK
+Moody	Dunkel	options.gamma.min	OK
+Bright	Lys	options.gamma.max	OK
+Sensitivity	Følsomhed	options.sensitivity	OK
+*yawn*	*gab*	options.sensitivity.min	OK
+HYPERSPEED!!!	HYPERFART!!!	options.sensitivity.max	OK
+Render Distance	Synslængde	options.renderDistance	OK
+Tiny	Lille	options.renderDistance.tiny	OK
+Short	Kort	options.renderDistance.short	OK
+Far	Lang	options.renderDistance.far	OK
+View Bobbing	Vis gangbevægelse	options.viewBobbing	OK
+Smooth Lighting	Jævn belysning	options.ao	OK
+3D Anaglyph	3D-anaglyf	options.anaglyph	OK
+Performance	Højeste framerate	options.framerateLimit	OK
+Difficulty	Sværhedsgrad	options.difficulty	OK
+Peaceful	Fredelig	options.difficulty.peaceful	OK
+Easy	Let	options.difficulty.easy	OK
+Hard	Svær	options.difficulty.hard	OK
+Graphics	Grafik	options.graphics	OK
+Fancy	Flot	options.graphics.fancy	OK
+Fast	Hurtig	options.graphics.fast	OK
+GUI Scale	GUI-skalering	options.guiScale	OK
+Auto	Automatisk	options.guiScale.auto	OK
+Small	Lille	options.guiScale.small	OK
+Large	Stor	options.guiScale.large	OK
+Advanced OpenGL	Avanceret OpenGL	options.advancedOpengl	OK
+Clouds	Skyer	options.renderClouds	OK
+A 64 bit Java installation is recommended	En 64-bit Java-installation anbefales	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	til 'Lang' renderingsafstand (du har 32 bit)	options.farWarning2	OK
+Particles	Partikler	options.particles	OK
+All	Alle	options.particles.all	OK
+Decreased	Formindsket	options.particles.decreased	OK
+Max FPS	Maks. FPS	performance.max	OK
+Balanced	Balanceret	performance.balanced	OK
+Power saver	Strømbesparelse	performance.powersaver	OK
+Controls	Styring	controls.title	OK
+Forward	Gå fremad	key.forward	OK
+Left	Gå til venstre	key.left	OK
+Back	Gå baglæns	key.back	OK
+Right	Gå til højre	key.right	OK
+Jump	Hop	key.jump	OK
+Inventory	Åbn/luk taske	key.inventory	OK
+Drop	Drop markerede genstand	key.drop	OK
+Chat	Åben chat	key.chat	OK
+Toggle Fog	Tågeafstand	key.fog	OK
+Sneak	Snig	key.sneak	OK
+List Players	Spillerliste	key.playerlist	OK
+Attack	Angrib/ødelæg	key.attack	OK
+Use Item	Brug ting/placér blok	key.use	OK
+Pick Block	Vælg blok	key.pickItem	OK
+Button %1$s	Knap %1$s	key.mouseButton	OK
+Open texture pack folder	Åbn mappe til teksturpakke	texturePack.openFolder	OK
+Select Texture Pack	Vælg teksturpakke	texturePack.title	OK
+(Place texture pack files here)	(Placér filer fra teksturpakke her)	texturePack.folderInfo	OK
+Stone	Sten	tile.stone.name	OK
+Grass Block	Græsblok	tile.grass.name	OK
+Dirt	Jord	tile.dirt.name	OK
+Cobblestone	Brosten	tile.stonebrick.name	OK
+Wooden Planks	Træplanker	tile.wood.name	OK
+Sapling	Stikling	tile.sapling.name	OK
+Dead Bush	Død busk	tile.deadbush.name	OK
+Bedrock	Grundfjeld	tile.bedrock.name	OK
+Water	Vand	tile.water.name	OK
+Sandstone	Sandsten	tile.sandStone.name	OK
+Gravel	Grus	tile.gravel.name	OK
+Gold Ore	Guldmalm	tile.oreGold.name	OK
+Iron Ore	Jernmalm	tile.oreIron.name	OK
+Coal Ore	Kulmalm	tile.oreCoal.name	OK
+Wood	Træ	tile.log.name	OK
+Leaves	Blade	tile.leaves.name;item.leaves.name	OK
+Grass	Græs	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Busk	tile.tallgrass.shrub.name	OK
+Fern	Bregne	tile.tallgrass.fern.name	OK
+Sponge	Svamp	tile.sponge.name	OK
+Glass	Glas	tile.glass.name	OK
+Glass Pane	Glaspanel	tile.thinGlass.name	OK
+Wool	Uld	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	Blomst	tile.flower.name	OK
+Mushroom	Svamp	tile.mushroom.name	OK
+Block of Gold	Blok af guld	tile.blockGold.name	OK
+Block of Iron	Blok af jern	tile.blockIron.name	OK
+Stone Slab	Stenflise	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Sandstensflise	tile.stoneSlab.sand.name	OK
+Wooden Slab	Træplade	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Brostensflise	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Murstensflise	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Stenmurstensflise	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Mursten	tile.brick.name	OK
+Bookshelf	Bogreol	tile.bookshelf.name	OK
+Moss Stone	Mossten	tile.stoneMoss.name	OK
+Torch	Fakkel	tile.torch.name	OK
+Fire	Ild	tile.fire.name	OK
+Monster Spawner	Monster-spawner	tile.mobSpawner.name	OK
+Wooden Stairs	Egetræstrappe	tile.stairsWood.name	OK
+Chest	Kiste	tile.chest.name	OK
+Redstone Dust	Rødstenspulver	tile.redstoneDust.name	OK
+Diamond Ore	Diamantmalm	tile.oreDiamond.name	OK
+Block of Diamond	Blok af diamant	tile.blockDiamond.name	OK
+Crafting Table	Arbejdsbord	tile.workbench.name	OK
+Crops	Afgrøder	tile.crops.name	OK
+Farmland	Landbrugsjord	tile.farmland.name	OK
+Furnace	Ovn	tile.furnace.name	OK
+Sign	Skilt	tile.sign.name;item.sign.name	OK
+Wooden Door	Trædør	tile.doorWood.name;item.doorWood.name	OK
+Ladder	Stige	tile.ladder.name	OK
+Rail	Spor	tile.rail.name	OK
+Powered Rail	Strømspor	tile.goldenRail.name	OK
+Detector Rail	Detektorspor	tile.detectorRail.name	OK
+Stone Stairs	Stentrappe	tile.stairsStone.name	OK
+Lever	Håndtag	tile.lever.name	OK
+Pressure Plate	Trykplade	tile.pressurePlate.name	OK
+Iron Door	Jerndør	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Rødstensmalm	tile.oreRedstone.name	OK
+Redstone Torch	Rødstensfakkel	tile.notGate.name	OK
+Button	Knap	tile.button.name	OK
+Snow	Sne	tile.snow.name	OK
+Ice	Is	tile.ice.name	OK
+Cactus	Kaktus	tile.cactus.name	OK
+Clay	Ler	tile.clay.name;item.clay.name	OK
+Sugar cane	Sukkerrør	tile.reeds.name	OK
+Jukebox	Jukeboks	tile.jukebox.name	OK
+Fence	Egetræshegn	tile.fence.name	OK
+Fence Gate	Egetræshegnslåge	tile.fenceGate.name	OK
+Pumpkin	Græskar	tile.pumpkin.name	OK
+Jack 'o' Lantern	Græskar lanterne	tile.litpumpkin.name	OK
+Soul Sand	Sjælesand	tile.hellsand.name	OK
+Glowstone	Glødesten	tile.lightgem.name	OK
+Black Wool	Sort uld	tile.cloth.black.name	OK
+Red Wool	Rød uld	tile.cloth.red.name	OK
+Green Wool	Grøn uld	tile.cloth.green.name	OK
+Brown Wool	Brun uld	tile.cloth.brown.name	OK
+Blue Wool	Blå uld	tile.cloth.blue.name	OK
+Purple Wool	Lilla uld	tile.cloth.purple.name	OK
+Cyan Wool	Turkis uld	tile.cloth.cyan.name	OK
+Light Gray Wool	Lysegrå uld	tile.cloth.silver.name	OK
+Gray Wool	Grå uld	tile.cloth.gray.name	OK
+Pink Wool	Lyserød uld	tile.cloth.pink.name	OK
+Lime Wool	Limegrønt uld	tile.cloth.lime.name	OK
+Yellow Wool	Gul uld	tile.cloth.yellow.name	OK
+Light Blue Wool	Lyseblå uld	tile.cloth.lightBlue.name	OK
+Magenta Wool	Lyslilla uld	tile.cloth.magenta.name	OK
+Orange Wool	Orange uld	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Lapis Lazuli-malm	tile.oreLapis.name	OK
+Lapis Lazuli Block	Lapis Lazuli-blok	tile.blockLapis.name	OK
+Dispenser	Automat	tile.dispenser.name	OK
+Note Block	Nodeblok	tile.musicBlock.name	OK
+Cake	Kage	tile.cake.name;item.cake.name	OK
+Bed	Seng	tile.bed.name;item.bed.name	OK
+This bed is occupied	Denne seng er optaget	tile.bed.occupied	OK
+You can only sleep at night	Du kan kun sove om natten	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Du kan ikke hvile nu; der er monstre i nærheden	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Din egen seng var væk eller blokeret	tile.bed.notValid	OK
+Locked chest	Låst kiste	tile.lockedchest.name	OK
+Trapdoor	Lem	tile.trapdoor.name	OK
+Cobweb	Spindelvæv	tile.web.name	OK
+Stone Bricks	Stenmursten	tile.stonebricksmooth.name	OK
+Piston	Stempel	tile.pistonBase.name	OK
+Sticky Piston	Klistret stempel	tile.pistonStickyBase.name	OK
+Iron Bars	Jerntremmer	tile.fenceIron.name	OK
+Melon	Vandmelon	tile.melon.name;item.melon.name	OK
+Brick Stairs	Murstenstrappe	tile.stairsBrick.name	OK
+Stone Brick Stairs	Stenmurstenstrappe	tile.stairsStoneBrickSmooth.name	OK
+Vines	Lianer	tile.vine.name	OK
+Nether Brick	Nether-mursten	tile.netherBrick.name	OK
+Nether Brick Fence	Nether-murstenshegn	tile.netherFence.name	OK
+Nether Brick Stairs	Nether-murstenstrappe	tile.stairsNetherBrick.name	OK
+Nether Wart	Nether-vorte	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Gryde	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Fortryllelsesbord	tile.enchantmentTable.name	OK
+End Stone	End-sten	tile.whiteStone.name	OK
+Mycelium	Svampevæv	tile.mycel.name	OK
+Lily Pad	Åkande	tile.waterlily.name	OK
+Dragon Egg	Drageæg	tile.dragonEgg.name	OK
+Iron Shovel	Jernspade	item.shovelIron.name	OK
+Iron Pickaxe	Jernhakke	item.pickaxeIron.name	OK
+Iron Axe	Jernøkse	item.hatchetIron.name	OK
+Flint and Steel	Flint og stål	item.flintAndSteel.name	OK
+Apple	Æble	item.apple.name	OK
+Cookie	Småkage	item.cookie.name	OK
+Bow	Bue	item.bow.name	OK
+Arrow	Pil	item.arrow.name	OK
+Coal	Kul	item.coal.name	OK
+Charcoal	Trækul	item.charcoal.name	OK
+Diamond	Smaragd	item.emerald.name	OK
+Iron Ingot	Jernbarre	item.ingotIron.name	OK
+Gold Ingot	Guldbarre	item.ingotGold.name	OK
+Iron Sword	Jernsværd	item.swordIron.name	OK
+Wooden Sword	Træsværd	item.swordWood.name	OK
+Wooden Shovel	Træspade	item.shovelWood.name	OK
+Wooden Pickaxe	Træhakke	item.pickaxeWood.name	OK
+Wooden Axe	Træøkse	item.hatchetWood.name	OK
+Stone Sword	Stensværd	item.swordStone.name	OK
+Stone Shovel	Stenspade	item.shovelStone.name	OK
+Stone Pickaxe	Stenhakke	item.pickaxeStone.name	OK
+Stone Axe	Stenøkse	item.hatchetStone.name	OK
+Diamond Sword	Diamantsværd	item.swordDiamond.name	OK
+Diamond Shovel	Diamantspade	item.shovelDiamond.name	OK
+Diamond Pickaxe	Diamanthakke	item.pickaxeDiamond.name	OK
+Diamond Axe	Diamantøkse	item.hatchetDiamond.name	OK
+Stick	Pind	item.stick.name	OK
+Bowl	Skål	item.bowl.name	OK
+Mushroom Stew	Svampestuvning	item.mushroomStew.name	OK
+Golden Sword	Guldsværd	item.swordGold.name	OK
+Golden Shovel	Guldspade	item.shovelGold.name	OK
+Golden Pickaxe	Guldhakke	item.pickaxeGold.name	OK
+Golden Axe	Guldøkse	item.hatchetGold.name	OK
+String	Tråd	item.string.name	OK
+Feather	Fjer	item.feather.name	OK
+Gunpowder	Krudt	item.sulphur.name	OK
+Wooden Hoe	Trælugejern	item.hoeWood.name	OK
+Stone Hoe	Stenlugejern	item.hoeStone.name	OK
+Iron Hoe	Jernlugejern	item.hoeIron.name	OK
+Diamond Hoe	Diamantlugejern	item.hoeDiamond.name	OK
+Golden Hoe	Guldlugejern	item.hoeGold.name	OK
+Seeds	Frø	item.seeds.name	OK
+Pumpkin Seeds	Græskarfrø	item.seeds_pumpkin.name	OK
+Melon Seeds	Vandmelonsfrø	item.seeds_melon.name	OK
+Wheat	Hvede	item.wheat.name	OK
+Bread	Brød	item.bread.name	OK
+Leather Cap	Læderhat	item.helmetCloth.name	OK
+Leather Tunic	Lædertunika	item.chestplateCloth.name	OK
+Leather Pants	Læderbukser	item.leggingsCloth.name	OK
+Leather Boots	Læderstøvler	item.bootsCloth.name	OK
+Chain Helmet	Brynjehjelm	item.helmetChain.name	OK
+Chain Chestplate	Brynje	item.chestplateChain.name	OK
+Chain Leggings	Brynjebukser	item.leggingsChain.name	OK
+Chain Boots	Brynjestøvler	item.bootsChain.name	OK
+Iron Helmet	Jernhjelm	item.helmetIron.name	OK
+Iron Chestplate	Jernbrystplade	item.chestplateIron.name	OK
+Iron Leggings	Jernbukser	item.leggingsIron.name	OK
+Iron Boots	Jernstøvler	item.bootsIron.name	OK
+Diamond Helmet	Diamanthjelm	item.helmetDiamond.name	OK
+Diamond Chestplate	Diamantbrystplade	item.chestplateDiamond.name	OK
+Diamond Leggings	Diamantbukser	item.leggingsDiamond.name	OK
+Diamond Boots	Diamantstøvler	item.bootsDiamond.name	OK
+Golden Helmet	Guldhjelm	item.helmetGold.name	OK
+Golden Chestplate	Guldbrystplade	item.chestplateGold.name	OK
+Golden Leggings	Guldbukser	item.leggingsGold.name	OK
+Golden boots	Guldstøvler	item.bootsGold.name	OK
+Raw Porkchop	Rå svinekotelet	item.porkchopRaw.name	OK
+Cooked Porkchop	Stegt svinekotelet	item.porkchopCooked.name	OK
+Raw Chicken	Rå kylling	item.chickenRaw.name	OK
+Cooked Chicken	Stegt kylling	item.chickenCooked.name	OK
+Raw Beef	Rå bøf	item.beefRaw.name	OK
+Steak	Bøf	item.beefCooked.name	OK
+Painting	Maleri	item.painting.name;entity.Painting.name	OK
+Golden Apple	Gyldent æble	item.appleGold.name	OK
+Bucket	Spand	item.bucket.name	OK
+Water Bucket	Vandspand	item.bucketWater.name	OK
+Lava bucket	Lavaspand	item.bucketLava.name	OK
+Minecart	Minevogn	item.minecart.name;entity.Minecart.name	OK
+Saddle	Sadel	item.saddle.name	OK
+Redstone	Rødsten	item.redstone.name	OK
+Snowball	Snebold	item.snowball.name;entity.Snowball.name	OK
+Boat	Båd	item.boat.name;entity.Boat.name	OK
+Leather	Læder	item.leather.name	OK
+Milk	Mælk	item.milk.name	OK
+Brick	Mursten	item.brick.name	OK
+Sugar Canes	Sukkerrør	item.reeds.name	OK
+Paper	Papir	item.paper.name	OK
+Book	Bog	item.book.name	OK
+Slimeball	Slimbold	item.slimeball.name	OK
+Minecart with Chest	Minevogn med kiste	item.minecartChest.name	OK
+Minecart with Furnace	Minevogn med ovn	item.minecartFurnace.name	OK
+Egg	Æg	item.egg.name	OK
+Compass	Kompas	item.compass.name	OK
+Fishing Rod	Fiskestang	item.fishingRod.name	OK
+Clock	Ur	item.clock.name	OK
+Glowstone Dust	Glødestenspulver	item.yellowDust.name	OK
+Raw Fish	Rå fisk	item.fishRaw.name	OK
+Cooked Fish	Stegt fisk	item.fishCooked.name	OK
+Music Disc	Musikplade	item.record.name	OK
+Bone	Knogle	item.bone.name	OK
+Ink Sac	Blækpose	item.dyePowder.black.name	OK
+Rose Red	Rosenrød	item.dyePowder.red.name	OK
+Cactus Green	Kaktusgrøn	item.dyePowder.green.name	OK
+Cocoa Beans	Kakaobønner	item.dyePowder.brown.name	OK
+Purple Dye	Lilla farvestof	item.dyePowder.purple.name	OK
+Cyan Dye	Turkis farvestof	item.dyePowder.cyan.name	OK
+Light Gray Dye	Lysegråt farvestof	item.dyePowder.silver.name	OK
+Gray Dye	Gråt farvestof	item.dyePowder.gray.name	OK
+Pink Dye	Lyserødt farvestof	item.dyePowder.pink.name	OK
+Lime Dye	Limegrønt farvestof	item.dyePowder.lime.name	OK
+Dandelion Yellow	Mælkebøttegul	item.dyePowder.yellow.name	OK
+Light Blue Dye	Lyseblåt farvestof	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Lyslilla farvestof	item.dyePowder.magenta.name	OK
+Orange Dye	Orange farvestof	item.dyePowder.orange.name	OK
+Bone Meal	Benmel	item.dyePowder.white.name	OK
+Sugar	Sukker	item.sugar.name	OK
+Redstone Repeater	Rødstens-gentager	item.diode.name	OK
+Map	Kort	item.map.name	OK
+Shears	Saks	item.shears.name	OK
+Rotten Flesh	Råddent kød	item.rottenFlesh.name	OK
+Ender Pearl	Ender-perle	item.enderPearl.name	OK
+Blaze Rod	Blaze-stav	item.blazeRod.name	OK
+Ghast Tear	Ghast-tåre	item.ghastTear.name	OK
+Potion	Eliksir	item.potion.name	OK
+Water Bottle	Vandflaske	item.emptyPotion.name	OK
+Gold Nugget	Guldklump	item.goldNugget.name	OK
+Glass Bottle	Glasflaske	item.glassBottle.name	OK
+Spider Eye	Edderkoppeøje	item.spiderEye.name	OK
+Fermented Spider Eye	Fermenteret edderkoppeøje	item.fermentedSpiderEye.name	OK
+Blaze Powder	Blaze-pulver	item.blazePowder.name	OK
+Magma Cream	Magmacreme	item.magmaCream.name	OK
+Brewing Stand	Bryggestand	item.brewingStand.name	OK
+Eye of Ender	Ender-øje	item.eyeOfEnder.name	OK
+Glistering Melon	Glitrende vandmelon	item.speckledMelon.name	OK
+Item	Genstand	entity.Item.name	OK
+Experience Orb	Erfaringskugle	entity.XPOrb.name	OK
+arrow	Pil	entity.Arrow.name	OK
+Mob	Væsen	entity.Mob.name	OK
+Skeleton	Skelet	entity.Skeleton.name	OK
+Spider	Edderkop	entity.Spider.name	OK
+Giant	Kæmpe	entity.Giant.name	OK
+Slime	Slimklump	entity.Slime.name	OK
+Pig Zombie	Zombie Mutantgris	entity.PigZombie.name	OK
+Silverfish	Sølvfisk	entity.Silverfish.name	OK
+Cave Spider	Huleedderkop	entity.CaveSpider.name	OK
+Magma Cube	Magmakube	entity.LavaSlime.name	OK
+Mooshroom	Muhsvamp	entity.MushroomCow.name	OK
+Villager	Landsbyboer	entity.Villager.name	OK
+Ender Dragon	Ender-drage	entity.EnderDragon.name	OK
+Pig	Gris	entity.Pig.name	OK
+Sheep	Får	entity.Sheep.name	OK
+Cow	Ko	entity.Cow.name	OK
+Chicken	Kylling	entity.Chicken.name	OK
+Squid	Blæksprutte	entity.Squid.name	OK
+Wolf	Ulv	entity.Wolf.name	OK
+Block of TNT	TNT-blok	entity.PrimedTnt.name	OK
+Falling Block	Faldende blok	entity.FallingSand.name	OK
+unknown	ukendt	entity.generic.name	OK
+%1$s went up in flames	%1$s gik op i flammer	death.inFire	OK
+%1$s burned to death	%1$s brændte ihjel	death.onFire	OK
+%1$s tried to swim in lava	%1$s forsøgte at svømme i lava	death.lava	OK
+%1$s suffocated in a wall	%1$s blev kvalt i en mur	death.inWall	OK
+%1$s drowned	%1$s druknede	death.drown	OK
+%1$s starved to death	%1$s sultede ihjel	death.starve	OK
+%1$s was pricked to death	%1$s blev stukket ihjel	death.cactus	OK
+%1$s hit the ground too hard	%1$s ramte jorden for hårdt	death.fall	OK
+%1$s fell out of the world	%1$s faldt ud af verdenen	death.outOfWorld	OK
+%1$s died	%1$s omkom	death.generic	OK
+%1$s blew up	%1$s sprang i luften	death.explosion	OK
+%1$s was killed by magic	%1$s blev dræbt med magi	death.magic	OK
+%1$s was slain by %2$s	%1$s blev dræbt af %2$s	death.mob;death.player	OK
+%1$s was shot by %2$s	%1$s blev skudt af %2$s	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s blev skudt ned med ildkugler af %2$s	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s blev banket ihjel af %2$s	death.thrown	OK
+%1$s was killed by %2$s	%1$s blev dræbt af %2$s	death.indirectMagic	OK
+Respawn	Genopstå	deathScreen.respawn	OK
+Delete world	Slet verden	deathScreen.deleteWorld	OK
+Title screen	Hovedmenu	deathScreen.titleScreen	OK
+You cannot respawn in hardcore mode!	Du kan ikke respawne i hardcore-tilstand!	deathScreen.hardcoreInfo	OK
+You died!	Du døde!	deathScreen.title	OK
+No Effects	Ingen effekter	potion.empty	OK
+Speed	Fart	potion.moveSpeed	OK
+Slowness	Langsomhed	potion.moveSlowdown	OK
+Haste	Hast	potion.digSpeed	OK
+Mining Fatigue	Minetræthed	potion.digSlowDown	OK
+Strength	Styrke	potion.damageBoost	OK
+Weakness	Svaghed	potion.weakness	OK
+Instant Health	Øjeblikkeligt helbred	potion.heal	OK
+Instant Damage	Øjeblikkelig skade	potion.harm	OK
+Jump Boost	Hoppeboost	potion.jump	OK
+Nausea	Kvalme	potion.confusion	OK
+Regeneration	Regenerering	potion.regeneration	OK
+Resistance	Modstand	potion.resistance	OK
+Fire Resistance	Ildmodstand	potion.fireResistance	OK
+Water Breathing	Vandvejrtrækning	potion.waterBreathing	OK
+Invisibility	Usynlighed	potion.invisibility	OK
+Blindness	Blindhed	potion.blindness	OK
+Night Vision	Nattesyn	potion.nightVision	OK
+Hunger	Sult	potion.hunger	OK
+Poison	Gift	potion.poison	OK
+Potion of Swiftness	Hurtighedseliksir	potion.moveSpeed.postfix	OK
+Potion of Slowness	Langsomhedseliksir	potion.moveSlowdown.postfix	OK
+Potion of Haste	Hasthedseliksir	potion.digSpeed.postfix	OK
+Potion of Dullness	Sløvhedseliksir	potion.digSlowDown.postfix	OK
+Potion of Strength	Styrkeeliksir	potion.damageBoost.postfix	OK
+Potion of Weakness	Svaghedseliksir	potion.weakness.postfix	OK
+Potion of Healing	Helbredelseseliksir	potion.heal.postfix	OK
+Potion of Harming	Skadeseliksir	potion.harm.postfix	OK
+Potion of Leaping	Springeliksir	potion.jump.postfix	OK
+Potion of Nausea	Kvalmeeliksir	potion.confusion.postfix	OK
+Potion of Regeneration	Regenereringseliksir	potion.regeneration.postfix	OK
+Potion of Resistance	Resistenseliksir	potion.resistance.postfix	OK
+Potion of Fire Resistance	Ildbeskyttelseseliksir	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Vandrespirationseliksir	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Usynlighedseliksir	potion.invisibility.postfix	OK
+Potion of Blindness	Blindhedseliksir	potion.blindness.postfix	OK
+Potion of Night Vision	Nattesynseliksir	potion.nightVision.postfix	OK
+Potion of Hunger	Sulteliksir	potion.hunger.postfix	OK
+Potion of Poison	Gifteliksir	potion.poison.postfix	OK
+Splash	Plask	potion.prefix.grenade	OK
+Mundane	Banal	potion.prefix.mundane	OK
+Uninteresting	Uinteressant	potion.prefix.uninteresting	OK
+Bland	Kedelig	potion.prefix.bland	OK
+Clear	Klar	potion.prefix.clear	OK
+Milky	Mælket	potion.prefix.milky	OK
+Diffuse	Diffus	potion.prefix.diffuse	OK
+Artless	Kunstløs	potion.prefix.artless	OK
+Thin	Tynd	potion.prefix.thin	OK
+Awkward	Akavet	potion.prefix.awkward	OK
+Flat	Flad	potion.prefix.flat	OK
+Bulky	Pladskrævende	potion.prefix.bulky	OK
+Bungling	Klodset	potion.prefix.bungling	OK
+Buttered	Smørret	potion.prefix.buttered	OK
+Smooth	Jævn	potion.prefix.smooth	OK
+Suave	Glat	potion.prefix.suave	OK
+Debonair	Rar	potion.prefix.debonair	OK
+Thick	Tyk	potion.prefix.thick	OK
+Charming	Charmerende	potion.prefix.charming	OK
+Dashing	Flot	potion.prefix.dashing	OK
+Refined	Raffineret	potion.prefix.refined	OK
+Cordial	Hjertelig	potion.prefix.cordial	OK
+Sparkling	Mousserende	potion.prefix.sparkling	OK
+Foul	Fæl	potion.prefix.foul	OK
+Odorless	Lugtfri	potion.prefix.odorless	OK
+Rank	Rancering	potion.prefix.rank	OK
+Harsh	Harsk	potion.prefix.harsh	OK
+Acrid	Stikkende	potion.prefix.acrid	OK
+Gross	Klam	potion.prefix.gross	OK
+Stinky	Stinkende	potion.prefix.stinky	OK
+Sharpness	Skarphed	enchantment.damage.all	OK
+Smite	Fordriv	enchantment.damage.undead	OK
+Bane of Arthropods	Leddyrenes banemand	enchantment.damage.arthropods	OK
+Knockback	Tilbageslag	enchantment.knockback	OK
+Fire Aspect	Ildaspekt	enchantment.fire	OK
+Protection	Beskyttelse	enchantment.protect.all	OK
+Fire Protection	Ildbeskyttelse	enchantment.protect.fire	OK
+Feather Falling	Fjerfald	enchantment.protect.fall	OK
+Blast Protection	Eksplosionsbeskyttelse	enchantment.protect.explosion	OK
+Projectile Protection	Projektilbeskyttelse	enchantment.protect.projectile	OK
+Aqua Affinity	Vandtilpasset	enchantment.waterWorker	OK
+Efficiency	Effektivitet	enchantment.digging	OK
+Silk Touch	Silkeberøring	enchantment.untouching	OK
+Unbreaking	Uødelæggelig	enchantment.durability	OK
+Looting	Plyndring	enchantment.lootBonus	OK
+Fortune	Held	enchantment.lootBonusDigger	OK
+Power	Kraft	enchantment.arrowDamage	OK
+Flame	Flamme	enchantment.arrowFire	OK
+Punch	Slag	enchantment.arrowKnockback	OK
+Infinity	Uendelig	enchantment.arrowInfinite	OK
+Achievements	Bedrifter	gui.achievements	OK
+Statistics	Statistikker	gui.stats	OK
+General	Generelt	stat.generalButton	OK
+Blocks	Blokke	stat.blocksButton	OK
+Items	Genstande	stat.itemsButton	OK
+Times Used	Gange brugt	stat.used	OK
+Times Mined	Gange minet	stat.mined	OK
+Times Depleted	Gange opbrugt	stat.depleted	OK
+Times Crafted	Gange fremstillet	stat.crafted	OK
+Times played	Gange spillet	stat.startGame	OK
+Worlds played	Verdener skabt	stat.createWorld	OK
+Saves loaded	Gemte spil åbnet	stat.loadWorld	OK
+Multiplayer joins	Multiplayer-deltagelser	stat.joinMultiplayer	OK
+Games quit	Spil afsluttet	stat.leaveGame	OK
+Minutes Played	Minutter spillet	stat.playOneMinute	OK
+Distance Walked	Afstand gået	stat.walkOneCm	OK
+Distance Fallen	Afstand faldet	stat.fallOneCm	OK
+Distance Swum	Afstand svømmet	stat.swimOneCm	OK
+Distance Flown	Afstand fløjet	stat.flyOneCm	OK
+Distance Climbed	Afstand klatret	stat.climbOneCm	OK
+Distance Dove	Afstand dykket	stat.diveOneCm	OK
+Distance by Minecart	Afstand i minevogn	stat.minecartOneCm	OK
+Distance by Boat	Afstand i båd	stat.boatOneCm	OK
+Distance by Pig	Afstand på gris	stat.pigOneCm	OK
+Jumps	Hop	stat.jump	OK
+Items Dropped	Genstande smidt	stat.drop	OK
+Damage Dealt	Skade givet	stat.damageDealt	OK
+Damage Taken	Skade taget	stat.damageTaken	OK
+Number of Deaths	Antal dødsfald	stat.deaths	OK
+Mob Kills	Væsen-drab	stat.mobKills	OK
+Player Kills	Spillerdrab	stat.playerKills	OK
+Fish Caught	Fisk fanget	stat.fishCaught	OK
+%1$s Mined	%1$s minet	stat.mineBlock	OK
+%1$s Crafted	%1$s fremstillet	stat.craftItem	OK
+%1$s Used	%1$s brugt	stat.useItem	OK
+%1$s Depleted	%1$s opbrugt	stat.breakItem	OK
+Achievement get!	Bedrift opnået!	achievement.get	OK
+Taken!	Taget!	achievement.taken	OK
+Requires '%1$s'	Kræver '%1$s'	achievement.requires	OK
+Taking Inventory	Åbn taske	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Tryk '%1$s' for at åbne din taske	achievement.openInventory.desc	OK
+Getting Wood	At skaffe træ	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Angrib et træ indtil der falder brænde ud	achievement.mineWood.desc	OK
+Benchmarking	Arbejdsnarkoman	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Fremstil et arbejdsbord ud af fire planker	achievement.buildWorkBench.desc	OK
+Time to Mine!	Tid til at mine!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Brug planker og pinde til at lave en hakke	achievement.buildPickaxe.desc	OK
+Hot Topic	Hedt emne	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Konstruer en smelteovn ud af otte brostensblokke	achievement.buildFurnace.desc	OK
+Acquire Hardware	Anskaf udstyr	achievement.acquireIron	OK
+Smelt an iron ingot	Smelt et stykke jern	achievement.acquireIron.desc	OK
+Time to Farm!	Tid til at dyrke!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Brug planker og pinde til at lave et lugejern	achievement.buildHoe.desc	OK
+Bake Bread	Bag Brød	achievement.makeBread	OK
+Turn wheat into bread	Lav hvede om til brød	achievement.makeBread.desc	OK
+The Lie	Løgnen	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Hvede, sukker, mælk og æg!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Få en opgradering	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Lav en bedre hakke	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Lækker Fisk	achievement.cookFish	OK
+Catch and cook fish!	Fang og steg fisk!	achievement.cookFish.desc	OK
+On A Rail	På sporet	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Rejs med minevogn mindst 1 km fra, hvor du startede	achievement.onARail.desc	OK
+Time to Strike!	Tid til at slå til!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Brug planker og pinde til at lave et sværd	achievement.buildSword.desc	OK
+Monster Hunter	Monsterjæger	achievement.killEnemy	OK
+Attack and destroy a monster	Angrib og besejr et monster	achievement.killEnemy.desc	OK
+Cow Tipper	Kovælter	achievement.killCow	OK
+Harvest some leather	Skaf noget læder	achievement.killCow.desc	OK
+When Pigs Fly	Når grise kan flyve	achievement.flyPig	OK
+Fly a pig off a cliff	Flyv en gris ud over en skrænt	achievement.flyPig.desc	OK
+Sniper Duel	Snigskytteduel	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Dræb et skelet med en pil fra mindst 50 meters afstand	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	DIAMANTER!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Skaf diamanter med dit jernværktøj	achievement.diamonds.desc	OK
+We Need to Go Deeper	Vi skal længere ind	achievement.portal	OK
+Build a portal to the Nether	Byg en portal til Nether	achievement.portal.desc	OK
+Return to Sender	Returner til afsender	achievement.ghast	OK
+Destroy a Ghast with a fireball	Besejr en Ghast med en ildkugle	achievement.ghast.desc	OK
+Into Fire	Ind i ilden	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Hjælp en Blaze af med sin stav	achievement.blazeRod.desc	OK
+Local Brewery	Lokalt bryggeri	achievement.potion	OK
+Brew a potion	Bryg en eliksir	achievement.potion.desc	OK
+The End?	Enden?	achievement.theEnd	OK
+Locate the End	Find end	achievement.theEnd.desc	OK
+The End.	Enden.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Besejr Ender-dragen	achievement.theEnd2.desc	OK
+Enchanter	Fortryller	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Brug en bog, obsidian og diamanter til at konstruere et fortryllelsesbord	achievement.enchantments.desc	OK
+Deal eight hearts of damage in a single hit	Uddel ni hjerters skade i et enkelt slag	achievement.overkill.desc	OK
+Librarian	Bibliotekar	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Byg nogle bogreoler for at forbedre dit fortryllelsesbord	achievement.bookcase.desc	OK
+Mods and Texture Packs	Teksturpakker	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Copyright Mojang AB. Do not distribute!	Ophavsret Mojang AB. Må ikke distribueres!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Copyright Mojang AB. Do not distribute.	Ophavsret Mojang AB. Må ikke distribueres!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Delete world...	Slet verden	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	Kunne ikke forbinde til serveren	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	Fremstilling	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	Hovedmenu	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	Genstandsudvalg	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	Minecrafts standardudseende	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	Gemmer chunks	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	Simulerer verden for et øjeblik	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	Tilbage til spillet	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	Gem og gå til hovedmenuen	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	Gem og gå til hovedmenuen	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	Spilmenu	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	Gemmer verden..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	Afspiller nu	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	Fortryl	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	Ikke mere hukommelse!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	Minecraft er løbet tør for hukommelse.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	Det kan skyldes en fejl i spillet, eller at	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	Java Virtual Machine ikke har fået tildelt	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	nok hukommelse. Hvis du spiller i en browser,	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	så download spillet og spil det offline.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	Genstart spillet.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	Konflikt i verdensgemmelse	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	Minecraft opdagede en konflikt i verdensdata.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	Det kan skyldes to kopier af spillet, der	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	tilgår den samme verden.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	For at undgå at verden bliver beskadiget, er spillet lukket.	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	Køb spillet for at kunne	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	gemme dine verdener online.	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	Køb på minecraft.net	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	Skilt	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	Slet verden	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	Ugyldig besked	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	Singleplayer	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	Multiplayer	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	Afslut spil	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	Indtast verdensnavn:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	Genererer verden	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	Generer ny verden...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	Gem verden	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	Gemmer verden..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	Indlæser verden	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	Indlæser verden..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	Skab en ny verden	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	Størrelse: Normal	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	Størrelse: Lille	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	Størrelse: Kæmpe	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	Tema: Normal	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	Tema: Helved	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	Tema: Paradis	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	Tema: Skove	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	Form: Firkantet	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	Form: Lang	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	Form: Dyb	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	Type: Ø	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	Type: Original	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	Kæmpe	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	Læser..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	Gemte spillet	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	Skriver..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	Forbereder verdensskabelse...	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	Forbereder væsner..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	Klientfejl	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	Spillet gik i stykker!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	Type: Indlands	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	Type: Flydende	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	Type: Fladt	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	Påfør jord..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	Belysning..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	Udhugning..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	Hævelse..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	Erosion..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	Vækst..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	Plantning..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	Vanding..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	Smeltning..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	Skab væsner..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	Byggeri..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	Samling..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	Efterbehandling..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	Beregn lys..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	Enspiller!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	Indlæs fil...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	Gem fil...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	Vælg blok	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- tom -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	Henter verdensliste..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	Vælger fil..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	Kunne ikke indlæse verdener	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	Skift verden...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	Spil vejledningsverden	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	Gem	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	Forbinder til serveren...	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	Vælg verden	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	Spejlvend mus	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	Synslængde	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	Vis gangbevægelse	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	3D-Anaglyf	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	Begræns billedhastighed	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	Tågeafstand	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	Maks. FPS	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	Lang	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	Flot	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	Lille	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	Kort	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	Normal	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	Hurtig	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(eller logget ind fra et andet sted)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	Gemmested:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	Indlæsningssted:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	Indlæser chunks	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	Ophavsret Mojang Specifications. Må ikke distribueres!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
+Gasp!	Sådan!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Spil demoverden	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Nulstil demoverden	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	Første dag bryder frem!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	Anden dag bryder frem!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	Tredje dag bryder frem!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	Fjerde dag bryder frem!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	Femte dag bryder frem!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	Demoen er slut (dag 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	der er kun to dage tilbage!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	Den sidste dag er brudt frem, og demoen	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	udløber snart!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Køb den fulde version af Minecraft for at	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	fortsætte med at spille i denne verden!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Køb nu!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Spil videre!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Bevæg dig med W, A, S, D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Se dig omkring med musen	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Åbn opbevaringen med E	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	Tryk F1 for at skifte grænsefladen	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	Tryk F2 for et skærmbillede	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	For at grave sten eller malm skal du	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	fremstille en hakke. For at gøre det skal du	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	fremstille et arbejdsbord.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	For at fremstille noget, prøv at "tegne" genstanden	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	i fremstillingsområdet i din opbevaring eller på	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	et arbejdsbord med de rigtige materialer.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Et arbejdsbord er fire træblokke)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	ps. Højreklik	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	for at åbne!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Her er lidt ting!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Her er lidt ting!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	ps. Højreklik	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Stor kiste	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	I den fulde version af spillet kan du:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Spille i mere end fem dage	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Spille multiplayer med dine venner	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Lav din egen spillertekstur	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Have flere gemte spil, og hver ny verden	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  er tilfældigt genereret og unik.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Skynd dig derfor og byg den bedste base, du kan,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Denne demo varer fem spilledage, eller	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	ca. 1 time og 40 minutters rigtig tid.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Når tiden er gået, kan du stadig	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	fortsætte med at spille i denne verden med alt,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	du har bygget, og alle dine ting.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	Når du køber spillet, kan du	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	gå rundt og se verden, men du	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	kan ikke interagere med verden.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Du kan genstarte demoen når som helst fra	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	hovedmenuen, men du kan kun have én verden	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	aktiv ad gangen, så det nulstiller	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	dine fremskridt.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Se hvad andre spillere har lavet:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Læs om Minecraft på PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	For flere tips og spoilers:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Resterende tid:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	vil gå tabt for altid!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	men der er en test kun for inviterede i gang.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Offentlig (og fejlbehæftet) test kommer om et par uger.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Hvis du har fået en invitationskode, så indtast den nedenunder:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	men der er en meget fejlbehæftet tidlig test i gang.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	Serveren kører næsten aldrig, men hvis du vil	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	prøve at forbinde, så indtast "%1$s" nedenunder:	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Kunne ikke forbinde til serveren	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Begræns billedhastighed	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Spillerliste	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Tryk 'E' for at åbne din taske	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Tryk 'I' for at åbne din taske	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Stikkende Eliksir	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Kunstløs Eliksir	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Akavet Eliksir	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Kedelig Eliksir	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Pladskrævende Eliksir	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Klodset Eliksir	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Smørret Eliksir	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Charmerende Eliksir	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Klar Eliksir	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Hjertelig Eliksir	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Flot Eliksir	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Rar Eliksir	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Diffus Eliksir	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Elegant Eliksir	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Fancy Eliksir	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Flad Eliksir	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Fæl Eliksir	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Klam Eliksir	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Harsk Eliksir	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Mælket Eliksir	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Banal Eliksir	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Lugtfri Eliksir	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Potent Eliksir	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Rancering Eliksir	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Raffineret Eliksir	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Jævn Eliksir	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Mousserende Eliksir	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Stinkende Eliksir	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Glat Eliksir	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Tyk Eliksir	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Tynd Eliksir	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Uinteressant Eliksir	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Blindhed II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Blindhed III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Blindhed IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Kvalme II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Kvalme III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Kvalme IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Styrke II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Styrke III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Styrke IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Minetræthed II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Minetræthed III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Minetræthed IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Hast II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Hast III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Hast IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Ildmodstand II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Ildmodstand III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Ildmodstand IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Øjeblikkelig skade II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Øjeblikkelig skade III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Øjeblikkelig skade IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Øjeblikkeligt helbred II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Øjeblikkeligt helbred III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Øjeblikkeligt helbred IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Sult II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Sult III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Sult IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Usynlighed II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Usynlighed III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Usynlighed IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Hoppeboost II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Hoppeboost III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Hoppeboost IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Langsomhed II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Langsomhed III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Langsomhed IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Fart II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Fart III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Fart IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Nattesyn II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Nattesyn III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Nattesyn IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Gift II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Gift III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Gift IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Regenerering II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Regenerering III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Regenerering IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Modstand II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Modstand III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Modstand IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Vandvejrtrækning II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Vandvejrtrækning III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Vandvejrtrækning IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Svaghed II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Svaghed III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Svaghed IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Steve Co.-forsyningeskiste	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	Du skal bruge en nøgle til en Steve Co.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	forsyningeskiste for at åbne dette. Få en i	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	Minecraft-butikken.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	Ikke nu	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	Gå til butik	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK

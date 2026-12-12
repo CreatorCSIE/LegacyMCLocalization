@@ -1,3 +1,17 @@
+# 🎉 LegacyMCLocalization v0.2.3 发布！
+
+> **三批十面入包（案卷㉜）**：新增 **it_IT / pl_PL / nl_NL / tr_TR / vi_VN / cs_CZ / sv_SE / da_DK / uk_UA / el_GR** 十语词典面（键桥派生+全梯回退+硬编码轨十列人工补齐），内置面 **11→21**；`lang=<代码>` 直取，entries 925~964（class=OK 口径）。
+>
+> **zh_TW 旧债清账**：硬编码轨 63 行回补，TW 面 890→**953** 对齐 zh_CN 基准。
+>
+> **Unicode 腿新裁决（用户定案 2026-12-12）**：强制 unifont 腿**仅拉丁字母面默认开**（fr/de/es/pt/it/pl/nl/tr/vi/cs/sv/da）；非拉丁面（zh_CN/zh_TW/lzh/ru_RU/ja_JP/ko_KR/th_TH/uk_UA/el_GR）默认 `native-ascii`——依据=官方 26.4 字体补面仅拉丁字母（`nonlatin_european.png` 取证），非拉丁位图页劣于系统字体。`uni=force/on|off` 显式覆盖不变。
+>
+> unifont 页集 136→**139 页**（35533 字形，vi/el 新码点带）；烟雾六组（+SmokeL10 十面 30 断言）全绿。**十面 b1.7.3 活跑/实屏矩阵已过（㉜§五销账）**：misslog 全史零真缺口、uni 态十局逐面 BANNER 对榫（force×8 + native-ascii×2）；活跑中改判 uk AB 行时代对齐（Studios→AB）。
+>
+> 案卷㉛ b1.7.3 文言活测**通过收账**（同见 lzh-face.md §八）。
+
+---
+
 # 🎉 LegacyMCLocalization v0.2.2 发布！
 
 > [!NOTE]

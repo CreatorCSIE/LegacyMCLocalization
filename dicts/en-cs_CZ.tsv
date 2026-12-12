@@ -1,0 +1,950 @@
+en_value	target	src_keys	class
+English	Čeština	language.name	OK
+US	Česko	language.region	OK
+en_US	ces_CZ	language.code	OK
+Done	Hotovo	gui.done;addServer.add	OK
+Cancel	Zrušit	gui.cancel	OK
+Back to title screen	Zpět na seznam serverů	gui.toMenu	OK
+Up	Nahoru	gui.up	OK
+Down	Dolů	gui.down	OK
+Yes	Ano	gui.yes	OK
+No	Ne	gui.no	OK
+Singleplayer	Hra jednoho hráče	menu.singleplayer	OK
+Multiplayer	Hra více hráčů	menu.multiplayer	OK
+Texture Packs	Balíčky textur	menu.mods	OK
+Options...	Možnosti…	menu.options	OK
+Quit Game	Ukončit hru	menu.quit	OK
+Save and Quit to Title	Uložit a vrátit se do hlavní nabídky	menu.returnToMenu	OK
+Disconnect	Odpojit se	menu.disconnect	OK
+Back to Game	Zpět do hry	menu.returnToGame	OK
+Switching level	Probíhá změna světů	menu.switchingLevel	OK
+Generating level	Generování světa	menu.generatingLevel	OK
+Loading level	Načítání světa	menu.loadingLevel	OK
+Building terrain	Vytváření terénu	menu.generatingTerrain	OK
+Simulating the world for a bit	Příprava světa	menu.simulating	OK
+Respawning	Oživování světa	menu.respawning	OK
+Select World	Výběr světa	selectWorld.title	OK
+empty	prázdný	selectWorld.empty;selectServer.empty	OK
+World	Svět	selectWorld.world	OK
+Play Selected World	Hrát vybraný svět	selectWorld.select	OK
+Create New World	Vytvořit nový svět	selectWorld.create	OK
+Play New Demo World	Hrát nový zkušební svět	selectWorld.createDemo	OK
+Delete	Odstranit	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Přejmenovat	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Opravdu chceš smazat tento svět?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	Svět „%s“ bude navždy ztracen! (Fakt na dlouho!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	Přejmenovat svět	selectWorld.renameTitle	OK
+Must be converted!	Musí být převeden!	selectWorld.conversion	OK
+World Name	Název světa	selectWorld.enterName	OK
+Will be saved in:	Bude ve složce:	selectWorld.resultFolder	OK
+Seed for the World Generator	Semínko pro generátor světa	selectWorld.enterSeed	OK
+Leave blank for a random seed	Nech prázdné pro náhodné semínko	selectWorld.seedInfo	OK
+Survival Mode	Hra o přežití	gameMode.survival	OK
+Creative Mode	Tvořivá hra	gameMode.creative	OK
+Hardcore Mode!	Nemilosrdná hra	gameMode.hardcore	OK
+Your game mode has been changed	Režim hry byl změněn	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	Typ hry	selectWorld.gameMode	OK
+Survival	Hra o přežití	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Hledání surovin, výroba, zdraví,	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	hlad a získávání zkušeností	selectWorld.gameMode.survival.line2	OK
+Creative	Tvořivá hra	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Neomezený počet surovin,	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	létání a okamžité ničení bloků	selectWorld.gameMode.creative.line2	OK
+Hardcore	Nemilosrdná	options.difficulty.hardcore[curated:z1-ambig-pick,案卷㉘]	OK
+Same as survival mode, locked at hardest 	Stejné jako hra o přežití, ale těžší	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	obtížnost a pouze s jedním životem	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Více možností světa…	selectWorld.moreWorldOptions	OK
+Generate Structures:	Náhodné stavby	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Vesnice, vraky lodí atp.	selectWorld.mapFeatures.info	OK
+World Type:	Typ světa	selectWorld.mapType	OK
+Normal	Normální	options.difficulty.normal[curated:z1-ambig-pick,案卷㉘]	OK
+Hardcore:	Nemilosrdný	selectWorld.hardcoreMode	OK
+World is deleted upon death	Svět je po smrti hráče odstraněn	selectWorld.hardcoreMode.info	OK
+Default	Výchozí	generator.default	OK
+Superflat	Dokonalá rovina	generator.flat	OK
+Select Server	Výběr serveru	selectServer.title	OK
+Join Server	Připojit se	selectServer.select	OK
+Direct Connect	Přímé spojení	selectServer.direct	OK
+Edit	Upravit	selectServer.edit	OK
+Add server	Přidat server	selectServer.add	OK
+Minecraft Server	Minecraft server	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Opravdu chceš smazat tento server?	selectServer.deleteQuestion	OK
+Refresh	Obnovit	selectServer.refresh	OK
+Edit Server Info	Upravit informace o serveru	addServer.title	OK
+Server Name	Název serveru	addServer.enterName	OK
+Server Address	Adresa serveru	addServer.enterIp	OK
+Play Multiplayer	Hra více hráčů	multiplayer.title	OK
+Connect	Připojit	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Hra pro více hráčů není v současné době dokončena, ale	multiplayer.info1	OK
+is some buggy early testing going on.	je ve stádiu testování. Očekávejte chyby.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Vlož IP adresu serveru, na který se chceš připojit:	multiplayer.ipinfo	OK
+Downloading terrain	Načítání terénu…	multiplayer.downloadingTerrain	OK
+Leave Bed	Vstát z postele	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Tato zkušební hra vydrží jen pět herních dní. Tak se předveď!	demo.day.1	OK
+Day Two	Druhý den	demo.day.2	OK
+Day Three	Třetí den	demo.day.3	OK
+Day Four	Čtvrtý den	demo.day.4	OK
+This is your last day!	Toto je tvůj poslední den!	demo.day.5	OK
+Your time is almost up!	Tvůj čas se téměř naplnil!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Prožil jsi pátý den hry, klávesou F2 uložíš snímek obrazovky svého díla.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	Ukázka skončila. Kup si hru a můžeš pokračovat, nebo rozjeď nový svět!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	K pohybu použij %1$s, %2$s, %3$s, %4$s a myš	demo.help.movement	OK
+Jump by pressing %1$s	Skákej stiskem %1$s	demo.help.jump	OK
+Use %1$s to open your inventory	Použij %1$s k otevření inventáře	demo.help.inventory	OK
+Connecting to the server...	Připojování k serveru…	connect.connecting	OK
+Logging in...	Přihlašování…	connect.authorizing	OK
+Failed to connect to the server	Připojení k serveru se nezdařilo	connect.failed	OK
+Disconnected by Server	Spojení přerušeno serverem	disconnect.disconnected	OK
+Connection Lost	Spojení ztraceno	disconnect.lost	OK
+Was kicked from the game	Byl jsi vyhozen ze hry	disconnect.kicked	OK
+Timed out	Časový limit vypršel	disconnect.timeout	OK
+Connection closed	Spojení ukončeno	disconnect.closed	OK
+Failed to login	Přihlášení se nezdařilo	disconnect.loginFailed	OK
+Failed to login: %s	Přihlášení se nezdařilo: %s	disconnect.loginFailedInfo	OK
+Quitting	Odpojování	disconnect.quitting	OK
+End of stream	Konec přenosu	disconnect.endOfStream	OK
+Buffer overflow	Přetečení vyrovnávací paměti	disconnect.overflow	OK
+OFF	NE	options.off	OK
+ON	ANO	options.on	OK
+Options	Možnosti	options.title	OK
+Controls...	Ovládání…	options.controls	OK
+Video Settings...	Nastavení grafiky…	options.video	OK
+Language...	Jazyk…	options.language	OK
+Language translations may not be 100% accurate	Překlady nemusí být 100%% přesné.	options.languageWarning	OK
+Video Settings	Nastavení grafiky	options.videoTitle	OK
+Music	Hudba	options.music	OK
+Sound	Zvuky	options.sound	OK
+Invert Mouse	Invertovat myš	options.invertMouse	OK
+FOV	Šíře zorného pole	options.fov	OK
+Brightness	Jas	options.gamma	OK
+Moody	Tmavý	options.gamma.min	OK
+Bright	Jasný	options.gamma.max	OK
+Sensitivity	Citlivost	options.sensitivity	OK
+*yawn*	*zív*	options.sensitivity.min	OK
+HYPERSPEED!!!	HYPERRYCHLOST!!!	options.sensitivity.max	OK
+Render Distance	Dohlednost	options.renderDistance	OK
+Tiny	Nejmenší	options.renderDistance.tiny	OK
+Short	Malá	options.renderDistance.short	OK
+Far	Velká	options.renderDistance.far	OK
+View Bobbing	Houpání při chůzi	options.viewBobbing	OK
+Smooth Lighting	Vyhlazené stíny	options.ao	OK
+3D Anaglyph	3D zobrazení	options.anaglyph	OK
+Performance	Limit FPS	options.framerateLimit	OK
+Difficulty	Obtížnost	options.difficulty	OK
+Peaceful	Mírumilovná	options.difficulty.peaceful	OK
+Easy	Lehká	options.difficulty.easy	OK
+Hard	Těžká	options.difficulty.hard	OK
+Graphics	Grafika	options.graphics	OK
+Fancy	Pěkná	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
+Fast	Rychlá	options.graphics.fast	OK
+GUI Scale	Velikost GUI	options.guiScale	OK
+Auto	Automatická	options.guiScale.auto	OK
+Small	Malá	options.guiScale.small	OK
+Large	Velká	options.guiScale.large	OK
+Advanced OpenGL	Pokročilé OpenGL	options.advancedOpengl	OK
+Clouds	Mraky	options.renderClouds	OK
+A 64 bit Java installation is recommended	Pro „velkou“ vykreslovanou vzdálenost je doporučena	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	instalace 64bitové Javy (máš 32bitovou)	options.farWarning2	OK
+Particles	Částice	options.particles	OK
+All	Všechny	options.particles.all	OK
+Decreased	Méně	options.particles.decreased	OK
+Minimal	Minimálně	options.particles.minimal	OK
+Max FPS	Maximální výkon	performance.max	OK
+Balanced	Vyvážený výkon	performance.balanced	OK
+Power saver	Úsporný režim	performance.powersaver	OK
+Controls	Ovládání	controls.title	OK
+Forward	Chůze dopředu	key.forward	OK
+Left	Úkrok vlevo	key.left	OK
+Back	Chůze pozpátku	key.back	OK
+Right	Úkrok vpravo	key.right	OK
+Jump	Skok	key.jump	OK
+Inventory	Otevřít / zavřít inventář	key.inventory	OK
+Drop	Upustit vybraný předmět	key.drop	OK
+Chat	Otevřít chat	key.chat	OK
+Toggle Fog	Přepnout mlhu	key.fog	OK
+Sneak	Plížení	key.sneak	OK
+List Players	Seznam hráčů	key.playerlist	OK
+Attack	Útok/zničení	key.attack	OK
+Use Item	Použít předmět / umístit blok	key.use	OK
+Pick Block	Vybrat blok	key.pickItem	OK
+Button %1$s	Tlačítko %1$s	key.mouseButton	OK
+Open texture pack folder	Otevřít složku s balíčky textur	texturePack.openFolder	OK
+Select Texture Pack	Vybrat balíček textur	texturePack.title	OK
+(Place texture pack files here)	(Sem vkládej balíčky textur)	texturePack.folderInfo	OK
+Stone	Kámen	tile.stone.name	OK
+Grass Block	Trávník	tile.grass.name	OK
+Dirt	Hlína	tile.dirt.name	OK
+Cobblestone	Kamení	tile.stonebrick.name	OK
+Wooden Planks	Prkna	tile.wood.name	OK
+Sapling	Sazenice	tile.sapling.name	OK
+Dead Bush	Suché křoví	tile.deadbush.name	OK
+Bedrock	Podloží	tile.bedrock.name	OK
+Water	Voda	tile.water.name	OK
+Lava	Láva	tile.lava.name	OK
+Sand	Písek	tile.sand.name	OK
+Sandstone	Pískovec	tile.sandStone.name	OK
+Gravel	Štěrk	tile.gravel.name	OK
+Gold Ore	Zlatá ruda	tile.oreGold.name	OK
+Iron Ore	Železná ruda	tile.oreIron.name	OK
+Coal Ore	Ložisko uhlí	tile.oreCoal.name	OK
+Wood	Dřevo	tile.log.name	OK
+Leaves	Listí	tile.leaves.name;item.leaves.name	OK
+Grass	Tráva	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Křoví	tile.tallgrass.shrub.name	OK
+Fern	Kapradí	tile.tallgrass.fern.name	OK
+Sponge	Mořská houba	tile.sponge.name	OK
+Glass	Sklo	tile.glass.name	OK
+Glass Pane	Tabulka skla	tile.thinGlass.name	OK
+Wool	Vlna	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	Pampeliška	tile.flower.name	OK
+Rose	Růže	tile.rose.name	OK
+Mushroom	Houba	tile.mushroom.name	OK
+Block of Gold	Blok zlata	tile.blockGold.name	OK
+Block of Iron	Blok železa	tile.blockIron.name	OK
+Stone Slab	Kamenný půlblok	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Pískovcový půlblok	tile.stoneSlab.sand.name	OK
+Wooden Slab	Dřevěný půlblok	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Půlblok z kamení	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Cihlový půlblok	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Půlblok z kamenných cihel	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Cihly	tile.brick.name	OK
+Bookshelf	Knihovna	tile.bookshelf.name	OK
+Moss Stone	Kámen porostlý mechem	tile.stoneMoss.name	OK
+Obsidian	Obsidián	tile.obsidian.name	OK
+Torch	Louč	tile.torch.name	OK
+Fire	Oheň	tile.fire.name	OK
+Monster Spawner	Líheň oblud	tile.mobSpawner.name	OK
+Wooden Stairs	Dubové schody	tile.stairsWood.name	OK
+Chest	Truhla	tile.chest.name	OK
+Redstone Dust	Ruditový prášek	tile.redstoneDust.name	OK
+Diamond Ore	Diamantové ložisko	tile.oreDiamond.name	OK
+Block of Diamond	Diamantový blok	tile.blockDiamond.name	OK
+Crafting Table	Pracovní stůl	tile.workbench.name	OK
+Crops	Plodiny	tile.crops.name	OK
+Farmland	Ornice	tile.farmland.name	OK
+Furnace	Pec	tile.furnace.name	OK
+Sign	Cedule	tile.sign.name;item.sign.name	OK
+Wooden Door	Dřevěné dveře	tile.doorWood.name;item.doorWood.name	OK
+Ladder	Žebřík	tile.ladder.name	OK
+Rail	Kolej	tile.rail.name	OK
+Powered Rail	Napájená kolej	tile.goldenRail.name	OK
+Detector Rail	Senzorová kolej	tile.detectorRail.name	OK
+Stone Stairs	Kamenné schody	tile.stairsStone.name	OK
+Lever	Páka	tile.lever.name	OK
+Pressure Plate	Nášlapná deska	tile.pressurePlate.name	OK
+Iron Door	Železné dveře	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Ruditové ložisko	tile.oreRedstone.name	OK
+Redstone Torch	Ruditová louč	tile.notGate.name	OK
+Button	Tlačítko	tile.button.name	OK
+Snow	Sníh	tile.snow.name	OK
+Ice	Led	tile.ice.name	OK
+Cactus	Kaktus	tile.cactus.name	OK
+Clay	Blok jílu	tile.clay.name[curated:z1-ambig-pick,案卷㉘]	OK
+Sugar cane	Cukrová třtina	tile.reeds.name	OK
+Jukebox	Hrací skříň	tile.jukebox.name	OK
+Fence	Plot	tile.fence.name	OK
+Fence Gate	Dubová branka	tile.fenceGate.name	OK
+Pumpkin	Dýně	tile.pumpkin.name	OK
+Jack 'o' Lantern	Svítící dýně	tile.litpumpkin.name	OK
+Netherrack	Netherit	tile.hellrock.name	OK
+Soul Sand	Písek duší	tile.hellsand.name	OK
+Glowstone	Světlit	tile.lightgem.name	OK
+Portal	Portál	tile.portal.name	OK
+Black Wool	Černá vlna	tile.cloth.black.name	OK
+Red Wool	Červená vlna	tile.cloth.red.name	OK
+Green Wool	Zelená vlna	tile.cloth.green.name	OK
+Brown Wool	Hnědá vlna	tile.cloth.brown.name	OK
+Blue Wool	Modrá vlna	tile.cloth.blue.name	OK
+Purple Wool	Fialová vlna	tile.cloth.purple.name	OK
+Cyan Wool	Azurová vlna	tile.cloth.cyan.name	OK
+Light Gray Wool	Světle šedá vlna	tile.cloth.silver.name	OK
+Gray Wool	Šedá vlna	tile.cloth.gray.name	OK
+Pink Wool	Růžová vlna	tile.cloth.pink.name	OK
+Lime Wool	Světle zelená vlna	tile.cloth.lime.name	OK
+Yellow Wool	Žlutá vlna	tile.cloth.yellow.name	OK
+Light Blue Wool	Světle modrá vlna	tile.cloth.lightBlue.name	OK
+Magenta Wool	Purpurová vlna	tile.cloth.magenta.name	OK
+Orange Wool	Oranžová vlna	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Ložisko lazuritu	tile.oreLapis.name	OK
+Lapis Lazuli Block	Blok lazuritu	tile.blockLapis.name	OK
+Dispenser	Dávkovač	tile.dispenser.name	OK
+Note Block	Hudební blok	tile.musicBlock.name	OK
+Cake	Dort	tile.cake.name;item.cake.name	OK
+Bed	Postel	tile.bed.name;item.bed.name	OK
+This bed is occupied	Tato postel je obsazená	tile.bed.occupied	OK
+You can only sleep at night	Můžeš spát jen v noci	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Teď nemůžeš odpočívat, poblíž jsou obludy	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Tvá postel je ztracená nebo blokovaná	tile.bed.notValid	OK
+Locked chest	Zamčená truhla	tile.lockedchest.name	OK
+Trapdoor	Dřevěný poklop	tile.trapdoor.name	OK
+Cobweb	Pavučina	tile.web.name	OK
+Stone Bricks	Kamenné cihly	tile.stonebricksmooth.name	OK
+Piston	Píst	tile.pistonBase.name	OK
+Sticky Piston	Lepivý píst	tile.pistonStickyBase.name	OK
+Iron Bars	Železné mříže	tile.fenceIron.name	OK
+Melon	Meloun	tile.melon.name[curated:z1-ambig-pick,案卷㉘]	OK
+Brick Stairs	Cihlové schody	tile.stairsBrick.name	OK
+Stone Brick Stairs	Schody z kamenných cihel	tile.stairsStoneBrickSmooth.name	OK
+Vines	Liána	tile.vine.name	OK
+Nether Brick	Netheritové cihly	tile.netherBrick.name	OK
+Nether Brick Fence	Netheritový plot	tile.netherFence.name	OK
+Nether Brick Stairs	Netheritové schody	tile.stairsNetherBrick.name	OK
+Nether Wart	Bradavičník	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Kotel	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Oltář očarování	tile.enchantmentTable.name	OK
+End Stone	Enderit	tile.whiteStone.name	OK
+Mycelium	Podhoubí	tile.mycel.name	OK
+Lily Pad	Leknín	tile.waterlily.name	OK
+Dragon Egg	Dračí vejce	tile.dragonEgg.name	OK
+Iron Shovel	Železná lopata	item.shovelIron.name	OK
+Iron Pickaxe	Železný krumpáč	item.pickaxeIron.name	OK
+Iron Axe	Železná sekera	item.hatchetIron.name	OK
+Flint and Steel	Křesadlo	item.flintAndSteel.name	OK
+Apple	Jablko	item.apple.name	OK
+Cookie	Sušenka	item.cookie.name	OK
+Bow	Luk	item.bow.name	OK
+Arrow	Šíp	item.arrow.name	OK
+Coal	Uhlí	item.coal.name	OK
+Charcoal	Dřevěné uhlí	item.charcoal.name	OK
+Diamond	Smaragd	item.emerald.name	OK
+Iron Ingot	Železný ingot	item.ingotIron.name	OK
+Gold Ingot	Zlatý ingot	item.ingotGold.name	OK
+Iron Sword	Železný meč	item.swordIron.name	OK
+Wooden Sword	Dřevěný meč	item.swordWood.name	OK
+Wooden Shovel	Dřevěná lopata	item.shovelWood.name	OK
+Wooden Pickaxe	Dřevěný krumpáč	item.pickaxeWood.name	OK
+Wooden Axe	Dřevěná sekera	item.hatchetWood.name	OK
+Stone Sword	Kamenný meč	item.swordStone.name	OK
+Stone Shovel	Kamenná lopata	item.shovelStone.name	OK
+Stone Pickaxe	Kamenný krumpáč	item.pickaxeStone.name	OK
+Stone Axe	Kamenná sekera	item.hatchetStone.name	OK
+Diamond Sword	Diamantový meč	item.swordDiamond.name	OK
+Diamond Shovel	Diamantová lopata	item.shovelDiamond.name	OK
+Diamond Pickaxe	Diamantový krumpáč	item.pickaxeDiamond.name	OK
+Diamond Axe	Diamantová sekera	item.hatchetDiamond.name	OK
+Stick	Tyčka	item.stick.name	OK
+Bowl	Miska	item.bowl.name	OK
+Mushroom Stew	Houbová polévka	item.mushroomStew.name	OK
+Golden Sword	Zlatý meč	item.swordGold.name	OK
+Golden Shovel	Zlatá lopata	item.shovelGold.name	OK
+Golden Pickaxe	Zlatý krumpáč	item.pickaxeGold.name	OK
+Golden Axe	Zlatá sekera	item.hatchetGold.name	OK
+String	Vlákno	item.string.name	OK
+Feather	Pírko	item.feather.name	OK
+Gunpowder	Střelný prach	item.sulphur.name	OK
+Wooden Hoe	Dřevěná motyka	item.hoeWood.name	OK
+Stone Hoe	Kamenná motyka	item.hoeStone.name	OK
+Iron Hoe	Železná motyka	item.hoeIron.name	OK
+Diamond Hoe	Diamantová motyka	item.hoeDiamond.name	OK
+Golden Hoe	Zlatá motyka	item.hoeGold.name	OK
+Seeds	Semínka pšenice	item.seeds.name	OK
+Pumpkin Seeds	Dýňová semínka	item.seeds_pumpkin.name	OK
+Melon Seeds	Semínka melounu	item.seeds_melon.name	OK
+Wheat	Pšenice	item.wheat.name	OK
+Bread	Chléb	item.bread.name	OK
+Leather Cap	Kožená čapka	item.helmetCloth.name	OK
+Leather Tunic	Kožená tunika	item.chestplateCloth.name	OK
+Leather Pants	Kožené kalhoty	item.leggingsCloth.name	OK
+Leather Boots	Kožené boty	item.bootsCloth.name	OK
+Chain Helmet	Kroužková kapuce	item.helmetChain.name	OK
+Chain Chestplate	Kroužková košile	item.chestplateChain.name	OK
+Chain Leggings	Kroužkové kalhoty	item.leggingsChain.name	OK
+Chain Boots	Kroužkové boty	item.bootsChain.name	OK
+Iron Helmet	Železná helma	item.helmetIron.name	OK
+Iron Chestplate	Železné brnění	item.chestplateIron.name	OK
+Iron Leggings	Železné kalhoty	item.leggingsIron.name	OK
+Iron Boots	Železné boty	item.bootsIron.name	OK
+Diamond Helmet	Diamantová helma	item.helmetDiamond.name	OK
+Diamond Chestplate	Diamantové brnění	item.chestplateDiamond.name	OK
+Diamond Leggings	Diamantové kalhoty	item.leggingsDiamond.name	OK
+Diamond Boots	Diamantové boty	item.bootsDiamond.name	OK
+Golden Helmet	Zlatá helma	item.helmetGold.name	OK
+Golden Chestplate	Zlaté brnění	item.chestplateGold.name	OK
+Golden Leggings	Zlaté kalhoty	item.leggingsGold.name	OK
+Golden boots	Zlaté boty	item.bootsGold.name	OK
+Flint	Pazourek	item.flint.name	OK
+Raw Porkchop	Syrová kotleta	item.porkchopRaw.name	OK
+Cooked Porkchop	Pečená kotleta	item.porkchopCooked.name	OK
+Raw Chicken	Syrové kuře	item.chickenRaw.name	OK
+Cooked Chicken	Pečené kuře	item.chickenCooked.name	OK
+Raw Beef	Syrový steak	item.beefRaw.name	OK
+Steak	Propečený steak	item.beefCooked.name	OK
+Painting	Obraz	item.painting.name;entity.Painting.name	OK
+Golden Apple	Zlaté jablko	item.appleGold.name	OK
+Bucket	Kbelík	item.bucket.name	OK
+Water Bucket	Kbelík vody	item.bucketWater.name	OK
+Lava bucket	Kbelík lávy	item.bucketLava.name	OK
+Minecart	Vozík	item.minecart.name;entity.Minecart.name	OK
+Saddle	Sedlo	item.saddle.name	OK
+Redstone	Rudit	item.redstone.name	OK
+Snowball	Sněhová koule	item.snowball.name;entity.Snowball.name	OK
+Boat	Loďka	item.boat.name[curated:z1-ambig-pick,案卷㉘]	OK
+Leather	Kůže	item.leather.name	OK
+Milk	Mléko	item.milk.name	OK
+Brick	Cihla	item.brick.name	OK
+Sugar Canes	Cukrová třtina	item.reeds.name	OK
+Paper	Papír	item.paper.name	OK
+Book	Kniha	item.book.name	OK
+Slimeball	Sliz	item.slimeball.name	OK
+Minecart with Chest	Nákladní vozík	item.minecartChest.name	OK
+Minecart with Furnace	Parní vozík	item.minecartFurnace.name	OK
+Egg	Vejce	item.egg.name	OK
+Compass	Kompas	item.compass.name	OK
+Fishing Rod	Rybářský prut	item.fishingRod.name	OK
+Clock	Hodiny	item.clock.name	OK
+Glowstone Dust	Světlitový prášek	item.yellowDust.name	OK
+Raw Fish	Syrová ryba	item.fishRaw.name	OK
+Cooked Fish	Pečená ryba	item.fishCooked.name	OK
+Music Disc	Gramofonová deska	item.record.name	OK
+Bone	Kost	item.bone.name	OK
+Ink Sac	Váček inkoustu	item.dyePowder.black.name	OK
+Rose Red	Šípková červeň	item.dyePowder.red.name	OK
+Cactus Green	Kaktusová zeleň	item.dyePowder.green.name	OK
+Cocoa Beans	Kakaové boby	item.dyePowder.brown.name	OK
+Lapis Lazuli	Lazurit	item.dyePowder.blue.name	OK
+Purple Dye	Fialové barvivo	item.dyePowder.purple.name	OK
+Cyan Dye	Azurové barvivo	item.dyePowder.cyan.name	OK
+Light Gray Dye	Světle šedé barvivo	item.dyePowder.silver.name	OK
+Gray Dye	Šedé barvivo	item.dyePowder.gray.name	OK
+Pink Dye	Růžové barvivo	item.dyePowder.pink.name	OK
+Lime Dye	Světle zelené barvivo	item.dyePowder.lime.name	OK
+Dandelion Yellow	Pampelišková žluť	item.dyePowder.yellow.name	OK
+Light Blue Dye	Světle modré barvivo	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Purpurové barvivo	item.dyePowder.magenta.name	OK
+Orange Dye	Oranžové barvivo	item.dyePowder.orange.name	OK
+Bone Meal	Kostní moučka	item.dyePowder.white.name	OK
+Sugar	Cukr	item.sugar.name	OK
+Redstone Repeater	Ruditový zesilovač	item.diode.name	OK
+Map	Mapa	item.map.name	OK
+Shears	Nůžky	item.shears.name	OK
+Rotten Flesh	Shnilé maso	item.rottenFlesh.name	OK
+Ender Pearl	Endová perla	item.enderPearl.name	OK
+Blaze Rod	Ohnivá hůl	item.blazeRod.name	OK
+Ghast Tear	Ďasova slza	item.ghastTear.name	OK
+Potion	Lektvar	item.potion.name	OK
+Water Bottle	Lahvička s vodou	item.emptyPotion.name	OK
+Gold Nugget	Zlatý nuget	item.goldNugget.name	OK
+Glass Bottle	Lahvička	item.glassBottle.name	OK
+Spider Eye	Pavoučí oko	item.spiderEye.name	OK
+Fermented Spider Eye	Zkvašené pavoučí oko	item.fermentedSpiderEye.name	OK
+Blaze Powder	Ohnivý prach	item.blazePowder.name	OK
+Magma Cream	Lávová pěna	item.magmaCream.name	OK
+Brewing Stand	Varný stojan	item.brewingStand.name	OK
+Eye of Ender	Endové oko	item.eyeOfEnder.name	OK
+Glistering Melon	Blýskavý kousek melounu	item.speckledMelon.name	OK
+Spawn	Vejce, uvnitř je	item.monsterPlacer.name	OK
+Item	Předmět	entity.Item.name	OK
+Experience Orb	Bod zkušeností	entity.XPOrb.name	OK
+arrow	Šíp	entity.Arrow.name	OK
+Mob	Stvoření	entity.Mob.name	OK
+Monster	Obluda	entity.Monster.name	OK
+Skeleton	Kostlivec	entity.Skeleton.name	OK
+Spider	Pavouk	entity.Spider.name	OK
+Giant	Obr	entity.Giant.name	OK
+Slime	Slizoun	entity.Slime.name	OK
+Ghast	Ďas	entity.Ghast.name	OK
+Pig Zombie	Prasečí zombie	entity.PigZombie.name	OK
+Silverfish	Rybenka	entity.Silverfish.name	OK
+Cave Spider	Jeskynní pavouk	entity.CaveSpider.name	OK
+Blaze	Ohnivák	entity.Blaze.name	OK
+Magma Cube	Magmaslizoun	entity.LavaSlime.name	OK
+Mooshroom	Krávomůrka	entity.MushroomCow.name	OK
+Villager	Vesničan	entity.Villager.name	OK
+Ender Dragon	Drak z Endu	entity.EnderDragon.name	OK
+Pig	Prase	entity.Pig.name	OK
+Sheep	Ovce	entity.Sheep.name	OK
+Cow	Kráva	entity.Cow.name	OK
+Chicken	Slepice	entity.Chicken.name	OK
+Squid	Chobotnice	entity.Squid.name	OK
+Wolf	Vlk	entity.Wolf.name	OK
+Block of TNT	Blok TNT	entity.PrimedTnt.name	OK
+Falling Block	Nestabilní blok	entity.FallingSand.name	OK
+unknown	neznámý	entity.generic.name	OK
+%1$s went up in flames	%1$s se vypařil v plamenech	death.inFire	OK
+%1$s burned to death	%1$s uhořel k smrti	death.onFire	OK
+%1$s tried to swim in lava	%1$s se pokusil plavat v lávě	death.lava	OK
+%1$s suffocated in a wall	%1$s se udusil ve zdi	death.inWall	OK
+%1$s drowned	%1$s se utopil	death.drown	OK
+%1$s starved to death	%1$s vyhladověl	death.starve	OK
+%1$s was pricked to death	%1$s byl ubodán k smrti	death.cactus	OK
+%1$s hit the ground too hard	%1$s narazil do země moc tvrdě	death.fall	OK
+%1$s fell out of the world	%1$s vypadl ze světa	death.outOfWorld	OK
+%1$s died	%1$s zemřel	death.generic	OK
+%1$s blew up	%1$s vybouchl	death.explosion	OK
+%1$s was killed by magic	%1$s byl zabit magií	death.magic	OK
+%1$s was slain by %2$s	%1$s byl zabit %2$s	death.mob;death.player	OK
+%1$s was shot by %2$s	%1$s byl zastřelen %2$s	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s byl zabit ohnivou koulí od %2$s	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s byl umlácen %2$s	death.thrown	OK
+%1$s was killed by %2$s	%1$s byl zabit %2$s	death.indirectMagic	OK
+Respawn	Oživit	deathScreen.respawn	OK
+Delete world	Vymazat svět	deathScreen.deleteWorld	OK
+Title screen	Hlavní nabídka	deathScreen.titleScreen	OK
+Score	Skóre	deathScreen.score	OK
+Game over!	Konec hry!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	V nemilosrdné hře se nemůžeš oživit!	deathScreen.hardcoreInfo	OK
+You died!	Zemřel jsi!	deathScreen.title	OK
+No Effects	Žádné účinky	potion.empty	OK
+Speed	Rychlost	potion.moveSpeed	OK
+Slowness	Zpomalení	potion.moveSlowdown	OK
+Haste	Spěch	potion.digSpeed	OK
+Mining Fatigue	Únava	potion.digSlowDown	OK
+Strength	Síla	potion.damageBoost	OK
+Weakness	Slabost	potion.weakness	OK
+Instant Health	Uzdravení	potion.heal	OK
+Instant Damage	Zranění	potion.harm	OK
+Jump Boost	Vyšší skoky	potion.jump	OK
+Nausea	Nevolnost	potion.confusion	OK
+Regeneration	Regenerace	potion.regeneration	OK
+Resistance	Odolnost	potion.resistance	OK
+Fire Resistance	Ohnivzdornost	potion.fireResistance	OK
+Water Breathing	Dýchání pod vodou	potion.waterBreathing	OK
+Invisibility	Neviditelnost	potion.invisibility	OK
+Blindness	Slepota	potion.blindness	OK
+Night Vision	Noční vidění	potion.nightVision	OK
+Hunger	Hlad	potion.hunger	OK
+Poison	Otrava	potion.poison	OK
+Potion of Swiftness	Lektvar svižnosti	potion.moveSpeed.postfix	OK
+Potion of Slowness	Lektvar zpomalení	potion.moveSlowdown.postfix	OK
+Potion of Haste	Lektvar spěchu	potion.digSpeed.postfix	OK
+Potion of Dullness	Lektvar otupění	potion.digSlowDown.postfix	OK
+Potion of Strength	Lektvar síly	potion.damageBoost.postfix	OK
+Potion of Weakness	Lektvar slabosti	potion.weakness.postfix	OK
+Potion of Healing	Léčivý lektvar	potion.heal.postfix	OK
+Potion of Harming	Lektvar ublížení	potion.harm.postfix	OK
+Potion of Leaping	Lektvar skákání	potion.jump.postfix	OK
+Potion of Nausea	Lektvar nevolnosti	potion.confusion.postfix	OK
+Potion of Regeneration	Lektvar regenerace	potion.regeneration.postfix	OK
+Potion of Resistance	Lektvar odolnosti	potion.resistance.postfix	OK
+Potion of Fire Resistance	Lektvar ohnivzdornosti	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Lektvar dýchání pod vodou	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Lektvar neviditelnosti	potion.invisibility.postfix	OK
+Potion of Blindness	Lektvar slepoty	potion.blindness.postfix	OK
+Potion of Night Vision	Lektvar nočního vidění	potion.nightVision.postfix	OK
+Potion of Hunger	Lektvar hladu	potion.hunger.postfix	OK
+Potion of Poison	Jed	potion.poison.postfix	OK
+Splash	Vrhací	potion.prefix.grenade	OK
+Mundane	Světský	potion.prefix.mundane	OK
+Uninteresting	Nezajímavý	potion.prefix.uninteresting	OK
+Bland	Jasný	potion.prefix.bland	OK
+Clear	Čirý	potion.prefix.clear	OK
+Milky	Mléčný	potion.prefix.milky	OK
+Diffuse	Rozptýlený	potion.prefix.diffuse	OK
+Artless	Bezelstný	potion.prefix.artless	OK
+Thin	Tenký	potion.prefix.thin	OK
+Awkward	Nepříjemný	potion.prefix.awkward	OK
+Flat	Plochý	potion.prefix.flat	OK
+Bulky	Objemný	potion.prefix.bulky	OK
+Bungling	Neschopný	potion.prefix.bungling	OK
+Buttered	Máslový	potion.prefix.buttered	OK
+Smooth	Hladký	potion.prefix.smooth	OK
+Suave	Zdvořilý	potion.prefix.suave	OK
+Debonair	Šarmatní	potion.prefix.debonair	OK
+Thick	Hustý	potion.prefix.thick	OK
+Elegant	Elegantní	potion.prefix.elegant	OK
+Charming	Okouzlující	potion.prefix.charming	OK
+Dashing	Švihácký	potion.prefix.dashing	OK
+Refined	Rafinovaný	potion.prefix.refined	OK
+Cordial	Posilující	potion.prefix.cordial	OK
+Sparkling	Šumivý	potion.prefix.sparkling	OK
+Potent	Silný	potion.prefix.potent	OK
+Foul	Odporný	potion.prefix.foul	OK
+Odorless	Vyčichlý	potion.prefix.odorless	OK
+Rank	Žluklý	potion.prefix.rank	OK
+Harsh	Krutý	potion.prefix.harsh	OK
+Acrid	Štiplavý	potion.prefix.acrid	OK
+Gross	Hrubý	potion.prefix.gross	OK
+Stinky	Páchnoucí	potion.prefix.stinky	OK
+Sharpness	Ostrost	enchantment.damage.all	OK
+Smite	Úder	enchantment.damage.undead	OK
+Bane of Arthropods	Hmyzákova záhuba	enchantment.damage.arthropods	OK
+Knockback	Odražení	enchantment.knockback	OK
+Fire Aspect	Síla ohně	enchantment.fire	OK
+Protection	Ochrana	enchantment.protect.all	OK
+Fire Protection	Ochrana proti ohni	enchantment.protect.fire	OK
+Feather Falling	Lehkost pírka	enchantment.protect.fall	OK
+Blast Protection	Ochrana proti výbuchu	enchantment.protect.explosion	OK
+Projectile Protection	Ochrana proti střelám	enchantment.protect.projectile	OK
+Respiration	Dýchání	enchantment.oxygen	OK
+Aqua Affinity	Jako ryba ve vodě	enchantment.waterWorker	OK
+Efficiency	Účinnost	enchantment.digging	OK
+Silk Touch	Něžný dotek	enchantment.untouching	OK
+Unbreaking	Nerozbitnost	enchantment.durability	OK
+Looting	Kořist	enchantment.lootBonus	OK
+Fortune	Štěstí	enchantment.lootBonusDigger	OK
+Power	Síla	enchantment.arrowDamage	OK
+Flame	Plamen	enchantment.arrowFire	OK
+Punch	Odhození	enchantment.arrowKnockback	OK
+Infinity	Bezedný toulec	enchantment.arrowInfinite	OK
+Achievements	Úspěchy	gui.achievements	OK
+Statistics	Statistiky	gui.stats	OK
+General	Obecné	stat.generalButton	OK
+Blocks	Bloky	stat.blocksButton	OK
+Items	Předměty	stat.itemsButton	OK
+Times Used	Použito	stat.used	OK
+Times Mined	Vytěženo	stat.mined	OK
+Times Depleted	Zničeno	stat.depleted	OK
+Times Crafted	Vytvořeno	stat.crafted	OK
+Times played	Spuštěných her	stat.startGame	OK
+Worlds played	Vytvořené světy	stat.createWorld	OK
+Saves loaded	Nahráno uložených her	stat.loadWorld	OK
+Multiplayer joins	Připojeno ke hře více hráčů	stat.joinMultiplayer	OK
+Games quit	Opuštěno her	stat.leaveGame	OK
+Minutes Played	Nahraný čas	stat.playOneMinute	OK
+Distance Walked	Nachozeno	stat.walkOneCm	OK
+Distance Fallen	Napadáno	stat.fallOneCm	OK
+Distance Swum	Uplaváno	stat.swimOneCm	OK
+Distance Flown	Nalétáno	stat.flyOneCm	OK
+Distance Climbed	Našplháno	stat.climbOneCm	OK
+Distance Dove	Napotápěno	stat.diveOneCm	OK
+Distance by Minecart	Najeto ve vozíku	stat.minecartOneCm	OK
+Distance by Boat	Nacestováno ve člunu	stat.boatOneCm	OK
+Distance by Pig	Naježděno na praseti	stat.pigOneCm	OK
+Jumps	Výskoků	stat.jump	OK
+Items Dropped	Odhozených předmětů	stat.drop	OK
+Damage Dealt	Způsobené zranění	stat.damageDealt	OK
+Damage Taken	Obdržené zranění	stat.damageTaken	OK
+Number of Deaths	Počet úmrtí	stat.deaths	OK
+Mob Kills	Zabitá stvoření	stat.mobKills	OK
+Player Kills	Zabití hráči	stat.playerKills	OK
+Fish Caught	Chyceno ryb	stat.fishCaught	OK
+%1$s Mined	%1$s Vytěženo	stat.mineBlock	OK
+%1$s Crafted	%1$s Vytvořeno	stat.craftItem	OK
+%1$s Used	%1$s Použito	stat.useItem	OK
+%1$s Depleted	%1$s Zničeno	stat.breakItem	OK
+Achievement get!	Dosažen úspěch!	achievement.get	OK
+Taken!	Získaný!	achievement.taken	OK
+Requires '%1$s'	Nejdříve získej: „%1$s“	achievement.requires	OK
+Taking Inventory	Co mám v kapsičkách?	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Stiskni „%1$s“ pro otevření inventáře	achievement.openInventory.desc	OK
+Getting Wood	Poraž strom!	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Útoč na strom dokud z něj nevypadne blok dřeva	achievement.mineWood.desc	OK
+Benchmarking	Stolařina, to je dřina	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Vyrob si stůl ze 4 prken	achievement.buildWorkBench.desc	OK
+Time to Mine!	Vzhůru dolů!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Použij prkna a tyčky na výrobu krumpáče	achievement.buildPickaxe.desc	OK
+Hot Topic	Ožehavá záležitost	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Postav pec z osmi bloků kamení	achievement.buildFurnace.desc	OK
+Acquire Hardware	Pokrok nezastavíš	achievement.acquireIron	OK
+Smelt an iron ingot	Vytav železo	achievement.acquireIron.desc	OK
+Time to Farm!	Přemysl Oráč	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Použij prkna a tyčky k výrobě motyky	achievement.buildHoe.desc	OK
+Bake Bread	Upeč třeba chleba…	achievement.makeBread	OK
+Turn wheat into bread	Proměň pšenici v chléb	achievement.makeBread.desc	OK
+The Lie	Lež	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Pšenice, cukr, mléko a vajíčka!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Doba kamenná	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Vyrob lepší krumpáč	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Miloušká rybiška	achievement.cookFish	OK
+Catch and cook fish!	Chyť a uvař rybu!	achievement.cookFish.desc	OK
+On A Rail	Mám rád vláčky	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Procestuj vozíkem vzdálenost delší než 1 km z místa startu	achievement.onARail.desc	OK
+Time to Strike!	Hrrrr na ně!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Použij prkna a tyčky na vytvoření meče	achievement.buildSword.desc	OK
+Monster Hunter	Lovec oblud	achievement.killEnemy	OK
+Attack and destroy a monster	Zaútoč na obludu a znič ji	achievement.killEnemy.desc	OK
+Cow Tipper	Krávobijec	achievement.killCow	OK
+Harvest some leather	Získej nějakou kůži	achievement.killCow.desc	OK
+When Pigs Fly	Kdyby prase mělo křídla	achievement.flyPig	OK
+Fly a pig off a cliff	Rozleť se na praseti ze skály	achievement.flyPig.desc	OK
+Sniper Duel	Duel odstřelovačů	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Zabij kostlivce šípem ze vzdálenosti větší jak 50 metrů	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	DIAMANTY!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Získej diamanty pomocí železných nástrojů	achievement.diamonds.desc	OK
+We Need to Go Deeper	Jdem do hlubin, kde vládne stín	achievement.portal	OK
+Build a portal to the Nether	Postav portál do Netheru	achievement.portal.desc	OK
+Return to Sender	Vráceno odesílateli	achievement.ghast	OK
+Destroy a Ghast with a fireball	Znič ďasa pomocí ohnivé koule	achievement.ghast.desc	OK
+Into Fire	Dobrého nepálí	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Zbav ohniváka jeho hole	achievement.blazeRod.desc	OK
+Local Brewery	Malý chemik	achievement.potion	OK
+Brew a potion	Uvař lektvar	achievement.potion.desc	OK
+The End?	Konec?	achievement.theEnd	OK
+Locate the End	Nalezni End dimenzi	achievement.theEnd.desc	OK
+The End.	Konec.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Skol draka z Endu	achievement.theEnd2.desc	OK
+Enchanter	Zaklínač	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Použij knihu, obsidián a diamanty, abys vytvořil oltář očarování	achievement.enchantments.desc	OK
+Overkill	To bude bolet!	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	Jedním úderem seber nepříteli 8 srdcí	achievement.overkill.desc	OK
+Librarian	Knihomol	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Pro zvýšení účinnosti oltáře očarování postav okolo několik knihoven	achievement.bookcase.desc	OK
+Mods and Texture Packs	Balíčky textur	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Copyright Mojang AB. Do not distribute!	Copyright Mojang AB. Nešířit!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Copyright Mojang AB. Do not distribute.	Copyright Mojang AB. Nešířit!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Delete world...	Vymazat svět	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	Připojení k serveru se nezdařilo	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	Výroba	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	Hlavní nabídka	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	Výběr předmětu	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	Výchozí vzhled Minecraftu	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	Ukládání chunků	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	Příprava světa	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	Zpět do hry	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	Uložit a vrátit se do hlavní nabídky	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	Uložit a vrátit se do hlavní nabídky	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	Herní menu	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	Ukládání světa..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	Právě hraje	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	Očarování	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	Nedostatek paměti!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	Minecraftu došla paměť.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	Příčinou může být chyba ve hře nebo to, že	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	virtuální stroj Java nedostal přiděleno	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	dostatek paměti. Pokud hrajete v prohlížeči,	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	stáhněte hru a hrajte ji offline.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	Restartujte hru.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	Konflikt uložení světa	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	Minecraft detekoval konflikt v datech uložení světa.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	Příčinou mohou být dvě kopie hry	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	přistupující ke stejnému světu.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	Aby nedošlo k poškození světa, aktuální hra byla ukončena.	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	Kupte si hru, abyste mohli	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	ukládat své světy online.	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	Koupit na minecraft.net	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	Cedule	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	Vymazat svět	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	Neplatná zpráva	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	Hra jednoho hráče	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	Hra více hráčů	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	Ukončit hru	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	Zadejte název světa:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	Generování světa	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	Vygenerovat nový svět...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	Uložit svět	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	Ukládání světa..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	Načítání světa	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	Načítání světa..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	Vytvořit nový svět	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	Velikost: Normální	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	Velikost: Malý	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	Velikost: Obrovský	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	Téma: Normální	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	Téma: Peklo	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	Téma: Ráj	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	Téma: Lesy	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	Tvar: Hranatý	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	Tvar: Dlouhý	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	Tvar: Hluboký	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	Typ: Ostrov	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	Typ: Původní	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	Obrovský	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	Čtení..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	Hra byla uložena	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	Zápis..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	Příprava na vytvoření světa...	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	Příprava bytostí..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	Chyba klienta	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	Hra se pokazila!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	Typ: Vnitrozemský	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	Typ: Plovoucí	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	Typ: Plochý	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	Nanášení půdy..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	Osvětlení..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	Vyřezávání..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	Zvyšování terénu..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	Eroze..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	Růst..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	Sazení..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	Zalévání..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	Tání..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	Tvoření bytostí..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	Stavba..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	Sestavování..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	Dodatečné zpracování..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	Výpočet světla..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	Jeden hráč!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	Načíst soubor...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	Uložit soubor...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	Vybrat blok	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- prázdné -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	Získávání seznamu světů..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	Výběr souboru..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	Nepodařilo se načíst světy	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	Změnit svět...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	Zahrát si ukázkový svět	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	Uložit	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	Připojování k serveru…	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	Výběr světa	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	Invertovat myš	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	Vykreslovaná vzdálenost	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	Houpání při chůzi	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	3D zobrazení	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	Omezit FPS	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	Přepnout mlhu	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	Maximální výkon	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	Velká	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	Pěkná	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	Nejmenší	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	Malá	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	Střední	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	Rychlá	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(nebo přihlášeno z jiného místa)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	Místo uložení:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	Místo načtení:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	Načítání chunků	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	Copyright Mojang Specifications. Nešířit!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
+Gasp!	Ach!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Přehrát demo svět	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Resetovat demo svět	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	Svítá první den!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	Svítá druhý den!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	Svítá třetí den!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	Svítá čtvrtý den!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	Svítá pátý den!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	Demo skončilo (den 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	zbývají už jen dva dny!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	Poslední den svítá a demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	brzy vyprší!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Kupte si plnou verzi Minecraftu, abyste	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	v tomto světě mohli pokračovat!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Koupit nyní!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Pokračovat ve hře!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Pohyb klávesami W, A, S, D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Rozhlédni se myší	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Inventář otevřeš klávesou E	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	F1 přepíná rozhraní	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	F2 pořídí snímek obrazovky	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	Abys mohl těžit kámen nebo rudy, musíš	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	si vyrobit krumpáč. K tomu potřebuješ	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	nejprve vyrobit pracovní stůl.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	Chceš-li něco vyrobit, zkus "nakreslit" předmět	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	do výrobní mřížky v inventáři nebo na	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	pracovním stole ze správných surovin.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Pracovní stůl jsou čtyři bloky dřeva)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	ps. Pravé tlačítko	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	pro otevření!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Tady máš něco!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Tady máš něco!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	ps. Pravé tlačítko	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Velká truhla	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	V plné verzi hry můžete:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Hrát déle než pět dní	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Hrát multiplayer s přáteli	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Vytvořit si vlastní texturu hráče	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Mít více uložených her a každý nový svět	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  je náhodně vygenerovaný a jedinečný.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Tak se pospěš a postav nejlepší základnu, jak umíš,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Tohle demo potrvá pět herních dní,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	neboli asi 1 hodinu 40 minut reálného času.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Až čas vyprší, stále budeš moci	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	v tomto světě pokračovat a ponecháš si	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	vše, co jsi postavil, i všechny předměty.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	Až hru koupíš, budeš moci	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	chodit a rozhlížet se světem, ale	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	nebudeš moci se světem interagovat.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Demo můžeš kdykoli z hlavního menu	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	restartovat, ale najednou může být aktivní	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	jen jeden svět, takže tím resetuješ	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	svůj postup.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Podívejte, co vytvořili ostatní hráči:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Přečtěte si o Minecraftu na PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	Pro další tipy a spoilery:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Zbývající čas:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	bude navždy ztracen!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	probíhá pouze testování na pozvánky.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Veřejné (a chybové) testování přijde za pár týdnů.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Pokud jste obdrželi pozvánkový kód, zadejte jej níže:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	probíhá velmi chybové rané testování.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	Server běží téměř nikdy, ale pokud chcete	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	zkusit se připojit, zadejte níže "%1$s":	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Připojení k serveru se nezdařilo	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Omezit FPS	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Seznam hráčů	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Stiskni „E“ pro otevření inventáře	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Stiskni „I“ pro otevření inventáře	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Štiplavý Lektvar	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Bezelstný Lektvar	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Nepříjemný Lektvar	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Jasný Lektvar	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Objemný Lektvar	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Neschopný Lektvar	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Máslový Lektvar	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Okouzlující Lektvar	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Čirý Lektvar	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Posilující Lektvar	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Švihácký Lektvar	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Šarmatní Lektvar	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Rozptýlený Lektvar	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Elegantní Lektvar	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Přepychový Lektvar	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Plochý Lektvar	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Odporný Lektvar	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Hrubý Lektvar	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Krutý Lektvar	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Mléčný Lektvar	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Světský Lektvar	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Vyčichlý Lektvar	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Silný Lektvar	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Žluklý Lektvar	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Rafinovaný Lektvar	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Hladký Lektvar	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Šumivý Lektvar	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Páchnoucí Lektvar	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Zdvořilý Lektvar	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Hustý Lektvar	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Tenký Lektvar	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Nezajímavý Lektvar	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Slepota II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Slepota III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Slepota IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Nevolnost II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Nevolnost III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Nevolnost IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Síla II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Síla III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Síla IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Únava II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Únava III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Únava IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Spěch II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Spěch III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Spěch IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Ohnivzdornost II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Ohnivzdornost III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Ohnivzdornost IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Zranění II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Zranění III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Zranění IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Uzdravení II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Uzdravení III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Uzdravení IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Hlad II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Hlad III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Hlad IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Neviditelnost II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Neviditelnost III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Neviditelnost IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Vyšší skoky II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Vyšší skoky III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Vyšší skoky IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Zpomalení II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Zpomalení III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Zpomalení IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Rychlost II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Rychlost III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Rychlost IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Noční vidění II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Noční vidění III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Noční vidění IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Otrava II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Otrava III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Otrava IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Regenerace II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Regenerace III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Regenerace IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Odolnost II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Odolnost III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Odolnost IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Dýchání pod vodou II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Dýchání pod vodou III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Dýchání pod vodou IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Slabost II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Slabost III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Slabost IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Zásobovací bedna Steve Co.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	K otevření potřebuješ klíč od zásobovací	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	bedny Steve Co. Seženeš ho v	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	obchodě Minecraft.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	Nyní ne	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	Jít do obchoda	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK

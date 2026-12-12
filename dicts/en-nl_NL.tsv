@@ -1,0 +1,927 @@
+en_value	target	src_keys	class
+English	Nederlands	language.name	OK
+US	Nederland	language.region	OK
+en_US	nld_NL	language.code	OK
+Done	Gereed	gui.done;addServer.add	OK
+Cancel	Annuleren	gui.cancel	OK
+Back to title screen	Terug naar de serverlijst	gui.toMenu	OK
+Up	Omhoog	gui.up	OK
+Down	Omlaag	gui.down	OK
+Yes	Ja	gui.yes	OK
+No	Nee	gui.no	OK
+Singleplayer	Alleen spelen	menu.singleplayer	OK
+Multiplayer	Samen spelen	menu.multiplayer	OK
+Texture Packs	Thema's	menu.mods	OK
+Options...	Instellingen	menu.options	OK
+Quit Game	Spel afsluiten	menu.quit	OK
+Save and Quit to Title	Opslaan en terug naar het hoofdmenu	menu.returnToMenu	OK
+Disconnect	Verbinding verbreken	menu.disconnect	OK
+Back to Game	Terug naar het spel	menu.returnToGame	OK
+Switching level	Werelden wisselen	menu.switchingLevel	OK
+Generating level	Wereld genereren	menu.generatingLevel	OK
+Loading level	Wereld laden	menu.loadingLevel	OK
+Building terrain	Terrein opbouwen	menu.generatingTerrain	OK
+Simulating the world for a bit	Even de wereld simuleren	menu.simulating	OK
+Respawning	Respawnen	menu.respawning	OK
+Select World	Wereld selecteren	selectWorld.title	OK
+empty	leeg	selectWorld.empty;selectServer.empty	OK
+World	Wereld	selectWorld.world	OK
+Play Selected World	Wereld spelen	selectWorld.select	OK
+Create New World	Wereld creëren	selectWorld.create	OK
+Play New Demo World	Nieuwe demowereld spelen	selectWorld.createDemo	OK
+Delete	Verwijderen	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Hernoemen	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Weet je zeker dat je deze wereld wilt verwijderen?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	zal voor eeuwig verloren gaan (en dat is lang)!	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	Wereld hernoemen	selectWorld.renameTitle	OK
+Must be converted!	Moet worden omgezet!	selectWorld.conversion	OK
+World Name	Wereldnaam	selectWorld.enterName	OK
+Will be saved in:	Wordt opgeslagen in:	selectWorld.resultFolder	OK
+Seed for the World Generator	Startwaarde voor de wereldgenerator	selectWorld.enterSeed	OK
+Leave blank for a random seed	Laat leeg voor een willekeurige startwaarde	selectWorld.seedInfo	OK
+Survival Mode	Overlevingsmodus	gameMode.survival	OK
+Creative Mode	Creatieve modus	gameMode.creative	OK
+Hardcore Mode!	Hardcoremodus	gameMode.hardcore	OK
+Your game mode has been changed	Je spelmodus is gewijzigd	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	Spelmodus	selectWorld.gameMode	OK
+Survival	overleven	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Zoek grondstoffen, maak gereedschap, verzamel	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	ervaringspunten en strijd om te overleven	selectWorld.gameMode.survival.line2	OK
+Creative	creatief	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Onbeperkte grondstoffen, vrij rondvliegen en	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	onmiddellijk blokken vernietigen	selectWorld.gameMode.creative.line2	OK
+Hardcore	hardcore	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	Net als de overlevingsmodus, vastgezet op het moeilijkste	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	niveau en slechts één leven	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Meer wereldinstellingen	selectWorld.moreWorldOptions	OK
+Generate Structures:	Constructies	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Dorpen, scheepswrakken en meer	selectWorld.mapFeatures.info	OK
+World Type:	Wereldtype	selectWorld.mapType	OK
+Normal	normaal	options.difficulty.normal[curated:z1-ambig-pick,案卷㉘]	OK
+World is deleted upon death	Wereld wordt verwijderd na doodgaan	selectWorld.hardcoreMode.info	OK
+Default	Standaard	generator.default	OK
+Superflat	Supervlak	generator.flat	OK
+Select Server	Server selecteren	selectServer.title	OK
+Join Server	Server bezoeken	selectServer.select	OK
+Direct Connect	Directe verbinding	selectServer.direct	OK
+Edit	Bewerken	selectServer.edit	OK
+Add server	Server toevoegen	selectServer.add	OK
+Minecraft Server	Minecraftserver	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Weet je zeker dat je deze server wilt verwijderen?	selectServer.deleteQuestion	OK
+Refresh	Vernieuwen	selectServer.refresh	OK
+Edit Server Info	Serverinformatie bewerken	addServer.title	OK
+Server Name	Servernaam	addServer.enterName	OK
+Server Address	Serveradres	addServer.enterIp	OK
+Play Multiplayer	Samen spelen	multiplayer.title	OK
+Connect	Verbinden	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Minecraft Multiplayer is momenteel niet af, maar er	multiplayer.info1	OK
+is some buggy early testing going on.	zijn wat vroege tests gaande.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Voer het adres van een server in om te verbinden:	multiplayer.ipinfo	OK
+Downloading terrain	Terrein laden...	multiplayer.downloadingTerrain	OK
+Leave Bed	Opstaan	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Deze demo duurt vijf speldagen, doe je best!	demo.day.1	OK
+Day Two	Dag twee	demo.day.2	OK
+Day Three	Dag drie	demo.day.3	OK
+Day Four	Dag vier	demo.day.4	OK
+This is your last day!	Dit is je laatste dag!	demo.day.5	OK
+Your time is almost up!	Je tijd is bijna om!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Je vijfde dag is voorbij. Gebruik F2 om een schermafbeelding van je creatie te maken.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	De demoperiode is verlopen. Koop het spel om verder te gaan of begin een nieuwe wereld!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Gebruik %1$s, %2$s, %3$s, %4$s en de muis om rond te lopen	demo.help.movement	OK
+Jump by pressing %1$s	Spring door op %1$s te drukken	demo.help.jump	OK
+Use %1$s to open your inventory	Gebruik %1$s om je inventaris te openen	demo.help.inventory	OK
+Connecting to the server...	Verbinden met de server...	connect.connecting	OK
+Logging in...	Aanmelden...	connect.authorizing	OK
+Failed to connect to the server	Verbinden met server mislukte	connect.failed	OK
+Disconnected by Server	Verbinding verbroken door server	disconnect.disconnected	OK
+Connection Lost	Verbinding verloren	disconnect.lost	OK
+Was kicked from the game	is uit het spel gezet	disconnect.kicked	OK
+Timed out	Geen antwoord	disconnect.timeout	OK
+Connection closed	Verbinding verbroken	disconnect.closed	OK
+Failed to login	Aanmelden mislukt	disconnect.loginFailed	OK
+Failed to login: %s	Aanmelden mislukt: %s	disconnect.loginFailedInfo	OK
+Quitting	Afmelden	disconnect.quitting	OK
+End of stream	Einde gegevensoverdracht	disconnect.endOfStream	OK
+Buffer overflow	Bufferoverloop	disconnect.overflow	OK
+OFF	UIT	options.off	OK
+ON	AAN	options.on	OK
+Options	Instellingen	options.title	OK
+Controls...	Besturing	options.controls	OK
+Video Settings...	Grafische instellingen	options.video	OK
+Language...	Taal	options.language	OK
+Language translations may not be 100% accurate	Vertalingen zijn mogelijk onnauwkeurig.	options.languageWarning	OK
+Video Settings	Grafische instellingen	options.videoTitle	OK
+Music	Muziek	options.music	OK
+Sound	Geluid	options.sound	OK
+Invert Mouse	Muis spiegelen	options.invertMouse	OK
+FOV	Gezichtsveld	options.fov	OK
+Quake Pro	Quakepro	options.fov.max	OK
+Brightness	Helderheid	options.gamma	OK
+Moody	donker	options.gamma.min	OK
+Bright	helder	options.gamma.max	OK
+Sensitivity	Gevoeligheid	options.sensitivity	OK
+*yawn*	*gaap*	options.sensitivity.min	OK
+HYPERSPEED!!!	SUPERSNEL!!!	options.sensitivity.max	OK
+Render Distance	Weergavebereik	options.renderDistance	OK
+Tiny	Minimaal	options.renderDistance.tiny	OK
+Short	Kort	options.renderDistance.short	OK
+Far	Ver	options.renderDistance.far	OK
+View Bobbing	Loopbeweging	options.viewBobbing	OK
+Smooth Lighting	Zachte belichting	options.ao	OK
+3D Anaglyph	3D-anaglyph	options.anaglyph	OK
+Performance	Max. framerate	options.framerateLimit	OK
+Difficulty	Niveau	options.difficulty	OK
+Peaceful	vredig	options.difficulty.peaceful	OK
+Easy	makkelijk	options.difficulty.easy	OK
+Hard	moeilijk	options.difficulty.hard	OK
+Graphics	Weergave	options.graphics	OK
+Fancy	fraai	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
+Fast	snel	options.graphics.fast	OK
+GUI Scale	GUI-schaal	options.guiScale	OK
+Auto	automatisch	options.guiScale.auto	OK
+Small	Klein	options.guiScale.small	OK
+Large	Groot	options.guiScale.large	OK
+Advanced OpenGL	Geavanceerde OpenGL	options.advancedOpengl	OK
+Clouds	Wolken	options.renderClouds	OK
+A 64 bit Java installation is recommended	Een 64-bit Java-installatie wordt aanbevolen	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	voor weergavebereik 'Ver' (je hebt 32-bit)	options.farWarning2	OK
+Particles	Deeltjes	options.particles	OK
+All	alles	options.particles.all	OK
+Decreased	verminderd	options.particles.decreased	OK
+Minimal	minimaal	options.particles.minimal	OK
+Max FPS	Maximale FPS	performance.max	OK
+Balanced	Gebalanceerd	performance.balanced	OK
+Power saver	Energiebesparend	performance.powersaver	OK
+Controls	Besturing	controls.title	OK
+Forward	Vooruit	key.forward	OK
+Left	Zijwaarts links	key.left	OK
+Back	Achteruit	key.back	OK
+Right	Zijwaarts rechts	key.right	OK
+Jump	Springen	key.jump	OK
+Inventory	Inventaris openen/sluiten	key.inventory	OK
+Drop	Geselecteerd voorwerp laten vallen	key.drop	OK
+Chat	Chat openen	key.chat	OK
+Toggle Fog	Mistafstand wisselen	key.fog	OK
+Sneak	Sluipen	key.sneak	OK
+List Players	Spelerslijst	key.playerlist	OK
+Attack	Aanvallen/vernietigen	key.attack	OK
+Use Item	Voorwerp gebruiken/blok plaatsen	key.use	OK
+Pick Block	Blok kiezen	key.pickItem	OK
+Button %1$s	Knop %1$s	key.mouseButton	OK
+Open texture pack folder	Themamap openen	texturePack.openFolder	OK
+Select Texture Pack	Thema selecteren	texturePack.title	OK
+(Place texture pack files here)	(Plaats hier je themabestanden)	texturePack.folderInfo	OK
+Stone	Steen	tile.stone.name	OK
+Grass Block	Grasblok	tile.grass.name	OK
+Dirt	Aarde	tile.dirt.name	OK
+Cobblestone	Keisteen	tile.stonebrick.name	OK
+Wooden Planks	Houten planken	tile.wood.name	OK
+Sapling	Kiemplant	tile.sapling.name	OK
+Dead Bush	Dode struik	tile.deadbush.name	OK
+Bedrock	Bodemsteen	tile.bedrock.name	OK
+Sand	Zand	tile.sand.name	OK
+Sandstone	Zandsteen	tile.sandStone.name	OK
+Gravel	Grind	tile.gravel.name	OK
+Gold Ore	Gouderts	tile.oreGold.name	OK
+Iron Ore	IJzererts	tile.oreIron.name	OK
+Coal Ore	Steenkoolerts	tile.oreCoal.name	OK
+Wood	Hout	tile.log.name	OK
+Leaves	Bladeren	tile.leaves.name;item.leaves.name	OK
+Grass	Gras	tile.tallgrass.grass.name[curated:z1-ambig-pick,案卷㉘]	OK
+Shrub	Struik	tile.tallgrass.shrub.name	OK
+Fern	Varen	tile.tallgrass.fern.name	OK
+Sponge	Spons	tile.sponge.name	OK
+Glass	Glas	tile.glass.name	OK
+Glass Pane	Glazen ruit	tile.thinGlass.name	OK
+Wool	Wol	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	Bloem	tile.flower.name	OK
+Rose	Roos	tile.rose.name	OK
+Mushroom	Paddenstoel	tile.mushroom.name	OK
+Block of Gold	Goudblok	tile.blockGold.name	OK
+Block of Iron	IJzerblok	tile.blockIron.name	OK
+Stone Slab	Stenen plaat	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Zandstenen plaat	tile.stoneSlab.sand.name	OK
+Wooden Slab	Houten plaat	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Keistenen plaat	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Bakstenen plaat	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Blokstenen Plaat	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Bakstenen	tile.brick.name	OK
+Bookshelf	Boekenkast	tile.bookshelf.name	OK
+Moss Stone	Mossig steen	tile.stoneMoss.name	OK
+Obsidian	Obsidiaan	tile.obsidian.name	OK
+Torch	Fakkel	tile.torch.name	OK
+Fire	Vuur	tile.fire.name	OK
+Monster Spawner	Monsterspawner	tile.mobSpawner.name	OK
+Wooden Stairs	Eikenhouten treden	tile.stairsWood.name	OK
+Chest	Kist	tile.chest.name	OK
+Redstone Dust	Redstone-stof	tile.redstoneDust.name	OK
+Diamond Ore	Diamanterts	tile.oreDiamond.name	OK
+Block of Diamond	Diamantblok	tile.blockDiamond.name	OK
+Crafting Table	Werkbank	tile.workbench.name	OK
+Crops	Gewassen	tile.crops.name	OK
+Farmland	Akkerland	tile.farmland.name	OK
+Furnace	Oven	tile.furnace.name	OK
+Sign	Bord	tile.sign.name;item.sign.name	OK
+Wooden Door	Houten deur	tile.doorWood.name;item.doorWood.name	OK
+Rail	Spoor	tile.rail.name	OK
+Powered Rail	Aandrijfspoor	tile.goldenRail.name	OK
+Detector Rail	Detectiespoor	tile.detectorRail.name	OK
+Stone Stairs	Stenen treden	tile.stairsStone.name	OK
+Lever	Hendel	tile.lever.name	OK
+Pressure Plate	Drukplaat	tile.pressurePlate.name	OK
+Iron Door	IJzeren deur	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Redstone-erts	tile.oreRedstone.name	OK
+Redstone Torch	Redstone fakkel	tile.notGate.name	OK
+Button	Knop	tile.button.name	OK
+Snow	Sneeuw	tile.snow.name	OK
+Ice	IJs	tile.ice.name	OK
+Clay	Klei	tile.clay.name;item.clay.name	OK
+Sugar cane	Suikerriet	tile.reeds.name	OK
+Fence	Eikenhouten hek	tile.fence.name	OK
+Fence Gate	Eikenhouten poortje	tile.fenceGate.name	OK
+Pumpkin	Pompoen	tile.pumpkin.name	OK
+Jack 'o' Lantern	Jack-o'-lantern	tile.litpumpkin.name	OK
+Soul Sand	Zielenzand	tile.hellsand.name	OK
+Glowstone	Gloeisteen	tile.lightgem.name	OK
+Portal	Portaal	tile.portal.name	OK
+Black Wool	Zwarte wol	tile.cloth.black.name	OK
+Red Wool	Rode wol	tile.cloth.red.name	OK
+Green Wool	Groene wol	tile.cloth.green.name	OK
+Brown Wool	Bruine wol	tile.cloth.brown.name	OK
+Blue Wool	Blauwe wol	tile.cloth.blue.name	OK
+Purple Wool	Paarse wol	tile.cloth.purple.name	OK
+Cyan Wool	Turquoise wol	tile.cloth.cyan.name	OK
+Light Gray Wool	Lichtgrijze wol	tile.cloth.silver.name	OK
+Gray Wool	Grijze wol	tile.cloth.gray.name	OK
+Pink Wool	Roze wol	tile.cloth.pink.name	OK
+Lime Wool	Lichtgroene wol	tile.cloth.lime.name	OK
+Yellow Wool	Gele wol	tile.cloth.yellow.name	OK
+Light Blue Wool	Lichtblauwe wol	tile.cloth.lightBlue.name	OK
+Magenta Wool	Magenta wol	tile.cloth.magenta.name	OK
+Orange Wool	Oranje wol	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Lapis lazuli-erts	tile.oreLapis.name	OK
+Lapis Lazuli Block	Lapis lazuliblok	tile.blockLapis.name	OK
+Note Block	Nootblok	tile.musicBlock.name	OK
+Cake	Taart	tile.cake.name;item.cake.name	OK
+This bed is occupied	Dit bed is bezet	tile.bed.occupied	OK
+You can only sleep at night	Je kunt alleen 's nachts slapen	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Je kunt nu niet rusten, er zijn monsters in de buurt	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Je bed is geblokkeerd of verdwenen	tile.bed.notValid	OK
+Locked chest	Vergrendelde kist	tile.lockedchest.name	OK
+Trapdoor	Houten valluik	tile.trapdoor.name	OK
+Cobweb	Spinnenweb	tile.web.name	OK
+Stone Bricks	Blokstenen	tile.stonebricksmooth.name	OK
+Piston	Zuiger	tile.pistonBase.name	OK
+Sticky Piston	Kleefzuiger	tile.pistonStickyBase.name	OK
+Iron Bars	Tralies	tile.fenceIron.name	OK
+Melon	Meloen	tile.melon.name;item.melon.name	OK
+Brick Stairs	Bakstenen treden	tile.stairsBrick.name	OK
+Stone Brick Stairs	Blokstenen treden	tile.stairsStoneBrickSmooth.name	OK
+Vines	Lianen	tile.vine.name	OK
+Nether Brick	Netherbaksteen	tile.netherBrick.name	OK
+Nether Brick Fence	Netherbakstenen hek	tile.netherFence.name	OK
+Nether Brick Stairs	Netherbakstenen treden	tile.stairsNetherBrick.name	OK
+Nether Wart	Netherkruid	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Ketel	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Betoveringstafel	tile.enchantmentTable.name	OK
+End Stone	Endsteen	tile.whiteStone.name	OK
+Lily Pad	Waterlelie	tile.waterlily.name	OK
+Dragon Egg	Drakenei	tile.dragonEgg.name	OK
+Iron Shovel	IJzeren schep	item.shovelIron.name	OK
+Iron Pickaxe	IJzeren houweel	item.pickaxeIron.name	OK
+Iron Axe	IJzeren bijl	item.hatchetIron.name	OK
+Flint and Steel	Aansteker	item.flintAndSteel.name	OK
+Apple	Appel	item.apple.name	OK
+Cookie	Koekje	item.cookie.name	OK
+Bow	Boog	item.bow.name	OK
+Arrow	Pijl	item.arrow.name	OK
+Coal	Steenkool	item.coal.name	OK
+Charcoal	Houtskool	item.charcoal.name	OK
+Diamond	Smaragd	item.emerald.name	OK
+Iron Ingot	IJzerstaaf	item.ingotIron.name	OK
+Gold Ingot	Goudstaaf	item.ingotGold.name	OK
+Iron Sword	IJzeren zwaard	item.swordIron.name	OK
+Wooden Sword	Houten zwaard	item.swordWood.name	OK
+Wooden Shovel	Houten schep	item.shovelWood.name	OK
+Wooden Pickaxe	Houten houweel	item.pickaxeWood.name	OK
+Wooden Axe	Houten bijl	item.hatchetWood.name	OK
+Stone Sword	Stenen zwaard	item.swordStone.name	OK
+Stone Shovel	Stenen schep	item.shovelStone.name	OK
+Stone Pickaxe	Stenen houweel	item.pickaxeStone.name	OK
+Stone Axe	Stenen bijl	item.hatchetStone.name	OK
+Diamond Sword	Diamanten zwaard	item.swordDiamond.name	OK
+Diamond Shovel	Diamanten schep	item.shovelDiamond.name	OK
+Diamond Pickaxe	Diamanten houweel	item.pickaxeDiamond.name	OK
+Diamond Axe	Diamanten bijl	item.hatchetDiamond.name	OK
+Stick	Stok	item.stick.name	OK
+Bowl	Kom	item.bowl.name	OK
+Mushroom Stew	Paddenstoelenstoofpot	item.mushroomStew.name	OK
+Golden Sword	Gouden zwaard	item.swordGold.name	OK
+Golden Shovel	Gouden schep	item.shovelGold.name	OK
+Golden Pickaxe	Gouden houweel	item.pickaxeGold.name	OK
+Golden Axe	Gouden bijl	item.hatchetGold.name	OK
+String	Draad	item.string.name	OK
+Feather	Veer	item.feather.name	OK
+Gunpowder	Buskruit	item.sulphur.name	OK
+Wooden Hoe	Houten schoffel	item.hoeWood.name	OK
+Stone Hoe	Stenen schoffel	item.hoeStone.name	OK
+Iron Hoe	IJzeren schoffel	item.hoeIron.name	OK
+Diamond Hoe	Diamanten schoffel	item.hoeDiamond.name	OK
+Golden Hoe	Gouden schoffel	item.hoeGold.name	OK
+Seeds	Zaden	item.seeds.name	OK
+Pumpkin Seeds	Pompoenpitten	item.seeds_pumpkin.name	OK
+Melon Seeds	Meloenzaden	item.seeds_melon.name	OK
+Wheat	Tarwe	item.wheat.name	OK
+Bread	Brood	item.bread.name	OK
+Leather Cap	Leren kap	item.helmetCloth.name	OK
+Leather Tunic	Leren tuniek	item.chestplateCloth.name	OK
+Leather Pants	Leren broek	item.leggingsCloth.name	OK
+Leather Boots	Leren laarzen	item.bootsCloth.name	OK
+Chain Helmet	Maliënkap	item.helmetChain.name	OK
+Chain Chestplate	Maliënkolder	item.chestplateChain.name	OK
+Chain Leggings	Maliënbroek	item.leggingsChain.name	OK
+Chain Boots	Maliënlaarzen	item.bootsChain.name	OK
+Iron Helmet	IJzeren helm	item.helmetIron.name	OK
+Iron Chestplate	IJzeren borstplaat	item.chestplateIron.name	OK
+Iron Leggings	IJzeren beenstukken	item.leggingsIron.name	OK
+Iron Boots	IJzeren laarzen	item.bootsIron.name	OK
+Diamond Helmet	Diamanten helm	item.helmetDiamond.name	OK
+Diamond Chestplate	Diamanten borstplaat	item.chestplateDiamond.name	OK
+Diamond Leggings	Diamanten beenstukken	item.leggingsDiamond.name	OK
+Diamond Boots	Diamanten laarzen	item.bootsDiamond.name	OK
+Golden Helmet	Gouden helm	item.helmetGold.name	OK
+Golden Chestplate	Gouden borstplaat	item.chestplateGold.name	OK
+Golden Leggings	Gouden beenstukken	item.leggingsGold.name	OK
+Golden boots	Gouden laarzen	item.bootsGold.name	OK
+Flint	Vuursteen	item.flint.name	OK
+Raw Porkchop	Rauw varkensvlees	item.porkchopRaw.name	OK
+Cooked Porkchop	Gebraden varkensvlees	item.porkchopCooked.name	OK
+Raw Chicken	Rauwe kip	item.chickenRaw.name	OK
+Cooked Chicken	Gebraden kip	item.chickenCooked.name	OK
+Raw Beef	Rauw rundvlees	item.beefRaw.name	OK
+Steak	Biefstuk	item.beefCooked.name	OK
+Painting	Schilderij	item.painting.name;entity.Painting.name	OK
+Golden Apple	Gouden appel	item.appleGold.name	OK
+Bucket	Emmer	item.bucket.name	OK
+Water Bucket	Emmer water	item.bucketWater.name	OK
+Lava bucket	Emmer lava	item.bucketLava.name	OK
+Minecart	Mijnkar	item.minecart.name;entity.Minecart.name	OK
+Saddle	Zadel	item.saddle.name	OK
+Snowball	Sneeuwbal	item.snowball.name;entity.Snowball.name	OK
+Boat	Boot	item.boat.name;entity.Boat.name	OK
+Leather	Leer	item.leather.name	OK
+Milk	Melk	item.milk.name	OK
+Brick	Baksteen	item.brick.name	OK
+Sugar Canes	Suikerriet	item.reeds.name	OK
+Paper	Papier	item.paper.name	OK
+Book	Boek	item.book.name	OK
+Slimeball	Slijmbal	item.slimeball.name	OK
+Minecart with Chest	Mijnkar met kist	item.minecartChest.name	OK
+Minecart with Furnace	Mijnkar met oven	item.minecartFurnace.name	OK
+Egg	Ei	item.egg.name	OK
+Compass	Kompas	item.compass.name	OK
+Fishing Rod	Vishengel	item.fishingRod.name	OK
+Clock	Klok	item.clock.name	OK
+Glowstone Dust	Gloeisteenstof	item.yellowDust.name	OK
+Raw Fish	Rauwe vis	item.fishRaw.name	OK
+Cooked Fish	Gebakken vis	item.fishCooked.name	OK
+Music Disc	Muziekplaat	item.record.name	OK
+Bone	Bot	item.bone.name	OK
+Ink Sac	Inktzak	item.dyePowder.black.name	OK
+Rose Red	Rozenrood	item.dyePowder.red.name	OK
+Cactus Green	Cactusgroen	item.dyePowder.green.name	OK
+Cocoa Beans	Cacaobonen	item.dyePowder.brown.name	OK
+Lapis Lazuli	Lapis lazuli	item.dyePowder.blue.name	OK
+Purple Dye	Paarse kleurstof	item.dyePowder.purple.name	OK
+Cyan Dye	Turquoise kleurstof	item.dyePowder.cyan.name	OK
+Light Gray Dye	Lichtgrijze kleurstof	item.dyePowder.silver.name	OK
+Gray Dye	Grijze kleurstof	item.dyePowder.gray.name	OK
+Pink Dye	Roze kleurstof	item.dyePowder.pink.name	OK
+Lime Dye	Lichtgroene kleurstof	item.dyePowder.lime.name	OK
+Dandelion Yellow	Paardenbloemgeel	item.dyePowder.yellow.name	OK
+Light Blue Dye	Lichtblauwe kleurstof	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Magenta kleurstof	item.dyePowder.magenta.name	OK
+Orange Dye	Oranje kleurstof	item.dyePowder.orange.name	OK
+Bone Meal	Beendermeel	item.dyePowder.white.name	OK
+Sugar	Suiker	item.sugar.name	OK
+Redstone Repeater	Redstone-versterker	item.diode.name	OK
+Map	Kaart	item.map.name	OK
+Shears	Schaar	item.shears.name	OK
+Rotten Flesh	Bedorven vlees	item.rottenFlesh.name	OK
+Ender Pearl	Enderparel	item.enderPearl.name	OK
+Blaze Rod	Blazestaf	item.blazeRod.name	OK
+Ghast Tear	Ghasttraan	item.ghastTear.name	OK
+Potion	Drank	item.potion.name	OK
+Water Bottle	Flesje water	item.emptyPotion.name	OK
+Gold Nugget	Goudklompje	item.goldNugget.name	OK
+Glass Bottle	Glazen fles	item.glassBottle.name	OK
+Spider Eye	Spinnenoog	item.spiderEye.name	OK
+Fermented Spider Eye	Gefermenteerd spinnenoog	item.fermentedSpiderEye.name	OK
+Blaze Powder	Blazepoeder	item.blazePowder.name	OK
+Magma Cream	Magmacrème	item.magmaCream.name	OK
+Brewing Stand	Brouwstandaard	item.brewingStand.name	OK
+Eye of Ender	Enderoog	item.eyeOfEnder.name	OK
+Glistering Melon	Glinsterende meloen	item.speckledMelon.name	OK
+Item	Voorwerp	entity.Item.name	OK
+Experience Orb	Ervaringsbol	entity.XPOrb.name	OK
+arrow	Pijl	entity.Arrow.name	OK
+Skeleton	Skelet	entity.Skeleton.name	OK
+Spider	Spin	entity.Spider.name	OK
+Giant	Reus	entity.Giant.name	OK
+Slime	Slijmkubus	entity.Slime.name	OK
+Pig Zombie	Zombievarken	entity.PigZombie.name	OK
+Silverfish	Zilvervis	entity.Silverfish.name	OK
+Cave Spider	Grottenspin	entity.CaveSpider.name	OK
+Magma Cube	Magmakubus	entity.LavaSlime.name	OK
+Villager	Dorpeling	entity.Villager.name	OK
+Ender Dragon	Enderdraak	entity.EnderDragon.name	OK
+Pig	Varken	entity.Pig.name	OK
+Sheep	Schaap	entity.Sheep.name	OK
+Cow	Koe	entity.Cow.name	OK
+Chicken	Kip	entity.Chicken.name	OK
+Squid	Inktvis	entity.Squid.name	OK
+Block of TNT	TNT-blok	entity.PrimedTnt.name	OK
+Falling Block	Vallend blok	entity.FallingSand.name	OK
+unknown	onbekend	entity.generic.name	OK
+%1$s went up in flames	%1$s is in vlammen opgegaan	death.inFire	OK
+%1$s burned to death	%1$s is levend verbrand	death.onFire	OK
+%1$s tried to swim in lava	%1$s probeerde in lava te zwemmen	death.lava	OK
+%1$s suffocated in a wall	%1$s is gestikt in een muur	death.inWall	OK
+%1$s drowned	%1$s is verdronken	death.drown	OK
+%1$s starved to death	%1$s is verhongerd	death.starve	OK
+%1$s was pricked to death	%1$s is doodgeprikt	death.cactus	OK
+%1$s hit the ground too hard	%1$s is te pletter geslagen	death.fall	OK
+%1$s fell out of the world	%1$s is van de wereld gevallen	death.outOfWorld	OK
+%1$s died	%1$s is doodgegaan	death.generic	OK
+%1$s blew up	%1$s werd opgeblazen	death.explosion	OK
+%1$s was killed by magic	%1$s is gedood door magie	death.magic	OK
+%1$s was slain by %2$s	%1$s is gedood door %2$s	death.mob[curated:z1-ambig-pick,案卷㉘]	OK
+%1$s was shot by %2$s	%1$s is neergeschoten door %2$s	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s ving de vuurbal van %2$s	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s is doodgeslagen door %2$s	death.thrown	OK
+%1$s was killed by %2$s	%1$s is gedood door %2$s	death.indirectMagic	OK
+Respawn	Respawnen	deathScreen.respawn	OK
+Delete world	Wereld verwijderen	deathScreen.deleteWorld	OK
+Title screen	Hoofdmenu	deathScreen.titleScreen	OK
+You cannot respawn in hardcore mode!	Je kunt niet respawnen in hardcore-modus!	deathScreen.hardcoreInfo	OK
+You died!	Je bent doodgegaan!	deathScreen.title	OK
+No Effects	Geen effecten	potion.empty	OK
+Speed	Snelheid	potion.moveSpeed	OK
+Slowness	Traagheid	potion.moveSlowdown	OK
+Haste	Haast	potion.digSpeed	OK
+Mining Fatigue	Mijnmoeheid	potion.digSlowDown	OK
+Strength	Kracht	potion.damageBoost	OK
+Weakness	Zwakheid	potion.weakness	OK
+Instant Health	Onmiddellijke genezing	potion.heal	OK
+Instant Damage	Onmiddellijke schade	potion.harm	OK
+Jump Boost	Sprongversterker	potion.jump	OK
+Nausea	Misselijkheid	potion.confusion	OK
+Regeneration	Regeneratie	potion.regeneration	OK
+Resistance	Weerstand	potion.resistance	OK
+Fire Resistance	Vuurweerstand	potion.fireResistance	OK
+Water Breathing	Ademen onder water	potion.waterBreathing	OK
+Invisibility	Onzichtbaarheid	potion.invisibility	OK
+Blindness	Blindheid	potion.blindness	OK
+Night Vision	Nachtzicht	potion.nightVision	OK
+Hunger	Honger	potion.hunger	OK
+Poison	Vergif	potion.poison	OK
+Potion of Swiftness	Drank der Vlotheid	potion.moveSpeed.postfix	OK
+Potion of Slowness	Drank der Traagheid	potion.moveSlowdown.postfix	OK
+Potion of Haste	Drank des Haasts	potion.digSpeed.postfix	OK
+Potion of Dullness	Drank der Spierzwakheid	potion.digSlowDown.postfix	OK
+Potion of Strength	Drank der Kracht	potion.damageBoost.postfix	OK
+Potion of Weakness	Drank der Zwakheid	potion.weakness.postfix	OK
+Potion of Healing	Drank der Genezing	potion.heal.postfix	OK
+Potion of Harming	Drank der Verwonding	potion.harm.postfix	OK
+Potion of Leaping	Drank der Sprongen	potion.jump.postfix	OK
+Potion of Nausea	Drank der Misselijkheid	potion.confusion.postfix	OK
+Potion of Regeneration	Drank der Regeneratie	potion.regeneration.postfix	OK
+Potion of Resistance	Drank der Weerstand	potion.resistance.postfix	OK
+Potion of Fire Resistance	Drank der Vuurbestendigheid	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Drank des Wateradems	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Drank der Onzichtbaarheid	potion.invisibility.postfix	OK
+Potion of Blindness	Drank der Blindheid	potion.blindness.postfix	OK
+Potion of Night Vision	Drank der Nachtzien	potion.nightVision.postfix	OK
+Potion of Hunger	Drank der Honger	potion.hunger.postfix	OK
+Potion of Poison	Drank des Gifs	potion.poison.postfix	OK
+Splash	Spattende	potion.prefix.grenade	OK
+Mundane	Triviale	potion.prefix.mundane	OK
+Uninteresting	Oninteressante	potion.prefix.uninteresting	OK
+Bland	Milde	potion.prefix.bland	OK
+Clear	Heldere	potion.prefix.clear	OK
+Milky	Melkachtige	potion.prefix.milky	OK
+Artless	Ongeïnspireerde	potion.prefix.artless	OK
+Thin	Dunne	potion.prefix.thin	OK
+Awkward	Vreemde	potion.prefix.awkward	OK
+Flat	Flauwe	potion.prefix.flat	OK
+Bulky	Lijvige	potion.prefix.bulky	OK
+Bungling	Verprutste	potion.prefix.bungling	OK
+Buttered	Vettige	potion.prefix.buttered	OK
+Smooth	Gladde	potion.prefix.smooth	OK
+Suave	Zachte	potion.prefix.suave	OK
+Debonair	Vrolijke	potion.prefix.debonair	OK
+Thick	Stroperige	potion.prefix.thick	OK
+Elegant	Elegante	potion.prefix.elegant	OK
+Charming	Charmante	potion.prefix.charming	OK
+Dashing	Onstuimige	potion.prefix.dashing	OK
+Refined	Verfijnde	potion.prefix.refined	OK
+Cordial	Opwekkende	potion.prefix.cordial	OK
+Sparkling	Sprankelende	potion.prefix.sparkling	OK
+Potent	Krachtige	potion.prefix.potent	OK
+Foul	Vuile	potion.prefix.foul	OK
+Odorless	Geurloze	potion.prefix.odorless	OK
+Rank	Verdorven	potion.prefix.rank	OK
+Harsh	Brute	potion.prefix.harsh	OK
+Acrid	Bittere	potion.prefix.acrid	OK
+Gross	Smerige	potion.prefix.gross	OK
+Stinky	Stinkende	potion.prefix.stinky	OK
+Sharpness	Scherpte	enchantment.damage.all	OK
+Smite	Kastijding	enchantment.damage.undead	OK
+Bane of Arthropods	Verderf der geleedpotigen	enchantment.damage.arthropods	OK
+Knockback	Terugslag	enchantment.knockback	OK
+Fire Aspect	Vuuraspect	enchantment.fire	OK
+Protection	Bescherming	enchantment.protect.all	OK
+Fire Protection	Vuurbescherming	enchantment.protect.fire	OK
+Feather Falling	Vederzacht vallen	enchantment.protect.fall	OK
+Blast Protection	Explosiebescherming	enchantment.protect.explosion	OK
+Projectile Protection	Projectielbescherming	enchantment.protect.projectile	OK
+Respiration	Ademhaling	enchantment.oxygen	OK
+Aqua Affinity	Hydrofiel	enchantment.waterWorker	OK
+Efficiency	Efficiëntie	enchantment.digging	OK
+Silk Touch	Zijden streling	enchantment.untouching	OK
+Unbreaking	Duurzaamheid	enchantment.durability	OK
+Looting	Plundering	enchantment.lootBonus	OK
+Fortune	Geluk	enchantment.lootBonusDigger	OK
+Power	Kracht	enchantment.arrowDamage	OK
+Flame	Vlam	enchantment.arrowFire	OK
+Punch	Terugslag	enchantment.arrowKnockback	OK
+Infinity	Oneindigheid	enchantment.arrowInfinite	OK
+Achievements	Prestaties	gui.achievements	OK
+Statistics	Statistieken	gui.stats	OK
+General	Algemeen	stat.generalButton	OK
+Blocks	Blokken	stat.blocksButton	OK
+Items	Voorwerpen	stat.itemsButton	OK
+Times Used	Keren gebruikt	stat.used	OK
+Times Mined	Keren ontgonnen	stat.mined	OK
+Times Depleted	Keren uitgeput	stat.depleted	OK
+Times Crafted	Keren vervaardigd	stat.crafted	OK
+Times played	Keren gespeeld	stat.startGame	OK
+Worlds played	Werelden gemaakt	stat.createWorld	OK
+Saves loaded	Werelden geladen	stat.loadWorld	OK
+Multiplayer joins	Multiplayer gespeeld	stat.joinMultiplayer	OK
+Games quit	Spellen afgesloten	stat.leaveGame	OK
+Minutes Played	Minuten gespeeld	stat.playOneMinute	OK
+Distance Walked	Afstand gelopen	stat.walkOneCm	OK
+Distance Fallen	Afstand gevallen	stat.fallOneCm	OK
+Distance Swum	Afstand gezwommen	stat.swimOneCm	OK
+Distance Flown	Afstand gevlogen	stat.flyOneCm	OK
+Distance Climbed	Afstand geklommen	stat.climbOneCm	OK
+Distance Dove	Afstand gedoken	stat.diveOneCm	OK
+Distance by Minecart	Afstand per mijnkar	stat.minecartOneCm	OK
+Distance by Boat	Afstand per boot	stat.boatOneCm	OK
+Distance by Pig	Afstand per varken	stat.pigOneCm	OK
+Jumps	Sprongen	stat.jump	OK
+Items Dropped	Voorwerpen weggegooid	stat.drop	OK
+Damage Dealt	Schade toegebracht	stat.damageDealt	OK
+Damage Taken	Schade opgelopen	stat.damageTaken	OK
+Number of Deaths	Aantal keren doodgegaan	stat.deaths	OK
+Mob Kills	Mobs gedood	stat.mobKills	OK
+Player Kills	Spelers gedood	stat.playerKills	OK
+Fish Caught	Vissen gevangen	stat.fishCaught	OK
+%1$s Mined	%1$s ontgonnen	stat.mineBlock	OK
+%1$s Crafted	%1$s vervaardigd	stat.craftItem	OK
+%1$s Used	%1$s gebruikt	stat.useItem	OK
+%1$s Depleted	%1$s verbruikt	stat.breakItem	OK
+Achievement get!	Prestatie behaald!	achievement.get	OK
+Taken!	Behaald!	achievement.taken	OK
+Requires '%1$s'	Vereist '%1$s'	achievement.requires	OK
+Taking Inventory	Inventariseren	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Druk op '%1$s' om je inventaris te openen	achievement.openInventory.desc	OK
+Getting Wood	Hout verkrijgen	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Val een boom aan totdat je een blok hout verkrijgt	achievement.mineWood.desc	OK
+Benchmarking	Uit het juiste hout gesneden	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Maak een werkbank van vier houten planken	achievement.buildWorkBench.desc	OK
+Time to Mine!	Beginnen met ontginnen!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Maak een houweel van planken en stokken	achievement.buildPickaxe.desc	OK
+Hot Topic	Hete aangelegenheid	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Bouw een oven met acht blokken keisteen	achievement.buildFurnace.desc	OK
+Acquire Hardware	IJzerwaren verkrijgen	achievement.acquireIron	OK
+Smelt an iron ingot	Smeed een ijzerstaaf	achievement.acquireIron.desc	OK
+Time to Farm!	Boerenbestaan	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Maak een schoffel van planken en stokken	achievement.buildHoe.desc	OK
+Bake Bread	Bak brood	achievement.makeBread	OK
+Turn wheat into bread	Maak brood van tarwe	achievement.makeBread.desc	OK
+The Lie	De leugen	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Tarwe, suiker, melk en eieren!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Upgraden	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Maak een betere houweel	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Overheerlijke vis	achievement.cookFish	OK
+Catch and cook fish!	Vang en bak een vis!	achievement.cookFish.desc	OK
+On A Rail	Op 't goede spoor	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Reis met een mijnkar tenminste 1 km vanaf je beginpunt	achievement.onARail.desc	OK
+Time to Strike!	Ten aanval!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Maak een zwaard van planken en stokken	achievement.buildSword.desc	OK
+Monster Hunter	Monsterjager	achievement.killEnemy	OK
+Attack and destroy a monster	Val een monster aan en vernietig het	achievement.killEnemy.desc	OK
+Cow Tipper	Koeiendoder	achievement.killCow	OK
+Harvest some leather	Verkrijg leer	achievement.killCow.desc	OK
+When Pigs Fly	Als varkens vliegen	achievement.flyPig	OK
+Fly a pig off a cliff	Vlieg per varken een afgrond in	achievement.flyPig.desc	OK
+Sniper Duel	Sluipschuttersduel	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Dood een skelet op een afstand van meer dan 50 meter met een pijl	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	DIAMANTEN!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Verkrijg diamanten met je ijzeren gereedschap	achievement.diamonds.desc	OK
+We Need to Go Deeper	We Moeten Dieper!	achievement.portal	OK
+Build a portal to the Nether	Bouw een portaal naar de Nether	achievement.portal.desc	OK
+Return to Sender	Retour afzender	achievement.ghast	OK
+Destroy a Ghast with a fireball	Vernietig een Ghast met een vuurbal	achievement.ghast.desc	OK
+Into Fire	Door het vuur	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Verlos een Blaze van z'n staf	achievement.blazeRod.desc	OK
+Local Brewery	Plaatselijke brouwerij	achievement.potion	OK
+Brew a potion	Brouw een drank	achievement.potion.desc	OK
+Locate the End	Vind The End	achievement.theEnd.desc	OK
+Defeat the Ender Dragon	Versla de Enderdraak	achievement.theEnd2.desc	OK
+Enchanter	Magiër	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Maak een tovertafel van obsidiaan, diamanten en een boek	achievement.enchantments.desc	OK
+Deal eight hearts of damage in a single hit	Dien in één klap negen hartjes aan schade toe	achievement.overkill.desc	OK
+Librarian	Bibliothecaris	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Bouw wat boekenkasten om je magische tafel te verbeteren	achievement.bookcase.desc	OK
+Mods and Texture Packs	Thema's	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Copyright Mojang AB. Do not distribute!	© Mojang AB. Alle rechten voorbehouden.	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Copyright Mojang AB. Do not distribute.	© Mojang AB. Alle rechten voorbehouden.	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Delete world...	Wereld verwijderen	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	Verbinden met server mislukte	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	Vervaardiging	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	Hoofdmenu	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	Voorwerpselectie	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	De standaardtextuur van Minecraft	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	Chunks opslaan	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	Even de wereld simuleren	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	Terug naar het spel	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	Opslaan en terug naar het hoofdmenu	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	Opslaan en terug naar het hoofdmenu	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	Spelmenu	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	Wereld opslaan..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	Nu afspelen	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	Betovering	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	Geen geheugen meer!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	Minecraft heeft geen geheugen meer.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	Dit kan komen door een bug in het spel of doordat	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	de Java Virtual Machine niet genoeg geheugen	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	heeft gekregen. Als je in een browser speelt,	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	download het spel en speel het offline.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	Start het spel opnieuw.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	Conflict bij het opslaan van de wereld	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	Minecraft heeft een conflict in de opslaggegevens gedetecteerd.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	Dit kan komen doordat twee exemplaren van	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	het spel dezelfde wereld openen.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	Om beschadiging van de wereld te voorkomen is het spel afgesloten.	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	Koop het spel om je werelden	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	online te kunnen opslaan.	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	Kopen op minecraft.net	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	Bord	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	Wereld verwijderen	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	Ongeldig bericht	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	Alleen spelen	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	Samen spelen	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	Spel afsluiten	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	Voer een wereldnaam in:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	Wereld genereren	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	Nieuwe wereld genereren...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	Wereld opslaan	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	Wereld opslaan..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	Wereld laden	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	Wereld laden..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	Wereld creëren	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	Afmeting: Normaal	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	Afmeting: Klein	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	Afmeting: Enorm	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	Thema: Normaal	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	Thema: Hel	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	Thema: Paradijs	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	Thema: Bossen	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	Vorm: Vierkant	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	Vorm: Lang	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	Vorm: Diep	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	Type: Eiland	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	Type: Origineel	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	Enorm	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	Lezen..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	Spel opgeslagen	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	Schrijven..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	Wereldcreatie voorbereiden...	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	Entiteiten voorbereiden..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	Clientfout	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	Het spel is kapot!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	Type: Binnenlands	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	Type: Drijvend	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	Type: Vlak	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	Aarde aanbrengen..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	Verlichting..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	Uithollen..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	Ophogen..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	Erosie..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	Groei..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	Beplanten..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	Besproeien..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	Smelten..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	Creatures plaatsen..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	Bouwen..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	Assembleren..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	Nabewerking..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	Licht berekenen..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	Speler alleen!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	Bestand laden...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	Bestand opslaan...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	Blok kiezen	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- leeg -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	Wereldenlijst ophalen..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	Bestand kiezen..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	Werelden laden mislukt	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	Wereld wisselen...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	Speel tutorialwereld	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	Opslaan	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	Verbinden met de server...	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	Wereld selecteren	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	Muis spiegelen	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	Weergavebereik	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	Loopbeweging	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	3D-anaglyph	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	Framerate beperken	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	Mistafstand wisselen	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	Maximale FPS	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	Ver	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	Fraai	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	Minimaal	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	Kort	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	Normaal	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	Snel	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(of ingelogd vanaf een andere locatie)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	Opslaglocatie:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	Laadlocatie:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	Chunks laden	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	© Mojang Specifications. Alle rechten voorbehouden.	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
+Gasp!	Wauw!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Speel demowereld	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Reset demowereld	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	De eerste dag breekt aan!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	De tweede dag breekt aan!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	De derde dag breekt aan!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	De vierde dag breekt aan!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	De vijfde dag breekt aan!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	De demo is voorbij (dag 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	er zijn nog maar twee dagen over!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	De laatste dag is aangebroken en de demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	is bijna verlopen!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Koop de volledige versie van Minecraft om	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	verder te spelen in deze wereld!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Koop nu!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Verder spelen!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Beweeg met W, A, S, D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Kijk rond met de muis	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Open je inventaris met E	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	Druk op F1 om de GUI te schakelen	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	Druk op F2 voor een screenshot	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	Om steen of erts te delven, moet je	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	een pikhouweel maken. Daarvoor moet je	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	een werkbank maken.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	Om iets te maken, probeer het voorwerp te "tekenen"	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	in het maakgebied in je inventaris of op	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	een werkbank met de juiste grondstoffen.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Een werkbank is vier houtblokken)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	p.s. Rechtermuisklik	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	om te openen!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Hier wat spulletjes!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Hier wat spulletjes!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	p.s. Rechtermuisklik	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Grote kist	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	In de volledige versie van het spel kun je:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Langer dan vijf dagen spelen	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Multispeler met je vrienden	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Je eigen speler-textuur maken	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Meerdere saves hebben, en elke nieuwe wereld	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  wordt willekeurig gegenereerd en is uniek.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Haast je dus en bouw de beste basis die je kunt,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Deze demo duurt vijf speeldagen, of	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	ongeveer 1 uur en 40 minuten echte tijd.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Als de tijd verstreken is, kun je	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	deze wereld blijven spelen, met alles	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	wat je gebouwd hebt en al je spullen.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	Als je het spel koopt, kun je	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	rondlopen en naar de wereld kijken, maar je	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	kunt niet met de wereld interageren.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Je kunt de demo altijd opnieuw starten vanuit het	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	hoofdmenu, maar je kunt maar één wereld	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	actief hebben, dus dit wist je	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	voortgang.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Dit hebben andere spelers gemaakt:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Lees over Minecraft op PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	Voor meer hints en spoilers:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Resterende tijd:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	gaat voor altijd verloren!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	maar er is testwerk op uitnodiging gaande.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Publieke (en buggy) tests komen over een paar weken.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Als je een uitnodigingscode hebt ontvangen, voer deze hieronder in:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	maar de vroege testfase is nog erg buggy.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	De server staat bijna nooit aan, maar als je	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	probeer te verbinden, voer "%1$s" hieronder in:	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Verbinden met server mislukte	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Framerate beperken	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Spelerslijst	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Druk op 'E' om je inventaris te openen	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Druk op 'I' om je inventaris te openen	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Bittere Drank	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Ongeïnspireerde Drank	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Vreemde Drank	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Milde Drank	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Lijvige Drank	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Verprutste Drank	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Vettige Drank	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Charmante Drank	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Heldere Drank	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Opwekkende Drank	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Onstuimige Drank	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Vrolijke Drank	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Diffuse Drank	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Elegante Drank	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Fraaie Drank	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Flauwe Drank	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Vuile Drank	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Smerige Drank	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Brute Drank	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Melkachtige Drank	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Triviale Drank	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Geurloze Drank	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Krachtige Drank	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Verdorven Drank	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Verfijnde Drank	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Gladde Drank	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Sprankelende Drank	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Stinkende Drank	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Zachte Drank	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Stroperige Drank	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Dunne Drank	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Oninteressante Drank	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Blindheid II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Blindheid III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Blindheid IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Misselijkheid II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Misselijkheid III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Misselijkheid IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Kracht II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Kracht III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Kracht IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Mijnmoeheid II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Mijnmoeheid III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Mijnmoeheid IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Haast II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Haast III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Haast IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Vuurweerstand II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Vuurweerstand III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Vuurweerstand IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Onmiddellijke schade II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Onmiddellijke schade III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Onmiddellijke schade IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Onmiddellijke genezing II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Onmiddellijke genezing III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Onmiddellijke genezing IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Honger II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Honger III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Honger IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Onzichtbaarheid II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Onzichtbaarheid III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Onzichtbaarheid IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Sprongversterker II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Sprongversterker III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Sprongversterker IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Traagheid II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Traagheid III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Traagheid IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Snelheid II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Snelheid III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Snelheid IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Nachtzicht II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Nachtzicht III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Nachtzicht IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Vergif II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Vergif III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Vergif IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Regeneratie II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Regeneratie III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Regeneratie IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Weerstand II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Weerstand III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Weerstand IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Ademen onder water II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Ademen onder water III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Ademen onder water IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Zwakheid II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Zwakheid III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Zwakheid IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Steve Co.-bevoorradingskist	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	Je hebt een bevoorradingskistsleutel van	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	Steve Co. nodig om dit te openen. Koop er	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	een bij de Minecraft-winkel.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	Niet nu	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	Naar de winkel	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK

@@ -1,0 +1,932 @@
+en_value	target	src_keys	class
+English	Svenska	language.name	OK
+US	Sverige	language.region	OK
+en_US	swe_SE	language.code	OK
+Done	Klar	gui.done;addServer.add	OK
+Cancel	Avbryt	gui.cancel	OK
+Back to title screen	Tillbaka till serverlistan	gui.toMenu	OK
+Up	Upp	gui.up	OK
+Down	Ner	gui.down	OK
+Yes	Ja	gui.yes	OK
+No	Nej	gui.no	OK
+Singleplayer	Enspelarläge	menu.singleplayer	OK
+Multiplayer	Flerspelarläge	menu.multiplayer	OK
+Texture Packs	Texturpaket	menu.mods	OK
+Options...	Alternativ...	menu.options	OK
+Quit Game	Avsluta	menu.quit	OK
+Save and Quit to Title	Spara och återgå till huvudmenyn	menu.returnToMenu	OK
+Disconnect	Lämna server	menu.disconnect	OK
+Back to Game	Tillbaka till spelet	menu.returnToGame	OK
+Switching level	Byter värld	menu.switchingLevel	OK
+Generating level	Genererar värld	menu.generatingLevel	OK
+Loading level	Laddar värld	menu.loadingLevel	OK
+Building terrain	Bygger terräng	menu.generatingTerrain	OK
+Simulating the world for a bit	Simulerar världen lite grann	menu.simulating	OK
+Respawning	Återuppstår	menu.respawning	OK
+Select World	Välj värld	selectWorld.title	OK
+empty	tom	selectWorld.empty;selectServer.empty	OK
+World	Värld	selectWorld.world	OK
+Play Selected World	Spela vald värld	selectWorld.select	OK
+Create New World	Skapa ny värld	selectWorld.create	OK
+Play New Demo World	Spela ny demovärld	selectWorld.createDemo	OK
+Delete	Radera	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Byt namn	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Är du säker att du vill radera den här världen?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	kommer att försvinna för evigt! (En lång tid!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	Byt namn på värld	selectWorld.renameTitle	OK
+Must be converted!	Måste konverteras!	selectWorld.conversion	OK
+World Name	Namn på värld	selectWorld.enterName	OK
+Will be saved in:	Kommer att sparas i:	selectWorld.resultFolder	OK
+Seed for the World Generator	Frö till världsgeneratorn	selectWorld.enterSeed	OK
+Leave blank for a random seed	Lämna fältet tomt för ett slumpmässigt frö	selectWorld.seedInfo	OK
+Survival Mode	Överlevnadsläge	gameMode.survival	OK
+Creative Mode	Kreativt läge	gameMode.creative	OK
+Hardcore Mode!	Hardcore-läge	gameMode.hardcore	OK
+Your game mode has been changed	Ditt spelläge har ändrats	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	Spelläge	selectWorld.gameMode	OK
+Survival	Överlevnad	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Leta efter resurser, tillverka föremål,	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	gå upp i nivå, ta hand om hälsa och hunger	selectWorld.gameMode.survival.line2	OK
+Creative	Kreativt	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Obegränsade resurser, fritt	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	flygande och block förstörs direkt	selectWorld.gameMode.creative.line2	OK
+Same as survival mode, locked at hardest 	Samma som överlevnadsläget, låst på svåraste	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	svårighetsgraden och du får bara en chans	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Fler världsalternativ...	selectWorld.moreWorldOptions	OK
+Generate Structures:	Generera strukturer	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Byar, skeppsvrak etc.	selectWorld.mapFeatures.info	OK
+World Type:	Världstyp	selectWorld.mapType	OK
+World is deleted upon death	Världen raderas när du dör	selectWorld.hardcoreMode.info	OK
+Default	Standard	generator.default	OK
+Superflat	Superplatt	generator.flat	OK
+Select Server	Välj server	selectServer.title	OK
+Join Server	Anslut till server	selectServer.select	OK
+Direct Connect	Direktanslutning	selectServer.direct	OK
+Edit	Redigera	selectServer.edit	OK
+Add server	Lägg till server	selectServer.add	OK
+Minecraft Server	Minecraft-server	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Är du säker på att du vill ta bort den här servern?	selectServer.deleteQuestion	OK
+Refresh	Uppdatera	selectServer.refresh	OK
+Edit Server Info	Redigera serverinformation	addServer.title	OK
+Server Name	Servernamn	addServer.enterName	OK
+Server Address	Serveradress	addServer.enterIp	OK
+Play Multiplayer	Spela flerspelarläge	multiplayer.title	OK
+Connect	Anslut	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Flerspelarläget är inte riktigt färdigt, men	multiplayer.info1	OK
+is some buggy early testing going on.	kan spelas i en tidig, buggig, testform.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Skriv in IP-adressen till en server för att ansluta till den:	multiplayer.ipinfo	OK
+Downloading terrain	Läser in terräng...	multiplayer.downloadingTerrain	OK
+Leave Bed	Kliv ur sängen	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Denna demoversion varar i fem speldagar. Gör ditt bästa!	demo.day.1	OK
+Day Two	Dag två	demo.day.2	OK
+Day Three	Dag tre	demo.day.3	OK
+Day Four	Dag fyra	demo.day.4	OK
+This is your last day!	Detta är din sista dag!	demo.day.5	OK
+Your time is almost up!	Tiden är snart slut!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Du har spelat din femte dag. Använd F2 för att ta en skärmdump av din värld.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	Demotiden har löpt ut. Köp spelet för att fortsätta spela, eller starta en ny värld!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Använd %1$s, %2$s, %3$s, %4$s och musen för att röra dig	demo.help.movement	OK
+Jump by pressing %1$s	Tryck på %1$s för att hoppa	demo.help.jump	OK
+Use %1$s to open your inventory	Tryck på %1$s för att öppna ditt förråd	demo.help.inventory	OK
+Connecting to the server...	Ansluter till servern...	connect.connecting	OK
+Logging in...	Loggar in...	connect.authorizing	OK
+Failed to connect to the server	Misslyckades att ansluta till servern	connect.failed	OK
+Disconnected by Server	Kontakten avbröts av servern	disconnect.disconnected	OK
+Connection Lost	Anslutningen avbröts	disconnect.lost	OK
+Was kicked from the game	Du blev utkastad från servern	disconnect.kicked	OK
+Timed out	Tappade kontakten	disconnect.timeout	OK
+Connection closed	Anslutningen avbröts	disconnect.closed	OK
+Failed to login	Kunde inte logga in	disconnect.loginFailed	OK
+Failed to login: %s	Misslyckades att logga in: %s	disconnect.loginFailedInfo	OK
+Quitting	Avslutar	disconnect.quitting	OK
+End of stream	Datatrafiken avbröts	disconnect.endOfStream	OK
+Buffer overflow	Buffertöverskridning	disconnect.overflow	OK
+OFF	AV	options.off	OK
+ON	PÅ	options.on	OK
+Options	Alternativ	options.title	OK
+Controls...	Kontroller...	options.controls	OK
+Video Settings...	Grafikinställningar...	options.video	OK
+Language...	Språk...	options.language	OK
+Language translations may not be 100% accurate	Översättningarna är möjligtvis inte 100 %% korrekta.	options.languageWarning	OK
+Video Settings	Grafikinställningar	options.videoTitle	OK
+Music	Musik	options.music	OK
+Sound	Ljud	options.sound	OK
+Invert Mouse	Invertera musriktning	options.invertMouse	OK
+FOV	Synfält	options.fov	OK
+Normal	Normalt	options.fov.min;options.renderDistance.normal	OK
+Brightness	Ljusstyrka	options.gamma	OK
+Moody	Mörkt	options.gamma.min	OK
+Bright	Ljust	options.gamma.max	OK
+Sensitivity	Muskänslighet	options.sensitivity	OK
+*yawn*	*gäsp*	options.sensitivity.min	OK
+HYPERSPEED!!!	HYPERSNABBT!!!	options.sensitivity.max	OK
+Render Distance	Synligt avstånd	options.renderDistance	OK
+Tiny	Litet	options.renderDistance.tiny	OK
+Short	Kort	options.renderDistance.short	OK
+Far	Långt	options.renderDistance.far	OK
+View Bobbing	Vygungning	options.viewBobbing	OK
+Smooth Lighting	Ljusutjämning	options.ao	OK
+3D Anaglyph	3D-anaglyf	options.anaglyph	OK
+Performance	Max. bildfrekvens	options.framerateLimit	OK
+Difficulty	Svårighetsgrad	options.difficulty	OK
+Peaceful	Fredlig	options.difficulty.peaceful	OK
+Easy	Lätt	options.difficulty.easy	OK
+Hard	Svår	options.difficulty.hard	OK
+Graphics	Grafik	options.graphics	OK
+Fancy	Snygg	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
+Fast	Snabb	options.graphics.fast	OK
+GUI Scale	Gränssnittsskala	options.guiScale	OK
+Auto	Automatisk	options.guiScale.auto	OK
+Small	Liten	options.guiScale.small	OK
+Large	Stor	options.guiScale.large	OK
+Advanced OpenGL	Avancerad OpenGL	options.advancedOpengl	OK
+Clouds	Moln	options.renderClouds	OK
+A 64 bit Java installation is recommended	En 64-bitars Java-installation rekommenderas	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	för renderingsavståndet 'Långt' (du har 32-bitars)	options.farWarning2	OK
+Particles	Partiklar	options.particles	OK
+All	Alla	options.particles.all	OK
+Decreased	Färre	options.particles.decreased	OK
+Minimal	Minimalt	options.particles.minimal	OK
+Max FPS	Högsta FPS	performance.max	OK
+Balanced	Balanserad	performance.balanced	OK
+Power saver	Energisnål	performance.powersaver	OK
+Controls	Kontroller	controls.title	OK
+Forward	Gå framåt	key.forward	OK
+Left	Gå åt vänster	key.left	OK
+Back	Gå bakåt	key.back	OK
+Right	Gå åt höger	key.right	OK
+Jump	Hoppa	key.jump	OK
+Inventory	Öppna/stäng förråd	key.inventory	OK
+Drop	Släpp valt föremål	key.drop	OK
+Chat	Öppna chatt	key.chat	OK
+Toggle Fog	Ändra dimma	key.fog	OK
+Sneak	Smyg	key.sneak	OK
+List Players	Spelarlista	key.playerlist	OK
+Attack	Anfall/förstör	key.attack	OK
+Use Item	Använd/placera	key.use	OK
+Pick Block	Välj block	key.pickItem	OK
+Button %1$s	Knapp %1$s	key.mouseButton	OK
+Open texture pack folder	Öppna texturpaketsmappen	texturePack.openFolder	OK
+Select Texture Pack	Välj texturpaket	texturePack.title	OK
+(Place texture pack files here)	(Lägg texturpaket här)	texturePack.folderInfo	OK
+Stone	Sten	tile.stone.name	OK
+Grass Block	Gräsblock	tile.grass.name	OK
+Dirt	Jord	tile.dirt.name	OK
+Cobblestone	Kullersten	tile.stonebrick.name	OK
+Wooden Planks	Träplankor	tile.wood.name	OK
+Sapling	Trädplanta	tile.sapling.name	OK
+Dead Bush	Död buske	tile.deadbush.name	OK
+Bedrock	Berggrund	tile.bedrock.name	OK
+Water	Vatten	tile.water.name	OK
+Sandstone	Sandsten	tile.sandStone.name	OK
+Gravel	Grus	tile.gravel.name	OK
+Gold Ore	Guldmalm	tile.oreGold.name	OK
+Iron Ore	Järnmalm	tile.oreIron.name	OK
+Coal Ore	Kolmalm	tile.oreCoal.name	OK
+Wood	Trä	tile.log.name	OK
+Leaves	Löv	tile.leaves.name;item.leaves.name	OK
+Grass	Gräs	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Buske	tile.tallgrass.shrub.name	OK
+Fern	Ormbunke	tile.tallgrass.fern.name	OK
+Sponge	Tvättsvamp	tile.sponge.name	OK
+Glass	Glas	tile.glass.name	OK
+Glass Pane	Glasruta	tile.thinGlass.name	OK
+Wool	Ull	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	Blomma	tile.flower.name	OK
+Rose	Ros	tile.rose.name	OK
+Mushroom	Svamp	tile.mushroom.name	OK
+Block of Gold	Guldblock	tile.blockGold.name	OK
+Block of Iron	Järnblock	tile.blockIron.name	OK
+Stone Slab	Stenplatta	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Sandstensplatta	tile.stoneSlab.sand.name	OK
+Wooden Slab	Träplatta	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Kullerstensplatta	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Tegelstensplatta	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Murstensplatta	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Tegelstenar	tile.brick.name	OK
+TNT	Dynamit	tile.tnt.name	OK
+Bookshelf	Bokhylla	tile.bookshelf.name	OK
+Moss Stone	Mossig kullersten	tile.stoneMoss.name	OK
+Torch	Fackla	tile.torch.name	OK
+Fire	Eld	tile.fire.name	OK
+Monster Spawner	Monsterskapare	tile.mobSpawner.name	OK
+Wooden Stairs	Ekträtrappa	tile.stairsWood.name	OK
+Chest	Kista	tile.chest.name	OK
+Redstone Dust	Redstonedamm	tile.redstoneDust.name	OK
+Diamond Ore	Diamantmalm	tile.oreDiamond.name	OK
+Block of Diamond	Diamantblock	tile.blockDiamond.name	OK
+Crafting Table	Arbetsbänk	tile.workbench.name	OK
+Crops	Grödor	tile.crops.name	OK
+Farmland	Åkerjord	tile.farmland.name	OK
+Furnace	Ugn	tile.furnace.name	OK
+Sign	Skylt	tile.sign.name;item.sign.name	OK
+Wooden Door	Trädörr	tile.doorWood.name;item.doorWood.name	OK
+Ladder	Stege	tile.ladder.name	OK
+Rail	Räls	tile.rail.name	OK
+Powered Rail	Driven räls	tile.goldenRail.name	OK
+Detector Rail	Sensorräls	tile.detectorRail.name	OK
+Stone Stairs	Kullerstenstrappa	tile.stairsStone.name	OK
+Lever	Spak	tile.lever.name	OK
+Pressure Plate	Tryckplatta	tile.pressurePlate.name	OK
+Iron Door	Järndörr	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Redstonemalm	tile.oreRedstone.name	OK
+Redstone Torch	Redstonefackla	tile.notGate.name	OK
+Button	Knapp	tile.button.name	OK
+Snow	Snö	tile.snow.name	OK
+Ice	Is	tile.ice.name	OK
+Cactus	Kaktus	tile.cactus.name	OK
+Clay	Lera	tile.clay.name;item.clay.name	OK
+Sugar cane	Sockerrör	tile.reeds.name	OK
+Fence	Ekträstaket	tile.fence.name	OK
+Fence Gate	Ekträstaketgrind	tile.fenceGate.name	OK
+Pumpkin	Pumpa	tile.pumpkin.name	OK
+Jack 'o' Lantern	Pumpalykta	tile.litpumpkin.name	OK
+Soul Sand	Själsand	tile.hellsand.name	OK
+Glowstone	Glödsten	tile.lightgem.name	OK
+Black Wool	Svart ull	tile.cloth.black.name	OK
+Red Wool	Röd ull	tile.cloth.red.name	OK
+Green Wool	Grön ull	tile.cloth.green.name	OK
+Brown Wool	Brun ull	tile.cloth.brown.name	OK
+Blue Wool	Blå ull	tile.cloth.blue.name	OK
+Purple Wool	Lila ull	tile.cloth.purple.name	OK
+Cyan Wool	Turkos ull	tile.cloth.cyan.name	OK
+Light Gray Wool	Ljusgrå ull	tile.cloth.silver.name	OK
+Gray Wool	Grå ull	tile.cloth.gray.name	OK
+Pink Wool	Rosa ull	tile.cloth.pink.name	OK
+Lime Wool	Limegrön ull	tile.cloth.lime.name	OK
+Yellow Wool	Gul ull	tile.cloth.yellow.name	OK
+Light Blue Wool	Ljusblå ull	tile.cloth.lightBlue.name	OK
+Magenta Wool	Ljuslila ull	tile.cloth.magenta.name	OK
+Orange Wool	Orange ull	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Lapis lazulimalm	tile.oreLapis.name	OK
+Lapis Lazuli Block	Lapis lazuliblock	tile.blockLapis.name	OK
+Dispenser	Automat	tile.dispenser.name	OK
+Note Block	Notblock	tile.musicBlock.name	OK
+Cake	Tårta	tile.cake.name;item.cake.name	OK
+Bed	Säng	tile.bed.name;item.bed.name	OK
+This bed is occupied	Den här sängen är upptagen	tile.bed.occupied	OK
+You can only sleep at night	Du kan bara sova på natten	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Du kan inte sova nu, det finns monster i närheten	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Din säng saknades eller var blockerad	tile.bed.notValid	OK
+Locked chest	Låst kista	tile.lockedchest.name	OK
+Trapdoor	Träfallucka	tile.trapdoor.name	OK
+Cobweb	Spindelnät	tile.web.name	OK
+Stone Bricks	Mursten	tile.stonebricksmooth.name	OK
+Piston	Kolv	tile.pistonBase.name	OK
+Sticky Piston	Klibbig kolv	tile.pistonStickyBase.name	OK
+Iron Bars	Järngaller	tile.fenceIron.name	OK
+Brick Stairs	Tegelstenstrappa	tile.stairsBrick.name	OK
+Stone Brick Stairs	Murstenstrappa	tile.stairsStoneBrickSmooth.name	OK
+Vines	Klätterväxt	tile.vine.name	OK
+Nether Brick	Nethersten	tile.netherBrick.name	OK
+Nether Brick Fence	Netherstensstaket	tile.netherFence.name	OK
+Nether Brick Stairs	Netherstenstrappa	tile.stairsNetherBrick.name	OK
+Nether Wart	Nethervårta	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Kittel	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Förtrollningsbord	tile.enchantmentTable.name	OK
+End Stone	Endsten	tile.whiteStone.name	OK
+Mycelium	Mycel	tile.mycel.name	OK
+Lily Pad	Näckrosblad	tile.waterlily.name	OK
+Dragon Egg	Drakägg	tile.dragonEgg.name	OK
+Iron Shovel	Järnspade	item.shovelIron.name	OK
+Iron Pickaxe	Järnhacka	item.pickaxeIron.name	OK
+Iron Axe	Järnyxa	item.hatchetIron.name	OK
+Flint and Steel	Tändstål	item.flintAndSteel.name	OK
+Apple	Äpple	item.apple.name	OK
+Cookie	Kaka	item.cookie.name	OK
+Bow	Pilbåge	item.bow.name	OK
+Arrow	Pil	item.arrow.name	OK
+Coal	Kol	item.coal.name	OK
+Charcoal	Träkol	item.charcoal.name	OK
+Diamond	Smaragd	item.emerald.name	OK
+Iron Ingot	Järntacka	item.ingotIron.name	OK
+Gold Ingot	Guldtacka	item.ingotGold.name	OK
+Iron Sword	Järnsvärd	item.swordIron.name	OK
+Wooden Sword	Träsvärd	item.swordWood.name	OK
+Wooden Shovel	Träspade	item.shovelWood.name	OK
+Wooden Pickaxe	Trähacka	item.pickaxeWood.name	OK
+Wooden Axe	Träyxa	item.hatchetWood.name	OK
+Stone Sword	Stensvärd	item.swordStone.name	OK
+Stone Shovel	Stenspade	item.shovelStone.name	OK
+Stone Pickaxe	Stenhacka	item.pickaxeStone.name	OK
+Stone Axe	Stenyxa	item.hatchetStone.name	OK
+Diamond Sword	Diamantsvärd	item.swordDiamond.name	OK
+Diamond Shovel	Diamantspade	item.shovelDiamond.name	OK
+Diamond Pickaxe	Diamanthacka	item.pickaxeDiamond.name	OK
+Diamond Axe	Diamantyxa	item.hatchetDiamond.name	OK
+Stick	Pinne	item.stick.name	OK
+Bowl	Skål	item.bowl.name	OK
+Mushroom Stew	Svampstuvning	item.mushroomStew.name	OK
+Golden Sword	Guldsvärd	item.swordGold.name	OK
+Golden Shovel	Guldspade	item.shovelGold.name	OK
+Golden Pickaxe	Guldhacka	item.pickaxeGold.name	OK
+Golden Axe	Guldyxa	item.hatchetGold.name	OK
+String	Tråd	item.string.name	OK
+Feather	Fjäder	item.feather.name	OK
+Gunpowder	Krut	item.sulphur.name	OK
+Wooden Hoe	Träflåhacka	item.hoeWood.name	OK
+Stone Hoe	Stenflåhacka	item.hoeStone.name	OK
+Iron Hoe	Järnflåhacka	item.hoeIron.name	OK
+Diamond Hoe	Diamantflåhacka	item.hoeDiamond.name	OK
+Golden Hoe	Guldflåhacka	item.hoeGold.name	OK
+Seeds	Frön	item.seeds.name	OK
+Pumpkin Seeds	Pumpafrön	item.seeds_pumpkin.name	OK
+Melon Seeds	Melonfrön	item.seeds_melon.name	OK
+Wheat	Vete	item.wheat.name	OK
+Bread	Bröd	item.bread.name	OK
+Leather Cap	Lädermössa	item.helmetCloth.name	OK
+Leather Tunic	Lädertunika	item.chestplateCloth.name	OK
+Leather Pants	Läderbyxor	item.leggingsCloth.name	OK
+Leather Boots	Läderstövlar	item.bootsCloth.name	OK
+Chain Helmet	Ringbrynjehuva	item.helmetChain.name	OK
+Chain Chestplate	Ringbrynjeskjorta	item.chestplateChain.name	OK
+Chain Leggings	Ringbrynjebyxor	item.leggingsChain.name	OK
+Chain Boots	Ringbrynjeskor	item.bootsChain.name	OK
+Iron Helmet	Järnhjälm	item.helmetIron.name	OK
+Iron Chestplate	Järnharnesk	item.chestplateIron.name	OK
+Iron Leggings	Järnbyxor	item.leggingsIron.name	OK
+Iron Boots	Järnstövlar	item.bootsIron.name	OK
+Diamond Helmet	Diamanthjälm	item.helmetDiamond.name	OK
+Diamond Chestplate	Diamantharnesk	item.chestplateDiamond.name	OK
+Diamond Leggings	Diamantbyxor	item.leggingsDiamond.name	OK
+Diamond Boots	Diamantstövlar	item.bootsDiamond.name	OK
+Golden Helmet	Guldhjälm	item.helmetGold.name	OK
+Golden Chestplate	Guldharnesk	item.chestplateGold.name	OK
+Golden Leggings	Guldbyxor	item.leggingsGold.name	OK
+Golden boots	Guldstövlar	item.bootsGold.name	OK
+Flint	Flinta	item.flint.name	OK
+Raw Porkchop	Rå fläskkotlett	item.porkchopRaw.name	OK
+Cooked Porkchop	Grillad fläskkotlett	item.porkchopCooked.name	OK
+Raw Chicken	Rå kyckling	item.chickenRaw.name	OK
+Cooked Chicken	Grillad kyckling	item.chickenCooked.name	OK
+Raw Beef	Rå biff	item.beefRaw.name	OK
+Steak	Grillad biff	item.beefCooked.name	OK
+Painting	Tavla	item.painting.name;entity.Painting.name	OK
+Golden Apple	Guldäpple	item.appleGold.name	OK
+Bucket	Hink	item.bucket.name	OK
+Water Bucket	Vattenhink	item.bucketWater.name	OK
+Lava bucket	Lavahink	item.bucketLava.name	OK
+Minecart	Gruvvagn	item.minecart.name;entity.Minecart.name	OK
+Saddle	Sadel	item.saddle.name	OK
+Snowball	Snöboll	item.snowball.name;entity.Snowball.name	OK
+Boat	Båt	item.boat.name;entity.Boat.name	OK
+Leather	Läder	item.leather.name	OK
+Milk	Mjölk	item.milk.name	OK
+Brick	Tegelsten	item.brick.name	OK
+Sugar Canes	Sockerrör	item.reeds.name	OK
+Paper	Papper	item.paper.name	OK
+Book	Bok	item.book.name	OK
+Slimeball	Slemboll	item.slimeball.name	OK
+Minecart with Chest	Gruvvagn med kista	item.minecartChest.name	OK
+Minecart with Furnace	Gruvvagn med ugn	item.minecartFurnace.name	OK
+Egg	Ägg	item.egg.name	OK
+Compass	Kompass	item.compass.name	OK
+Fishing Rod	Fiskespö	item.fishingRod.name	OK
+Clock	Klocka	item.clock.name	OK
+Glowstone Dust	Glödstensdamm	item.yellowDust.name	OK
+Raw Fish	Rå fisk	item.fishRaw.name	OK
+Cooked Fish	Grillad fisk	item.fishCooked.name	OK
+Music Disc	Musikskiva	item.record.name	OK
+Bone	Ben	item.bone.name	OK
+Ink Sac	Bläcksäck	item.dyePowder.black.name	OK
+Rose Red	Rosenröd	item.dyePowder.red.name	OK
+Cactus Green	Kaktusgrön	item.dyePowder.green.name	OK
+Cocoa Beans	Kakaobönor	item.dyePowder.brown.name	OK
+Lapis Lazuli	Lapis lazuli	item.dyePowder.blue.name	OK
+Purple Dye	Lila färg	item.dyePowder.purple.name	OK
+Cyan Dye	Turkos färg	item.dyePowder.cyan.name	OK
+Light Gray Dye	Ljusgrå färg	item.dyePowder.silver.name	OK
+Gray Dye	Grå färg	item.dyePowder.gray.name	OK
+Pink Dye	Rosa färg	item.dyePowder.pink.name	OK
+Lime Dye	Limegrön färg	item.dyePowder.lime.name	OK
+Dandelion Yellow	Maskrosgul	item.dyePowder.yellow.name	OK
+Light Blue Dye	Ljusblå färg	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Ljuslila färg	item.dyePowder.magenta.name	OK
+Orange Dye	Orange färg	item.dyePowder.orange.name	OK
+Bone Meal	Benmjöl	item.dyePowder.white.name	OK
+Sugar	Socker	item.sugar.name	OK
+Redstone Repeater	Redstonerepeterare	item.diode.name	OK
+Map	Karta	item.map.name	OK
+Shears	Sax	item.shears.name	OK
+Rotten Flesh	Ruttet kött	item.rottenFlesh.name	OK
+Ender Pearl	Enderpärla	item.enderPearl.name	OK
+Blaze Rod	Brännarstav	item.blazeRod.name	OK
+Ghast Tear	Ghasttår	item.ghastTear.name	OK
+Potion	Brygd	item.potion.name	OK
+Water Bottle	Vattenflaska	item.emptyPotion.name	OK
+Gold Nugget	Guldklimp	item.goldNugget.name	OK
+Glass Bottle	Glasflaska	item.glassBottle.name	OK
+Spider Eye	Spindelöga	item.spiderEye.name	OK
+Fermented Spider Eye	Jäst spindelöga	item.fermentedSpiderEye.name	OK
+Blaze Powder	Brännpulver	item.blazePowder.name	OK
+Magma Cream	Magmakräm	item.magmaCream.name	OK
+Brewing Stand	Brygdställ	item.brewingStand.name	OK
+Eye of Ender	Enderöga	item.eyeOfEnder.name	OK
+Glistering Melon	Gnistrande melon	item.speckledMelon.name	OK
+Spawn	Skapa	item.monsterPlacer.name	OK
+Item	Föremål	entity.Item.name	OK
+Experience Orb	Erfarenhetsklot	entity.XPOrb.name	OK
+arrow	Pil	entity.Arrow.name	OK
+Mob	Varelse	entity.Mob.name	OK
+Skeleton	Skelett	entity.Skeleton.name	OK
+Spider	Spindel	entity.Spider.name	OK
+Giant	Jätte	entity.Giant.name	OK
+Slime	Slemkub	entity.Slime.name	OK
+Pig Zombie	Zombiegris	entity.PigZombie.name	OK
+Silverfish	Silverfisk	entity.Silverfish.name	OK
+Cave Spider	Grottspindel	entity.CaveSpider.name	OK
+Blaze	Brännare	entity.Blaze.name	OK
+Magma Cube	Magmakub	entity.LavaSlime.name	OK
+Villager	Bybo	entity.Villager.name	OK
+Ender Dragon	Enderdrake	entity.EnderDragon.name	OK
+Pig	Gris	entity.Pig.name	OK
+Sheep	Får	entity.Sheep.name	OK
+Cow	Ko	entity.Cow.name	OK
+Chicken	Höna	entity.Chicken.name	OK
+Squid	Bläckfisk	entity.Squid.name	OK
+Wolf	Varg	entity.Wolf.name	OK
+Block of TNT	Dynamitblock	entity.PrimedTnt.name	OK
+Falling Block	Fallande block	entity.FallingSand.name	OK
+unknown	okänd	entity.generic.name	OK
+%1$s went up in flames	%1$s brann upp	death.inFire	OK
+%1$s burned to death	%1$s brann ihjäl	death.onFire	OK
+%1$s tried to swim in lava	%1$s försökte simma i lava	death.lava	OK
+%1$s suffocated in a wall	%1$s kvävdes i en vägg	death.inWall	OK
+%1$s drowned	%1$s drunknade	death.drown	OK
+%1$s starved to death	%1$s svalt ihjäl	death.starve	OK
+%1$s was pricked to death	%1$s stacks ihjäl	death.cactus	OK
+%1$s hit the ground too hard	%1$s träffade marken för hårt	death.fall	OK
+%1$s fell out of the world	%1$s ramlade ut ur världen	death.outOfWorld	OK
+%1$s died	%1$s dog	death.generic	OK
+%1$s blew up	%1$s sprängdes	death.explosion	OK
+%1$s was killed by magic	%1$s dödades av magi	death.magic	OK
+%1$s was slain by %2$s	%1$s dödades av %2$s	death.mob[curated:z1-ambig-pick,案卷㉘]	OK
+%1$s was shot by %2$s	%1$s sköts ihjäl av %2$s	death.arrow	OK
+%1$s was fireballed by %2$s	%2$s dödade %1$s med ett eldklot	death.fireball	OK
+%1$s was pummeled by %2$s	%2$s dödade %1$s med kastvapen	death.thrown	OK
+%1$s was killed by %2$s	%1$s dödades av %2$s	death.indirectMagic	OK
+Respawn	Återuppstå	deathScreen.respawn	OK
+Delete world	Radera värld	deathScreen.deleteWorld	OK
+Title screen	Huvudmeny	deathScreen.titleScreen	OK
+Score	Poäng	deathScreen.score	OK
+Game over!	Spelet är över!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	Du kan inte återuppstå i hardcoreläget!	deathScreen.hardcoreInfo	OK
+You died!	Du dog!	deathScreen.title	OK
+No Effects	Inga effekter	potion.empty	OK
+Speed	Hastighet	potion.moveSpeed	OK
+Slowness	Långsamhet	potion.moveSlowdown	OK
+Haste	Skyndsamhet	potion.digSpeed	OK
+Mining Fatigue	Trötthet	potion.digSlowDown	OK
+Strength	Styrka	potion.damageBoost	OK
+Weakness	Svaghet	potion.weakness	OK
+Instant Health	Omedelbar hälsa	potion.heal	OK
+Instant Damage	Omedelbar skada	potion.harm	OK
+Jump Boost	Hoppstyrka	potion.jump	OK
+Nausea	Illamående	potion.confusion	OK
+Regeneration	Återhämtning	potion.regeneration	OK
+Resistance	Motståndskraft	potion.resistance	OK
+Fire Resistance	Eldresistans	potion.fireResistance	OK
+Water Breathing	Vattenandning	potion.waterBreathing	OK
+Invisibility	Osynlighet	potion.invisibility	OK
+Blindness	Blindhet	potion.blindness	OK
+Night Vision	Mörkerseende	potion.nightVision	OK
+Poison	Gift	potion.poison	OK
+Potion of Swiftness	Snabbhetsbrygd	potion.moveSpeed.postfix	OK
+Potion of Slowness	Slöhetsbrygd	potion.moveSlowdown.postfix	OK
+Potion of Haste	Hastighetsbrygd	potion.digSpeed.postfix	OK
+Potion of Dullness	Matthetsbrygd	potion.digSlowDown.postfix	OK
+Potion of Strength	Styrkebrygd	potion.damageBoost.postfix	OK
+Potion of Weakness	Svaghetsbrygd	potion.weakness.postfix	OK
+Potion of Healing	Läkebrygd	potion.heal.postfix	OK
+Potion of Harming	Skadebrygd	potion.harm.postfix	OK
+Potion of Leaping	Hoppbrygd	potion.jump.postfix	OK
+Potion of Nausea	Kväljningsbrygd	potion.confusion.postfix	OK
+Potion of Regeneration	Återhämtningsbrygd	potion.regeneration.postfix	OK
+Potion of Resistance	Motståndsbrygd	potion.resistance.postfix	OK
+Potion of Fire Resistance	Eldskyddsbrygd	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Vattenandningsbrygd	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Osynlighetsbrygd	potion.invisibility.postfix	OK
+Potion of Blindness	Blindhetsbrygd	potion.blindness.postfix	OK
+Potion of Night Vision	Mörkerseendebrygd	potion.nightVision.postfix	OK
+Potion of Hunger	Hungerbrygd	potion.hunger.postfix	OK
+Potion of Poison	Giftbrygd	potion.poison.postfix	OK
+Splash	Stänk	potion.prefix.grenade	OK
+Mundane	Banal	potion.prefix.mundane	OK
+Uninteresting	Ointressant	potion.prefix.uninteresting	OK
+Bland	Mild	potion.prefix.bland	OK
+Clear	Klar	potion.prefix.clear	OK
+Milky	Mjölkig	potion.prefix.milky	OK
+Diffuse	Otydlig	potion.prefix.diffuse	OK
+Artless	Konstlös	potion.prefix.artless	OK
+Thin	Tunn	potion.prefix.thin	OK
+Awkward	Tafflig	potion.prefix.awkward	OK
+Flat	Smaklös	potion.prefix.flat	OK
+Bulky	Klumpig	potion.prefix.bulky	OK
+Bungling	Bubblig	potion.prefix.bungling	OK
+Buttered	Smörig	potion.prefix.buttered	OK
+Smooth	Len	potion.prefix.smooth	OK
+Suave	Smidig	potion.prefix.suave	OK
+Debonair	Lyxig	potion.prefix.debonair	OK
+Thick	Tjock	potion.prefix.thick	OK
+Charming	Charmerande	potion.prefix.charming	OK
+Dashing	Käck	potion.prefix.dashing	OK
+Refined	Förfinad	potion.prefix.refined	OK
+Cordial	Hjärtlig	potion.prefix.cordial	OK
+Sparkling	Glittrande	potion.prefix.sparkling	OK
+Foul	Frän	potion.prefix.foul	OK
+Odorless	Luktfri	potion.prefix.odorless	OK
+Rank	Stinkande	potion.prefix.rank	OK
+Harsh	Sträv	potion.prefix.harsh	OK
+Acrid	Bitter	potion.prefix.acrid	OK
+Gross	Äcklig	potion.prefix.gross	OK
+Stinky	Illaluktande	potion.prefix.stinky	OK
+Sharpness	Skärpa	enchantment.damage.all	OK
+Smite	Heligt	enchantment.damage.undead	OK
+Bane of Arthropods	Leddjurens skräck	enchantment.damage.arthropods	OK
+Knockback	Knuff	enchantment.knockback	OK
+Fire Aspect	Eldkraft	enchantment.fire	OK
+Protection	Skydd	enchantment.protect.all	OK
+Fire Protection	Eldskydd	enchantment.protect.fire	OK
+Feather Falling	Fjäderfall	enchantment.protect.fall	OK
+Blast Protection	Explosionsskydd	enchantment.protect.explosion	OK
+Projectile Protection	Projektilskydd	enchantment.protect.projectile	OK
+Respiration	Andning	enchantment.oxygen	OK
+Aqua Affinity	Vattenvana	enchantment.waterWorker	OK
+Efficiency	Effektivitet	enchantment.digging	OK
+Silk Touch	Silkesvante	enchantment.untouching	OK
+Unbreaking	Oförstörbar	enchantment.durability	OK
+Looting	Plundring	enchantment.lootBonus	OK
+Fortune	Rikedom	enchantment.lootBonusDigger	OK
+Power	Kraft	enchantment.arrowDamage	OK
+Flame	Flamma	enchantment.arrowFire	OK
+Punch	Slag	enchantment.arrowKnockback	OK
+Infinity	Oändlig	enchantment.arrowInfinite	OK
+Achievements	Prestationer	gui.achievements	OK
+Statistics	Statistik	gui.stats	OK
+General	Allmänt	stat.generalButton	OK
+Blocks	Block	stat.blocksButton	OK
+Items	Föremål	stat.itemsButton	OK
+Times Used	Antal gånger använd	stat.used	OK
+Times Mined	Antal gånger bruten	stat.mined	OK
+Times Depleted	Antal gånger förbrukad	stat.depleted	OK
+Times Crafted	Antal gånger tillverkad	stat.crafted	OK
+Times played	Antal speltillfällen	stat.startGame	OK
+Worlds played	Världar skapade	stat.createWorld	OK
+Saves loaded	Världar laddade	stat.loadWorld	OK
+Multiplayer joins	Flerspelaranslutningar	stat.joinMultiplayer	OK
+Games quit	Spel avslutade	stat.leaveGame	OK
+Minutes Played	Minuter spelade	stat.playOneMinute	OK
+Distance Walked	Distans vandrad	stat.walkOneCm	OK
+Distance Fallen	Distans fallen	stat.fallOneCm	OK
+Distance Swum	Distans simmad	stat.swimOneCm	OK
+Distance Flown	Distans flugen	stat.flyOneCm	OK
+Distance Climbed	Distans klättrad	stat.climbOneCm	OK
+Distance Dove	Distans dykt	stat.diveOneCm	OK
+Distance by Minecart	Distans i gruvvagn	stat.minecartOneCm	OK
+Distance by Boat	Distans med båt	stat.boatOneCm	OK
+Distance by Pig	Distans på gris	stat.pigOneCm	OK
+Jumps	Antal hopp	stat.jump	OK
+Items Dropped	Föremål släppta	stat.drop	OK
+Damage Dealt	Skada gjord	stat.damageDealt	OK
+Damage Taken	Skada tagen	stat.damageTaken	OK
+Number of Deaths	Antal dödsfall	stat.deaths	OK
+Mob Kills	Monster dödade	stat.mobKills	OK
+Player Kills	Spelare dödade	stat.playerKills	OK
+Fish Caught	Fiskar fångade	stat.fishCaught	OK
+%1$s Mined	%1$s brutna	stat.mineBlock	OK
+%1$s Crafted	%1$s tillverkade	stat.craftItem	OK
+%1$s Used	%1$s använda	stat.useItem	OK
+%1$s Depleted	%1$s förbrukade	stat.breakItem	OK
+Achievement get!	Prestation utförd!	achievement.get	OK
+Taken!	Uppnådd!	achievement.taken	OK
+Requires '%1$s'	Kräver '%1$s'	achievement.requires	OK
+Taking Inventory	Öppna utrustning	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Tryck på '%1$s' för att öppna din utrustning	achievement.openInventory.desc	OK
+Getting Wood	Ta i trä	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Anfall ett träd tills ett träblock ploppar fram	achievement.mineWood.desc	OK
+Benchmarking	Bygglov	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Skapa en arbetsbänk med hjälp av fyra träplanksblock	achievement.buildWorkBench.desc	OK
+Time to Mine!	Dags att gräva!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Använd plankor och pinnar för att göra en hacka	achievement.buildPickaxe.desc	OK
+Hot Topic	Grillfest	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Bygg en ugn av åtta kullerstensblock	achievement.buildFurnace.desc	OK
+Acquire Hardware	Medan järnet är varmt	achievement.acquireIron	OK
+Smelt an iron ingot	Smält en järntacka	achievement.acquireIron.desc	OK
+Time to Farm!	Dags att odla!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Använd plankor och pinnar för att skapa en flåhacka	achievement.buildHoe.desc	OK
+Bake Bread	Baka bröd	achievement.makeBread	OK
+Turn wheat into bread	Baka bröd av vete	achievement.makeBread.desc	OK
+The Lie	Baka kaka	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Vete, socker, mjölk och ägg!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Dags för en uppgradering	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Bygg en bättre hacka	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Fina fisken	achievement.cookFish	OK
+Catch and cook fish!	Fånga och grilla en fisk!	achievement.cookFish.desc	OK
+On A Rail	Det går som på räls	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Åk med gruvvagn minst 1 km iväg från där du började åka	achievement.onARail.desc	OK
+Time to Strike!	Dags att slå till!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Använd plankor och pinnar för att göra ett svärd	achievement.buildSword.desc	OK
+Monster Hunter	Monsterjägare	achievement.killEnemy	OK
+Attack and destroy a monster	Anfall och döda ett monster	achievement.killEnemy.desc	OK
+Cow Tipper	Kovältare	achievement.killCow	OK
+Harvest some leather	Skaffa läder från en ko	achievement.killCow.desc	OK
+When Pigs Fly	När grisar flyger	achievement.flyPig	OK
+Fly a pig off a cliff	Rid på en gris utför ett stup	achievement.flyPig.desc	OK
+Sniper Duel	Krypskytteduell	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Döda ett skelett med en pil från mer än 50 meters håll	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	DIAMANTER!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Skaffa diamanter med hjälp av dina järnverktyg	achievement.diamonds.desc	OK
+We Need to Go Deeper	Vi måste gå djupare	achievement.portal	OK
+Build a portal to the Nether	Bygg en portal till Nether	achievement.portal.desc	OK
+Return to Sender	Åter till avsändaren	achievement.ghast	OK
+Destroy a Ghast with a fireball	Döda en ghast med ett eldklot	achievement.ghast.desc	OK
+Into Fire	In i elden	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Skaffa en stav från en Brännare	achievement.blazeRod.desc	OK
+Local Brewery	Lokalt bryggeri	achievement.potion	OK
+Brew a potion	Skapa en brygd	achievement.potion.desc	OK
+The End?	Slutet?	achievement.theEnd	OK
+Locate the End	Hitta End	achievement.theEnd.desc	OK
+The End.	Slutet.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Besegra Enderdraken	achievement.theEnd2.desc	OK
+Enchanter	Förtrollare	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Använd en bok, obsidian och diamanter för att skapa ett förtrollningsbord	achievement.enchantments.desc	OK
+Overkill	Övervåld	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	Åstadkom nio hjärtan i skada med en enda träff	achievement.overkill.desc	OK
+Librarian	Bibliotekarie	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Bygg några bokhyllor för att förbättra ditt förtrollningsbord	achievement.bookcase.desc	OK
+Mods and Texture Packs	Texturpaket	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Copyright Mojang AB. Do not distribute!	Upphovsrätt Mojang AB. Distribuera inte!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Copyright Mojang AB. Do not distribute.	Upphovsrätt Mojang AB. Distribuera inte!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Delete world...	Radera värld	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	Misslyckades att ansluta till servern	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	Tillverka	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	Huvudmeny	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	Välj föremål	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	Standardutseendet för Minecraft	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	Sparar chunkar	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	Simulerar världen lite grann	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	Tillbaka till spelet	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	Spara och återgå till huvudmenyn	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	Spara och återgå till huvudmenyn	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	Spelmeny	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	Sparar värld..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	Spelar nu	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	Förtrolla	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	Slut på minne!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	Minecraft har slut på minne.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	Det kan bero på ett fel i spelet, eller att	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	Java Virtual Machine inte tilldelats	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	tillräckligt med minne. Om du spelar i en	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	webbläsare, ladda ner spelet och spela offline.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	Starta om spelet.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	Konflikt vid sparande av världen	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	Minecraft upptäckte en konflikt i världens spardata.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	Det kan bero på att två kopior av spelet	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	når samma värld.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	För att förhindra skador på världen har det aktuella spelet avslutats.	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	Köp spelet för att kunna	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	spara dina världar online.	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	Köp på minecraft.net	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	Skylt	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	Radera värld	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	Ogiltigt meddelande	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	Enspelarläge	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	Flerspelarläge	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	Avsluta	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	Ange världsnamn:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	Genererar värld	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	Generera ny värld...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	Spara värld	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	Sparar värld..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	Laddar värld	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	Laddar värld..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	Skapa ny värld	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	Storlek: Normal	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	Storlek: Liten	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	Storlek: Enorm	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	Tema: Normal	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	Tema: Helvetet	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	Tema: Paradiset	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	Tema: Skogar	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	Form: Fyrkantig	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	Form: Lång	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	Form: Djup	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	Typ: Ö	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	Typ: Original	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	Enorm	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	Läser..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	Sparade spelet	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	Skriver..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	Förbereder att skapa värld...	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	Förbereder varelser..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	Klientfel	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	Spelet har gått sönder!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	Typ: Inlands	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	Typ: Flytande	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	Typ: Platt	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	Jordpåföring..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	Belysning..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	Grävning..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	Höjning..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	Erosion..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	Tillväxt..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	Plantering..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	Vattning..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	Smältning..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	Skapa varelser..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	Byggnation..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	Montering..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	Efterbehandling..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	Beräkna ljus..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	Enspelare!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	Ladda fil...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	Spara fil...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	Välj block	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- tomt -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	Hämtar världslista..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	Väljer fil..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	Kunde inte ladda världar	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	Byt värld...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	Spela handledarvärld	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	Spara	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	Ansluter till servern...	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	Välj värld	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	Invertera musriktning	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	Renderingsavstånd	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	Vygungning	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	Röd-cyan 3D	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	Begränsa bildfrekvens	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	Ändra dimma	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	Högsta FPS	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	Långt	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	Snyggt	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	Pytteliten	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	Kort	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	Normalt	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	Snabbt	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(eller inloggad från en annan plats)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	Sparplats:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	Laddplats:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	Laddar chunkar	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	Upphovsrätt Mojang Specifications. Distribuera inte!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
+Gasp!	Herregud!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Spela demovärld	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Återställ demovärld	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	Första dagen gryr!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	Andra dagen gryr!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	Tredje dagen gryr!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	Fjärde dagen gryr!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	Femte dagen gryr!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	Demon är slut (dag 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	det är bara två dagar kvar!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	Sista dagen har grytt, och demon	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	är snart slut!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Köp fullversionen av Minecraft för att	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	fortsätta spela i denna värld!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Köp nu!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Fortsätt spela!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Rör dig med W, A, S, D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Titta dig omkring med musen	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Öppna inventeringen med E	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	Tryck F1 för att växla gränssnittet	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	Tryck F2 för en skärmdump	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	För att gräva sten eller malm behöver du	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	tillverka en hacka. För att göra det	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	behöver du ett arbetsbord.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	För att tillverka något, försök "rita" föremålet	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	i tillverkningsytan i inventeringen eller på	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	ett arbetsbord med rätt resurser.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Ett arbetsbord är fyra träblock)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	ps. Högerklick	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	för att öppna!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Här, lite saker!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Här, lite saker!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	ps. Högerklick	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Stor kista	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	I fullversionen av spelet kan du:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Spela i mer än fem dagar	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Spela flera spelare med dina vänner	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Skapa din egen speltextur	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Ha flera sparningar, och varje ny värld	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  slumpas fram och är unik.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Skynda dig därför och bygg bästa basen du kan,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Denna demo varar i fem speldagar, eller	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	cirka 1 timme och 40 minuter riktig tid.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	När tiden är ute kan du fortfarande	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	fortsätta spela i världen och behålla allt	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	du byggt och alla dina saker.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	När du köper spelet kan du	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	promenera runt och se världen, men du	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	kan inte interagera med världen.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Du kan starta om demon när som helst från	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	huvudmenyn, men du kan bara ha en värld	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	aktiv åt gången, så det nollställer	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	dina framsteg.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Se vad andra spelare har byggt:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Läs om Minecraft på PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	För fler tips och spoilers:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Återstående tid:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	kommer att förloras för alltid!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	men det pågår en test endast för inbjudna.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Offentlig (och buggig) test kommer om några veckor.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Om du har fått en inbjudningskod, ange koden nedan:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	men det pågår en mycket buggig tidig test.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	Servern är nästan aldrig igång, men om du vill	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	försöka ansluta, ange "%1$s" nedan:	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Misslyckades att ansluta till servern	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Begränsa bildfrekvens	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Spelarlista	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Tryck på 'E' för att öppna din utrustning	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Tryck på 'I' för att öppna din utrustning	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Bitter Brygd	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Konstlös Brygd	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Tafflig Brygd	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Mild Brygd	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Klumpig Brygd	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Bubblig Brygd	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Smörig Brygd	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Charmerande Brygd	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Klar Brygd	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Hjärtlig Brygd	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Käck Brygd	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Lyxig Brygd	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Otydlig Brygd	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Elegant Brygd	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Utsökt Brygd	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Smaklös Brygd	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Frän Brygd	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Äcklig Brygd	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Sträv Brygd	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Mjölkig Brygd	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Banal Brygd	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Luktfri Brygd	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Potent Brygd	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Stinkande Brygd	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Förfinad Brygd	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Len Brygd	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Glittrande Brygd	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Illaluktande Brygd	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Smidig Brygd	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Tjock Brygd	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Tunn Brygd	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Ointressant Brygd	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Blindhet II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Blindhet III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Blindhet IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Illamående II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Illamående III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Illamående IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Styrka II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Styrka III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Styrka IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Trötthet II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Trötthet III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Trötthet IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Skyndsamhet II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Skyndsamhet III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Skyndsamhet IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Eldresistans II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Eldresistans III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Eldresistans IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Omedelbar skada II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Omedelbar skada III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Omedelbar skada IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Omedelbar hälsa II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Omedelbar hälsa III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Omedelbar hälsa IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Osynlighet II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Osynlighet III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Osynlighet IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Hoppstyrka II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Hoppstyrka III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Hoppstyrka IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Långsamhet II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Långsamhet III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Långsamhet IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Hastighet II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Hastighet III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Hastighet IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Mörkerseende II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Mörkerseende III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Mörkerseende IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Gift II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Gift III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Gift IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Återhämtning II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Återhämtning III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Återhämtning IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Motståndskraft II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Motståndskraft III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Motståndskraft IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Vattenandning II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Vattenandning III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Vattenandning IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Svaghet II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Svaghet III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Svaghet IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Steve Co.-förrådslåda	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	Du behöver en nyckel till en Steve Co.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	förrådslåda för att öppna denna. Hämta en i	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	Minecraft-butiken.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	Inte nu	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	Till butiken	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK

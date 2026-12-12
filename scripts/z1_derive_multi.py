@@ -33,7 +33,9 @@ DNT_KEYS = {
     'selectWorld.newWorld',
 }
 
-LANGS5 = ['fr_FR', 'de_DE', 'es_ES', 'pt_BR', 'ru_RU', 'ja_JP', 'ko_KR', 'th_TH']
+LANGS5 = ['fr_FR', 'de_DE', 'es_ES', 'pt_BR', 'ru_RU', 'ja_JP', 'ko_KR', 'th_TH',
+          'it_IT', 'pl_PL', 'nl_NL', 'tr_TR', 'vi_VN', 'cs_CZ', 'sv_SE', 'da_DK',
+          'uk_UA', 'el_GR']
 
 # 裁决表（案卷㉘，2026-12-11）：AMBIG=zh ⑫ 先例键级镜像（首选键定上屏值）；
 # es empty=Vacío 用户点名定案。PH=占位符修正行（zh 先例形：deleteWarning=碎片尾行、
@@ -49,6 +51,14 @@ AMBIG_PICK = {
     'empty': 'selectWorld.empty',
     '%1$s was slain by %2$s': 'death.mob',
     'will be lost forever! (A long time!)': 'selectWorld.deleteWarning',
+    # ㉜ 三批十面裁决（仅触 AMBIG 面，旧面单值不受）：nl Gras=grass.name 键形
+    # （tallgrass.name@1.11.2 已漂 Hoog gras）；vi 钮题=Đổi tên（zh 重命名同制）；
+    # cs/el Hardcore=难度屏短式（zh 极限先例）；cs Boat=物品名键；el 门=tile 官方小写形。
+    'Grass': 'tile.tallgrass.grass.name',
+    'Rename': 'selectWorld.rename',
+    'Hardcore': 'options.difficulty.hardcore',
+    'Boat': 'item.boat.name',
+    'Iron Door': 'tile.doorIron.name',
 }
 PH_FIX = {
     'will be lost forever! (A long time!)': ('selectWorld.deleteWarning', 'tail'),
@@ -65,6 +75,16 @@ GM_SHORT = {
     'ja_JP': 'ゲームモードが変更されました',
     'ko_KR': '게임 모드가 갱신되었습니다',
     'th_TH': 'โหมดเกมของคุณได้รับการอัปเดตแล้ว',
+    'it_IT': 'La modalità di gioco è stata modificata',
+    'pl_PL': 'Tryb gry został zmieniony',
+    'nl_NL': 'Je spelmodus is gewijzigd',
+    'tr_TR': 'Oyun modun değiştirildi',
+    'vi_VN': 'Chế độ chơi của bạn đã thay đổi',
+    'cs_CZ': 'Režim hry byl změněn',
+    'sv_SE': 'Ditt spelläge har ändrats',
+    'da_DK': 'Din spilletilstand er ændret',
+    'uk_UA': 'Ваш режим гри змінено',
+    'el_GR': 'Η λειτουργία παιχνιδιού σας άλλαξε',
 }
 TAIL_STRIP_RE = re.compile(r'^["\'«「”„]?\s*%s\s*["\'»」”„]?\s*')
 
@@ -368,7 +388,7 @@ def main():
             zh_pages[zh] = None
 
     # 对账账目
-    md = ['# Phase 2 多语词典派生对账账目（lang5-recon，一批五语+二批 ja/ko）', '',
+    md = ['# Phase 2 多语词典派生对账账目（lang5-recon，一批五语+二批 ja/ko/th+三批十面 it/pl/nl/tr/vi/cs/sv/da/uk/el）', '',
           '- 桥与 en 源: 1.1 jar `lang/en_US.lang`（%d 键）' % len(en),
           '- 值梯: 26.4(index 36) → 1.11.2 → 1.9.4 → 1.7.10 → 1.5.2 → 1.2.5 → 1.1(梯底旧译)',
           '- 生成: `python scripts/z1_derive_multi.py`（幂等）',
@@ -408,7 +428,7 @@ def main():
                                                     ' '.join('%02x' % p for p in zh_pages[zh]))]
         else:
             md += ['- %s（既有典）: 文件缺失，未并入' % zh]
-    md += ['', '- **七典并集总页数: %d**（供 unifont 扩页核账）' % len(union_pages),
+    md += ['', '- **全典并集总页数: %d**（供 unifont 扩页核账）' % len(union_pages),
            '- 并集页清单: %s' % ' '.join('%02x' % p for p in sorted(union_pages)), '']
     with open(os.path.join(out_tmp, 'lang5-recon.md'), 'w', encoding='utf-8', newline='') as f:
         f.write('\n'.join(md))

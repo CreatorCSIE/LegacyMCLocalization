@@ -67,10 +67,10 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force out/phase1/smoke/classes | Out-Null
-          & "$env:JAVA_HOME\bin\javac.exe" -encoding UTF-8 -d out/phase1/smoke/classes -cp "out/agent/classes;java/agent/libs/asm-9.7.jar;java/agent/libs/lwjgl.jar" java/agent/test/com/legacymc/l10n/Smoke.java java/agent/test/com/legacymc/l10n/SmokeTW.java java/agent/test/com/legacymc/l10n/SmokeLZH.java
+          & "$env:JAVA_HOME\bin\javac.exe" -encoding UTF-8 -d out/phase1/smoke/classes -cp "out/agent/classes;java/agent/libs/asm-9.7.jar;java/agent/libs/lwjgl.jar" java/agent/test/com/legacymc/l10n/Smoke.java java/agent/test/com/legacymc/l10n/SmokeTW.java java/agent/test/com/legacymc/l10n/SmokeLZH.java java/agent/test/com/legacymc/l10n/SmokeL10.java
           if ($LASTEXITCODE -ne 0) { throw "smoke javac failed" }
 
-      - name: Smoke five groups (beta-sec / amp-infdev / dev31-quad / TW / LZH)
+      - name: Smoke six groups (beta-sec / amp-infdev / dev31-quad / TW / LZH / L10)
         shell: pwsh
         run: |
           $CP = "out/phase1/smoke/classes;out/agent/classes;java/agent/libs/asm-9.7.jar;java/agent/libs/lwjgl.jar;out/phase1/res-uni"
@@ -91,3 +91,6 @@ jobs:
           Write-Output "=== SMOKE-LZH ==="
           & "$env:JAVA_HOME\bin\java.exe" "-Dfile.encoding=UTF-8" -cp "$CP;.ci/jars/b1.7.3.jar" com.legacymc.l10n.SmokeLZH
           if ($LASTEXITCODE -ne 0) { throw "SMOKE-LZH FAILED exit=$LASTEXITCODE" }
+          Write-Output "=== SMOKE-L10 ==="
+          & "$env:JAVA_HOME\bin\java.exe" "-Dfile.encoding=UTF-8" -cp "$CP;.ci/jars/b1.7.3.jar" com.legacymc.l10n.SmokeL10
+          if ($LASTEXITCODE -ne 0) { throw "SMOKE-L10 FAILED exit=$LASTEXITCODE" }

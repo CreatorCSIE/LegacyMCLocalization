@@ -1,0 +1,947 @@
+en_value	target	src_keys	class
+English	Türkçe	language.name	OK
+US	Türkiye	language.region	OK
+en_US	tur_TR	language.code	OK
+Done	Bitti	gui.done;addServer.add	OK
+Cancel	İptal	gui.cancel	OK
+Back to title screen	Sunucu Listesine Dön	gui.toMenu	OK
+Up	Yukarı	gui.up	OK
+Down	Aşağı	gui.down	OK
+Yes	Evet	gui.yes	OK
+No	Hayır	gui.no	OK
+Singleplayer	Tek Oyunculu	menu.singleplayer	OK
+Multiplayer	Çok Oyunculu	menu.multiplayer	OK
+Texture Packs	Doku Paketleri	menu.mods	OK
+Options...	Ayarlar...	menu.options	OK
+Quit Game	Oyundan Çık	menu.quit	OK
+Save and Quit to Title	Kaydet ve Ana Menüye Dön	menu.returnToMenu	OK
+Disconnect	Bağlantıyı Kes	menu.disconnect	OK
+Back to Game	Oyuna Dön	menu.returnToGame	OK
+Switching level	Dünyalar değiştiriliyor	menu.switchingLevel	OK
+Generating level	Dünya oluşturuluyor	menu.generatingLevel	OK
+Loading level	Dünya yükleniyor	menu.loadingLevel	OK
+Building terrain	Zemin inşa ediliyor	menu.generatingTerrain	OK
+Simulating the world for a bit	Dünya simüle ediliyor	menu.simulating	OK
+Respawning	Yeniden canlandırılıyor	menu.respawning	OK
+Select World	Dünya Seç	selectWorld.title	OK
+empty	boş	selectWorld.empty;selectServer.empty	OK
+World	Dünya	selectWorld.world	OK
+Play Selected World	Seçilen dünyada oyna	selectWorld.select	OK
+Create New World	Yeni Dünya Oluştur	selectWorld.create	OK
+Play New Demo World	Yeni Deneme Dünyasında Oyna	selectWorld.createDemo	OK
+Delete	Sil	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Yeniden Adlandır	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Bu dünyayı silmek istediğinizden emin misiniz?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	sonsuza kadar kaybolacak! (Uzun bir süre!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	Dünyayı Yeniden Adlandır	selectWorld.renameTitle	OK
+Must be converted!	Dönüştürülmesi gerek!	selectWorld.conversion	OK
+World Name	Dünya Adı	selectWorld.enterName	OK
+Will be saved in:	Buraya kaydedilecek:	selectWorld.resultFolder	OK
+Seed for the World Generator	Dünya oluşturucusu kodu	selectWorld.enterSeed	OK
+Leave blank for a random seed	Rastgele oluşturmak için boş bırakın	selectWorld.seedInfo	OK
+Survival Mode	Hayatta Kalma Modu	gameMode.survival	OK
+Creative Mode	Yaratıcı Mod	gameMode.creative	OK
+Hardcore Mode!	Zorlayıcı Mod	gameMode.hardcore	OK
+Your game mode has been changed	Oyun modun değiştirildi	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	Oyun Modu	selectWorld.gameMode	OK
+Survival	Hayatta Kalma	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Kaynak ara, üretim yap, seviye	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	kazan, sağlık ve açlık	selectWorld.gameMode.survival.line2	OK
+Creative	Yaratıcı	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Sınırsız kaynaklar, özgürce uçabilme ve	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	blokları anında kırabilme	selectWorld.gameMode.creative.line2	OK
+Hardcore	Zorlayıcı	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	Hayatta Kalma modu ile aynı, zorluk zorda	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	kilitli ve sadece bir canın var	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Daha fazla dünya seçeneği...	selectWorld.moreWorldOptions	OK
+Generate Structures:	Yapıları Oluştur	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Köyler, Gemi Enkazları vb.	selectWorld.mapFeatures.info	OK
+World Type:	Dünya Türü	selectWorld.mapType	OK
+Hardcore:	Zorlayıcı:	selectWorld.hardcoreMode	OK
+World is deleted upon death	Öldüğünde dünya silinecek	selectWorld.hardcoreMode.info	OK
+Default	Varsayılan	generator.default	OK
+Superflat	Dümdüz	generator.flat	OK
+Select Server	Sunucu Seç	selectServer.title	OK
+Join Server	Sunucuya Katıl	selectServer.select	OK
+Direct Connect	Doğrudan Bağlantı	selectServer.direct	OK
+Edit	Düzenle	selectServer.edit	OK
+Add server	Sunucu Ekle	selectServer.add	OK
+Minecraft Server	Minecraft Sunucusu	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Bu sunucuyu kaldırmak istediğinizden emin misin?	selectServer.deleteQuestion	OK
+Refresh	Yenile	selectServer.refresh	OK
+Edit Server Info	Sunucu Bilgisini Düzenle	addServer.title	OK
+Server Name	Sunucu Adı	addServer.enterName	OK
+Server Address	Sunucu Adresi	addServer.enterIp	OK
+Play Multiplayer	Çok Oyunculu Oyna	multiplayer.title	OK
+Connect	Bağlan	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Minecraft Çoklu Oyuncu Modu henüz tamamlanmadı fakat biraz	multiplayer.info1	OK
+is some buggy early testing going on.	hatalı, ön testler sürüyor.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Sunucuya bağlanmak için IP'sini girin:	multiplayer.ipinfo	OK
+Downloading terrain	Arazi yükleniyor...	multiplayer.downloadingTerrain	OK
+Leave Bed	Yataktan Ayrıl	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Bu deneme sürümü beş oyun günü sürecek. Elinizden gelenin en iyisini yapın!	demo.day.1	OK
+Day Two	İkinci Gün	demo.day.2	OK
+Day Three	Üçüncü Gün	demo.day.3	OK
+Day Four	Dördüncü Gün	demo.day.4	OK
+This is your last day!	Bu son gününüz!	demo.day.5	OK
+Your time is almost up!	Zamanınız dolmak üzere!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Beşinci gününüz geçti. Eserinizin ekran görüntüsünü almak için F2 tuşunu kullanın.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	Deneme süresi doldu. Oynamaya devam etmek için oyunu satın alın veya yeni bir dünyaya başlayın!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Etrafta dolanmak için %1$s, %2$s, %3$s, %4$s ve fareyi kullanın	demo.help.movement	OK
+Jump by pressing %1$s	%1$s tuşuna basarak zıplayın	demo.help.jump	OK
+Use %1$s to open your inventory	Envanterinizi açmak için %1$s tuşuna basın	demo.help.inventory	OK
+Connecting to the server...	Sunucuya bağlanılıyor...	connect.connecting	OK
+Logging in...	Giriş yapılıyor...	connect.authorizing	OK
+Failed to connect to the server	Sunucuya bağlanılamadı	connect.failed	OK
+Disconnected by Server	Bağlantı sunucu tarafından kesildi	disconnect.disconnected	OK
+Connection Lost	Bağlantı koptu	disconnect.lost	OK
+Was kicked from the game	Oyundan atıldın	disconnect.kicked	OK
+Timed out	Zaman aşımına uğradı	disconnect.timeout	OK
+Connection closed	Bağlantı kapandı	disconnect.closed	OK
+Failed to login	Oturum açılamadı	disconnect.loginFailed	OK
+Failed to login: %s	Giriş yapılamadı: %s	disconnect.loginFailedInfo	OK
+Quitting	Çıkılıyor	disconnect.quitting	OK
+End of stream	Bağlantı sonu	disconnect.endOfStream	OK
+Buffer overflow	Arabellek taştı	disconnect.overflow	OK
+OFF	KAPALI	options.off	OK
+ON	AÇIK	options.on	OK
+Options	Ayarlar	options.title	OK
+Controls...	Kontroller...	options.controls	OK
+Video Settings...	Görüntü Ayarları...	options.video	OK
+Language...	Dil...	options.language	OK
+Language translations may not be 100% accurate	Dil çevirileri %%100 kesin olmayabilir	options.languageWarning	OK
+Video Settings	Görüntü Ayarları	options.videoTitle	OK
+Music	Müzik	options.music	OK
+Sound	Ses	options.sound	OK
+Invert Mouse	Ters Fare Kontrolleri	options.invertMouse	OK
+FOV	Görüş Açısı	options.fov	OK
+Quake Pro	Quake Ustası	options.fov.max	OK
+Brightness	Parlaklık	options.gamma	OK
+Moody	Karanlık	options.gamma.min	OK
+Bright	Aydınlık	options.gamma.max	OK
+Sensitivity	Hassasiyet	options.sensitivity	OK
+*yawn*	*esneme*	options.sensitivity.min	OK
+HYPERSPEED!!!	AŞIRI HIZ!!!	options.sensitivity.max	OK
+Render Distance	Görüş Mesafesi	options.renderDistance	OK
+Tiny	Küçücük	options.renderDistance.tiny	OK
+Short	Kısa	options.renderDistance.short	OK
+Far	Uzak	options.renderDistance.far	OK
+View Bobbing	Sarsılmayı Göster	options.viewBobbing	OK
+Smooth Lighting	Yumuşak Işıklandırma	options.ao	OK
+3D Anaglyph	3D Görüntü	options.anaglyph	OK
+Performance	En Fazla Kare Hızı	options.framerateLimit	OK
+Difficulty	Zorluk	options.difficulty	OK
+Peaceful	Barışçıl	options.difficulty.peaceful	OK
+Easy	Kolay	options.difficulty.easy	OK
+Hard	Zor	options.difficulty.hard	OK
+Graphics	Grafikler	options.graphics	OK
+Fancy	Hoş	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
+Fast	Hızlı	options.graphics.fast	OK
+GUI Scale	Arayüz Ölçeği	options.guiScale	OK
+Auto	Otomatik	options.guiScale.auto	OK
+Small	Küçük	options.guiScale.small	OK
+Large	Büyük	options.guiScale.large	OK
+Advanced OpenGL	Gelişmiş OpenGL	options.advancedOpengl	OK
+Clouds	Bulutlar	options.renderClouds	OK
+A 64 bit Java installation is recommended	Uzak görüş mesafesi için 64 bit	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	Java yüklemesi önerilir (sizdeki 32 bit)	options.farWarning2	OK
+Particles	Parçacıklar	options.particles	OK
+All	Tümü	options.particles.all	OK
+Decreased	Azaltılmış	options.particles.decreased	OK
+Minimal	En Az	options.particles.minimal	OK
+Max FPS	Maksimum FPS	performance.max	OK
+Balanced	Dengeli	performance.balanced	OK
+Power saver	Güç Tasarrufu	performance.powersaver	OK
+Controls	Kontroller	controls.title	OK
+Forward	İleri Yürüme	key.forward	OK
+Left	Sola Gitme	key.left	OK
+Back	Geri Yürüme	key.back	OK
+Right	Sağa Gitme	key.right	OK
+Jump	Zıplama	key.jump	OK
+Inventory	Envanteri Açma/Kapama	key.inventory	OK
+Drop	Seçili Eşyayı Bırakma	key.drop	OK
+Chat	Sohbeti Açma	key.chat	OK
+Toggle Fog	Sisi Ayarla	key.fog	OK
+Sneak	Eğilme	key.sneak	OK
+List Players	Oyuncuları Listeleme	key.playerlist	OK
+Attack	Saldırma/Yıkma	key.attack	OK
+Use Item	Eşyayı Kullanma/Blok Koyma	key.use	OK
+Pick Block	Blok Seçme	key.pickItem	OK
+Button %1$s	Tuş %1$s	key.mouseButton	OK
+Open texture pack folder	Doku paketi klasörünü aç	texturePack.openFolder	OK
+Select Texture Pack	Doku paketi seç	texturePack.title	OK
+(Place texture pack files here)	(Doku paketlerini buraya yerleştirin)	texturePack.folderInfo	OK
+Stone	Taş	tile.stone.name	OK
+Grass Block	Çimenli Toprak	tile.grass.name	OK
+Dirt	Toprak	tile.dirt.name	OK
+Cobblestone	Kırık Taş	tile.stonebrick.name	OK
+Wooden Planks	Tahtalar	tile.wood.name	OK
+Sapling	Fidan	tile.sapling.name	OK
+Dead Bush	Ölü Bitki	tile.deadbush.name	OK
+Bedrock	Katman Kayası	tile.bedrock.name	OK
+Water	Su	tile.water.name	OK
+Lava	Lav	tile.lava.name	OK
+Sand	Kum	tile.sand.name	OK
+Sandstone	Kum Taşı	tile.sandStone.name	OK
+Gravel	Çakıl	tile.gravel.name	OK
+Gold Ore	Altın Cevheri	tile.oreGold.name	OK
+Iron Ore	Demir Cevheri	tile.oreIron.name	OK
+Coal Ore	Kömür Cevheri	tile.oreCoal.name	OK
+Wood	Odun	tile.log.name	OK
+Leaves	Yapraklar	tile.leaves.name;item.leaves.name	OK
+Grass	Çimen	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Çalı	tile.tallgrass.shrub.name	OK
+Fern	Eğrelti	tile.tallgrass.fern.name	OK
+Sponge	Sünger	tile.sponge.name	OK
+Glass	Cam	tile.glass.name	OK
+Glass Pane	İnce Cam	tile.thinGlass.name	OK
+Wool	Yün	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	Çiçek	tile.flower.name	OK
+Rose	Gül	tile.rose.name	OK
+Mushroom	Mantar	tile.mushroom.name	OK
+Block of Gold	Altın Bloğu	tile.blockGold.name	OK
+Block of Iron	Demir Bloğu	tile.blockIron.name	OK
+Stone Slab	Taş Basamak	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Kum Taşı Basamak	tile.stoneSlab.sand.name	OK
+Wooden Slab	Tahta Basamak	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Kırık Taş Basamak	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Tuğla Basamak	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Taş Tuğla Basamak	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Tuğlalar	tile.brick.name	OK
+Bookshelf	Kitaplık	tile.bookshelf.name	OK
+Moss Stone	Yosunlu Taş	tile.stoneMoss.name	OK
+Obsidian	Obsidyen	tile.obsidian.name	OK
+Torch	Meşale	tile.torch.name	OK
+Fire	Ateş	tile.fire.name	OK
+Monster Spawner	Canavar Çağırıcı	tile.mobSpawner.name	OK
+Wooden Stairs	Meşe Tahtası Merdiven	tile.stairsWood.name	OK
+Chest	Sandık	tile.chest.name	OK
+Redstone Dust	Kızıl Taş Tozu	tile.redstoneDust.name	OK
+Diamond Ore	Elmas Cevheri	tile.oreDiamond.name	OK
+Block of Diamond	Elmas Bloğu	tile.blockDiamond.name	OK
+Crafting Table	Çalışma Masası	tile.workbench.name	OK
+Crops	Ekinler	tile.crops.name	OK
+Farmland	Tarım Arazisi	tile.farmland.name	OK
+Furnace	Fırın	tile.furnace.name	OK
+Sign	Tabela	tile.sign.name;item.sign.name	OK
+Wooden Door	Tahta Kapı	tile.doorWood.name[curated:z1-ambig-pick,案卷㉘]	OK
+Ladder	Merdiven	tile.ladder.name	OK
+Rail	Ray	tile.rail.name	OK
+Powered Rail	Güçlendirilmiş Ray	tile.goldenRail.name	OK
+Detector Rail	Algılayıcı Ray	tile.detectorRail.name	OK
+Stone Stairs	Kırık Taş Merdiven	tile.stairsStone.name	OK
+Lever	Şalter	tile.lever.name	OK
+Pressure Plate	Basınç Plakası	tile.pressurePlate.name	OK
+Iron Door	Demir Kapı	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Kızıl Taş Cevheri	tile.oreRedstone.name	OK
+Redstone Torch	Kızıl Taş Meşalesi	tile.notGate.name	OK
+Button	Düğme	tile.button.name	OK
+Snow	Kar	tile.snow.name	OK
+Ice	Buz	tile.ice.name	OK
+Cactus	Kaktüs	tile.cactus.name	OK
+Clay	Kil	tile.clay.name;item.clay.name	OK
+Sugar cane	Şeker Kamışı	tile.reeds.name	OK
+Jukebox	Müzik Kutusu	tile.jukebox.name	OK
+Fence	Meşe Çit	tile.fence.name	OK
+Fence Gate	Meşe Çit Kapısı	tile.fenceGate.name	OK
+Pumpkin	Balkabağı	tile.pumpkin.name	OK
+Jack 'o' Lantern	Balkabağı Lambası	tile.litpumpkin.name	OK
+Netherrack	Nether Taşı	tile.hellrock.name	OK
+Soul Sand	Ruh Kumu	tile.hellsand.name	OK
+Glowstone	Işık Taşı	tile.lightgem.name	OK
+Portal	Geçit	tile.portal.name	OK
+Black Wool	Siyah Yün	tile.cloth.black.name	OK
+Red Wool	Kırmızı Yün	tile.cloth.red.name	OK
+Green Wool	Yeşil Yün	tile.cloth.green.name	OK
+Brown Wool	Kahverengi Yün	tile.cloth.brown.name	OK
+Blue Wool	Mavi Yün	tile.cloth.blue.name	OK
+Purple Wool	Mor Yün	tile.cloth.purple.name	OK
+Cyan Wool	Camgöbeği Yün	tile.cloth.cyan.name	OK
+Light Gray Wool	Açık Gri Yün	tile.cloth.silver.name	OK
+Gray Wool	Gri Yün	tile.cloth.gray.name	OK
+Pink Wool	Pembe Yün	tile.cloth.pink.name	OK
+Lime Wool	Açık Yeşil Yün	tile.cloth.lime.name	OK
+Yellow Wool	Sarı Yün	tile.cloth.yellow.name	OK
+Light Blue Wool	Açık Mavi Yün	tile.cloth.lightBlue.name	OK
+Magenta Wool	Eflatun Yün	tile.cloth.magenta.name	OK
+Orange Wool	Turuncu Yün	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Lapis Lazuli Cevheri	tile.oreLapis.name	OK
+Lapis Lazuli Block	Lapis Lazuli Bloğu	tile.blockLapis.name	OK
+Dispenser	Fırlatıcı	tile.dispenser.name	OK
+Note Block	Nota Bloğu	tile.musicBlock.name	OK
+Cake	Pasta	tile.cake.name;item.cake.name	OK
+Bed	Yatak	tile.bed.name;item.bed.name	OK
+This bed is occupied	Bu yatak dolu	tile.bed.occupied	OK
+You can only sleep at night	Sadece geceleri uyuyabilirsin	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Şu an yatamazsın, yakınında canavarlar var	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Yatağınız yok edilmiş veya tıkalı	tile.bed.notValid	OK
+Locked chest	Kilitli Sandık	tile.lockedchest.name	OK
+Trapdoor	Tahta Tuzak Kapısı	tile.trapdoor.name	OK
+Cobweb	Örümcek Ağı	tile.web.name	OK
+Stone Bricks	Taş Tuğla	tile.stonebricksmooth.name	OK
+Sticky Piston	Yapışkan Piston	tile.pistonStickyBase.name	OK
+Iron Bars	Demir Parmaklık	tile.fenceIron.name	OK
+Melon	Karpuz	tile.melon.name;item.melon.name	OK
+Brick Stairs	Tuğla Merdiven	tile.stairsBrick.name	OK
+Stone Brick Stairs	Taş Tuğla Merdiven	tile.stairsStoneBrickSmooth.name	OK
+Vines	Sarmaşık	tile.vine.name	OK
+Nether Brick	Nether Tuğlası	tile.netherBrick.name	OK
+Nether Brick Fence	Nether Tuğlası Çit	tile.netherFence.name	OK
+Nether Brick Stairs	Nether Tuğlası Merdiveni	tile.stairsNetherBrick.name	OK
+Nether Wart	Nether Yumrusu	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Kazan	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Büyü Masası	tile.enchantmentTable.name	OK
+End Stone	End Taşı	tile.whiteStone.name	OK
+Mycelium	Miselyum	tile.mycel.name	OK
+Lily Pad	Nilüfer	tile.waterlily.name	OK
+Dragon Egg	Ejderha Yumurtası	tile.dragonEgg.name	OK
+Iron Shovel	Demir Kürek	item.shovelIron.name	OK
+Iron Pickaxe	Demir Kazma	item.pickaxeIron.name	OK
+Iron Axe	Demir Balta	item.hatchetIron.name	OK
+Flint and Steel	Çakmak Taşı ve Çelik	item.flintAndSteel.name	OK
+Apple	Elma	item.apple.name	OK
+Cookie	Kurabiye	item.cookie.name	OK
+Bow	Yay	item.bow.name	OK
+Arrow	Ok	item.arrow.name	OK
+Coal	Kömür	item.coal.name	OK
+Charcoal	Odun Kömürü	item.charcoal.name	OK
+Diamond	Zümrüt	item.emerald.name	OK
+Iron Ingot	Demir Külçesi	item.ingotIron.name	OK
+Gold Ingot	Altın Külçesi	item.ingotGold.name	OK
+Iron Sword	Demir Kılıç	item.swordIron.name	OK
+Wooden Sword	Tahta Kılıç	item.swordWood.name	OK
+Wooden Shovel	Tahta Kürek	item.shovelWood.name	OK
+Wooden Pickaxe	Tahta Kazma	item.pickaxeWood.name	OK
+Wooden Axe	Tahta Balta	item.hatchetWood.name	OK
+Stone Sword	Taş Kılıç	item.swordStone.name	OK
+Stone Shovel	Taş Kürek	item.shovelStone.name	OK
+Stone Pickaxe	Taş Kazma	item.pickaxeStone.name	OK
+Stone Axe	Taş Balta	item.hatchetStone.name	OK
+Diamond Sword	Elmas Kılıç	item.swordDiamond.name	OK
+Diamond Shovel	Elmas Kürek	item.shovelDiamond.name	OK
+Diamond Pickaxe	Elmas Kazma	item.pickaxeDiamond.name	OK
+Diamond Axe	Elmas Balta	item.hatchetDiamond.name	OK
+Stick	Çubuk	item.stick.name	OK
+Bowl	Kase	item.bowl.name	OK
+Mushroom Stew	Mantar Güveç	item.mushroomStew.name	OK
+Golden Sword	Altın Kılıç	item.swordGold.name	OK
+Golden Shovel	Altın Kürek	item.shovelGold.name	OK
+Golden Pickaxe	Altın Kazma	item.pickaxeGold.name	OK
+Golden Axe	Altın Balta	item.hatchetGold.name	OK
+String	İp	item.string.name	OK
+Feather	Tüy	item.feather.name	OK
+Gunpowder	Barut	item.sulphur.name	OK
+Wooden Hoe	Tahta Çapa	item.hoeWood.name	OK
+Stone Hoe	Taş Çapa	item.hoeStone.name	OK
+Iron Hoe	Demir Çapa	item.hoeIron.name	OK
+Diamond Hoe	Elmas Çapa	item.hoeDiamond.name	OK
+Golden Hoe	Altın Çapa	item.hoeGold.name	OK
+Seeds	Tohum	item.seeds.name	OK
+Pumpkin Seeds	Balkabağı Tohumu	item.seeds_pumpkin.name	OK
+Melon Seeds	Karpuz Tohumu	item.seeds_melon.name	OK
+Wheat	Buğday	item.wheat.name	OK
+Bread	Ekmek	item.bread.name	OK
+Leather Cap	Deri Şapka	item.helmetCloth.name	OK
+Leather Tunic	Deri Ceket	item.chestplateCloth.name	OK
+Leather Pants	Deri Pantolon	item.leggingsCloth.name	OK
+Leather Boots	Deri Bot	item.bootsCloth.name	OK
+Chain Helmet	Zincir Kask	item.helmetChain.name	OK
+Chain Chestplate	Zincir Göğüslük	item.chestplateChain.name	OK
+Chain Leggings	Zincir Pantolon	item.leggingsChain.name	OK
+Chain Boots	Zincir Bot	item.bootsChain.name	OK
+Iron Helmet	Demir Kask	item.helmetIron.name	OK
+Iron Chestplate	Demir Göğüslük	item.chestplateIron.name	OK
+Iron Leggings	Demir Pantolon	item.leggingsIron.name	OK
+Iron Boots	Demir Bot	item.bootsIron.name	OK
+Diamond Helmet	Elmas Kask	item.helmetDiamond.name	OK
+Diamond Chestplate	Elmas Göğüslük	item.chestplateDiamond.name	OK
+Diamond Leggings	Elmas Pantolon	item.leggingsDiamond.name	OK
+Diamond Boots	Elmas Bot	item.bootsDiamond.name	OK
+Golden Helmet	Altın Kask	item.helmetGold.name	OK
+Golden Chestplate	Altın Göğüslük	item.chestplateGold.name	OK
+Golden Leggings	Altın Pantolon	item.leggingsGold.name	OK
+Golden boots	Altın Bot	item.bootsGold.name	OK
+Flint	Çakmak Taşı	item.flint.name	OK
+Raw Porkchop	Çiğ Domuz Pirzolası	item.porkchopRaw.name	OK
+Cooked Porkchop	Pişmiş Domuz Pirzolası	item.porkchopCooked.name	OK
+Raw Chicken	Çiğ Tavuk Eti	item.chickenRaw.name	OK
+Cooked Chicken	Pişmiş Tavuk Eti	item.chickenCooked.name	OK
+Raw Beef	Çiğ İnek Eti	item.beefRaw.name	OK
+Steak	Biftek	item.beefCooked.name	OK
+Painting	Tablo	item.painting.name;entity.Painting.name	OK
+Golden Apple	Altın Elma	item.appleGold.name	OK
+Bucket	Kova	item.bucket.name	OK
+Water Bucket	Su Kovası	item.bucketWater.name	OK
+Lava bucket	Lav Kovası	item.bucketLava.name	OK
+Minecart	Vagon	item.minecart.name;entity.Minecart.name	OK
+Saddle	Eyer	item.saddle.name	OK
+Redstone	Kızıl Taş	item.redstone.name	OK
+Snowball	Kar Topu	item.snowball.name;entity.Snowball.name	OK
+Boat	Tekne	item.boat.name;entity.Boat.name	OK
+Leather	Deri	item.leather.name	OK
+Milk	Süt	item.milk.name	OK
+Brick	Tuğla	item.brick.name	OK
+Sugar Canes	Şeker Kamışı	item.reeds.name	OK
+Paper	Kağıt	item.paper.name	OK
+Book	Kitap	item.book.name	OK
+Slimeball	Balçık Topu	item.slimeball.name	OK
+Minecart with Chest	Sandıklı Vagon	item.minecartChest.name	OK
+Minecart with Furnace	Fırınlı Vagon	item.minecartFurnace.name	OK
+Egg	Yumurta	item.egg.name	OK
+Compass	Pusula	item.compass.name	OK
+Fishing Rod	Olta	item.fishingRod.name	OK
+Clock	Saat	item.clock.name	OK
+Glowstone Dust	Işık Taşı Tozu	item.yellowDust.name	OK
+Raw Fish	Çiğ Balık	item.fishRaw.name	OK
+Cooked Fish	Pişmiş Balık	item.fishCooked.name	OK
+Music Disc	Müzik Diski	item.record.name	OK
+Bone	Kemik	item.bone.name	OK
+Ink Sac	Mürekkep Kesesi	item.dyePowder.black.name	OK
+Rose Red	Gül Kırmızısı	item.dyePowder.red.name	OK
+Cactus Green	Kaktüs Yeşili	item.dyePowder.green.name	OK
+Cocoa Beans	Kakao Çekirdekleri	item.dyePowder.brown.name	OK
+Purple Dye	Mor Boya	item.dyePowder.purple.name	OK
+Cyan Dye	Camgöbeği Boya	item.dyePowder.cyan.name	OK
+Light Gray Dye	Açık Gri Boya	item.dyePowder.silver.name	OK
+Gray Dye	Gri Boya	item.dyePowder.gray.name	OK
+Pink Dye	Pembe Boya	item.dyePowder.pink.name	OK
+Lime Dye	Açık Yeşil Boya	item.dyePowder.lime.name	OK
+Dandelion Yellow	Karahindiba Sarısı	item.dyePowder.yellow.name	OK
+Light Blue Dye	Açık Mavi Boya	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Eflatun Boya	item.dyePowder.magenta.name	OK
+Orange Dye	Turuncu Boya	item.dyePowder.orange.name	OK
+Bone Meal	Kemik Tozu	item.dyePowder.white.name	OK
+Sugar	Şeker	item.sugar.name	OK
+Redstone Repeater	Kızıl Taş Yineleyici	item.diode.name	OK
+Map	Harita	item.map.name	OK
+Shears	Makas	item.shears.name	OK
+Rotten Flesh	Çürük Et	item.rottenFlesh.name	OK
+Ender Pearl	Ender İncisi	item.enderPearl.name	OK
+Blaze Rod	Alaz Çubuğu	item.blazeRod.name	OK
+Ghast Tear	Ghast Gözyaşı	item.ghastTear.name	OK
+Potion	İksir	item.potion.name	OK
+Water Bottle	Su şişesi	item.emptyPotion.name	OK
+Gold Nugget	Altın Parçası	item.goldNugget.name	OK
+Glass Bottle	Cam Şişe	item.glassBottle.name	OK
+Spider Eye	Örümcek Gözü	item.spiderEye.name	OK
+Fermented Spider Eye	Mayalı Örümcek Gözü	item.fermentedSpiderEye.name	OK
+Blaze Powder	Alaz Tozu	item.blazePowder.name	OK
+Magma Cream	Magma Kremi	item.magmaCream.name	OK
+Brewing Stand	İksir Tezgahı	item.brewingStand.name	OK
+Eye of Ender	Ender Gözü	item.eyeOfEnder.name	OK
+Glistering Melon	Parlayan Karpuz	item.speckledMelon.name	OK
+Spawn	Çağır:	item.monsterPlacer.name	OK
+Item	Eşya	entity.Item.name	OK
+Experience Orb	Tecrübe Küresi	entity.XPOrb.name	OK
+arrow	Ok	entity.Arrow.name	OK
+Mob	Canlı	entity.Mob.name	OK
+Monster	Canavar	entity.Monster.name	OK
+Skeleton	İskelet	entity.Skeleton.name	OK
+Spider	Örümcek	entity.Spider.name	OK
+Giant	Dev	entity.Giant.name	OK
+Zombie	Zombi	entity.Zombie.name	OK
+Slime	Balçık	entity.Slime.name	OK
+Pig Zombie	Zombi Domuz Adam	entity.PigZombie.name	OK
+Silverfish	Gümüşçün	entity.Silverfish.name	OK
+Cave Spider	Mağara Örümceği	entity.CaveSpider.name	OK
+Blaze	Alaz	entity.Blaze.name	OK
+Magma Cube	Magma Kübü	entity.LavaSlime.name	OK
+Villager	Köylü	entity.Villager.name	OK
+Ender Dragon	Ender Ejderhası	entity.EnderDragon.name	OK
+Pig	Domuz	entity.Pig.name	OK
+Sheep	Koyun	entity.Sheep.name	OK
+Cow	İnek	entity.Cow.name	OK
+Chicken	Tavuk	entity.Chicken.name	OK
+Squid	Mürekkep Balığı	entity.Squid.name	OK
+Wolf	Kurt	entity.Wolf.name	OK
+Block of TNT	TNT Bloğu	entity.PrimedTnt.name	OK
+Falling Block	Düşen Blok	entity.FallingSand.name	OK
+unknown	bilinmeyen	entity.generic.name	OK
+%1$s went up in flames	%1$s alevle yok olup gitti	death.inFire	OK
+%1$s burned to death	%1$s yanarak öldü	death.onFire	OK
+%1$s tried to swim in lava	%1$s lavda yüzmeye çalıştı	death.lava	OK
+%1$s suffocated in a wall	%1$s duvarın içinde boğuldu	death.inWall	OK
+%1$s drowned	%1$s boğuldu	death.drown	OK
+%1$s starved to death	%1$s açlıktan öldü	death.starve	OK
+%1$s was pricked to death	%1$s ölümüne iğnelendi	death.cactus	OK
+%1$s hit the ground too hard	%1$s yere çok sert düştü	death.fall	OK
+%1$s fell out of the world	%1$s dünyadan aşağı düştü	death.outOfWorld	OK
+%1$s died	%1$s öldü	death.generic	OK
+%1$s blew up	%1$s havaya uçtu	death.explosion	OK
+%1$s was killed by magic	%1$s sihirle öldü	death.magic	OK
+%1$s was slain by %2$s	%1$s %2$s tarafından katledildi	death.mob;death.player	OK
+%1$s was shot by %2$s	%1$s %2$s tarafından vuruldu	death.arrow	OK
+%1$s was fireballed by %2$s	%2$s %1$s'i kızarttı	death.fireball	OK
+%1$s was pummeled by %2$s	%2$s %1$s'i tokmakladı	death.thrown	OK
+%1$s was killed by %2$s	%1$s %2$s tarafından öldürüldü	death.indirectMagic	OK
+Respawn	Yeniden Canlan	deathScreen.respawn	OK
+Delete world	Dünyayı sil	deathScreen.deleteWorld	OK
+Title screen	Ana Menü	deathScreen.titleScreen	OK
+Score	Puan	deathScreen.score	OK
+Game over!	Oyun Bitti!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	Hardcore modunda yeniden doğamazsınız!	deathScreen.hardcoreInfo	OK
+You died!	Öldün!	deathScreen.title	OK
+No Effects	Etkisiz	potion.empty	OK
+Speed	Hız	potion.moveSpeed	OK
+Slowness	Yavaşlık	potion.moveSlowdown	OK
+Haste	Acele	potion.digSpeed	OK
+Mining Fatigue	Madenci yorgunluğu	potion.digSlowDown	OK
+Strength	Kuvvet	potion.damageBoost	OK
+Weakness	Zayıflık	potion.weakness	OK
+Instant Health	Anında sağlık	potion.heal	OK
+Instant Damage	Anında hasar	potion.harm	OK
+Jump Boost	Zıplama desteği	potion.jump	OK
+Nausea	Bulantı	potion.confusion	OK
+Regeneration	Yenilenme	potion.regeneration	OK
+Resistance	Direnç	potion.resistance	OK
+Fire Resistance	Ateş Direnci	potion.fireResistance	OK
+Water Breathing	Su Altında Nefes Alma	potion.waterBreathing	OK
+Invisibility	Görünmezlik	potion.invisibility	OK
+Blindness	Körlük	potion.blindness	OK
+Night Vision	Gece görüşü	potion.nightVision	OK
+Hunger	Açlık	potion.hunger	OK
+Poison	Zehir	potion.poison	OK
+Potion of Swiftness	Çeviklik iksiri	potion.moveSpeed.postfix	OK
+Potion of Slowness	Yavaşlatma İksiri	potion.moveSlowdown.postfix	OK
+Potion of Haste	Sürat İksiri	potion.digSpeed.postfix	OK
+Potion of Dullness	Yorgunluk İksiri	potion.digSlowDown.postfix	OK
+Potion of Strength	Güç İksiri	potion.damageBoost.postfix	OK
+Potion of Weakness	Zayıflık iksiri	potion.weakness.postfix	OK
+Potion of Healing	İyileştirme İksiri	potion.heal.postfix	OK
+Potion of Harming	Zarar iksiri	potion.harm.postfix	OK
+Potion of Leaping	Sıçrama iksiri	potion.jump.postfix	OK
+Potion of Nausea	Bulantı iksiri	potion.confusion.postfix	OK
+Potion of Regeneration	Rejenerasyon iksiri	potion.regeneration.postfix	OK
+Potion of Resistance	Direnç iksiri	potion.resistance.postfix	OK
+Potion of Fire Resistance	Ateş Direnci iksiri	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Su altında nefes alma iksiri	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Görünmezlik İksiri	potion.invisibility.postfix	OK
+Potion of Blindness	Körlük İksiri	potion.blindness.postfix	OK
+Potion of Night Vision	Gece Görüş iksiri	potion.nightVision.postfix	OK
+Potion of Hunger	Açlık İksiri	potion.hunger.postfix	OK
+Potion of Poison	Zehir İksiri	potion.poison.postfix	OK
+Splash	Patlayıcı	potion.prefix.grenade	OK
+Mundane	Sıradan	potion.prefix.mundane	OK
+Uninteresting	Sıkıcı	potion.prefix.uninteresting	OK
+Bland	Terbiyeli	potion.prefix.bland	OK
+Clear	Temizle	potion.prefix.clear	OK
+Milky	Sütlü	potion.prefix.milky	OK
+Diffuse	Yayık	potion.prefix.diffuse	OK
+Artless	Sanatsız	potion.prefix.artless	OK
+Thin	Seyrek	potion.prefix.thin	OK
+Awkward	Garip	potion.prefix.awkward	OK
+Flat	Düz	potion.prefix.flat	OK
+Bulky	Hantal	potion.prefix.bulky	OK
+Bungling	Beceriksiz	potion.prefix.bungling	OK
+Buttered	Kaymaklı	potion.prefix.buttered	OK
+Smooth	Pürüzsüz	potion.prefix.smooth	OK
+Suave	Kibar	potion.prefix.suave	OK
+Debonair	Nazik	potion.prefix.debonair	OK
+Thick	Kalın	potion.prefix.thick	OK
+Elegant	Zarif	potion.prefix.elegant	OK
+Charming	Etkileyici	potion.prefix.charming	OK
+Dashing	Şık	potion.prefix.dashing	OK
+Refined	Rafine edilmiş	potion.prefix.refined	OK
+Cordial	Candan	potion.prefix.cordial	OK
+Sparkling	Parıltılı	potion.prefix.sparkling	OK
+Potent	Kuvvetli	potion.prefix.potent	OK
+Foul	Bozuk	potion.prefix.foul	OK
+Odorless	Kokusuz	potion.prefix.odorless	OK
+Rank	Derece	potion.prefix.rank	OK
+Harsh	Fevri	potion.prefix.harsh	OK
+Acrid	Buruk	potion.prefix.acrid	OK
+Gross	İğrenç	potion.prefix.gross	OK
+Stinky	Kokuşmuş	potion.prefix.stinky	OK
+Sharpness	Keskinlik	enchantment.damage.all	OK
+Smite	Darbe	enchantment.damage.undead	OK
+Bane of Arthropods	Eklembacaklıların Kıyameti	enchantment.damage.arthropods	OK
+Knockback	Savurma	enchantment.knockback	OK
+Fire Aspect	Alevden Çehre	enchantment.fire	OK
+Protection	Koruma	enchantment.protect.all	OK
+Fire Protection	Ateş Koruması	enchantment.protect.fire	OK
+Feather Falling	Tüy Düşüşü	enchantment.protect.fall	OK
+Blast Protection	Patlama Koruması	enchantment.protect.explosion	OK
+Projectile Protection	Atkı Koruması	enchantment.protect.projectile	OK
+Respiration	Solungaç	enchantment.oxygen	OK
+Aqua Affinity	Su Adaptasyonu	enchantment.waterWorker	OK
+Efficiency	Verimlilik	enchantment.digging	OK
+Silk Touch	İpeksi Dokunuş	enchantment.untouching	OK
+Unbreaking	Kırılmazlık	enchantment.durability	OK
+Looting	Ganimet	enchantment.lootBonus	OK
+Fortune	Servet	enchantment.lootBonusDigger	OK
+Power	Güç	enchantment.arrowDamage	OK
+Flame	Alev	enchantment.arrowFire	OK
+Punch	Yumruk	enchantment.arrowKnockback	OK
+Infinity	Sonsuzluk	enchantment.arrowInfinite	OK
+Achievements	Başarılar	gui.achievements	OK
+Statistics	İstatistikler	gui.stats	OK
+General	Genel	stat.generalButton	OK
+Blocks	Bloklar	stat.blocksButton	OK
+Items	Eşyalar	stat.itemsButton	OK
+Times Used	Kullanım Miktarı	stat.used	OK
+Times Mined	Kazma Miktarı	stat.mined	OK
+Times Depleted	Tüketme Miktarı	stat.depleted	OK
+Times Crafted	Üretme Miktarı	stat.crafted	OK
+Times played	Oynanan seferler	stat.startGame	OK
+Worlds played	Oluşturulan dünyalar	stat.createWorld	OK
+Saves loaded	Yüklenen kayıtlar	stat.loadWorld	OK
+Multiplayer joins	Çoklu Oyunculuya katılımlar	stat.joinMultiplayer	OK
+Games quit	Çıkılan oyunlar	stat.leaveGame	OK
+Minutes Played	Oynanan Süre	stat.playOneMinute	OK
+Distance Walked	Yürünen Mesafe	stat.walkOneCm	OK
+Distance Fallen	Düşülen Mesafe	stat.fallOneCm	OK
+Distance Swum	Yüzülen Mesafe	stat.swimOneCm	OK
+Distance Flown	Uçulan Mesafe	stat.flyOneCm	OK
+Distance Climbed	Tırmanılan Mesafe	stat.climbOneCm	OK
+Distance Dove	Dalınan Mesafe	stat.diveOneCm	OK
+Distance by Minecart	Vagonla alınan yol	stat.minecartOneCm	OK
+Distance by Boat	Tekneyle alınan yol	stat.boatOneCm	OK
+Distance by Pig	Domuzla alınan yol	stat.pigOneCm	OK
+Jumps	Zıplamalar	stat.jump	OK
+Items Dropped	Bırakılan Eşyalar	stat.drop	OK
+Damage Dealt	Verilen Hasar	stat.damageDealt	OK
+Damage Taken	Alınan Hasar	stat.damageTaken	OK
+Number of Deaths	Ölüm Sayısı	stat.deaths	OK
+Mob Kills	Öldürdüğün Canlılar	stat.mobKills	OK
+Player Kills	Öldürülen Oyuncular	stat.playerKills	OK
+Fish Caught	Yakalanan Balıklar	stat.fishCaught	OK
+%1$s Mined	Kazılan %1$s	stat.mineBlock	OK
+%1$s Crafted	Üretilen %1$s	stat.craftItem	OK
+%1$s Used	Kullanılan %1$s	stat.useItem	OK
+%1$s Depleted	Tüketilen %1$s	stat.breakItem	OK
+Achievement get!	Başarı Kazanıldı!	achievement.get	OK
+Taken!	Alındı!	achievement.taken	OK
+Requires '%1$s'	'%1$s' gerektirir	achievement.requires	OK
+Taking Inventory	Envanter Alma	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Envanterinizi açmak için '%1$s''e basın	achievement.openInventory.desc	OK
+Getting Wood	Odun Bulmak	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Bir odun bloğu çıkana kadar bir ağaca vur	achievement.mineWood.desc	OK
+Benchmarking	Kıyaslama	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Dört tahta ile bir çalışma masası yap	achievement.buildWorkBench.desc	OK
+Time to Mine!	Madencilik Zamanı!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Bir kazma yapmak için tahtaları ve çubukları kullan	achievement.buildPickaxe.desc	OK
+Hot Topic	Sıcak Mesele	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Sekiz kırık taş bloğundan bir fırın yap	achievement.buildFurnace.desc	OK
+Acquire Hardware	Donanım Edin	achievement.acquireIron	OK
+Smelt an iron ingot	Bir demir külçesi erit	achievement.acquireIron.desc	OK
+Time to Farm!	Tarım Zamanı!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Tahta ve çubukları kullanarak bir çapa yap	achievement.buildHoe.desc	OK
+Bake Bread	Ekmek Pişir	achievement.makeBread	OK
+Turn wheat into bread	Buğdaydan ekmek yap	achievement.makeBread.desc	OK
+The Lie	Yalan	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Buğday, şeker, süt ve yumurta!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Geliştirme	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Daha iyi bir kazma yap	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Lezzetli Balık	achievement.cookFish	OK
+Catch and cook fish!	Balık yakala ve pişir!	achievement.cookFish.desc	OK
+On A Rail	Ray Üstünde	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Başladığın yerden vagonla en az 1 km seyahat et	achievement.onARail.desc	OK
+Time to Strike!	Saldırı Zamanı!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Kılıç yapmak için tahta ve çubukları kullan	achievement.buildSword.desc	OK
+Monster Hunter	Canavar Avcısı	achievement.killEnemy	OK
+Attack and destroy a monster	Bir canavara saldır ve onu yok et	achievement.killEnemy.desc	OK
+Cow Tipper	Avcı	achievement.killCow	OK
+Harvest some leather	Deri topla	achievement.killCow.desc	OK
+When Pigs Fly	Domuzlar Uçtuğunda	achievement.flyPig	OK
+Fly a pig off a cliff	Bir yamaçtan aşağı domuz sür	achievement.flyPig.desc	OK
+Sniper Duel	Keskin Nişancı Düellosu	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	En az 50 metre mesafeden bir iskeleti okla öldür	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	ELMASLAR!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Demir aletlerinle elmas elde et	achievement.diamonds.desc	OK
+We Need to Go Deeper	Daha Derine İnmemiz Gerek	achievement.portal	OK
+Build a portal to the Nether	Nether'a giden bir geçit inşa et	achievement.portal.desc	OK
+Return to Sender	Gönderene İade	achievement.ghast	OK
+Destroy a Ghast with a fireball	Bir Ghast'i ateş topuyla öldür	achievement.ghast.desc	OK
+Into Fire	Alevlerin İçine	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Bir Alaz'ın çubuğunu al	achievement.blazeRod.desc	OK
+Local Brewery	Yerel İksirci	achievement.potion	OK
+Brew a potion	Bir iksir yap	achievement.potion.desc	OK
+The End?	Son?	achievement.theEnd	OK
+Locate the End	End'i Bul	achievement.theEnd.desc	OK
+The End.	Son.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Ender Ejderhası'nı Mağlup Et	achievement.theEnd2.desc	OK
+Enchanter	Büyücü	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Bir kitap, obsidyen ve elması bir büyüleme masası oluşturmak için kullan	achievement.enchantments.desc	OK
+Overkill	Vur Dedik Öldürdün	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	Tek bir vuruşla dokuz kalplik hasar ver	achievement.overkill.desc	OK
+Librarian	Kütüphaneci	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Büyü masanı geliştirmek için birkaç kitaplık inşa et	achievement.bookcase.desc	OK
+Mods and Texture Packs	Doku Paketleri	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Copyright Mojang AB. Do not distribute!	Telif Hakları Sahibi Mojang AB. Tekrar Dağıtmayın!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Copyright Mojang AB. Do not distribute.	Telif Hakları Sahibi Mojang AB. Tekrar Dağıtmayın!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Delete world...	Dünyayı sil	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	Sunucuya bağlanılamadı	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	Üretim	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	Ana Menü	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	Eşya Seçimi	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	Minecraft'ın varsayılan görünümü	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	Chunklar kaydediliyor	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	Dünya simüle ediliyor	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	Oyuna Dön	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	Kaydet ve Ana Menüye Dön	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	Kaydet ve Ana Menüye Dön	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	Oyun menüsü	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	Dünya kaydediliyor..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	Şimdi çalınıyor	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	Büyüleme	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	Yetersiz bellek!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	Minecraft bellek kapasitesini aştı.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	Bu duruma oyundaki bir hata veya Java Virtual	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	Machine’a yeterli bellek ayrılmaması neden	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	olabilir. Tarayıcıda oynuyorsan oyunu indirip	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	çevrimdışı oynamayı dene.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	Lütfen oyunu yeniden başlat.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	Dünya kaydı çakışması	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	Minecraft dünya kaydı verilerinde bir çakışma tespit etti.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	İki oyun kopyasının aynı dünyaya erişmesi	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	neden olmuş olabilir.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	Dünya bozulmasını önlemek için mevcut oyun kapatıldı.	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	Dünyalarını çevrimiçi	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	kaydetmek için oyunu satın al.	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	minecraft.net’ten satın al	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	Tabela	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	Dünyayı sil	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	Geçersiz mesaj	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	Tek Oyunculu	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	Çok Oyunculu	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	Oyundan Çık	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	Dünya adını girin:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	Dünya oluşturuluyor	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	Yeni dünya oluştur...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	Dünyayı kaydet	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	Dünya kaydediliyor..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	Dünya yükleniyor	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	Dünya yükleniyor..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	Yeni Dünya Oluştur	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	Boyut: Normal	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	Boyut: Küçük	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	Boyut: Devasa	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	Tema: Normal	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	Tema: Cehennem	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	Tema: Cennet	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	Tema: Ormanlar	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	Şekil: Kare	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	Şekil: Uzun	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	Şekil: Derin	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	Tür: Ada	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	Tür: Orijinal	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	Devasa	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	Okunuyor..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	Oyun kaydedildi	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	Yazılıyor..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	Dünya oluşumu için hazırlanılıyor...	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	Varlıklar hazırlanıyor..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	İstemci hatası	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	Oyun bozuldu!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	Tür: İç Kıta	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	Tür: Yüzen	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	Tür: Düz	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	Toprak serme..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	Aydınlatma..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	Kazı..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	Yükseltme..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	Aşınma..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	Büyüme..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	Dikim..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	Sulama..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	Erime..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	Varlık doğurma..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	İnşa..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	Birleştirme..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	İşlem sonrası..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	Işık hesabı..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	Tek oyunculu!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	Dosya yükle...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	Dosya kaydet...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	Blok seç	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- boş -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	Dünya listesi alınıyor..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	Dosya seçiliyor..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	Dünyalar yüklenemedi	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	Dünya değiştir...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	Eğitim dünyasını oyna	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	Kaydet	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	Sunucuya bağlanılıyor...	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	Dünya Seç	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	Ters Fare Kontrolleri	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	Görüş Mesafesi	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	Sarsılmayı Göster	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	3D Görüntü	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	Kare hızını sınırla	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	Sisi Ayarla	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	Maksimum FPS	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	Uzak	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	Gerçekçi	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	Küçücük	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	Kısa	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	Normal	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	Hızlı	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(veya başka bir yerden giriş yapıldı)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	Kaydetme konumu:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	Yükleme konumu:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	Chunklar yükleniyor	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	Telif Hakları Sahibi Mojang Specifications. Tekrar Dağıtmayın!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
+Gasp!	Aman!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Demo dünyayı oyna	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Demo dünyayı sıfırla	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	İlk gün doğuyor!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	İkinci gün doğuyor!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	Üçüncü gün doğuyor!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	Dördüncü gün doğuyor!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	Beşinci gün doğuyor!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	Demo bitti (6. gün)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	sadece iki gün kaldı!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	Son gün doğdu ve demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	az sonra bitiyor!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Bu dünyada oynamaya devam etmek için Minecraft	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	tam sürümünü satın al!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Şimdi satın al!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Oynamaya devam et!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	W, A, S, D tuşlarıyla hareket et	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Fareyle etrafına bak	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	E tuşuyla envanteri aç	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	GUI'yi açmak için F1'e bas	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	Ekran görüntüsü için F2	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	Taş veya mineral kazmak için bir	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	kürek yapmalısın. Bunun için önce	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	bir tezgâh yapmalısın.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	Bir şey yapmak için eşyayı envanterindeki veya	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	tezgâhtaki üretim alanına doğru	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	malzemelerle "çizmeyi" dene.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Tezgâh dört tahta bloktur)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	not: Sağ tıkla	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	açabilirsin!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Biraz eşya al!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Biraz eşya al!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	not: Sağ tıkla	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Büyük sandık	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	Oyunun tam sürümünde şunları yapabilirsin:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Beş günden fazla oyna	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Arkadaşlarınla çok oyunculu oyna	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Kendi oyuncu kaplamana yap	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Birden fazla kayıt tut, her yeni dünya	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  rastgele oluşturulur ve benzersizdir.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	O yüzden acele et ve elinden gelen en iyi üssü kur,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Bu demo oyunda beş gün, yani	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	yaklaşık 1 saat 40 dakika sürer.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Süre dolduğunda bile bu dünyada	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	inşa ettiklerini ve eşyalarını koruyarak	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	oynamaya devam edebilirsin.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	Oyunu satın aldığında dünyada	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	dolaşıp etrafı seyredebilirsin ama	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	dünyayla etkileşime giremezsin.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Demoyu ana menüden istediğin zaman	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	yeniden başlatabilirsin ama aynı anda tek bir dünya	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	aktif olabilir, bu da ilerlemeni	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	sıfırlar.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	İşte diğer oyuncuların yaptıkları:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Minecraft hakkında PCGamer.com'da oku:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	Daha fazla ipucu ve spoiler için:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Kalan süre:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	kalıcı olarak kaybedilecek!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	ancak davetiyeli bir test sürüyor.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Herkese açık (ve hatalı) test birkaç hafta içinde geliyor.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Bir davet kodu aldıysan aşağıya gir:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	ancak çok hatalı erken bir test sürüyor.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	Sunucu neredeyse hiç açık değil, ama istersen	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	bağlanmayı denemek için aşağıya "%1$s" yaz:	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Sunucuya bağlanılamadı	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Kare hızını sınırla	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Oyuncuları Listeleme	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Envanterinizi açmak için 'E''e basın	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Envanterinizi açmak için 'I''e basın	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Buruk İksir	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Sanatsız İksir	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Garip İksir	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Terbiyeli İksir	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Hantal İksir	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Beceriksiz İksir	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Kaymaklı İksir	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Etkileyici İksir	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Temizle İksir	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Candan İksir	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Şık İksir	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Nazik İksir	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Yayık İksir	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Zarif İksir	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Gerçekçi İksir	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Düz İksir	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Bozuk İksir	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	İğrenç İksir	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Fevri İksir	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Sütlü İksir	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Sıradan İksir	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Kokusuz İksir	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Kuvvetli İksir	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Derece İksir	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Rafine edilmiş İksir	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Pürüzsüz İksir	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Parıltılı İksir	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Kokuşmuş İksir	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Kibar İksir	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Kalın İksir	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Seyrek İksir	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Sıkıcı İksir	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Körlük II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Körlük III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Körlük IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Bulantı II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Bulantı III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Bulantı IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Kuvvet II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Kuvvet III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Kuvvet IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Madenci yorgunluğu II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Madenci yorgunluğu III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Madenci yorgunluğu IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Acele II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Acele III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Acele IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Ateş Direnci II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Ateş Direnci III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Ateş Direnci IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Anında hasar II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Anında hasar III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Anında hasar IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Anında sağlık II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Anında sağlık III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Anında sağlık IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Açlık II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Açlık III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Açlık IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Görünmezlik II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Görünmezlik III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Görünmezlik IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Zıplama desteği II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Zıplama desteği III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Zıplama desteği IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Yavaşlık II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Yavaşlık III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Yavaşlık IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Hız II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Hız III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Hız IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Gece görüşü II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Gece görüşü III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Gece görüşü IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Zehir II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Zehir III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Zehir IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Yenilenme II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Yenilenme III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Yenilenme IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Direnç II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Direnç III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Direnç IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Su Altında Nefes Alma II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Su Altında Nefes Alma III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Su Altında Nefes Alma IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Zayıflık II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Zayıflık III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Zayıflık IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Steve Co. Takik Sandığı	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	Bunu açmak için bir Steve Co. Takik Sandığı	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	Anahtarına ihtiyacın var. Bir tane alabileceğin	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	yer: Minecraft mağazası.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	Şimdi değil	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	Mağazaya git	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK

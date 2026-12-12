@@ -1,0 +1,954 @@
+en_value	target	src_keys	class
+English	Українська	language.name	OK
+US	Україна	language.region	OK
+en_US	ukr_UA	language.code	OK
+Done	Готово	gui.done;addServer.add	OK
+Cancel	Скасувати	gui.cancel	OK
+Back to title screen	Повернутися до списку серверів	gui.toMenu	OK
+Up	Угору	gui.up	OK
+Down	Униз	gui.down	OK
+Yes	Так	gui.yes	OK
+No	Ні	gui.no	OK
+Singleplayer	Гра наодинці	menu.singleplayer	OK
+Multiplayer	Гра в мережі	menu.multiplayer	OK
+Texture Packs	Пакети Текстур	menu.mods	OK
+Options...	Налаштування…	menu.options	OK
+Quit Game	Вийти з гри	menu.quit	OK
+Save and Quit to Title	Зберегти та вийти в головне меню	menu.returnToMenu	OK
+Disconnect	Від’єднатися	menu.disconnect	OK
+Back to Game	Назад до гри	menu.returnToGame	OK
+Switching level	Зміна світу	menu.switchingLevel	OK
+Generating level	Генерація світу	menu.generatingLevel	OK
+Loading level	Завантаження світу	menu.loadingLevel	OK
+Building terrain	Створення місцевості	menu.generatingTerrain	OK
+Simulating the world for a bit	Симуляція світу	menu.simulating	OK
+Respawning	Переродження	menu.respawning	OK
+Select World	Вибрати світ	selectWorld.title	OK
+empty	порожньо	selectWorld.empty;selectServer.empty	OK
+World	Світ	selectWorld.world	OK
+Play Selected World	Грати у вибраному світі	selectWorld.select	OK
+Create New World	Створити новий світ	selectWorld.create	OK
+Play New Demo World	Грати у новому демо-світі	selectWorld.createDemo	OK
+Delete	Видалити	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Перейменувати	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Ви справді хочете видалити цей світ?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	буде втрачено назавжди! (Надовго!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	Перейменувати світ	selectWorld.renameTitle	OK
+Must be converted!	Потрібна конвертація!	selectWorld.conversion	OK
+World Name	Назва світу	selectWorld.enterName	OK
+Will be saved in:	Буде збережено до:	selectWorld.resultFolder	OK
+Seed for the World Generator	Зерно для генератора світу	selectWorld.enterSeed	OK
+Leave blank for a random seed	Залиште порожнім для випадкового зерна	selectWorld.seedInfo	OK
+Survival Mode	Режим виживання	gameMode.survival	OK
+Creative Mode	Режим творчости	gameMode.creative	OK
+Hardcore Mode!	Режим гардкору	gameMode.hardcore	OK
+Your game mode has been changed	Ваш режим гри змінено	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	Режим гри	selectWorld.gameMode	OK
+Survival	Виживання	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Шукайте ресурси, майструйте, отримуйте	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	рівні, стежте за здоров’ям і голодом	selectWorld.gameMode.survival.line2	OK
+Creative	Творчість	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Необмежені ресурси, вільний політ	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	і миттєве знищування блоків	selectWorld.gameMode.creative.line2	OK
+Hardcore	Гардкор	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	Подібний до режиму виживання, але з	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	найвищою складністю і тільки одним життям	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Більше налаштувань світу…	selectWorld.moreWorldOptions	OK
+Generate Structures:	Генерувати структури	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Села, уламки кораблів тощо	selectWorld.mapFeatures.info	OK
+World Type:	Тип світу	selectWorld.mapType	OK
+Normal	Нормальна	options.difficulty.normal[curated:z1-ambig-pick,案卷㉘]	OK
+Hardcore:	Хардкор:	selectWorld.hardcoreMode	OK
+World is deleted upon death	Світ буде видалено після смерті	selectWorld.hardcoreMode.info	OK
+Default	Стандартний	generator.default	OK
+Superflat	Суперплаский	generator.flat	OK
+Select Server	Обрати сервер	selectServer.title	OK
+Join Server	Приєднатися	selectServer.select	OK
+Direct Connect	Пряме з’єднання	selectServer.direct	OK
+Edit	Редагувати	selectServer.edit	OK
+Add server	Додати сервер	selectServer.add	OK
+Minecraft Server	Сервер Minecraft	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Ви дійсно хочете видалити цей сервер?	selectServer.deleteQuestion	OK
+Refresh	Оновити	selectServer.refresh	OK
+Edit Server Info	Редагувати інформацію про сервер	addServer.title	OK
+Server Name	Назва сервера	addServer.enterName	OK
+Server Address	Адреса сервера	addServer.enterIp	OK
+Play Multiplayer	Грати в мережі	multiplayer.title	OK
+Connect	Приєднатися	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Гра у мережі ще не довершена, але	multiplayer.info1	OK
+is some buggy early testing going on.	постійно вдосконалюється.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Введіть IP сервера, щоб підключитися до нього:	multiplayer.ipinfo	OK
+Downloading terrain	Завантаження місцевости…	multiplayer.downloadingTerrain	OK
+Leave Bed	Устати з ліжка	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Ця демоверсія триватиме п’ять ігрових днів. Проявіть себе!	demo.day.1	OK
+Day Two	Другий день	demo.day.2	OK
+Day Three	Третій день	demo.day.3	OK
+Day Four	Четвертий день	demo.day.4	OK
+This is your last day!	Це ваш останній день!	demo.day.5	OK
+Your time is almost up!	Ваш час майже вичерпано!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Ви пережили свій п’ятий день. Натисніть F2, щоб зберегти знімок свого творіння.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	Час демоверсії вичерпано. Придбайте гру, якщо бажаєте продовжити, або створіть новий світ!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Використовуйте клавіші %1$s, %2$s, %3$s, %4$s та мишу для руху	demo.help.movement	OK
+Jump by pressing %1$s	Стрибайте, натискаючи %1$s	demo.help.jump	OK
+Use %1$s to open your inventory	Натисніть %1$s, щоб відкрити свій інвентар	demo.help.inventory	OK
+Connecting to the server...	Приєднання до сервера…	connect.connecting	OK
+Logging in...	Виконується вхід…	connect.authorizing	OK
+Failed to connect to the server	Не вдалося приєднатися до сервера	connect.failed	OK
+Disconnected by Server	Відключений Сервером	disconnect.disconnected	OK
+Connection Lost	З’єднання втрачено	disconnect.lost	OK
+Was kicked from the game	Був вигнаний з гри	disconnect.kicked	OK
+Timed out	Час вичерпано	disconnect.timeout	OK
+Connection closed	З'єднання закрито	disconnect.closed	OK
+Failed to login	Не вдалося увійти	disconnect.loginFailed	OK
+Failed to login: %s	Не вдалося ввійти: %s	disconnect.loginFailedInfo	OK
+Quitting	Вихід	disconnect.quitting	OK
+End of stream	Кінець потоку	disconnect.endOfStream	OK
+Buffer overflow	Переповнення буфера	disconnect.overflow	OK
+OFF	ВИМК.	options.off	OK
+ON	УВІМК.	options.on	OK
+Options	Налаштування	options.title	OK
+Controls...	Керування…	options.controls	OK
+Video Settings...	Налаштування відео…	options.video	OK
+Language...	Мова…	options.language	OK
+Language translations may not be 100% accurate	Переклади можуть бути не на 100%% точними.	options.languageWarning	OK
+Video Settings	Налаштування відео	options.videoTitle	OK
+Music	Музика	options.music	OK
+Sound	Звуки	options.sound	OK
+Invert Mouse	Інвертувати мишу	options.invertMouse	OK
+FOV	Поле зору	options.fov	OK
+Brightness	Яскравість	options.gamma	OK
+Moody	Темно	options.gamma.min	OK
+Bright	Яскрава	options.gamma.max	OK
+Sensitivity	Чутливість	options.sensitivity	OK
+*yawn*	*позіхання*	options.sensitivity.min	OK
+HYPERSPEED!!!	ГІПЕРШВИДКІСТЬ!!!	options.sensitivity.max	OK
+Render Distance	Дальн. промальов.	options.renderDistance	OK
+Tiny	Крихітна	options.renderDistance.tiny	OK
+Short	Коротка	options.renderDistance.short	OK
+Far	Далека	options.renderDistance.far	OK
+View Bobbing	Коливання камери	options.viewBobbing	OK
+Smooth Lighting	М’яке освітлення	options.ao	OK
+3D Anaglyph	Ефект 3D	options.anaglyph	OK
+Performance	Макс. част. кадрів	options.framerateLimit	OK
+Difficulty	Складність	options.difficulty	OK
+Peaceful	Мирна	options.difficulty.peaceful	OK
+Easy	Легка	options.difficulty.easy	OK
+Hard	Складна	options.difficulty.hard	OK
+Graphics	Графіка	options.graphics	OK
+Fancy	Красива	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
+Fast	Швидка	options.graphics.fast	OK
+GUI Scale	Розмір інтерфейсу	options.guiScale	OK
+Auto	Авто	options.guiScale.auto	OK
+Small	Маленький	options.guiScale.small	OK
+Large	Великий	options.guiScale.large	OK
+Advanced OpenGL	Розширений OpenGL	options.advancedOpengl	OK
+Clouds	Хмари	options.renderClouds	OK
+A 64 bit Java installation is recommended	Рекомендовано встановити 64-бiтну версiю Java	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	для дальності відображення 'Далека' (у вас 32-бiтна)	options.farWarning2	OK
+Particles	Частинки	options.particles	OK
+All	Усі	options.particles.all	OK
+Decreased	Обмежені	options.particles.decreased	OK
+Minimal	Мінімум	options.particles.minimal	OK
+Max FPS	Максимальне FPS	performance.max	OK
+Balanced	Збалансована	performance.balanced	OK
+Power saver	Економія енергії	performance.powersaver	OK
+Controls	Керування	controls.title	OK
+Forward	Іти вперед	key.forward	OK
+Left	Ліворуч	key.left	OK
+Back	Іти назад	key.back	OK
+Right	Праворуч	key.right	OK
+Jump	Стрибок	key.jump	OK
+Inventory	Відкрити / закрити інвентар	key.inventory	OK
+Drop	Викинути вибраний предмет	key.drop	OK
+Chat	Відкрити чат	key.chat	OK
+Toggle Fog	Дистанція Туману	key.fog	OK
+Sneak	Крастися	key.sneak	OK
+List Players	Список гравців	key.playerlist	OK
+Attack	Атакувати / знищувати	key.attack	OK
+Use Item	Використати предмет / розмістити блок	key.use	OK
+Pick Block	Вибрати блок	key.pickItem	OK
+Button %1$s	Кнопка %1$s	key.mouseButton	OK
+Open texture pack folder	Відкрити теку з пакетами текстур	texturePack.openFolder	OK
+Select Texture Pack	Обрати Пакет Текстур	texturePack.title	OK
+(Place texture pack files here)	(Розташуйте файли пакетів текстур тут)	texturePack.folderInfo	OK
+Stone	Камінь	tile.stone.name	OK
+Grass Block	Блок трави	tile.grass.name	OK
+Dirt	Ґрунт	tile.dirt.name	OK
+Cobblestone	Кругляк	tile.stonebrick.name	OK
+Wooden Planks	Дошки	tile.wood.name	OK
+Sapling	Паросток	tile.sapling.name	OK
+Dead Bush	Мертвий кущ	tile.deadbush.name	OK
+Bedrock	Корінна порода	tile.bedrock.name	OK
+Water	Вода	tile.water.name	OK
+Lava	Лава	tile.lava.name	OK
+Sand	Пісок	tile.sand.name	OK
+Sandstone	Пісковик	tile.sandStone.name	OK
+Gravel	Гравій	tile.gravel.name	OK
+Gold Ore	Золота Руда	tile.oreGold.name	OK
+Iron Ore	Залізна руда	tile.oreIron.name	OK
+Coal Ore	Вугільна руда	tile.oreCoal.name	OK
+Wood	Деревина	tile.log.name	OK
+Leaves	Листя	tile.leaves.name;item.leaves.name	OK
+Grass	Трава	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Кущ	tile.tallgrass.shrub.name	OK
+Fern	Папороть	tile.tallgrass.fern.name	OK
+Sponge	Губка	tile.sponge.name	OK
+Glass	Скло	tile.glass.name	OK
+Glass Pane	Скляна панель	tile.thinGlass.name	OK
+Wool	Вовна	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	Квітка	tile.flower.name	OK
+Rose	Троянда	tile.rose.name	OK
+Mushroom	Гриб	tile.mushroom.name	OK
+Block of Gold	Блок золота	tile.blockGold.name	OK
+Block of Iron	Блок заліза	tile.blockIron.name	OK
+Stone Slab	Кам'яна плита	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Плита з пісковику	tile.stoneSlab.sand.name	OK
+Wooden Slab	Дерев'яна плита	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Плита з кругляку	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Цегляна плита	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Плита з кам'яної цегли	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Цегляний блок	tile.brick.name	OK
+TNT	Динаміт	tile.tnt.name	OK
+Bookshelf	Книжкова полиця	tile.bookshelf.name	OK
+Moss Stone	Моховитий кругляк	tile.stoneMoss.name	OK
+Obsidian	Обсидіан	tile.obsidian.name	OK
+Torch	Факел	tile.torch.name	OK
+Fire	Вогонь	tile.fire.name	OK
+Monster Spawner	Спаунер монстрів	tile.mobSpawner.name	OK
+Wooden Stairs	Дубові сходи	tile.stairsWood.name	OK
+Chest	Скриня	tile.chest.name	OK
+Redstone Dust	Редстоун	tile.redstoneDust.name	OK
+Diamond Ore	Діамантова руда	tile.oreDiamond.name	OK
+Block of Diamond	Блок алмазу	tile.blockDiamond.name	OK
+Crafting Table	Верстак	tile.workbench.name	OK
+Crops	Посів	tile.crops.name	OK
+Farmland	Ґрунт	tile.farmland.name	OK
+Furnace	Піч	tile.furnace.name	OK
+Sign	Напис	tile.sign.name;item.sign.name	OK
+Wooden Door	Дерев'яні двері	tile.doorWood.name;item.doorWood.name	OK
+Ladder	Драбина	tile.ladder.name	OK
+Rail	Колія	tile.rail.name	OK
+Powered Rail	Електричні рейки	tile.goldenRail.name	OK
+Detector Rail	Натискні рейки	tile.detectorRail.name	OK
+Stone Stairs	Кам'яні сходи	tile.stairsStone.name	OK
+Lever	Важіль	tile.lever.name	OK
+Pressure Plate	Натискна плита	tile.pressurePlate.name	OK
+Iron Door	Залізні двері	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Руда редстоуну	tile.oreRedstone.name	OK
+Redstone Torch	Факел з редстоуну	tile.notGate.name	OK
+Button	Кнопка	tile.button.name	OK
+Snow	Сніг	tile.snow.name	OK
+Ice	Лід	tile.ice.name	OK
+Cactus	Кактус	tile.cactus.name	OK
+Clay	Блок глини	tile.clay.name[curated:z1-ambig-pick,案卷㉘]	OK
+Sugar cane	Цукрова тростина	tile.reeds.name	OK
+Jukebox	Музичний автомат	tile.jukebox.name	OK
+Fence	Дубовий паркан	tile.fence.name	OK
+Fence Gate	Дубова хвіртка	tile.fenceGate.name	OK
+Pumpkin	Гарбуз	tile.pumpkin.name	OK
+Jack 'o' Lantern	Джек-Ліхтар	tile.litpumpkin.name	OK
+Netherrack	Пекельний камінь	tile.hellrock.name	OK
+Soul Sand	Пісок душ	tile.hellsand.name	OK
+Glowstone	Світлокамінь	tile.lightgem.name	OK
+Portal	Портал	tile.portal.name	OK
+Black Wool	Чорна вовна	tile.cloth.black.name	OK
+Red Wool	Червона вовна	tile.cloth.red.name	OK
+Green Wool	Зелена вовна	tile.cloth.green.name	OK
+Brown Wool	Коричнева вовна	tile.cloth.brown.name	OK
+Blue Wool	Синя вовна	tile.cloth.blue.name	OK
+Purple Wool	Фіолетова вовна	tile.cloth.purple.name	OK
+Cyan Wool	Бірюзова вовна	tile.cloth.cyan.name	OK
+Light Gray Wool	Світло-сіра вовна	tile.cloth.silver.name	OK
+Gray Wool	Сіра вовна	tile.cloth.gray.name	OK
+Pink Wool	Рожева вовна	tile.cloth.pink.name	OK
+Lime Wool	Світло-зелена вовна	tile.cloth.lime.name	OK
+Yellow Wool	Жовта вовна	tile.cloth.yellow.name	OK
+Light Blue Wool	Блакитна вовна	tile.cloth.lightBlue.name	OK
+Magenta Wool	Пурпурова вовна	tile.cloth.magenta.name	OK
+Orange Wool	Помаранчева вовна	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Лазуритова руда	tile.oreLapis.name	OK
+Lapis Lazuli Block	Блок лазуриту	tile.blockLapis.name	OK
+Dispenser	Роздавач	tile.dispenser.name	OK
+Note Block	Нотний блок	tile.musicBlock.name	OK
+Cake	Торт	tile.cake.name;item.cake.name	OK
+Bed	Ліжко	tile.bed.name;item.bed.name	OK
+This bed is occupied	Це ліжко зайняте	tile.bed.occupied	OK
+You can only sleep at night	Ви можете спати лише вночі	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Ви не можете відпочивати зараз - поблизу є монстри	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Ваше ліжко відсутнє або заставлене	tile.bed.notValid	OK
+Locked chest	Зачинена скриня	tile.lockedchest.name	OK
+Trapdoor	Дерев'яний люк	tile.trapdoor.name	OK
+Cobweb	Павутиння	tile.web.name	OK
+Stone Bricks	Кам'яна цегла	tile.stonebricksmooth.name	OK
+Piston	Поршень	tile.pistonBase.name	OK
+Sticky Piston	Липкий поршень	tile.pistonStickyBase.name	OK
+Iron Bars	Залізні ґрати	tile.fenceIron.name	OK
+Melon	Кавун	tile.melon.name[curated:z1-ambig-pick,案卷㉘]	OK
+Brick Stairs	Цегляні сходи	tile.stairsBrick.name	OK
+Stone Brick Stairs	Сходи з кам'яної цегли	tile.stairsStoneBrickSmooth.name	OK
+Vines	Лоза	tile.vine.name	OK
+Nether Brick	Блок пекельної цегли	tile.netherBrick.name	OK
+Nether Brick Fence	Паркан з пекельної цегли	tile.netherFence.name	OK
+Nether Brick Stairs	Сходи з пекельної цегли	tile.stairsNetherBrick.name	OK
+Nether Wart	Пекельний наріст	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Казан	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Стіл зачарування	tile.enchantmentTable.name	OK
+End Stone	Камінь Енду	tile.whiteStone.name	OK
+Mycelium	Грибниця	tile.mycel.name	OK
+Lily Pad	Лілія	tile.waterlily.name	OK
+Dragon Egg	Яйце дракона	tile.dragonEgg.name	OK
+Iron Shovel	Залізна лопата	item.shovelIron.name	OK
+Iron Pickaxe	Залізне кайло	item.pickaxeIron.name	OK
+Iron Axe	Залізна сокира	item.hatchetIron.name	OK
+Flint and Steel	Запальничка	item.flintAndSteel.name	OK
+Apple	Яблуко	item.apple.name	OK
+Cookie	Печиво	item.cookie.name	OK
+Bow	Лук	item.bow.name	OK
+Arrow	Стріла	item.arrow.name	OK
+Coal	Вугілля	item.coal.name	OK
+Charcoal	Деревне вугілля	item.charcoal.name	OK
+Diamond	Смарагд	item.emerald.name	OK
+Iron Ingot	Залізний злиток	item.ingotIron.name	OK
+Gold Ingot	Золотий злиток	item.ingotGold.name	OK
+Iron Sword	Залізний меч	item.swordIron.name	OK
+Wooden Sword	Дерев'яний меч	item.swordWood.name	OK
+Wooden Shovel	Дерев'яна лопата	item.shovelWood.name	OK
+Wooden Pickaxe	Дерев'яне кайло	item.pickaxeWood.name	OK
+Wooden Axe	Дерев'яна сокира	item.hatchetWood.name	OK
+Stone Sword	Кам'яний меч	item.swordStone.name	OK
+Stone Shovel	Кам'яна лопата	item.shovelStone.name	OK
+Stone Pickaxe	Кам'яне кайло	item.pickaxeStone.name	OK
+Stone Axe	Кам'яна сокира	item.hatchetStone.name	OK
+Diamond Sword	Алмазний меч	item.swordDiamond.name	OK
+Diamond Shovel	Алмазна лопата	item.shovelDiamond.name	OK
+Diamond Pickaxe	Алмазне кайло	item.pickaxeDiamond.name	OK
+Diamond Axe	Алмазна сокира	item.hatchetDiamond.name	OK
+Stick	Палиця	item.stick.name	OK
+Bowl	Миска	item.bowl.name	OK
+Mushroom Stew	Тушковані гриби	item.mushroomStew.name	OK
+Golden Sword	Золотий меч	item.swordGold.name	OK
+Golden Shovel	Золота лопата	item.shovelGold.name	OK
+Golden Pickaxe	Золоте кайло	item.pickaxeGold.name	OK
+Golden Axe	Золота сокира	item.hatchetGold.name	OK
+String	Нитка	item.string.name	OK
+Feather	Перо	item.feather.name	OK
+Gunpowder	Чорний порох	item.sulphur.name	OK
+Wooden Hoe	Дерев'яна мотика	item.hoeWood.name	OK
+Stone Hoe	Кам'яна мотика	item.hoeStone.name	OK
+Iron Hoe	Залізна мотика	item.hoeIron.name	OK
+Diamond Hoe	Алмазна мотика	item.hoeDiamond.name	OK
+Golden Hoe	Золота мотика	item.hoeGold.name	OK
+Seeds	Насіння пшениці	item.seeds.name	OK
+Pumpkin Seeds	Насіння гарбуза	item.seeds_pumpkin.name	OK
+Melon Seeds	Насіння кавуна	item.seeds_melon.name	OK
+Wheat	Пшениця	item.wheat.name	OK
+Bread	Хліб	item.bread.name	OK
+Leather Cap	Шкіряна шапка	item.helmetCloth.name	OK
+Leather Tunic	Шкіряна туніка	item.chestplateCloth.name	OK
+Leather Pants	Шкіряні штани	item.leggingsCloth.name	OK
+Leather Boots	Шкіряні чоботи	item.bootsCloth.name	OK
+Chain Helmet	Кольчужний шолом	item.helmetChain.name	OK
+Chain Chestplate	Кольчужний нагрудник	item.chestplateChain.name	OK
+Chain Leggings	Кольчужні наголінники	item.leggingsChain.name	OK
+Chain Boots	Кольчужні чоботи	item.bootsChain.name	OK
+Iron Helmet	Залізний шолом	item.helmetIron.name	OK
+Iron Chestplate	Залізний нагрудник	item.chestplateIron.name	OK
+Iron Leggings	Залізні наголінники	item.leggingsIron.name	OK
+Iron Boots	Залізні чоботи	item.bootsIron.name	OK
+Diamond Helmet	Алмазний шолом	item.helmetDiamond.name	OK
+Diamond Chestplate	Алмазний нагрудник	item.chestplateDiamond.name	OK
+Diamond Leggings	Алмазні наголінники	item.leggingsDiamond.name	OK
+Diamond Boots	Алмазні чоботи	item.bootsDiamond.name	OK
+Golden Helmet	Золотий шолом	item.helmetGold.name	OK
+Golden Chestplate	Золотий нагрудник	item.chestplateGold.name	OK
+Golden Leggings	Золоті наголінники	item.leggingsGold.name	OK
+Golden boots	Золоті чоботи	item.bootsGold.name	OK
+Flint	Кремінь	item.flint.name	OK
+Raw Porkchop	Сира свинина	item.porkchopRaw.name	OK
+Cooked Porkchop	Смажена свинина	item.porkchopCooked.name	OK
+Raw Chicken	Сира курятина	item.chickenRaw.name	OK
+Cooked Chicken	Смажена курятина	item.chickenCooked.name	OK
+Raw Beef	Сира яловичина	item.beefRaw.name	OK
+Steak	Стейк	item.beefCooked.name	OK
+Painting	Картина	item.painting.name;entity.Painting.name	OK
+Golden Apple	Золоте яблуко	item.appleGold.name	OK
+Bucket	Відро	item.bucket.name	OK
+Water Bucket	Відро води	item.bucketWater.name	OK
+Lava bucket	Відро з лавою	item.bucketLava.name	OK
+Minecart	Вагонетка	item.minecart.name;entity.Minecart.name	OK
+Saddle	Сідло	item.saddle.name	OK
+Redstone	Редстоун	item.redstone.name	OK
+Snowball	Сніжка	item.snowball.name;entity.Snowball.name	OK
+Boat	Човен	item.boat.name;entity.Boat.name	OK
+Leather	Шкіра	item.leather.name	OK
+Milk	Молоко	item.milk.name	OK
+Brick	Цегла	item.brick.name	OK
+Sugar Canes	Цукрова тростина	item.reeds.name	OK
+Paper	Папір	item.paper.name	OK
+Book	Книга	item.book.name	OK
+Slimeball	Слиз	item.slimeball.name	OK
+Minecart with Chest	Вагонетка зі скринею	item.minecartChest.name	OK
+Minecart with Furnace	Вагонетка з піччю	item.minecartFurnace.name	OK
+Egg	Яйце	item.egg.name	OK
+Compass	Компас	item.compass.name	OK
+Fishing Rod	Вудка	item.fishingRod.name	OK
+Clock	Годинник	item.clock.name	OK
+Glowstone Dust	Пил світлокаменю	item.yellowDust.name	OK
+Raw Fish	Сира Риба	item.fishRaw.name	OK
+Cooked Fish	Смажена Риба	item.fishCooked.name	OK
+Music Disc	Платівка	item.record.name	OK
+Bone	Кістка	item.bone.name	OK
+Ink Sac	Чорнильний мішок	item.dyePowder.black.name	OK
+Rose Red	Червоний барвник	item.dyePowder.red.name	OK
+Cactus Green	Зелень кактуса	item.dyePowder.green.name	OK
+Cocoa Beans	Какао-боби	item.dyePowder.brown.name	OK
+Lapis Lazuli	Лазурит	item.dyePowder.blue.name	OK
+Purple Dye	Пурпуровий барвник	item.dyePowder.purple.name	OK
+Cyan Dye	Бірюзовий барвник	item.dyePowder.cyan.name	OK
+Light Gray Dye	Світло-сірий барвник	item.dyePowder.silver.name	OK
+Gray Dye	Сірий барвник	item.dyePowder.gray.name	OK
+Pink Dye	Рожевий барвник	item.dyePowder.pink.name	OK
+Lime Dye	Світло-зелений барвник	item.dyePowder.lime.name	OK
+Dandelion Yellow	Жовтий барвник	item.dyePowder.yellow.name	OK
+Light Blue Dye	Блакитний барвник	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Пурпуровий барвник	item.dyePowder.magenta.name	OK
+Orange Dye	Помаранчевий барвник	item.dyePowder.orange.name	OK
+Bone Meal	Кісткове борошно	item.dyePowder.white.name	OK
+Sugar	Цукор	item.sugar.name	OK
+Redstone Repeater	Редстоуновий повторювач	item.diode.name	OK
+Map	Мапа	item.map.name	OK
+Shears	Ножиці	item.shears.name	OK
+Rotten Flesh	Гнила плоть	item.rottenFlesh.name	OK
+Ender Pearl	Перлина Енду	item.enderPearl.name	OK
+Blaze Rod	Жезл Блейза	item.blazeRod.name	OK
+Ghast Tear	Сльоза Ґаста	item.ghastTear.name	OK
+Potion	Зілля	item.potion.name	OK
+Water Bottle	Колба з водою	item.emptyPotion.name	OK
+Gold Nugget	Золотий самородок	item.goldNugget.name	OK
+Glass Bottle	Скляна колба	item.glassBottle.name	OK
+Spider Eye	Павуче око	item.spiderEye.name	OK
+Fermented Spider Eye	Оброблене павуче око	item.fermentedSpiderEye.name	OK
+Blaze Powder	Пил Блейза	item.blazePowder.name	OK
+Magma Cream	Магмовий крем	item.magmaCream.name	OK
+Brewing Stand	Варильна стійка	item.brewingStand.name	OK
+Eye of Ender	Око Ендера	item.eyeOfEnder.name	OK
+Glistering Melon	Блискуча скибка кавуна	item.speckledMelon.name	OK
+Spawn	Заспаунити моба: 	item.monsterPlacer.name	OK
+Item	Предмет	entity.Item.name	OK
+Experience Orb	Сфера досвіду	entity.XPOrb.name	OK
+arrow	Стріла	entity.Arrow.name	OK
+Mob	Моб	entity.Mob.name	OK
+Monster	Монстр	entity.Monster.name	OK
+Creeper	Кріпер	entity.Creeper.name	OK
+Skeleton	Скелет	entity.Skeleton.name	OK
+Spider	Павук	entity.Spider.name	OK
+Giant	Велетень	entity.Giant.name	OK
+Zombie	Зомбі	entity.Zombie.name	OK
+Slime	Слимак	entity.Slime.name	OK
+Ghast	Ґаст	entity.Ghast.name	OK
+Pig Zombie	Зомбі піґмен	entity.PigZombie.name	OK
+Enderman	Ендермен	entity.Enderman.name	OK
+Silverfish	Лусківниця	entity.Silverfish.name	OK
+Cave Spider	Печерний павук	entity.CaveSpider.name	OK
+Blaze	Блейз	entity.Blaze.name	OK
+Magma Cube	Магмокуб	entity.LavaSlime.name	OK
+Mooshroom	Му-у-ухомор	entity.MushroomCow.name	OK
+Villager	Селянин	entity.Villager.name	OK
+Ender Dragon	Дракон Енду	entity.EnderDragon.name	OK
+Pig	Свиня	entity.Pig.name	OK
+Sheep	Вівця	entity.Sheep.name	OK
+Cow	Корова	entity.Cow.name	OK
+Chicken	Курка	entity.Chicken.name	OK
+Squid	Кальмар	entity.Squid.name	OK
+Wolf	Вовк	entity.Wolf.name	OK
+Block of TNT	Блок динаміту	entity.PrimedTnt.name	OK
+Falling Block	Падаючий блок	entity.FallingSand.name	OK
+unknown	невідомо	entity.generic.name	OK
+%1$s went up in flames	%1$s перетворився на попіл	death.inFire	OK
+%1$s burned to death	%1$s згорів до смерті	death.onFire	OK
+%1$s tried to swim in lava	%1$s спробував поплавати в лаві	death.lava	OK
+%1$s suffocated in a wall	%1$s задихнувся в стіні	death.inWall	OK
+%1$s drowned	%1$s потонув	death.drown	OK
+%1$s starved to death	%1$s помер з голоду	death.starve	OK
+%1$s was pricked to death	%1$s заколовся до смерті	death.cactus	OK
+%1$s hit the ground too hard	%1$s вбився об землю	death.fall	OK
+%1$s fell out of the world	%1$s вилетів зі світу	death.outOfWorld	OK
+%1$s died	%1$s помер	death.generic	OK
+%1$s blew up	%1$s вибухнув	death.explosion	OK
+%1$s was killed by magic	%1$s було вбито магією	death.magic	OK
+%1$s was slain by %2$s	%1$s було вбито %2$s	death.mob;death.player	OK
+%1$s was shot by %2$s	%1$s було застрелено %2$s	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s було вбито фаєрболом, що випустив %2$s	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s отримав на горіхи від %2$s	death.thrown	OK
+%1$s was killed by %2$s	%1$s було вбито %2$s	death.indirectMagic	OK
+Respawn	Відродитися	deathScreen.respawn	OK
+Delete world	Видалити світ	deathScreen.deleteWorld	OK
+Title screen	Головне меню	deathScreen.titleScreen	OK
+Score	Рахунок	deathScreen.score	OK
+Game over!	Кінець гри!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	Ви не можете відроджуватись у режимі хардкор!	deathScreen.hardcoreInfo	OK
+You died!	Ви загинули!	deathScreen.title	OK
+No Effects	Немає ефекту	potion.empty	OK
+Speed	Швидкість	potion.moveSpeed	OK
+Slowness	Повільність	potion.moveSlowdown	OK
+Haste	Поспіх	potion.digSpeed	OK
+Mining Fatigue	Втома	potion.digSlowDown	OK
+Strength	Сила	potion.damageBoost	OK
+Weakness	Слабкість	potion.weakness	OK
+Instant Health	Миттєве зцілення	potion.heal	OK
+Instant Damage	Миттєва шкода	potion.harm	OK
+Jump Boost	Стрибучість	potion.jump	OK
+Nausea	Нудота	potion.confusion	OK
+Regeneration	Відновлення	potion.regeneration	OK
+Resistance	Стійкість	potion.resistance	OK
+Fire Resistance	Вогнестійкість	potion.fireResistance	OK
+Water Breathing	Підводне дихання	potion.waterBreathing	OK
+Invisibility	Невидимість	potion.invisibility	OK
+Blindness	Сліпота	potion.blindness	OK
+Night Vision	Нічне бачення	potion.nightVision	OK
+Hunger	Голод	potion.hunger	OK
+Poison	Отруєння	potion.poison	OK
+Potion of Swiftness	Зілля швидкості	potion.moveSpeed.postfix	OK
+Potion of Slowness	Зілля повільності	potion.moveSlowdown.postfix	OK
+Potion of Haste	Зілля поспіху	potion.digSpeed.postfix	OK
+Potion of Dullness	Зілля втоми	potion.digSlowDown.postfix	OK
+Potion of Strength	Зілля сили	potion.damageBoost.postfix	OK
+Potion of Weakness	Зілля слабкості	potion.weakness.postfix	OK
+Potion of Healing	Зілля зцілення	potion.heal.postfix	OK
+Potion of Harming	Зілля шкоди	potion.harm.postfix	OK
+Potion of Leaping	Зілля стрибучості	potion.jump.postfix	OK
+Potion of Nausea	Зілля нудоти	potion.confusion.postfix	OK
+Potion of Regeneration	Зілля регенерації	potion.regeneration.postfix	OK
+Potion of Resistance	Зілля стійкості	potion.resistance.postfix	OK
+Potion of Fire Resistance	Зілля вогнестійкості	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Зілля підводного дихання	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Зілля невидимості	potion.invisibility.postfix	OK
+Potion of Blindness	Зілля сліпоти	potion.blindness.postfix	OK
+Potion of Night Vision	Зілля нічного бачення	potion.nightVision.postfix	OK
+Potion of Hunger	Зілля голоду	potion.hunger.postfix	OK
+Potion of Poison	Зілля отрути	potion.poison.postfix	OK
+Splash	Вибухове	potion.prefix.grenade	OK
+Mundane	Земне	potion.prefix.mundane	OK
+Uninteresting	Непримітне	potion.prefix.uninteresting	OK
+Bland	Збите	potion.prefix.bland	OK
+Clear	Чисте	potion.prefix.clear	OK
+Milky	Молочне	potion.prefix.milky	OK
+Diffuse	Розбавлене	potion.prefix.diffuse	OK
+Artless	Просте	potion.prefix.artless	OK
+Thin	Рідке	potion.prefix.thin	OK
+Awkward	Нестерпне	potion.prefix.awkward	OK
+Flat	Болотне	potion.prefix.flat	OK
+Bulky	Тяжке	potion.prefix.bulky	OK
+Bungling	Невміле	potion.prefix.bungling	OK
+Buttered	П'янке	potion.prefix.buttered	OK
+Smooth	М'яке	potion.prefix.smooth	OK
+Suave	Солодке	potion.prefix.suave	OK
+Debonair	Смачне	potion.prefix.debonair	OK
+Thick	Жирне	potion.prefix.thick	OK
+Elegant	Елегантне	potion.prefix.elegant	OK
+Charming	Чудове	potion.prefix.charming	OK
+Dashing	Живе	potion.prefix.dashing	OK
+Refined	Вишукане	potion.prefix.refined	OK
+Cordial	Тепле	potion.prefix.cordial	OK
+Sparkling	Пінисте	potion.prefix.sparkling	OK
+Potent	Потужне	potion.prefix.potent	OK
+Foul	Брудне	potion.prefix.foul	OK
+Odorless	Непахуче	potion.prefix.odorless	OK
+Rank	Буйне	potion.prefix.rank	OK
+Harsh	Жорстке	potion.prefix.harsh	OK
+Acrid	Кисле	potion.prefix.acrid	OK
+Gross	Грубе	potion.prefix.gross	OK
+Stinky	Смердюче	potion.prefix.stinky	OK
+Sharpness	Гострота	enchantment.damage.all	OK
+Smite	Кара	enchantment.damage.undead	OK
+Bane of Arthropods	Смерть членистоногим	enchantment.damage.arthropods	OK
+Knockback	Відкидування	enchantment.knockback	OK
+Fire Aspect	Сила вогню	enchantment.fire	OK
+Protection	Захист	enchantment.protect.all	OK
+Fire Protection	Вогнестійкість	enchantment.protect.fire	OK
+Feather Falling	Невагомість	enchantment.protect.fall	OK
+Blast Protection	Захист від вибухів	enchantment.protect.explosion	OK
+Projectile Protection	Захист від стріл	enchantment.protect.projectile	OK
+Respiration	Дихання	enchantment.oxygen	OK
+Aqua Affinity	Рідність води	enchantment.waterWorker	OK
+Efficiency	Ефективність	enchantment.digging	OK
+Silk Touch	Шовковий дотик	enchantment.untouching	OK
+Unbreaking	Незламність	enchantment.durability	OK
+Looting	Продуктивність	enchantment.lootBonus	OK
+Fortune	Вдача	enchantment.lootBonusDigger	OK
+Power	Сила	enchantment.arrowDamage	OK
+Flame	Полум'я	enchantment.arrowFire	OK
+Punch	Відкидування	enchantment.arrowKnockback	OK
+Infinity	Нескінченність	enchantment.arrowInfinite	OK
+Achievements	Досягнення	gui.achievements	OK
+Statistics	Статистика	gui.stats	OK
+General	Загальна	stat.generalButton	OK
+Blocks	Блоки	stat.blocksButton	OK
+Items	Предмети	stat.itemsButton	OK
+Times Used	Використано разів	stat.used	OK
+Times Mined	Добуто разів	stat.mined	OK
+Times Depleted	Зруйновано разів	stat.depleted	OK
+Times Crafted	Створено разів	stat.crafted	OK
+Times played	Зіграно разів	stat.startGame	OK
+Worlds played	Світів створено	stat.createWorld	OK
+Saves loaded	Зберігань завантажено	stat.loadWorld	OK
+Multiplayer joins	Мережевих ігор	stat.joinMultiplayer	OK
+Games quit	Виходів з гри	stat.leaveGame	OK
+Minutes Played	Хвилин у грі	stat.playOneMinute	OK
+Distance Walked	Пройдена відстань	stat.walkOneCm	OK
+Distance Fallen	Дистанція падінь	stat.fallOneCm	OK
+Distance Swum	Проплито	stat.swimOneCm	OK
+Distance Flown	Дистанція польотів	stat.flyOneCm	OK
+Distance Climbed	Відстань підйому по драбині	stat.climbOneCm	OK
+Distance Dove	Відстань, проплита під водою	stat.diveOneCm	OK
+Distance by Minecart	Відстань, проїхана у вагонетці	stat.minecartOneCm	OK
+Distance by Boat	Відстань, проплита на човні	stat.boatOneCm	OK
+Distance by Pig	Відстань, подолана на свині	stat.pigOneCm	OK
+Jumps	Кількість стрибків	stat.jump	OK
+Items Dropped	Предметів викинуто	stat.drop	OK
+Damage Dealt	Шкоди нанесено	stat.damageDealt	OK
+Damage Taken	Шкоди отримано	stat.damageTaken	OK
+Number of Deaths	Кількість смертей	stat.deaths	OK
+Mob Kills	Мобів убито	stat.mobKills	OK
+Player Kills	Гравців убито	stat.playerKills	OK
+Fish Caught	Риб спіймано	stat.fishCaught	OK
+%1$s Mined	%1$s добуто	stat.mineBlock	OK
+%1$s Crafted	%1$s створено	stat.craftItem	OK
+%1$s Used	%1$s використано	stat.useItem	OK
+%1$s Depleted	%1$s зруйновано	stat.breakItem	OK
+Achievement get!	Досягнення отримано!	achievement.get	OK
+Taken!	Виконано!	achievement.taken	OK
+Requires '%1$s'	Потребує '%1$s '	achievement.requires	OK
+Taking Inventory	Вiдкрити Інвентар	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Натисніть '%1$s' щоб вiдкрити Інвентар	achievement.openInventory.desc	OK
+Getting Wood	Добути дерево	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Бий дерево, поки не випаде деревина	achievement.mineWood.desc	OK
+Benchmarking	Виробництво	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Створи верстак з 4 блоків дощок	achievement.buildWorkBench.desc	OK
+Time to Mine!	Час добувати!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Використай палиці та дошки для створення кайла	achievement.buildPickaxe.desc	OK
+Hot Topic	Гаряча тема	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Збери піч з восьми блоків кругляку	achievement.buildFurnace.desc	OK
+Acquire Hardware	Отримуємо обладнання	achievement.acquireIron	OK
+Smelt an iron ingot	Виплави залізний зливок	achievement.acquireIron.desc	OK
+Time to Farm!	Час стати фермером!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Використай палицi та дошки для створення мотики	achievement.buildHoe.desc	OK
+Bake Bread	Печемо хліб	achievement.makeBread	OK
+Turn wheat into bread	Перетвори пшеницю на хліб	achievement.makeBread.desc	OK
+The Lie	Брехня	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Пшениця, цукор, молоко та яйця!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Покращення обладнання	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Зроби краще кайло	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Смачна риба	achievement.cookFish	OK
+Catch and cook fish!	Злови та приготуй рибу!	achievement.cookFish.desc	OK
+On A Rail	На колії	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Проїдьте на вагонетці не менше 1 км без пересадок	achievement.onARail.desc	OK
+Time to Strike!	Час атакувати!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Використай палиці та дошки для створення меча	achievement.buildSword.desc	OK
+Monster Hunter	Мисливець на монстрів	achievement.killEnemy	OK
+Attack and destroy a monster	Напади на монстра та вбий його	achievement.killEnemy.desc	OK
+Cow Tipper	Вбивця корів	achievement.killCow	OK
+Harvest some leather	Здобудь трохи шкіри	achievement.killCow.desc	OK
+When Pigs Fly	Коли свині літають	achievement.flyPig	OK
+Fly a pig off a cliff	Стрибнути в прірву верхи на свині	achievement.flyPig.desc	OK
+Sniper Duel	Снайперська дуель	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Вбити скелета стрілою з відстані 50 метрів	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	АЛМАЗИ!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Добудьте алмази своїми залізними інструментами	achievement.diamonds.desc	OK
+We Need to Go Deeper	Треба йти глибше	achievement.portal	OK
+Build a portal to the Nether	Збудуй портал до Пекла	achievement.portal.desc	OK
+Return to Sender	Повернути до відправника	achievement.ghast	OK
+Destroy a Ghast with a fireball	Вбий Ґаста його ж фаєрболом	achievement.ghast.desc	OK
+Into Fire	У вогонь	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Забери у Блейза палаючий жезл	achievement.blazeRod.desc	OK
+Local Brewery	Приватна броварня	achievement.potion	OK
+Brew a potion	Звари зілля	achievement.potion.desc	OK
+The End?	Кінець?	achievement.theEnd	OK
+Locate the End	Знайди Енд	achievement.theEnd.desc	OK
+The End.	Кінець.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Здобути перемогу над драконом Енду	achievement.theEnd2.desc	OK
+Enchanter	Зачаровувач	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Використай книгу, обсидіан та алмаз, щоб створити стіл зачаровування	achievement.enchantments.desc	OK
+Overkill	Супер-удар	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	Нанеси удар силою в дев’ять сердець	achievement.overkill.desc	OK
+Librarian	Бібліотекар	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Розташуйте декілька книжкових полиць біля стола зачаровування, щоб покращити його	achievement.bookcase.desc	OK
+Mods and Texture Packs	Пакети Текстур	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Copyright Mojang AB. Do not distribute!	© Mojang AB. Не поширювати!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,Studios→AB,案卷㉜]	OK
+Copyright Mojang AB. Do not distribute.	© Mojang AB. Не поширювати!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,Studios→AB,案卷㉜]	OK
+Delete world...	Видалити світ	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	Не вдалося приєднатися до сервера	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	Майстрування	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	Головне меню	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	Вибір Предметів	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	Стандартний вигляд Minecraft	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	Збереження чанків	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	Симуляція світу	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	Назад до гри	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	Зберегти та вийти в головне меню	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	Зберегти та вийти в головне меню	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	Ігрове меню	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	Збереження світу..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	Зараз грає	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	Зачарувати	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	Закінчилася пам’ять!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	У Minecraft закінчилася пам’ять.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	Це може бути спричинено помилкою в грі або тим,	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	що віртуальній машині Java виділено	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	замало пам’яті. Якщо ви граєте в браузері,	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	завантажте гру та грайте офлайн.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	Будь ласка, перезапустіть гру.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	Конфлікт збереження світу	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	Minecraft виявив конфлікт у даних збереження світу.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	Це може статися, якщо дві копії гри	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	звертаються до одного світу.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	Щоб уникнути пошкодження світу, поточну гру завершено.	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	Купіть гру, щоб	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	зберігати свої світи онлайн.	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	Купити на minecraft.net	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	Напис	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	Видалити світ	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	Неприпустиме повідомлення	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	Гра наодинці	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	Гра в мережі	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	Вийти з гри	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	Введіть назву світу:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	Генерація світу	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	Створити новий світ...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	Зберегти світ	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	Збереження світу..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	Завантаження світу	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	Завантаження світу..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	Створити новий світ	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	Розмір: Звичайний	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	Розмір: Малий	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	Розмір: Величезний	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	Тема: Звичайний	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	Тема: Пекло	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	Тема: Рай	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	Тема: Ліси	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	Форма: Квадратний	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	Форма: Довгий	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	Форма: Глибокий	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	Тип: Острів	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	Тип: Оригінальний	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	Величезний	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	Читання..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	Гра збережена	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	Запис..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	Підготовка до створення світу…	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	Підготовка істот..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	Помилка клієнта	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	Гра зламалась!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	Тип: Внутрішній	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	Тип: Плавучий	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	Тип: Плоский	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	Нанесення ґрунту..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	Освітлення..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	Прорізання..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	Підвищення..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	Ерозія..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	Зростання..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	Посадка..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	Полив..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	Плавлення..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	Поява істот..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	Будування..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	Збирання..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	Фінальна обробка..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	Розрахунок світла..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	Одиночна гра!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	Завантажити файл...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	Зберегти файл...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	Вибрати блок	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- порожньо -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	Отримання списку світів..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	Вибір файлу..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	Не вдалося завантажити світи	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	Змінити світ...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	Грати навчальний світ	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	Зберегти	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	Приєднання до сервера…	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	Обрати Світ	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	Інвертувати Мишу	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	Дистанція Відображення	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	Коливання Камери	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	Ефект 3D	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	Обмежити FPS	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	Дистанція Туману	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	Максимальне FPS	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	Далека	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	Красива	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	Крихітна	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	Коротка	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	Середня	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	Швидка	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(або вхід з іншого місця)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	Місце збереження:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	Місце завантаження:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	Завантаження чанків	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	© Mojang Specifications. Не поширювати!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+Studios-swap,案卷㉜]	OK
+Gasp!	Ох!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Грати демо-світ	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Скинути демо-світ	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	Світає перший день!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	Світає другий день!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	Світає третій день!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	Світає четвертий день!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	Світає п’ятий день!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	Демо завершено (день 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	залишилося лише два дні!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	Настав останній день, і демо	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	скоро завершиться!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Купіть повну версію Minecraft, щоб	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	продовжити гру в цьому світі!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Купити зараз!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Грати далі!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Рухайся клавішами W, A, S, D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Озирнися за допомогою миші	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Відкрий інвентар клавішею E	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	F1 показує/ховати інтерфейс	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	F2 робить знімок екрана	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	Щоб добувати камінь чи руду, треба	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	зробити кайяло. Для цього спершу	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	зроби стіл крафту.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	Щоб щось створити, спробуй "намалювати" предмет	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	у полі крафту в інвентарі або на	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	столі крафту з потрібних ресурсів.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Стіл крафту — чотири дерев’яні блоки)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	п.с. Правий клік	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	щоб відкрити!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Тримай дещо!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Тримай дещо!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	п.с. Правий клік	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Велика скриня	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	У повній версії гри ви можете:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Грати понад п’ять днів	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Грати мережею з друзями	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Створити власну текстуру гравця	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Мати кілька збережень, і кожен новий світ	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  створюється випадково й є унікальним.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Тож поспішайте збудувати найкращу базу,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Демо триватиме п’ять ігрових днів,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	або близько 1 години 40 хвилин реального часу.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Коли час вийде, ви все ще зможете	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	грати в цьому світі, зберігши все,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	що побудували, і всі предмети.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	Купивши гру, ви зможете	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	ходити та оглядати світ, але ви	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	не зможете взаємодіяти зі світом.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Ви можете перезапустити демо будь-коли з	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	головного меню, але одночасно активним	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	може бути лише один світ, тож це скине	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	ваш прогрес.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Ось що створили інші гравці:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Читайте про Minecraft на PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	Більше підказок і спойлерів:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Час, що залишився:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	буде втрачено назавжди!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	але триває тестування лише за запрошеннями.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Публічне (і з багами) тестування розпочнеться за кілька тижнів.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Якщо ви отримали код запрошення, введіть його нижче:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	але триває раннє тестування, сповнене багів.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	Сервер майже ніколи не працює, але якщо хочете	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	спробувати підключитися, введіть нижче "%1$s":	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Не вдалося приєднатися до сервера	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Обмежити FPS	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Список гравців	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Натисніть 'E' щоб вiдкрити Інвентар	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Натисніть 'I' щоб вiдкрити Інвентар	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Кисле Зілля	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Просте Зілля	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Нестерпне Зілля	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Збите Зілля	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Тяжке Зілля	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Невміле Зілля	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	П'янке Зілля	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Чудове Зілля	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Чисте Зілля	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Тепле Зілля	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Живе Зілля	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Смачне Зілля	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Розбавлене Зілля	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Елегантне Зілля	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Чудне Зілля	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Болотне Зілля	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Брудне Зілля	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Грубе Зілля	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Жорстке Зілля	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Молочне Зілля	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Земне Зілля	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Непахуче Зілля	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Потужне Зілля	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Буйне Зілля	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Вишукане Зілля	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	М'яке Зілля	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Пінисте Зілля	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Смердюче Зілля	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Солодке Зілля	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Жирне Зілля	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Рідке Зілля	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Непримітне Зілля	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Сліпота II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Сліпота III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Сліпота IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Нудота II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Нудота III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Нудота IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Сила II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Сила III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Сила IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Втома II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Втома III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Втома IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Поспіх II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Поспіх III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Поспіх IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Вогнестійкість II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Вогнестійкість III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Вогнестійкість IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Миттєва шкода II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Миттєва шкода III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Миттєва шкода IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Миттєве зцілення II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Миттєве зцілення III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Миттєве зцілення IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Голод II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Голод III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Голод IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Невидимість II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Невидимість III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Невидимість IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Стрибучість II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Стрибучість III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Стрибучість IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Повільність II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Повільність III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Повільність IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Швидкість II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Швидкість III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Швидкість IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Нічне бачення II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Нічне бачення III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Нічне бачення IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Отруєння II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Отруєння III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Отруєння IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Відновлення II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Відновлення III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Відновлення IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Стійкість II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Стійкість III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Стійкість IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Підводне дихання II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Підводне дихання III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Підводне дихання IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Слабкість II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Слабкість III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Слабкість IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Скриня постачання Steve Co.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	Щоб відкрити це, потрібен ключ від скрині	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	постачання Steve Co. Взяти його можна в	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	крамниці Minecraft.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	Не зараз	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	До крамниці	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK

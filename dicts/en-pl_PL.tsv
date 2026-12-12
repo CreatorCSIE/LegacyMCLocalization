@@ -1,0 +1,942 @@
+en_value	target	src_keys	class
+English	Polski	language.name	OK
+US	Polska	language.region	OK
+en_US	pol_PL	language.code	OK
+Done	Gotowe	gui.done;addServer.add	OK
+Cancel	Anuluj	gui.cancel	OK
+Back to title screen	Wróć do listy serwerów	gui.toMenu	OK
+Up	Góra	gui.up	OK
+Down	Dół	gui.down	OK
+Yes	Tak	gui.yes	OK
+No	Nie	gui.no	OK
+Singleplayer	Tryb jednoosobowy	menu.singleplayer	OK
+Multiplayer	Tryb wieloosobowy	menu.multiplayer	OK
+Texture Packs	Zestawy tekstur	menu.mods	OK
+Options...	Ustawienia…	menu.options	OK
+Quit Game	Wyjdź z gry	menu.quit	OK
+Save and Quit to Title	Zapisz i wyjdź do menu	menu.returnToMenu	OK
+Disconnect	Rozłącz	menu.disconnect	OK
+Back to Game	Powrót do gry	menu.returnToGame	OK
+Switching level	Zmiana świata	menu.switchingLevel	OK
+Generating level	Generowanie świata	menu.generatingLevel	OK
+Loading level	Wczytywanie świata	menu.loadingLevel	OK
+Building terrain	Generowanie terenu	menu.generatingTerrain	OK
+Simulating the world for a bit	Wstępne symulowanie świata	menu.simulating	OK
+Respawning	Odradzanie	menu.respawning	OK
+Select World	Wybierz świat	selectWorld.title	OK
+empty	pusty	selectWorld.empty;selectServer.empty	OK
+World	Świat	selectWorld.world	OK
+Play Selected World	Graj w wybranym świecie	selectWorld.select	OK
+Create New World	Stwórz nowy świat	selectWorld.create	OK
+Play New Demo World	Graj w nowym świecie demonstracyjnym	selectWorld.createDemo	OK
+Delete	Usuń	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Zmień nazwę	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Czy na pewno chcesz usunąć ten świat?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	Świat „%s” zostanie utracony na zawsze! (to naprawdę długo!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	Zmień nazwę świata	selectWorld.renameTitle	OK
+Must be converted!	Wymaga konwersji!	selectWorld.conversion	OK
+World Name	Nazwa świata	selectWorld.enterName	OK
+Will be saved in:	Zostanie zapisany w:	selectWorld.resultFolder	OK
+Seed for the World Generator	Ziarno dla generatora świata	selectWorld.enterSeed	OK
+Leave blank for a random seed	Pozostaw puste, aby wylosować ziarno	selectWorld.seedInfo	OK
+Survival Mode	Tryb przetrwania	gameMode.survival	OK
+Creative Mode	Tryb kreatywny	gameMode.creative	OK
+Hardcore Mode!	Tryb hardcore	gameMode.hardcore	OK
+Your game mode has been changed	Tryb gry został zmieniony	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	Tryb gry	selectWorld.gameMode	OK
+Survival	Przetrwanie	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Szukaj surowców, twórz, zdobywaj	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	poziomy, dbaj o zdrowie i pełny żołądek	selectWorld.gameMode.survival.line2	OK
+Creative	Kreatywny	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Nieograniczone materiały, latanie	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	i natychmiastowe niszczenie bloków	selectWorld.gameMode.creative.line2	OK
+Same as survival mode, locked at hardest 	Taki sam jak tryb przetrwania, ale zablokowany na najwyższym	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	poziomie trudności i tylko jedno życie	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Więcej opcji świata…	selectWorld.moreWorldOptions	OK
+Generate Structures:	Generuj struktury	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Wioski, wraki statków itd.	selectWorld.mapFeatures.info	OK
+World Type:	Typ świata	selectWorld.mapType	OK
+Normal	Normalny	options.difficulty.normal[curated:z1-ambig-pick,案卷㉘]	OK
+World is deleted upon death	Świat jest usuwany po śmierci	selectWorld.hardcoreMode.info	OK
+Default	Domyślny	generator.default	OK
+Superflat	Super płaski	generator.flat	OK
+Select Server	Wybierz serwer	selectServer.title	OK
+Join Server	Dołącz	selectServer.select	OK
+Direct Connect	Połącz od razu	selectServer.direct	OK
+Edit	Edytuj	selectServer.edit	OK
+Add server	Dodaj serwer	selectServer.add	OK
+Minecraft Server	Serwer Minecrafta	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Czy na pewno chcesz usunąć ten serwer?	selectServer.deleteQuestion	OK
+Refresh	Odśwież	selectServer.refresh	OK
+Edit Server Info	Edytuj dane serwera	addServer.title	OK
+Server Name	Nazwa serwera	addServer.enterName	OK
+Server Address	Adres serwera	addServer.enterIp	OK
+Play Multiplayer	Tryb wieloosobowy	multiplayer.title	OK
+Connect	Połącz	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Minecraft w trybie wieloosobowym nie jest jeszcze ukończony, ale	multiplayer.info1	OK
+is some buggy early testing going on.	można już zagrać we wczesną wersję testową.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Wprowadź IP serwera, aby się z nim połączyć:	multiplayer.ipinfo	OK
+Downloading terrain	Wczytywanie terenu…	multiplayer.downloadingTerrain	OK
+Leave Bed	Wstań z łóżka	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Ta wersja demonstracyjna pozwala tylko na pięć dni rozgrywki, powodzenia!	demo.day.1	OK
+Day Two	Dzień drugi	demo.day.2	OK
+Day Three	Dzień trzeci	demo.day.3	OK
+Day Four	Dzień czwarty	demo.day.4	OK
+This is your last day!	To ostatni dzień rozgrywki!	demo.day.5	OK
+Your time is almost up!	Twój czas dobiega końca!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Upłynął piąty dzień w twoim świecie. Wciśnij F2, aby wykonać zrzut ekranu swojego dzieła.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	Czas wersji demonstracyjnej upłynął. Zakup grę, aby kontynuować grę lub zagraj na nowym świecie!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Użyj %1$s, %2$s, %3$s, %4$s i myszy do poruszania się	demo.help.movement	OK
+Jump by pressing %1$s	Wciśnij %1$s, aby podskoczyć	demo.help.jump	OK
+Use %1$s to open your inventory	Wciśnij %1$s, aby otworzyć swój ekwipunek	demo.help.inventory	OK
+Connecting to the server...	Łączenie z serwerem…	connect.connecting	OK
+Logging in...	Logowanie…	connect.authorizing	OK
+Failed to connect to the server	Nie udało się połączyć z serwerem	connect.failed	OK
+Disconnected by Server	Rozłączono przez serwer	disconnect.disconnected	OK
+Connection Lost	Utracono połączenie	disconnect.lost	OK
+Was kicked from the game	Został wyrzucony z gry	disconnect.kicked	OK
+Timed out	Upłynął limit czasu	disconnect.timeout	OK
+Connection closed	Połączenie zostało przerwane	disconnect.closed	OK
+Failed to login	Logowanie nie powiodło się	disconnect.loginFailed	OK
+Failed to login: %s	Nie udało się zalogować: %s	disconnect.loginFailedInfo	OK
+Quitting	Zamykanie	disconnect.quitting	OK
+End of stream	Koniec transmisji	disconnect.endOfStream	OK
+Buffer overflow	Przepełnienie bufora	disconnect.overflow	OK
+OFF	Wył.	options.off	OK
+ON	Wł.	options.on	OK
+Options	Opcje	options.title	OK
+Controls...	Sterowanie…	options.controls	OK
+Video Settings...	Ustawienia graficzne…	options.video	OK
+Language...	Język…	options.language	OK
+Language translations may not be 100% accurate	Tłumaczenia mogą nie być w 100%% dokładne.	options.languageWarning	OK
+Video Settings	Ustawienia graficzne	options.videoTitle	OK
+Music	Muzyka	options.music	OK
+Sound	Dźwięk	options.sound	OK
+Invert Mouse	Odwróć oś myszy	options.invertMouse	OK
+FOV	Pole widzenia	options.fov	OK
+Brightness	Jasność	options.gamma	OK
+Moody	Nastrojowa	options.gamma.min	OK
+Bright	Jaskrawa	options.gamma.max	OK
+Sensitivity	Czułość	options.sensitivity	OK
+*yawn*	*ziew*	options.sensitivity.min	OK
+HYPERSPEED!!!	HIPERPRĘDKOŚĆ!!!	options.sensitivity.max	OK
+Render Distance	Zasięg render.	options.renderDistance	OK
+Tiny	Niewielka	options.renderDistance.tiny	OK
+Short	Krótka	options.renderDistance.short	OK
+Far	Daleka	options.renderDistance.far	OK
+View Bobbing	Animacja chodzenia	options.viewBobbing	OK
+Smooth Lighting	Gładkie oświetlenie	options.ao	OK
+3D Anaglyph	Anaglifowe 3D	options.anaglyph	OK
+Performance	Maksymalne FPS	options.framerateLimit	OK
+Difficulty	Poz. trudności	options.difficulty	OK
+Peaceful	Pokojowy	options.difficulty.peaceful	OK
+Easy	Łatwy	options.difficulty.easy	OK
+Hard	Trudny	options.difficulty.hard	OK
+Graphics	Jakość grafiki	options.graphics	OK
+Fancy	Dokładna	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
+Fast	Szybka	options.graphics.fast	OK
+GUI Scale	Wielkość interfejsu	options.guiScale	OK
+Small	Mała	options.guiScale.small	OK
+Large	Duża	options.guiScale.large	OK
+Advanced OpenGL	Zaawansowany OpenGL	options.advancedOpengl	OK
+Clouds	Chmury	options.renderClouds	OK
+A 64 bit Java installation is recommended	Zalecana jest 64-bitowa wersja Javy dla	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	dużej odległości renderowania (posiadasz wersję 32-bitową)	options.farWarning2	OK
+Particles	Cząstki	options.particles	OK
+All	Wszystkie	options.particles.all	OK
+Decreased	Ograniczone	options.particles.decreased	OK
+Minimal	Minimalne	options.particles.minimal	OK
+Max FPS	Maks. FPS	performance.max	OK
+Balanced	Zrównoważona	performance.balanced	OK
+Power saver	Oszczędzanie energii	performance.powersaver	OK
+Controls	Sterowanie	controls.title	OK
+Forward	Idź do przodu	key.forward	OK
+Left	Idź w lewo	key.left	OK
+Back	Idź do tyłu	key.back	OK
+Right	Idź w prawo	key.right	OK
+Jump	Skok	key.jump	OK
+Inventory	Otwórz/Zamknij ekwipunek	key.inventory	OK
+Drop	Upuść wybrany przedmiot	key.drop	OK
+Chat	Otwórz czat	key.chat	OK
+Toggle Fog	Wł./Wył. mgłę	key.fog	OK
+Sneak	Skradanie się	key.sneak	OK
+List Players	Lista graczy	key.playerlist	OK
+Attack	Atakuj/niszcz	key.attack	OK
+Use Item	Użyj przedmiotu/umieść blok	key.use	OK
+Pick Block	Wybierz blok	key.pickItem	OK
+Button %1$s	Przycisk %1$s	key.mouseButton	OK
+Open texture pack folder	Otwórz folder z zestawami tekstur	texturePack.openFolder	OK
+Select Texture Pack	Wybierz zestaw tekstur	texturePack.title	OK
+(Place texture pack files here)	(Tutaj umieszczaj pliki zawierające zestawy tekstur)	texturePack.folderInfo	OK
+Stone	Kamień	tile.stone.name	OK
+Grass Block	Blok trawy	tile.grass.name	OK
+Dirt	Ziemia	tile.dirt.name	OK
+Cobblestone	Bruk	tile.stonebrick.name	OK
+Wooden Planks	Deski	tile.wood.name	OK
+Sapling	Sadzonka	tile.sapling.name	OK
+Dead Bush	Uschnięty krzak	tile.deadbush.name	OK
+Bedrock	Skała macierzysta	tile.bedrock.name	OK
+Water	Woda	tile.water.name	OK
+Lava	Lawa	tile.lava.name	OK
+Sand	Piasek	tile.sand.name	OK
+Sandstone	Piaskowiec	tile.sandStone.name	OK
+Gravel	Żwir	tile.gravel.name	OK
+Gold Ore	Ruda złota	tile.oreGold.name	OK
+Iron Ore	Ruda żelaza	tile.oreIron.name	OK
+Coal Ore	Ruda węgla	tile.oreCoal.name	OK
+Wood	Drewno	tile.log.name	OK
+Leaves	Liście	tile.leaves.name;item.leaves.name	OK
+Grass	Trawa	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Krzew	tile.tallgrass.shrub.name	OK
+Fern	Paproć	tile.tallgrass.fern.name	OK
+Sponge	Gąbka	tile.sponge.name	OK
+Glass	Szkło	tile.glass.name	OK
+Glass Pane	Szyba	tile.thinGlass.name	OK
+Wool	Wełna	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	Kwiat	tile.flower.name	OK
+Rose	Róża	tile.rose.name	OK
+Mushroom	Grzyb	tile.mushroom.name	OK
+Block of Gold	Blok złota	tile.blockGold.name	OK
+Block of Iron	Blok żelaza	tile.blockIron.name	OK
+Stone Slab	Kamienna płyta	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Piaskowcowa płyta	tile.stoneSlab.sand.name	OK
+Wooden Slab	Drewniana płyta	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Brukowa płyta	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Ceglana płyta	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Płyta z kamiennych cegieł	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Cegły	tile.brick.name	OK
+Bookshelf	Biblioteczka	tile.bookshelf.name	OK
+Moss Stone	Zamszony bruk	tile.stoneMoss.name	OK
+Obsidian	Obsydian	tile.obsidian.name	OK
+Torch	Pochodnia	tile.torch.name	OK
+Fire	Ogień	tile.fire.name	OK
+Monster Spawner	Spawner potworów	tile.mobSpawner.name	OK
+Wooden Stairs	Dębowe schody	tile.stairsWood.name	OK
+Chest	Skrzynia	tile.chest.name	OK
+Redstone Dust	Sproszkowany redstone	tile.redstoneDust.name	OK
+Diamond Ore	Ruda diamentu	tile.oreDiamond.name	OK
+Block of Diamond	Blok diamentu	tile.blockDiamond.name	OK
+Crafting Table	Stół rzemieślniczy	tile.workbench.name	OK
+Crops	Uprawy	tile.crops.name	OK
+Farmland	Pole uprawne	tile.farmland.name	OK
+Furnace	Piec	tile.furnace.name	OK
+Sign	Tabliczka	tile.sign.name;item.sign.name	OK
+Wooden Door	Drewniane drzwi	tile.doorWood.name;item.doorWood.name	OK
+Ladder	Drabina	tile.ladder.name	OK
+Rail	Tory	tile.rail.name	OK
+Powered Rail	Zasilane tory	tile.goldenRail.name	OK
+Detector Rail	Tory z czujnikiem	tile.detectorRail.name	OK
+Stone Stairs	Kamienne schody	tile.stairsStone.name	OK
+Lever	Dźwignia	tile.lever.name	OK
+Pressure Plate	Płyta naciskowa	tile.pressurePlate.name	OK
+Iron Door	Żelazne drzwi	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Ruda redstone	tile.oreRedstone.name	OK
+Redstone Torch	Pochodnia redstone	tile.notGate.name	OK
+Button	Przycisk	tile.button.name	OK
+Snow	Śnieg	tile.snow.name	OK
+Ice	Lód	tile.ice.name	OK
+Cactus	Kaktus	tile.cactus.name	OK
+Clay	Glina	tile.clay.name;item.clay.name	OK
+Sugar cane	Trzcina cukrowa	tile.reeds.name	OK
+Jukebox	Szafa grająca	tile.jukebox.name	OK
+Fence	Płot	tile.fence.name	OK
+Fence Gate	Furtka	tile.fenceGate.name	OK
+Pumpkin	Dynia	tile.pumpkin.name	OK
+Jack 'o' Lantern	Jack o'Lantern	tile.litpumpkin.name	OK
+Soul Sand	Piasek dusz	tile.hellsand.name	OK
+Glowstone	Jasnogłaz	tile.lightgem.name	OK
+Black Wool	Czarna wełna	tile.cloth.black.name	OK
+Red Wool	Czerwona wełna	tile.cloth.red.name	OK
+Green Wool	Zielona wełna	tile.cloth.green.name	OK
+Brown Wool	Brązowa wełna	tile.cloth.brown.name	OK
+Blue Wool	Niebieska wełna	tile.cloth.blue.name	OK
+Purple Wool	Purpurowa wełna	tile.cloth.purple.name	OK
+Cyan Wool	Błękitna wełna	tile.cloth.cyan.name	OK
+Light Gray Wool	Jasnoszara wełna	tile.cloth.silver.name	OK
+Gray Wool	Szara wełna	tile.cloth.gray.name	OK
+Pink Wool	Różowa wełna	tile.cloth.pink.name	OK
+Lime Wool	Jasnozielona wełna	tile.cloth.lime.name	OK
+Yellow Wool	Żółta wełna	tile.cloth.yellow.name	OK
+Light Blue Wool	Jasnoniebieska wełna	tile.cloth.lightBlue.name	OK
+Magenta Wool	Karmazynowa wełna	tile.cloth.magenta.name	OK
+Orange Wool	Pomarańczowa wełna	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Ruda lazurytu	tile.oreLapis.name	OK
+Lapis Lazuli Block	Blok lazurytu	tile.blockLapis.name	OK
+Dispenser	Dozownik	tile.dispenser.name	OK
+Note Block	Blok dźwiękowy	tile.musicBlock.name	OK
+Cake	Ciasto	tile.cake.name;item.cake.name	OK
+Bed	Łóżko	tile.bed.name;item.bed.name	OK
+This bed is occupied	To łóżko jest zajęte	tile.bed.occupied	OK
+You can only sleep at night	Możesz spać tylko w nocy	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Nie możesz teraz odpoczywać, w pobliżu są potwory	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Twoje domowe łóżko zostało usunięte lub zablokowane	tile.bed.notValid	OK
+Locked chest	Zamknięta skrzynia	tile.lockedchest.name	OK
+Trapdoor	Klapa	tile.trapdoor.name	OK
+Cobweb	Pajęczyna	tile.web.name	OK
+Stone Bricks	Kamienne cegły	tile.stonebricksmooth.name	OK
+Piston	Tłok	tile.pistonBase.name	OK
+Sticky Piston	Lepki tłok	tile.pistonStickyBase.name	OK
+Iron Bars	Żelazne kraty	tile.fenceIron.name	OK
+Melon	Arbuz	tile.melon.name;item.melon.name	OK
+Brick Stairs	Ceglane schody	tile.stairsBrick.name	OK
+Stone Brick Stairs	Schody z kamiennych cegieł	tile.stairsStoneBrickSmooth.name	OK
+Vines	Pnącza	tile.vine.name	OK
+Nether Brick	Netherowa cegła	tile.netherBrick.name	OK
+Nether Brick Fence	Płot z netherowej cegły	tile.netherFence.name	OK
+Nether Brick Stairs	Schody z netherowej cegły	tile.stairsNetherBrick.name	OK
+Nether Wart	Netherowa brodawka	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Kocioł	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Stół do zaklęć	tile.enchantmentTable.name	OK
+End Stone	Kamień Endu	tile.whiteStone.name	OK
+Mycelium	Grzybnia	tile.mycel.name	OK
+Lily Pad	Lilia wodna	tile.waterlily.name	OK
+Dragon Egg	Smocze jajo	tile.dragonEgg.name	OK
+Iron Shovel	Żelazna łopata	item.shovelIron.name	OK
+Iron Pickaxe	Żelazny kilof	item.pickaxeIron.name	OK
+Iron Axe	Żelazna siekiera	item.hatchetIron.name	OK
+Flint and Steel	Krzesiwo	item.flintAndSteel.name	OK
+Apple	Jabłko	item.apple.name	OK
+Cookie	Ciastko	item.cookie.name	OK
+Bow	Łuk	item.bow.name	OK
+Arrow	Strzała	item.arrow.name	OK
+Coal	Węgiel	item.coal.name	OK
+Charcoal	Węgiel drzewny	item.charcoal.name	OK
+Diamond	Szmaragd	item.emerald.name	OK
+Iron Ingot	Sztabka żelaza	item.ingotIron.name	OK
+Gold Ingot	Sztabka złota	item.ingotGold.name	OK
+Iron Sword	Żelazny miecz	item.swordIron.name	OK
+Wooden Sword	Drewniany miecz	item.swordWood.name	OK
+Wooden Shovel	Drewniana łopata	item.shovelWood.name	OK
+Wooden Pickaxe	Drewniany kilof	item.pickaxeWood.name	OK
+Wooden Axe	Drewniana siekiera	item.hatchetWood.name	OK
+Stone Sword	Kamienny miecz	item.swordStone.name	OK
+Stone Shovel	Kamienna łopata	item.shovelStone.name	OK
+Stone Pickaxe	Kamienny kilof	item.pickaxeStone.name	OK
+Stone Axe	Kamienna siekiera	item.hatchetStone.name	OK
+Diamond Sword	Diamentowy miecz	item.swordDiamond.name	OK
+Diamond Shovel	Diamentowa łopata	item.shovelDiamond.name	OK
+Diamond Pickaxe	Diamentowy kilof	item.pickaxeDiamond.name	OK
+Diamond Axe	Diamentowa siekiera	item.hatchetDiamond.name	OK
+Stick	Patyk	item.stick.name	OK
+Bowl	Miska	item.bowl.name	OK
+Mushroom Stew	Zupa grzybowa	item.mushroomStew.name	OK
+Golden Sword	Złoty miecz	item.swordGold.name	OK
+Golden Shovel	Złota łopata	item.shovelGold.name	OK
+Golden Pickaxe	Złoty kilof	item.pickaxeGold.name	OK
+Golden Axe	Złota siekiera	item.hatchetGold.name	OK
+String	Nić	item.string.name	OK
+Feather	Pióro	item.feather.name	OK
+Gunpowder	Proch	item.sulphur.name	OK
+Wooden Hoe	Drewniana motyka	item.hoeWood.name	OK
+Stone Hoe	Kamienna motyka	item.hoeStone.name	OK
+Iron Hoe	Żelazna motyka	item.hoeIron.name	OK
+Diamond Hoe	Diamentowa motyka	item.hoeDiamond.name	OK
+Golden Hoe	Złota motyka	item.hoeGold.name	OK
+Seeds	Nasiona pszenicy	item.seeds.name	OK
+Pumpkin Seeds	Nasiona dyni	item.seeds_pumpkin.name	OK
+Melon Seeds	Nasiona arbuza	item.seeds_melon.name	OK
+Wheat	Pszenica	item.wheat.name	OK
+Bread	Chleb	item.bread.name	OK
+Leather Cap	Skórzana czapka	item.helmetCloth.name	OK
+Leather Tunic	Skórzana tunika	item.chestplateCloth.name	OK
+Leather Pants	Skórzane spodnie	item.leggingsCloth.name	OK
+Leather Boots	Skórzane buty	item.bootsCloth.name	OK
+Chain Helmet	Hełm kolczy	item.helmetChain.name	OK
+Chain Chestplate	Napierśnik kolczy	item.chestplateChain.name	OK
+Chain Leggings	Nogawice kolcze	item.leggingsChain.name	OK
+Chain Boots	Buty kolcze	item.bootsChain.name	OK
+Iron Helmet	Żelazny hełm	item.helmetIron.name	OK
+Iron Chestplate	Żelazny napierśnik	item.chestplateIron.name	OK
+Iron Leggings	Żelazne nogawice	item.leggingsIron.name	OK
+Iron Boots	Żelazne buty	item.bootsIron.name	OK
+Diamond Helmet	Diamentowy hełm	item.helmetDiamond.name	OK
+Diamond Chestplate	Diamentowy napierśnik	item.chestplateDiamond.name	OK
+Diamond Leggings	Diamentowe nogawice	item.leggingsDiamond.name	OK
+Diamond Boots	Diamentowe buty	item.bootsDiamond.name	OK
+Golden Helmet	Złoty hełm	item.helmetGold.name	OK
+Golden Chestplate	Złoty napierśnik	item.chestplateGold.name	OK
+Golden Leggings	Złote nogawice	item.leggingsGold.name	OK
+Golden boots	Złote buty	item.bootsGold.name	OK
+Flint	Krzemień	item.flint.name	OK
+Raw Porkchop	Surowy schab	item.porkchopRaw.name	OK
+Cooked Porkchop	Pieczony schab	item.porkchopCooked.name	OK
+Raw Chicken	Surowy kurczak	item.chickenRaw.name	OK
+Cooked Chicken	Pieczony kurczak	item.chickenCooked.name	OK
+Raw Beef	Surowa wołowina	item.beefRaw.name	OK
+Steak	Befsztyk	item.beefCooked.name	OK
+Painting	Obraz	item.painting.name;entity.Painting.name	OK
+Golden Apple	Złote jabłko	item.appleGold.name	OK
+Bucket	Wiadro	item.bucket.name	OK
+Water Bucket	Wiadro wody	item.bucketWater.name	OK
+Lava bucket	Wiadro lawy	item.bucketLava.name	OK
+Minecart	Wagonik	item.minecart.name;entity.Minecart.name	OK
+Saddle	Siodło	item.saddle.name	OK
+Snowball	Śnieżka	item.snowball.name;entity.Snowball.name	OK
+Boat	Łódka	item.boat.name;entity.Boat.name	OK
+Leather	Skóra	item.leather.name	OK
+Milk	Mleko	item.milk.name	OK
+Brick	Cegła	item.brick.name	OK
+Sugar Canes	Trzcina cukrowa	item.reeds.name	OK
+Paper	Papier	item.paper.name	OK
+Book	Książka	item.book.name	OK
+Slimeball	Kula szlamu	item.slimeball.name	OK
+Minecart with Chest	Wagonik ze skrzynią	item.minecartChest.name	OK
+Minecart with Furnace	Napędzany wagonik	item.minecartFurnace.name	OK
+Egg	Jajko	item.egg.name	OK
+Compass	Kompas	item.compass.name	OK
+Fishing Rod	Wędka	item.fishingRod.name	OK
+Clock	Zegar	item.clock.name	OK
+Glowstone Dust	Jasnopył	item.yellowDust.name	OK
+Raw Fish	Surowa ryba	item.fishRaw.name	OK
+Cooked Fish	Pieczona ryba	item.fishCooked.name	OK
+Music Disc	Płyta muzyczna	item.record.name	OK
+Bone	Kość	item.bone.name	OK
+Ink Sac	Torbiel z atramentem	item.dyePowder.black.name	OK
+Rose Red	Różana czerwień	item.dyePowder.red.name	OK
+Cactus Green	Kaktusowa zieleń	item.dyePowder.green.name	OK
+Cocoa Beans	Ziarna kakaowe	item.dyePowder.brown.name	OK
+Lapis Lazuli	Lazuryt	item.dyePowder.blue.name	OK
+Purple Dye	Fioletowy barwnik	item.dyePowder.purple.name	OK
+Cyan Dye	Błękitny barwnik	item.dyePowder.cyan.name	OK
+Light Gray Dye	Jasnoszary barwnik	item.dyePowder.silver.name	OK
+Gray Dye	Szary barwnik	item.dyePowder.gray.name	OK
+Pink Dye	Różowy barwnik	item.dyePowder.pink.name	OK
+Lime Dye	Jasnozielony barwnik	item.dyePowder.lime.name	OK
+Dandelion Yellow	Mleczowa żółć	item.dyePowder.yellow.name	OK
+Light Blue Dye	Jasnoniebieski barwnik	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Karmazynowy barwnik	item.dyePowder.magenta.name	OK
+Orange Dye	Pomarańczowy barwnik	item.dyePowder.orange.name	OK
+Bone Meal	Mączka kostna	item.dyePowder.white.name	OK
+Sugar	Cukier	item.sugar.name	OK
+Redstone Repeater	Przekaźnik	item.diode.name	OK
+Map	Mapa	item.map.name	OK
+Shears	Nożyce	item.shears.name	OK
+Rotten Flesh	Zgniłe mięso	item.rottenFlesh.name	OK
+Ender Pearl	Perła Endu	item.enderPearl.name	OK
+Blaze Rod	Płomienna różdżka	item.blazeRod.name	OK
+Ghast Tear	Łza Ghasta	item.ghastTear.name	OK
+Potion	Mikstura	item.potion.name	OK
+Water Bottle	Butelka z wodą	item.emptyPotion.name	OK
+Gold Nugget	Bryłka złota	item.goldNugget.name	OK
+Glass Bottle	Szklana butelka	item.glassBottle.name	OK
+Spider Eye	Oko pająka	item.spiderEye.name	OK
+Fermented Spider Eye	Sfermentowane oko pająka	item.fermentedSpiderEye.name	OK
+Blaze Powder	Płomienny proszek	item.blazePowder.name	OK
+Magma Cream	Magmowy krem	item.magmaCream.name	OK
+Brewing Stand	Statyw alchemiczny	item.brewingStand.name	OK
+Eye of Ender	Oko Endera	item.eyeOfEnder.name	OK
+Glistering Melon	Lśniący arbuz	item.speckledMelon.name	OK
+Spawn	Spawn:	item.monsterPlacer.name	OK
+Item	Przedmiot	entity.Item.name	OK
+Experience Orb	Kula doświadczenia	entity.XPOrb.name	OK
+arrow	Strzała	entity.Arrow.name	OK
+Mob	Stworzenie	entity.Mob.name	OK
+Monster	Potwór	entity.Monster.name	OK
+Skeleton	Szkielet	entity.Skeleton.name	OK
+Spider	Pająk	entity.Spider.name	OK
+Giant	Olbrzym	entity.Giant.name	OK
+Slime	Szlam	entity.Slime.name	OK
+Pig Zombie	Świnia-zombie	entity.PigZombie.name	OK
+Silverfish	Rybik cukrowy	entity.Silverfish.name	OK
+Cave Spider	Pająk jaskiniowy	entity.CaveSpider.name	OK
+Blaze	Płomyk	entity.Blaze.name	OK
+Magma Cube	Kostka magmy	entity.LavaSlime.name	OK
+Villager	Osadnik	entity.Villager.name	OK
+Ender Dragon	Smok Endu	entity.EnderDragon.name	OK
+Pig	Świnia	entity.Pig.name	OK
+Sheep	Owca	entity.Sheep.name	OK
+Cow	Krowa	entity.Cow.name	OK
+Chicken	Kura	entity.Chicken.name	OK
+Squid	Kałamarnica	entity.Squid.name	OK
+Wolf	Wilk	entity.Wolf.name	OK
+Block of TNT	Blok TNT	entity.PrimedTnt.name	OK
+Falling Block	Spadający blok	entity.FallingSand.name	OK
+unknown	nieznany	entity.generic.name	OK
+%1$s went up in flames	%1$s stanął w płomieniach	death.inFire	OK
+%1$s burned to death	%1$s spłonął żywcem	death.onFire	OK
+%1$s tried to swim in lava	%1$s próbował pływać w lawie	death.lava	OK
+%1$s suffocated in a wall	%1$s udusił się w ścianie	death.inWall	OK
+%1$s drowned	%1$s utonął	death.drown	OK
+%1$s starved to death	%1$s zagłodził się na śmierć	death.starve	OK
+%1$s was pricked to death	%1$s został zakłuty na śmierć	death.cactus	OK
+%1$s hit the ground too hard	%1$s za mocno uderzył w ziemię	death.fall	OK
+%1$s fell out of the world	%1$s wypadł ze świata	death.outOfWorld	OK
+%1$s died	%1$s zginął	death.generic	OK
+%1$s blew up	%1$s wyleciał w powietrze	death.explosion	OK
+%1$s was killed by magic	%1$s został zabity czarami	death.magic	OK
+%1$s was slain by %2$s	%1$s został zabity przez %2$s	death.mob;death.player	OK
+%1$s was shot by %2$s	%1$s został zastrzelony przez %2$s	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s został trafiony ognistą kulą przez %2$s	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s został pobity przez %2$s	death.thrown	OK
+%1$s was killed by %2$s	%1$s został zabity przez %2$s	death.indirectMagic	OK
+Respawn	Odrodzenie	deathScreen.respawn	OK
+Delete world	Usuń świat	deathScreen.deleteWorld	OK
+Title screen	Ekran tytułowy	deathScreen.titleScreen	OK
+Score	Wynik	deathScreen.score	OK
+Game over!	Koniec gry!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	Nie możesz się odrodzić w trybie Hardcore!	deathScreen.hardcoreInfo	OK
+You died!	Nie żyjesz!	deathScreen.title	OK
+No Effects	Brak efektów	potion.empty	OK
+Speed	Szybkość	potion.moveSpeed	OK
+Slowness	Spowolnienie	potion.moveSlowdown	OK
+Haste	Pośpiech	potion.digSpeed	OK
+Mining Fatigue	Wyczerpanie	potion.digSlowDown	OK
+Strength	Siła	potion.damageBoost	OK
+Weakness	Osłabienie	potion.weakness	OK
+Instant Health	Natychmiastowe leczenie	potion.heal	OK
+Instant Damage	Natychmiastowe obrażenia	potion.harm	OK
+Jump Boost	Zwiększony skok	potion.jump	OK
+Nausea	Nudności	potion.confusion	OK
+Regeneration	Regeneracja	potion.regeneration	OK
+Resistance	Odporność	potion.resistance	OK
+Fire Resistance	Odporność na ogień	potion.fireResistance	OK
+Water Breathing	Oddychanie pod wodą	potion.waterBreathing	OK
+Invisibility	Niewidzialność	potion.invisibility	OK
+Blindness	Ślepota	potion.blindness	OK
+Night Vision	Widzenie w ciemności	potion.nightVision	OK
+Hunger	Głód	potion.hunger	OK
+Poison	Trucizna	potion.poison	OK
+Potion of Swiftness	Mikstura szybkości	potion.moveSpeed.postfix	OK
+Potion of Slowness	Mikstura spowolnienia	potion.moveSlowdown.postfix	OK
+Potion of Haste	Mikstura pośpiechu	potion.digSpeed.postfix	OK
+Potion of Dullness	Mikstura wyczerpania	potion.digSlowDown.postfix	OK
+Potion of Strength	Mikstura siły	potion.damageBoost.postfix	OK
+Potion of Weakness	Mikstura osłabienia	potion.weakness.postfix	OK
+Potion of Healing	Mikstura leczenia	potion.heal.postfix	OK
+Potion of Harming	Mikstura krzywdy	potion.harm.postfix	OK
+Potion of Leaping	Mikstura skoku	potion.jump.postfix	OK
+Potion of Nausea	Mikstura nudności	potion.confusion.postfix	OK
+Potion of Regeneration	Mikstura regeneracji	potion.regeneration.postfix	OK
+Potion of Resistance	Mikstura odporności	potion.resistance.postfix	OK
+Potion of Fire Resistance	Mikstura odporności na ogień	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Mikstura oddychania pod wodą	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Mikstura niewidzialności	potion.invisibility.postfix	OK
+Potion of Blindness	Mikstura ślepoty	potion.blindness.postfix	OK
+Potion of Night Vision	Mikstura widzenia w ciemności	potion.nightVision.postfix	OK
+Potion of Hunger	Mikstura głodu	potion.hunger.postfix	OK
+Potion of Poison	Trująca mikstura	potion.poison.postfix	OK
+Splash	Miotana	potion.prefix.grenade	OK
+Mundane	Mętna	potion.prefix.mundane	OK
+Uninteresting	Nieciekawa	potion.prefix.uninteresting	OK
+Bland	Łagodna	potion.prefix.bland	OK
+Clear	Czysta	potion.prefix.clear	OK
+Milky	Mleczna	potion.prefix.milky	OK
+Diffuse	Rozproszona	potion.prefix.diffuse	OK
+Artless	Naturalna	potion.prefix.artless	OK
+Thin	Rozrzedzona	potion.prefix.thin	OK
+Awkward	Klarowna	potion.prefix.awkward	OK
+Flat	Bezbarwna	potion.prefix.flat	OK
+Bulky	Cierpka	potion.prefix.bulky	OK
+Bungling	Paskudna	potion.prefix.bungling	OK
+Buttered	Maślana	potion.prefix.buttered	OK
+Smooth	Gładka	potion.prefix.smooth	OK
+Suave	Słodka	potion.prefix.suave	OK
+Debonair	Jowialna	potion.prefix.debonair	OK
+Thick	Gęsta	potion.prefix.thick	OK
+Elegant	Wykwintna	potion.prefix.elegant	OK
+Charming	Urokliwa	potion.prefix.charming	OK
+Dashing	Ognista	potion.prefix.dashing	OK
+Refined	Rafinowana	potion.prefix.refined	OK
+Cordial	Serdeczna	potion.prefix.cordial	OK
+Sparkling	Musująca	potion.prefix.sparkling	OK
+Potent	Silna	potion.prefix.potent	OK
+Foul	Zepsuta	potion.prefix.foul	OK
+Odorless	Bezwonna	potion.prefix.odorless	OK
+Rank	Cuchnąca	potion.prefix.rank	OK
+Harsh	Ostra	potion.prefix.harsh	OK
+Acrid	Drażniąca	potion.prefix.acrid	OK
+Gross	Obrzydliwa	potion.prefix.gross	OK
+Stinky	Śmierdząca	potion.prefix.stinky	OK
+Sharpness	Ostrość	enchantment.damage.all	OK
+Smite	Pogromca nieumarłych	enchantment.damage.undead	OK
+Bane of Arthropods	Zmora stawonogów	enchantment.damage.arthropods	OK
+Knockback	Odrzut	enchantment.knockback	OK
+Fire Aspect	Zaklęty ogień	enchantment.fire	OK
+Protection	Ochrona	enchantment.protect.all	OK
+Fire Protection	Odporność na ogień	enchantment.protect.fire	OK
+Feather Falling	Powolne Opadanie	enchantment.protect.fall	OK
+Blast Protection	Ochrona przed wybuchem	enchantment.protect.explosion	OK
+Projectile Protection	Ochrona przed pociskami	enchantment.protect.projectile	OK
+Respiration	Oddychanie	enchantment.oxygen	OK
+Aqua Affinity	Wydajność pod wodą	enchantment.waterWorker	OK
+Efficiency	Wydajność	enchantment.digging	OK
+Silk Touch	Jedwabny dotyk	enchantment.untouching	OK
+Unbreaking	Niezniszczalność	enchantment.durability	OK
+Looting	Grabież	enchantment.lootBonus	OK
+Fortune	Szczęście	enchantment.lootBonusDigger	OK
+Power	Moc	enchantment.arrowDamage	OK
+Flame	Płomień	enchantment.arrowFire	OK
+Punch	Uderzenie	enchantment.arrowKnockback	OK
+Infinity	Nieskończoność	enchantment.arrowInfinite	OK
+Achievements	Osiągnięcia	gui.achievements	OK
+Statistics	Statystyki	gui.stats	OK
+General	Ogólne	stat.generalButton	OK
+Blocks	Bloki	stat.blocksButton	OK
+Items	Przedmioty	stat.itemsButton	OK
+Times Used	Użyć	stat.used	OK
+Times Mined	Wydobytych	stat.mined	OK
+Times Depleted	Zużytych	stat.depleted	OK
+Times Crafted	Wytworzonych	stat.crafted	OK
+Times played	Liczba gier	stat.startGame	OK
+Worlds played	Stworzone światy	stat.createWorld	OK
+Saves loaded	Wczytanych gier	stat.loadWorld	OK
+Multiplayer joins	Dołączeń do gry wieloosobowej	stat.joinMultiplayer	OK
+Games quit	Wyjścia z gry	stat.leaveGame	OK
+Minutes Played	Minut gry	stat.playOneMinute	OK
+Distance Walked	Dystans przebyty pieszo	stat.walkOneCm	OK
+Distance Fallen	Dystans przebyty spadając	stat.fallOneCm	OK
+Distance Swum	Dystans przebyty wpław	stat.swimOneCm	OK
+Distance Flown	Dystans przebyty lecąc	stat.flyOneCm	OK
+Distance Climbed	Dystans przebyty wspinając się	stat.climbOneCm	OK
+Distance Dove	Dystans przebyty nurkując	stat.diveOneCm	OK
+Distance by Minecart	Dystans przebyty w wagoniku	stat.minecartOneCm	OK
+Distance by Boat	Dystans przebyty łódką	stat.boatOneCm	OK
+Distance by Pig	Dystans przebyty na świni	stat.pigOneCm	OK
+Jumps	Skoków	stat.jump	OK
+Items Dropped	Upuszczonych przedmiotów	stat.drop	OK
+Damage Dealt	Zadanych obrażeń	stat.damageDealt	OK
+Damage Taken	Otrzymanych obrażeń	stat.damageTaken	OK
+Number of Deaths	Liczba zgonów	stat.deaths	OK
+Mob Kills	Zabitych stworzeń	stat.mobKills	OK
+Player Kills	Zabitych graczy	stat.playerKills	OK
+Fish Caught	Złowionych ryb	stat.fishCaught	OK
+%1$s Mined	%1$s wydobytych	stat.mineBlock	OK
+%1$s Crafted	%1$s wytworzonych	stat.craftItem	OK
+%1$s Used	%1$s użytych	stat.useItem	OK
+%1$s Depleted	%1$s zużytych	stat.breakItem	OK
+Achievement get!	Osiągnięcie zdobyte!	achievement.get	OK
+Taken!	Wykonano!	achievement.taken	OK
+Requires '%1$s'	Wymaga '%1$s'	achievement.requires	OK
+Taking Inventory	Używanie ekwipunku	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Naciśnij '%1$s' aby otworzyć swój ekwipunek	achievement.openInventory.desc	OK
+Getting Wood	Zbieranie drewna	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Bij drzewo, dopóki nie wypadnie z niego blok drewna	achievement.mineWood.desc	OK
+Benchmarking	Rzemieślnictwo	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Skonstruuj stół rzemieślniczy używając czterech bloków desek	achievement.buildWorkBench.desc	OK
+Time to Mine!	Czas kopać!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Użyj desek i patyków aby skonstruować kilof	achievement.buildPickaxe.desc	OK
+Hot Topic	Życie na gorąco	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Zbuduj piec z ośmiu bloków bruku	achievement.buildFurnace.desc	OK
+Acquire Hardware	Ciężki sprzęt	achievement.acquireIron	OK
+Smelt an iron ingot	Wytop sztabkę żelaza	achievement.acquireIron.desc	OK
+Time to Farm!	Czas na żniwa!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Użyj desek i patyków, aby skonstruować motykę	achievement.buildHoe.desc	OK
+Bake Bread	Pieczenie chleba	achievement.makeBread	OK
+Turn wheat into bread	Przerób pszenicę na chleb	achievement.makeBread.desc	OK
+The Lie	Kłamstwo	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Pszenica, cukier, mleko i jajka!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Ulepszanie	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Skonstruuj lepszy kilof	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Przepyszna ryba	achievement.cookFish	OK
+Catch and cook fish!	Złów i upiecz rybę!	achievement.cookFish.desc	OK
+On A Rail	Na torach	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Przejedź w wagoniku co najmniej 1 km od punktu z którego wyruszyłeś	achievement.onARail.desc	OK
+Time to Strike!	Do ataku!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Użyj desek i patyków aby skonstruować miecz	achievement.buildSword.desc	OK
+Monster Hunter	Łowca potworów	achievement.killEnemy	OK
+Attack and destroy a monster	Zaatakuj i pokonaj potwora	achievement.killEnemy.desc	OK
+Cow Tipper	Raz krowie śmierć	achievement.killCow	OK
+Harvest some leather	Zdobądź trochę skóry	achievement.killCow.desc	OK
+When Pigs Fly	Gdy świnie zaczną latać	achievement.flyPig	OK
+Fly a pig off a cliff	Zleć na świni z urwiska	achievement.flyPig.desc	OK
+Sniper Duel	Pojedynek snajperów	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Zabij szkieleta strzałą z odległości większej niż 50 metrów	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	DIAMENTY!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Wydobądź diamenty za pomocą żelaznych narzędzi	achievement.diamonds.desc	OK
+We Need to Go Deeper	Musimy zejść głębiej	achievement.portal	OK
+Build a portal to the Nether	Zbuduj portal do Netheru	achievement.portal.desc	OK
+Return to Sender	Zwrot do nadawcy	achievement.ghast	OK
+Destroy a Ghast with a fireball	Pokonaj Ghasta za pomocą kuli ognia	achievement.ghast.desc	OK
+Into Fire	Prosto w ogień	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Pozbaw płomyka jego różdżki	achievement.blazeRod.desc	OK
+Local Brewery	Lokalny browar	achievement.potion	OK
+Brew a potion	Uwarz miksturę	achievement.potion.desc	OK
+The End?	Koniec?	achievement.theEnd	OK
+Locate the End	Zlokalizuj End	achievement.theEnd.desc	OK
+The End.	Koniec.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Pokonaj Smoka Endu	achievement.theEnd2.desc	OK
+Enchanter	Zaklinacz	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Użyj książki, obsydianu i diamentów, aby skonstruować stół do zaklęć	achievement.enchantments.desc	OK
+Overkill	Niszczyciel	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	Zadaj osiem serc obrażeń pojedynczym ciosem	achievement.overkill.desc	OK
+Librarian	Bibliotekarz	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Zbuduj kilka biblioteczek, by ulepszyć stół do zaklęć	achievement.bookcase.desc	OK
+Mods and Texture Packs	Zestawy tekstur	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Copyright Mojang AB. Do not distribute!	Prawa autorskie Mojang AB. Nie rozpowszechniać!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Copyright Mojang AB. Do not distribute.	Prawa autorskie Mojang AB. Nie rozpowszechniać!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Delete world...	Usuń świat	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	Nie udało się połączyć z serwerem	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	Wytwarzanie	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	Ekran tytułowy	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	Wybór przedmiotu	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	Domyślny wygląd Minecrafta	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	Zapisywanie chunków	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	Wstępne symulowanie świata	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	Powrót do gry	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	Zapisz i wyjdź do menu	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	Zapisz i wyjdź do menu	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	Menu gry	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	Zapisywanie świata..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	Teraz odtwarzane	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	Zaklnij	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	Brak pamięci!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	W Minecraftie zabrakło pamięci.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	Może to wynikać z błędu w grze lub z tego,	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	że maszyna wirtualna Java otrzymała za mało	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	pamięci. Jeśli grasz w przeglądarce, spróbuj	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	pobrać grę i grać w niej offline.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	Uruchom grę ponownie.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	Konflikt zapisu świata	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	Minecraft wykrył konflikt w danych zapisu świata.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	Może to wynikać z dwóch kopii gry	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	sięgających do tego samego świata.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	Aby zapobiec uszkodzeniu świata, bieżąca gra została zamknięta.	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	Kup grę, aby móc	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	zapisywać swoje światy online.	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	Kup na minecraft.net	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	Tabliczka	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	Usuń świat	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	Nieprawidłowa wiadomość	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	Tryb jednoosobowy	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	Tryb wieloosobowy	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	Wyjdź z gry	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	Wpisz nazwę świata:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	Generowanie świata	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	Generuj nowy świat...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	Zapisz świat	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	Zapisywanie świata..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	Wczytywanie świata	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	Ładowanie świata..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	Stwórz nowy świat	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	Rozmiar: Normalny	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	Rozmiar: Mały	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	Rozmiar: Ogromny	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	Motyw: Normalny	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	Motyw: Piekło	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	Motyw: Raj	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	Motyw: Lasy	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	Kształt: Kwadratowy	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	Kształt: Długi	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	Kształt: Głęboki	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	Typ: Wyspa	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	Typ: Oryginalny	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	Ogromny	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	Odczyt..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	Zapisano grę	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	Zapis..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	Przygotowywanie do tworzenia świata…	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	Przygotowanie bytów..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	Błąd klienta	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	Gra się popsuła!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	Typ: Śródlądowy	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	Typ: Unoszący	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	Typ: Płaski	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	Warstwa gleby..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	Oświetlanie..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	Rzeźbienie..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	Podnoszenie..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	Erozja..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	Wzrost..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	Sadzenie..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	Nawadnianie..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	Topnienie..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	Tworzenie stworzeń..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	Budowanie..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	Składanie..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	Przetwarzanie końcowe..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	Obliczanie światła..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	Gra jednoosobowa!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	Wczytaj plik...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	Zapisz plik...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	Wybierz blok	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- pusty -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	Pobieranie listy światów..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	Wybieranie pliku..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	Nie udało się wczytać światów	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	Zmień świat...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	Zagraj świat samouczka	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	Zapisz	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	Łączenie z serwerem…	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	Wybierz świat	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	Odwróć oś myszy	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	Odległość renderowania	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	Animacja chodzenia	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	Anaglifowe 3D	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	Ogranicz klatki/s	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	Wł./Wył. mgłę	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	Maks. FPS	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	Daleka	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	Dokładna	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	Niewielka	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	Krótka	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	Normalna	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	Szybka	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(lub zalogowano z innego miejsca)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	Miejsce zapisu:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	Miejsce wczytania:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	Ładowanie chunków	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	Prawa autorskie Mojang Specifications. Nie rozpowszechniać!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
+Gasp!	Ojej!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Zagraj w świat demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Zresetuj świat demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	Świt pierwszego dnia!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	Świt drugiego dnia!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	Świt trzeciego dnia!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	Świt czwartego dnia!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	Świt piątego dnia!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	Demo dobiegło końca (dzień 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	pozostały już tylko dwa dni!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	Nastał ostatni dzień, a wersja próbna	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	właśnie się kończy!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Kup pełną wersję Minecraft, aby	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	kontynuować grę w tym świecie!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Kup teraz!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Graj dalej!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Poruszaj się klawiszami W, A, S, D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Rozglądaj się myszą	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Otwórz ekwipunek klawiszem E	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	F1 przełącza wyświetlanie interfejsu	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	F2 robi zrzut ekranu	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	Aby kopać kamień lub rudy, musisz	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	wytworzyć kilof. Najpierw musisz	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	wytworzyć stół rzemieślniczy.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	Chcąc coś wytworzyć, spróbuj "narysować" przedmiot	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	w polu craftingu w ekwipunku lub na	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	stole, używając odpowiednich zasobów.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Stół rzemieślniczy to cztery bloki drewna)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	ps. Kliknij prawym,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	aby otworzyć!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Proszę trochę rzeczy!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Proszę trochę rzeczy!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	ps. Kliknij prawym,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Duża skrzynia	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	W pełnej wersji gry możesz:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Grać dłużej niż pięć dni	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Grać wieloosobowo ze znajomymi	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Stworzyć własną teksturę gracza	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Mieć wiele zapisów, a każdy nowy świat	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  jest losowy i niepowtarzalny.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Więc śpiesz się i zbuduj najlepszą bazę,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	To demo potrwa pięć dni w grze, czyli	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	około 1 godziny i 40 minut czasu rzeczywistego.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Gdy czas minie, nadal będziesz mógł	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	grać w tym świecie, zachowując wszystko,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	co zbudowałeś, i cały swój ekwipunek.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	Po zakupie gry będziesz mógł	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	chodzić i oglądać świat, ale nie	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	będziesz mógł oddziaływać na świat.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Możesz restartować demo w każdej chwili z menu	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	głównego, ale tylko jeden świat	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	może być aktywny, więc resetuje to	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	twoje postępy.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Zobacz, co zbudowali inni gracze:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Przeczytaj o Minecraft na PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	Więcej wskazówek i spoilerów:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Pozostały czas:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	zostanie utracony na zawsze!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	trwają właśnie testy tylko dla zaproszonych.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Publiczne (i błędne) testy nadejdą za kilka tygodni.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Jeśli otrzymałeś kod zaproszenia, wpisz go poniżej:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	trwają właśnie wczesne testy pełne błędów.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	Serwer prawie nigdy nie działa, ale jeśli chcesz	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	spróbować połączyć, wpisz "%1$s" poniżej:	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Nie udało się połączyć z serwerem	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Ogranicz klatki/s	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Lista graczy	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Naciśnij 'E' aby otworzyć swój ekwipunek	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Naciśnij 'I' aby otworzyć swój ekwipunek	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Drażniąca Mikstura	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Naturalna Mikstura	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Klarowna Mikstura	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Łagodna Mikstura	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Cierpka Mikstura	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Paskudna Mikstura	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Maślana Mikstura	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Urokliwa Mikstura	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Czysta Mikstura	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Serdeczna Mikstura	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Ognista Mikstura	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Jowialna Mikstura	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Rozproszona Mikstura	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Wykwintna Mikstura	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Luksusowa Mikstura	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Bezbarwna Mikstura	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Zepsuta Mikstura	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Obrzydliwa Mikstura	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Ostra Mikstura	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Mleczna Mikstura	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Mętna Mikstura	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Bezwonna Mikstura	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Silna Mikstura	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Cuchnąca Mikstura	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Rafinowana Mikstura	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Gładka Mikstura	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Musująca Mikstura	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Śmierdząca Mikstura	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Słodka Mikstura	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Gęsta Mikstura	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Rozrzedzona Mikstura	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Nieciekawa Mikstura	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Ślepota II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Ślepota III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Ślepota IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Nudności II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Nudności III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Nudności IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Siła II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Siła III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Siła IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Wyczerpanie II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Wyczerpanie III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Wyczerpanie IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Pośpiech II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Pośpiech III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Pośpiech IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Odporność na ogień II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Odporność na ogień III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Odporność na ogień IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Natychmiastowe obrażenia II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Natychmiastowe obrażenia III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Natychmiastowe obrażenia IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Natychmiastowe leczenie II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Natychmiastowe leczenie III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Natychmiastowe leczenie IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Głód II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Głód III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Głód IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Niewidzialność II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Niewidzialność III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Niewidzialność IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Zwiększony skok II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Zwiększony skok III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Zwiększony skok IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Spowolnienie II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Spowolnienie III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Spowolnienie IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Szybkość II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Szybkość III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Szybkość IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Widzenie w ciemności II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Widzenie w ciemności III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Widzenie w ciemności IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Trucizna II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Trucizna III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Trucizna IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Regeneracja II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Regeneracja III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Regeneracja IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Odporność II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Odporność III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Odporność IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Oddychanie pod wodą II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Oddychanie pod wodą III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Oddychanie pod wodą IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Osłabienie II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Osłabienie III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Osłabienie IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Skrzynia zaopatrzenia Steve Co.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	Aby to otworzyć, potrzebujesz klucza do	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	skrzyni zaopatrzenia Steve Co. Znajdziesz go w	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	sklepie Minecraft.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	Nie teraz	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	Przejdź do sklepu	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
