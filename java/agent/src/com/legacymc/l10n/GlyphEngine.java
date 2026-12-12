@@ -222,13 +222,7 @@ public final class GlyphEngine {
         for (int i = 0; i < len; ) {
             if (i < len - 1 && s.charAt(i) == '&') { // 格式码腿：老式色表逐段对位（run 外 glColor 合法）
                 int idx = "0123456789abcdef".indexOf(Character.toLowerCase(s.charAt(i + 1)));
-                if (idx < 0 || idx > 15) idx = 15;
-                int rB = (idx & 8) << 3;
-                int gB = (idx & 4) << 6;
-                int bB = (idx & 2) << 5;
-                if ((idx & 1) != 0) { rB += 191; gB += 191; bB += 191; }
-                int nc = rB << 16 | gB << 8 | bB;
-                if (shadow) nc = (nc & 16579836) >> 2;
+                int nc = quadColor(idx, shadow);
                 GL11.glColor4f((float) (nc >> 16 & 255) / 255.0F,
                         (float) (nc >> 8 & 255) / 255.0F,
                         (float) (nc & 255) / 255.0F, 1.0F);
@@ -260,6 +254,21 @@ public final class GlyphEngine {
             } else i++;
         }
         if (texToggle) GL11.glDisable(GL11.GL_TEXTURE_2D); // 原版核末腿复刻（契约：画完关断，见头注）
+    }
+
+    /** Quad 带老式色表（0.31 FontRenderer.renderString 位映射复刻，纯算可烟雾断言）：
+     *  bit3=亮度基 64；bit2/bit1/bit0=R/G/B ×191；越界码 clamp 15；阴影遍 (c&0xFCFCFC)>>2。
+     *  历史雷（2026-12-12 实屏"分数 0 变黑"案）：旧式 `(idx&4)<<6` 在 bit2=1 时=256
+     *  溢出 G 字节串染 R，&e(14) 算成 RGB(65,0,64) 暗紫。amp/beta 核走原版烘焙显示
+     *  列表零自算=同案免疫（带审计结论，dev31-quad/classic-quad 两带共用本腿）。 */
+    static int quadColor(int idx, boolean shadow) {
+        if (idx < 0 || idx > 15) idx = 15;
+        int bright = (idx & 8) << 3;
+        int nc = ((((idx & 4) >> 2) * 191 + bright) << 16)
+               | ((((idx & 2) >> 1) * 191 + bright) << 8)
+               | (((idx & 1) * 191 + bright));
+        if (shadow) nc = (nc & 16579836) >> 2;
+        return nc;
     }
 
     /** 全格 8×8 quad：四顶点照 0202 javap（上边 y+7.99、UV 右/下边 +7.99 裁边）。 */

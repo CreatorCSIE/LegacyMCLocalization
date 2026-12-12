@@ -181,6 +181,20 @@ public class Smoke {
                 System.out.println("DEV31-WIDTH=" + (qf == 0 ? "PASS" : "FAIL(" + qf + ")")
                         + " (cjk=" + qcjk + " U8C17=" + qu + " copy=" + qc + ")");
                 if (qf != 0) System.exit(11);
+                // QUAD-COLOR：老式色表位映射断言（2026-12-12 "分数 0 变黑"案回归哨兵，
+                // 0.31 FontRenderer.renderString 对榫值：&e=0xFFFF40、&c=0xFF4040、
+                // &f=0xFFFFFF、&0=0、阴影 (c&0xFCFCFC)>>2、越界 clamp 15）。
+                int qcf = 0;
+                qcf += GlyphEngine.quadColor(14, false) == 0xFFFF40 ? 0 : 1;
+                qcf += GlyphEngine.quadColor(12, false) == 0xFF4040 ? 0 : 1;
+                qcf += GlyphEngine.quadColor(15, false) == 0xFFFFFF ? 0 : 1;
+                qcf += GlyphEngine.quadColor(0, false) == 0 ? 0 : 1;
+                qcf += GlyphEngine.quadColor(14, true) == 0x3F3F10 ? 0 : 1;
+                qcf += GlyphEngine.quadColor(-1, false) == 0xFFFFFF ? 0 : 1;
+                System.out.println("QUAD-COLOR=" + (qcf == 0 ? "PASS" : "FAIL(" + qcf + ")")
+                        + " (e=" + Integer.toHexString(GlyphEngine.quadColor(14, false))
+                        + " eSh=" + Integer.toHexString(GlyphEngine.quadColor(14, true)) + ")");
+                if (qcf != 0) System.exit(12);
             }
         }
 
