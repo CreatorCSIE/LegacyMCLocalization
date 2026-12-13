@@ -751,6 +751,8 @@ Planting..	植生..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷�
 Watering..	水やり..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Melting..	融解..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Spawning..	スポーン..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Grabbing large screenshot	アイソメスクリーンショットを撮影中	hardcoded:Indev F7大截图腿串[curated:hardcoded-z2,案卷㉗]	OK
+Rendering	レンダリング	hardcoded:Indev F7副行串[curated:hardcoded-z2,案卷㉗]	OK
 Building..	建築..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Assembling..	組立..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Post-processing..	後処理..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
@@ -950,3 +952,4 @@ open this. You can pick one up at the	鍵が必要です。Minecraftストアで
 Minecraft store.	入手できます。	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Not now	あとで	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Go to store	ストアへ移動	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Saving as %s	%s として保存中	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK

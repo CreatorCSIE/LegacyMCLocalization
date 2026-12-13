@@ -749,6 +749,8 @@ Planting..	Sazení..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷�
 Watering..	Zalévání..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Melting..	Tání..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Spawning..	Tvoření bytostí..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Grabbing large screenshot	Pořizování izometrického snímku	hardcoded:Indev F7大截图腿串[curated:hardcoded-z2,案卷㉗]	OK
+Rendering	Vykreslování	hardcoded:Indev F7副行串[curated:hardcoded-z2,案卷㉗]	OK
 Building..	Stavba..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Assembling..	Sestavování..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Post-processing..	Dodatečné zpracování..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
@@ -948,3 +950,4 @@ open this. You can pick one up at the	bedny Steve Co. Seženeš ho v	hardcoded:s
 Minecraft store.	obchodě Minecraft.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Not now	Nyní ne	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Go to store	Jít do obchoda	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Saving as %s	Ukládání jako %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK

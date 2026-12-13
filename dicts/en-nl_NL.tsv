@@ -726,6 +726,8 @@ Planting..	Beplanten..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案�
 Watering..	Besproeien..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Melting..	Smelten..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Spawning..	Creatures plaatsen..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Grabbing large screenshot	Isometrische schermafbeelding maken	hardcoded:Indev F7大截图腿串[curated:hardcoded-z2,案卷㉗]	OK
+Rendering	Rendereren	hardcoded:Indev F7副行串[curated:hardcoded-z2,案卷㉗]	OK
 Building..	Bouwen..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Assembling..	Assembleren..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Post-processing..	Nabewerking..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
@@ -925,3 +927,4 @@ open this. You can pick one up at the	Steve Co. nodig om dit te openen. Koop er	
 Minecraft store.	een bij de Minecraft-winkel.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Not now	Niet nu	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Go to store	Naar de winkel	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Saving as %s	Opslaan als %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK

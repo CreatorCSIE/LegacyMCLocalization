@@ -329,6 +329,21 @@ _TH_STAGE = {'Soiling..': 'กำลังกลบหน้าดิน..', 'Li
              'Post-processing..': 'กำลังประมวลผลต่อ..', 'Calculating light..': 'กำลังคำนวณแสง..'}
 for _k, _v in _TH_STAGE.items():
     Z2_TABLE[_k]['th_TH'] = _v
+# Indev F7 等轴截图链两串（v0.2.4，0223 源 EntityRenderer L206/L215；
+# zh 权威=等轴截图系用户裁定，方法面 grabLargeScreenshot/mc_map 全图等轴渲染）
+Z2_TABLE['Grabbing large screenshot'] = {
+    'fr_FR': 'Capture isométrique en cours',
+    'de_DE': 'Iso-Screenshot wird erstellt',
+    'es_ES': 'Capturando vista isométrica',
+    'pt_BR': 'Capturando visão isométrica',
+    'ru_RU': 'Создаётся изометрический снимок',
+    'ja_JP': 'アイソメスクリーンショットを撮影中',
+    'ko_KR': '아이소메트릭 스크린샷 촬영 중',
+    'th_TH': 'กำลังจับภาพไอโซเมตริก'}
+Z2_TABLE['Rendering'] = {
+    'fr_FR': 'Rendu', 'de_DE': 'Rendern', 'es_ES': 'Renderizando',
+    'pt_BR': 'Renderizando', 'ru_RU': 'Рендеринг', 'ja_JP': 'レンダリング',
+    'ko_KR': '렌더링', 'th_TH': 'กำลังเรนเดอร์'}
 _TH_Z2 = {
  'The default look of Minecraft': 'รูปลักษณ์เริ่มต้นของ Minecraft',
  'Saving chunks': 'กำลังบันทึกชังก์', 'Loading chunks': 'กำลังโหลดชังก์',

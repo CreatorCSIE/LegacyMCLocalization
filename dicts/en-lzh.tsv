@@ -856,6 +856,8 @@ Watering..	灌溉..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
 Melting..	消融..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
 Spawning..	出生..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
 Building..	築造..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
+Grabbing large screenshot	方捕等軸畫	hardcoded:Indev F7大截图腿串[curated:z2-lzh,案卷㉜]	OK
+Rendering	方渲	hardcoded:Indev F7副行串[curated:z2-lzh,案卷㉜]	OK
 Assembling..	組構..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
 Post-processing..	後治..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
 Calculating light..	算光..	hardcoded:Indev生成阶段串[curated:z2-lzh,案卷㉛]	OK
@@ -952,3 +954,4 @@ open this. You can pick one up at the	鑰一枚。可往	hardcoded:sv弹窗[cura
 Minecraft store.	Minecraft商店取之。	hardcoded:sv弹窗[curated:z2-lzh,b1.4 crate弹窗连读3,案卷㉛]	OK
 Not now	暫不	hardcoded:sv弹窗[curated:z2-lzh,案卷㉛]	OK
 Go to store	往商店	hardcoded:sv弹窗[curated:z2-lzh,案卷㉛]	OK
+Saving as %s	方存為 %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK

@@ -843,6 +843,8 @@ Smooth Potion	攪勻的藥水	potion.prefix.smooth[curated:键差集批pre2药�
 Soiling..	正在鋪土...	hardcoded:Indev生成阶段串[in223尾局;Z2,era双点形照Save level..惯例];tw㉓	OK
 Sparkling Potion	發光的藥水	potion.prefix.sparkling[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字];tw㉓	OK
 Spawning..	出生中..	hardcoded:Indev生成阶段串[in223尾局;Z2,用户裁定=出生中;与Generating level=生成世界中避撞];tw㉓	OK
+Grabbing large screenshot	正在截取等軸擷圖	hardcoded:Indev F7大截图腿串[0223源EntityRenderer L206;Z2,用户裁定=等轴截图(方法面grabLargeScreenshot/mc_map全图等轴渲染),v0.2.4];tw㉓	OK
+Rendering	正在渲染	hardcoded:Indev F7副行串[0223源EntityRenderer L215 displayLoadingString;Z2,v0.2.4];tw㉓	OK
 Speed II	加速 II	potion.moveSpeed[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字];tw㉓	OK
 Speed III	加速 III	potion.moveSpeed[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字];tw㉓	OK
 Speed IV	加速 IV	potion.moveSpeed[curated:键差集批pre2药水命名面:名=1.1zh前缀+药水(语序同构),强度=1.1zh效果名剥尾+罗马数字];tw㉓	OK
@@ -952,3 +954,4 @@ open this. You can pick one up at the	鑰匙。你可以前往	hardcoded:sv弹�
 Minecraft store.	Minecraft商店獲取。	hardcoded:sv弹窗[curated:tw-backfill,b1.4 crate弹窗连读3,案卷㉜]	OK
 Not now	暫不	hardcoded:sv弹窗[curated:tw-backfill,案卷㉜]	OK
 Go to store	前往商店	hardcoded:sv弹窗[curated:tw-backfill,案卷㉜]	OK
+Saving as %s	正在儲存為 %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5];tw	OK

@@ -746,6 +746,8 @@ Planting..	Dikim..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗
 Watering..	Sulama..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Melting..	Erime..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Spawning..	Varlık doğurma..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Grabbing large screenshot	İzometrik ekran görüntüsü alınıyor	hardcoded:Indev F7大截图腿串[curated:hardcoded-z2,案卷㉗]	OK
+Rendering	İşleniyor	hardcoded:Indev F7副行串[curated:hardcoded-z2,案卷㉗]	OK
 Building..	İnşa..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Assembling..	Birleştirme..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
 Post-processing..	İşlem sonrası..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
@@ -945,3 +947,4 @@ open this. You can pick one up at the	Anahtarına ihtiyacın var. Bir tane alabi
 Minecraft store.	yer: Minecraft mağazası.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Not now	Şimdi değil	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Go to store	Mağazaya git	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Saving as %s	%s olarak kaydediliyor	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK

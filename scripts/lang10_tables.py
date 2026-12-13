@@ -583,6 +583,26 @@ Z2 = {
  },
 }
 
+# ── Indev F7 等轴截图链两串（v0.2.4，0223 源 EntityRenderer L206/L215）──
+# zh 权威=等轴截图（用户裁定；方法面 grabLargeScreenshot/mc_map 全图等轴渲染）
+_F7_GRAB = {'it_IT': 'Cattura assonometrica in corso',
+            'pl_PL': 'Tworzenie zrzutu izometrycznego',
+            'nl_NL': 'Isometrische schermafbeelding maken',
+            'tr_TR': 'İzometrik ekran görüntüsü alınıyor',
+            'vi_VN': 'Đang chụp ảnh màn hình đẳng góc',
+            'cs_CZ': 'Pořizování izometrického snímku',
+            'sv_SE': 'Isometrisk skärmdump skapas',
+            'da_DK': 'Isometrisk skærmbillede oprettes',
+            'uk_UA': 'Створюється ізометричний знімок',
+            'el_GR': 'Λήψη ισομετρικού στιγμιότυπου'}
+_F7_RENDER = {'it_IT': 'Rendering', 'pl_PL': 'Renderowanie', 'nl_NL': 'Rendereren',
+              'tr_TR': 'İşleniyor', 'vi_VN': 'Đang kết xuất', 'cs_CZ': 'Vykreslování',
+              'sv_SE': 'Rendering', 'da_DK': 'Rendering',
+              'uk_UA': 'Рендеринг', 'el_GR': 'Απόδοση'}
+for _l in LANGS10:
+    Z2[_l]['Grabbing large screenshot'] = _F7_GRAB[_l]
+    Z2[_l]['Rendering'] = _F7_RENDER[_l]
+
 # ── era 钮题（ERA_TABLE 扩列）──
 ERA = {'it_IT': 'Che colpo!', 'pl_PL': 'Ojej!', 'nl_NL': 'Wauw!', 'tr_TR': 'Aman!',
        'vi_VN': 'Ôi!', 'cs_CZ': 'Ach!', 'sv_SE': 'Herregud!', 'da_DK': 'Sådan!',
