@@ -19,24 +19,14 @@ public final class L10nAgent {
 
     public static void premain(String args, Instrumentation inst) {
         try {
-            // fat jar ASM 腿（v0.2.1）：内嵌 /lib/asm-9.7.jar 解temp→appendToBootstrapClassLoaderSearch。
-            // 语义=旧双构件方案（bootstrap ASM 优先于 legacyfix 系统 CL 副本）；agent 类自身留
-            // 系统 CL 可见游戏类。**禁 Boot-Class-Path 自引用**——那会把整个 agent 落 bootstrap，
-            // GlyphEngine→GL11 NoClassDefFoundError 实弹教训（fr 局 2026-12-11）。
-            try {
-                java.io.InputStream ain = L10nAgent.class.getResourceAsStream("/lib/asm-9.7.jar");
-                if (ain != null) {
-                    java.io.File tmp = java.io.File.createTempFile("l10n-asm-", ".jar");
-                    tmp.deleteOnExit();
-                    java.io.FileOutputStream fo = new java.io.FileOutputStream(tmp);
-                    try {
-                        byte[] b = new byte[65536];
-                        int n;
-                        while ((n = ain.read(b)) > 0) fo.write(b, 0, n);
-                    } finally { fo.close(); ain.close(); }
-                    inst.appendToBootstrapClassLoaderSearch(new JarFile(tmp));
-                }
-            } catch (Throwable a) { /* ASM 注入失败=transformer 构造失败走 fatal fail-open */ }
+            // ASM 供给腿（T1 改判，案卷㉝ 2026-12-16）：v0.2.1 的 解temp→
+            // appendToBootstrapClassLoaderSearch 会劫持全 JVM org.objectweb.asm.*，
+            // 在自带第二份 ASM 的宿主（QCL×launchwrapper-1.5×asm-4.1 transformer 链）
+            // 上炸 getCommonSuperClass 失败语义分家（TypeNotPresentException）。
+            // 现由 build.ps1 Relocate 腿把 ASM 整库遮蔽进 com.legacymc.l10n.shaded.asm.*
+            // （fat jar 内具名私有副本，系统 CL 随 agent jar 可见），bootstrap append
+            // 整条退役。**禁 Boot-Class-Path 自引用**——agent 类落 bootstrap 后游戏类
+            // (LWJGL) 不可见 = GL11 NoClassDefFoundError 实弹教训（fr 局 2026-12-11）。
             Map<String, String> cfg = parse(args);
             String cfgPath = cfg.get("config");
             if (cfgPath != null && !cfgPath.isEmpty()) {
