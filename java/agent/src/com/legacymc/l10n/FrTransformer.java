@@ -81,6 +81,12 @@ public final class FrTransformer implements ClassFileTransformer {
         try {
             Shape shape = new Shape();
             new ClassReader(buf).accept(shape, 0);
+            // T5③ 探针（案卷㉝案③）：diag 下凡 draw-pair 候选类记入口字节 md5，
+            // 对比 jar 原始值即判"运行时字节≠jar 字节"（QCL javassist 改写定罪腿）。
+            if (L10n.diag() && (shape.drawPair > 0 || shape.width)) {
+                L10n.banner("DIAG|bytes|" + name + "|md5in=" + L10n.md5(buf)
+                        + "|draw=" + shape.drawPair + "|w=" + shape.width);
+            }
             if (!shape.isFr()) {
                 if (System.getProperty("l10n.debug") != null) {
                     L10n.banner("shape-miss|" + name + "|intTbl=" + shape.intTable + "|intCnt=" + shape.intTableCount
@@ -94,6 +100,10 @@ public final class FrTransformer implements ClassFileTransformer {
                 L10n.banner("already-woven skip=" + name.replace('/', '.'));
                 return null;
             }
+            // T6（案卷㉝案③正解，织前必绑）：词典/计数/日志绑到定义 loader 实际解析的
+            // L10n 副本——QCL LaunchClassLoader 子优先从泄漏的 agent jar 复制第二份，
+            // 钩子全打在那份空副本上（案③ calls=0 根因）；桌面纯 LW 链解析回同一份=no-op。
+            L10n.bindLoader(loader);
             // 兼容 profile（plan §4.2/§6.7）：渲染核引导符探测定带。
             // Amp 带（Classic/Infdev，&=38）接线史（案卷⑰→⑱）：
             // 首试只织词典腿实锤崩溃（2010-12-07 前批 inf-20100327 局）——译文 CJK 直灌原版核

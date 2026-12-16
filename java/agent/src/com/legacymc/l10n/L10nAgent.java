@@ -47,8 +47,11 @@ public final class L10nAgent {
                 } finally { r.close(); }
                 L10n.banner("config-file=" + cfgPath);
             }
-            L10n.init(cfg);
-            if ("on".equals(cfg.get("diag"))) L10n.setDiag(true);
+            // T6（案卷㉝案③）：premain 照表面 init 系统侧副本（桌面链=最终归属；
+            // QCL 双副本链上首次 FR 命中时 bindLoader 把词典/flusher/log 交棒游戏侧、
+            // 本份降级为诊断转发壳）。stash 供游戏侧副本反射复用同一配置。
+            L10n.stashConfig(cfg);
+            L10n.init(cfg); // diag=on 已随 init 自配（双侧各自生效）
             String res = cfg.get("res");
             if (res != null && !res.isEmpty()) {
                 inst.appendToSystemClassLoaderSearch(new JarFile(res));
@@ -95,6 +98,13 @@ public final class L10nAgent {
                 L10n.banner("glyph=off(glyph_sizes.bin absent)");
             }
             inst.addTransformer(new FrTransformer());
+            // T2 第二轨（案卷㉝，opt-in qclfix=on）：系统 CL 的 launchwrapper VTI 类
+            // 不经 LW 链，须 Instrumentation 轨补 loadIconsOnFrames()V 桩救 alpha 首发路。
+            L10n.setInstrumentation(inst);
+            if ("on".equals(cfg.get("qclfix"))) {
+                inst.addTransformer(new QclFix());
+                L10n.banner("qclfix=on|rail2-attached");
+            }
             L10n.banner("agent-attached transformers=1 jvm=" + System.getProperty("java.version")
                     + " lf.version=" + System.getProperty("lf.version", "?"));
         } catch (Throwable t) {

@@ -68,6 +68,25 @@ public final class L10n {
     private static final ConcurrentHashMap<String, String> TPL_CACHE = new ConcurrentHashMap<String, String>();
     private static final ConcurrentHashMap<String, AtomicLong> TPLS = new ConcurrentHashMap<String, AtomicLong>();
 
+    // T6 双副本绑定（案卷㉝案③终审）：QCL 上 agent jar 泄漏进游戏 classpath，
+    // LaunchClassLoader 激进子优先把本类复制成第二份——织进 FR 的钩子全打在
+    // 那份未 init 的空副本上（案③ calls=0 根因）。bindLoader 在首次 FR 命中时
+    // 用定义 loader 解析副本：≠本份 → 词典/flusher/log 归属游戏侧（钩子实际
+    // 调用的那份），本份降级为诊断壳：logSuppressed 短路本份文件写（防双 flusher
+    // 同文件竞争），banner/fatal/qclCompatible 绑定后反射转发 peer（诊断流完整
+    // 落 misslog）。桌面纯 LW 链解析回同一份 = no-op 哨兵，行为与 v0.2.5 逐位一致。
+    // 本 JVM（QCL 捆绑 JRE8）禁 retransformable transformer + premain 抛异常=JVM abort
+    // → 全程 load-time 单轨、fail-open，不碰 retransform。
+    private static volatile boolean bound;
+    private static volatile boolean logSuppressed;
+    private static volatile Class<?> peer;
+    private static volatile java.lang.reflect.Method peerBanner;
+    private static volatile java.lang.reflect.Method peerQclCompat;
+    private static volatile java.lang.reflect.Method peerFatal;
+    private static volatile Map<String, String> stashedCfg;
+
+    static void stashConfig(Map<String, String> cfg) { stashedCfg = cfg; }
+
     /** 模板规则：anchors=en 字面段（nums.length+1）；outs=zh 字面段（ph.length+1）；
      *  nums=en 占位编号序；ph=zh 占位编号序（重组时按编号回指捕获）。 */
     static final class TplRule {
@@ -240,6 +259,8 @@ public final class L10n {
                 + "|entries=" + m.size()
                 + "|version=" + System.getProperty("lf.version", "?")
                 + "|java=" + System.getProperty("java.version"));
+        // T6：diag 随副本自配（游戏侧 UNVERIFIED 探针腿 qclVerifyTimeout→qclProbe 需要）
+        if ("on".equals(cfg.get("diag"))) setDiag(true);
         if (logPath != null && !logPath.isEmpty()) {
             logFile = new File(logPath);
             File dir = logFile.getParentFile();
@@ -248,6 +269,7 @@ public final class L10n {
             Thread t = new Thread(new Runnable() {
                 public void run() {
                     while (!disabled) {
+                        if (logSuppressed) return; // T6：本份被绑定降级=文件归属交棒，线程自杀
                         sleep(1500);
                         try { snapshot(f); } catch (Throwable e) { /* 遥测失败不崩游戏 */ }
                         try { qclVerifyTimeout(); } catch (Throwable e) { }
@@ -264,6 +286,40 @@ public final class L10n {
         System.out.println("L10N|premain|mode=" + mode + "|entries=" + m.size());
     }
 
+    /** T6（案卷㉝案③正解）：首次 FR 命中时由 FrTransformer 以定义 loader 调用（幂等）。
+     *  解析出不同副本 → 历史转发 + 反射 init 游戏侧（词典/flusher/shutdown hook/探针全在
+     *  钩子实际调用的那份）+ 本份 logSuppressed 降级；同一份（桌面链）→ no-op。
+     *  任何异常 = 本份继续（premain 已 init，流照常），只记账不崩。 */
+    static synchronized void bindLoader(ClassLoader l) {
+        if (bound) return;
+        bound = true;
+        try {
+            Class<?> c = Class.forName("com.legacymc.l10n.L10n", true, l);
+            if (c == L10n.class) return; // 同一份：premain init 的就是钩子目标副本
+            // 转发面=emit（收全行，含前缀）；绑 banner 会双 "L10N|" 前缀
+            java.lang.reflect.Method mBanner = c.getDeclaredMethod("emit", String.class);
+            mBanner.setAccessible(true);
+            for (String b : new ArrayList<String>(BANNER)) mBanner.invoke(null, b); // premain 历史先进游戏侧流
+            java.lang.reflect.Method mInit = c.getDeclaredMethod("init", Map.class);
+            mInit.setAccessible(true);
+            mInit.invoke(null, stashedCfg); // 词典/flusher/log 归属游戏侧副本
+            java.lang.reflect.Method mInst = c.getDeclaredMethod("setInstrumentation",
+                    java.lang.instrument.Instrumentation.class);
+            mInst.setAccessible(true);
+            mInst.invoke(null, inst); // T5 探针腿（qclProbe 需 inst）随副本交接
+            java.lang.reflect.Method mQc = c.getDeclaredMethod("qclCompatible", String.class, String.class);
+            mQc.setAccessible(true);
+            java.lang.reflect.Method mFatal = c.getDeclaredMethod("fatal", String.class, Throwable.class);
+            mFatal.setAccessible(true);
+            peerBanner = mBanner; peerQclCompat = mQc; peerFatal = mFatal;
+            peer = c;
+            logSuppressed = true; // 本份文件腿下线（同一 log= 归游戏侧 flusher，防双写竞争）
+            banner("T6|bound|loader=" + l);
+        } catch (Throwable t) {
+            banner("T6|bind-fail|" + t + "|fallback=premain-copy");
+        }
+    }
+
     static void recordFr(String cls, String drawA, String drawB, String width, String split,
             boolean glyph, FrTransformer.Shape shape, String profile) {
         String line = "L10N|FR|" + cls.replace('/', '.') + "|profile=" + profile
@@ -278,8 +334,7 @@ public final class L10n {
                                 : shape.uploaderOwner + "." + shape.uploaderName)
                         + (shape.coreTexToggle ? ",texToggle=1" : "") // ㉒ 开关腿活证
                         : "|glyph=off");
-        BANNER.add(line);
-        System.out.println(line);
+        emit(line); // T6：FR 记账行走转发面（recordFr 由系统侧 transform 调用）
     }
 
     /** v0.2.3 uni 裁决（案卷㉜十面批扩列）：拉丁面=fr/de/es/pt+it/pl/nl/tr/vi/cs/sv/da
@@ -315,8 +370,15 @@ public final class L10n {
 
     static boolean fontPatchSuspected() { return fontPatchSuspected; }
 
-    /** Present+Compatible：QCL 字体腿在场且 FR 形状命中→本件只织词典腿；武装首调用转正。 */
+    /** Present+Compatible：QCL 字体腿在场且 FR 形状命中→本件只织词典腿；武装首调用转正。
+     *  T6：Verified 武装腿必须落在钩子实际调用的副本（否则 CALLS 在游戏侧、
+     *  pendingVerify 在系统侧=VERIFIED/UNVERIFIED 判决双哑）。 */
     static void qclCompatible(String cls, String via) {
+        Class<?> p = peer;
+        java.lang.reflect.Method m = peerQclCompat;
+        if (p != null && m != null) {
+            try { m.invoke(null, cls, via); return; } catch (Throwable ignore) { }
+        }
         qclPendingVerify = true;
         qclVerifyDeadline = System.currentTimeMillis() + 30000;
         banner("QCL|PRESENT@" + cls.replace('/', '.') + "|" + via + "|COMPATIBLE|action=dict-only");
@@ -328,7 +390,72 @@ public final class L10n {
         qclPendingVerify = false;
         banner("QCL|UNVERIFIED|dict-calls=0@30s|suspect=hooks-overwritten-by-later-transformer"
                 + "|fix=list-this-agent-AFTER-font-agent-on-cmdline");
+        if (diag) qclProbe();
     }
+
+    /** T5 探针（案卷㉝案③定罪腿，diag=on 才跑）：①全 loaded 类扫 (String,III)V 方法面
+     *  持有者+各自 loader；②Minecraft.fontRenderer 运行时实际类（字段类型反查）。 */
+    private static void qclProbe() {
+        try {
+            java.lang.instrument.Instrumentation i = inst;
+            if (i == null) { banner("DIAG|probe|no-inst"); return; }
+            int shown = 0;
+            Class<?> mc = null;
+            for (Class<?> c : i.getAllLoadedClasses()) {
+                String n = c.getName();
+                if (n.equals("net.minecraft.client.Minecraft")) mc = c;
+                if (!n.startsWith("net.minecraft.")) continue;
+                try {
+                    java.lang.reflect.Method[] ms = c.getDeclaredMethods();
+                    for (java.lang.reflect.Method m : ms) {
+                        Class<?>[] p = m.getParameterTypes();
+                        if (p.length == 4 && p[0] == String.class && p[1] == Integer.TYPE
+                                && p[2] == Integer.TYPE && p[3] == Integer.TYPE
+                                && m.getReturnType() == Void.TYPE) {
+                            banner("DIAG|draw4|" + n + "#" + m.getName()
+                                    + "|loader=" + c.getClassLoader());
+                            if (++shown >= 8) break;
+                        }
+                    }
+                } catch (Throwable ignore) { /* 反射面异常=跳过该类 */ }
+            }
+            banner("DIAG|probe|draw4-shown=" + shown);
+            if (mc != null) {
+                try {
+                    for (java.lang.reflect.Field f : mc.getDeclaredFields()) {
+                        Class<?> t = f.getType();
+                        if (t.getName().startsWith("net.minecraft.")) {
+                            banner("DIAG|mc-field|" + f.getName() + ":" + t.getName()
+                                    + "|loader=" + t.getClassLoader());
+                        }
+                    }
+                } catch (Throwable f2) { banner("DIAG|mc-field|err=" + f2); }
+            } else {
+                banner("DIAG|mc-field|net.minecraft.client.Minecraft not loaded");
+            }
+        } catch (Throwable t) {
+            banner("DIAG|probe|err=" + t);
+        }
+    }
+
+    /** T2 桩记账入口（QclFix 织出的 ()V 桩跨包静态调用，必须 public）。 */
+    public static void qclfixStub(String msg) { banner(msg); }
+
+    /** 进出口字节 md5（T5③：对比 jar 原始值，判定运行时改写）。 */
+    static String md5(byte[] b) {
+        try {
+            byte[] d = java.security.MessageDigest.getInstance("MD5").digest(b);
+            StringBuilder sb = new StringBuilder();
+            for (int i = 0; i < 6; i++) {
+                sb.append(Character.forDigit((d[i] >> 4) & 0xF, 16));
+                sb.append(Character.forDigit(d[i] & 0xF, 16));
+            }
+            return sb.toString();
+        } catch (Throwable t) { return "?"; }
+    }
+
+    private static volatile java.lang.instrument.Instrumentation inst;
+    static void setInstrumentation(java.lang.instrument.Instrumentation v) { inst = v; }
 
     private static synchronized void verifyQcl() {
         if (!qclPendingVerify) return;
@@ -337,15 +464,28 @@ public final class L10n {
     }
 
     static void banner(String msg) {
-        String line = "L10N|" + msg;
+        emit("L10N|" + msg);
+    }
+
+    /** T6：绑定后诊断行单向下注游戏侧副本（其 BANNER+stdout+文件腿全活），
+     *  本份不再留副本（省内存+防双份 stdout 重复）；peer 写失败=退化本地。 */
+    private static void emit(String line) {
+        java.lang.reflect.Method pb = peerBanner;
+        if (pb != null) {
+            try { pb.invoke(null, line); return; } catch (Throwable ignore) { }
+        }
         BANNER.add(line);
         System.out.println(line);
     }
 
     static boolean isDisabled() { return disabled; }
 
-    /** fail-open：任何异常=永久停用，回退纯英文，System.err 一行。 */
+    /** fail-open：任何异常=永久停用，回退纯英文，System.err 一行。
+     *  T6：系统侧 transform 炸=游戏侧钩子同步停用（双侧同退纯英文）。 */
     static void fatal(String where, Throwable t) {
+        Class<?> p = peer;
+        java.lang.reflect.Method m = peerFatal;
+        if (p != null && m != null) { try { m.invoke(null, where, t); } catch (Throwable ignore) { } }
         if (!disabled) {
             disabled = true;
             System.err.println("L10N|DISABLED@" + where + ": " + t);
@@ -533,6 +673,7 @@ public final class L10n {
     }
 
     private static synchronized void snapshot(File f) throws Exception {
+        if (logSuppressed) return; // T6：绑定后本份不再写文件（游戏侧 flusher 接管同一 log=）
         Writer w = new OutputStreamWriter(new FileOutputStream(f), Charset.forName("UTF-8"));
         try {
             for (String b : BANNER) { w.write(b); w.write("\n"); }
