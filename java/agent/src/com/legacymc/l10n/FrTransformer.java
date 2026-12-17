@@ -48,6 +48,65 @@ public final class FrTransformer implements ClassFileTransformer {
     /** 类名 → 形状分析结果（GlyphEngine 反射取字段用）。 */
     static final ConcurrentHashMap<String, FrInfo> FR_INFO = new ConcurrentHashMap<String, FrInfo>();
 
+    // T8（案卷㉞ 发现C）：字形腿双副本交棒。FR_INFO.put 落系统侧静态表，但运行时被织入
+    // FR 调用的是游戏侧 GlyphEngine 副本——它读本侧空表 → FrState 构造抛 "no FrInfo" →
+    // GlyphEngine.width fatal=永久 fail-open 停用，而渲染核已整体替换+页未上传 →
+    // 全屏文字消失（比不织更糟，b1.7.3+a1.2.0_02 两带实锤）。bindLoader 调 mirrorLoader
+    // 解析游戏侧 FrTransformer$FrInfo/FR_INFO 持引用，每次 put 镜像重建一份。
+    // FrInfo 字段=纯 String/boolean（String、原始类型均 boot 类），反射重建无类身份问题。
+    // 桌面同副本（mirrorLoader 解析回同类）→ peerMap 恒 null = no-op 哨兵。
+    private static volatile Map<String, Object> peerMap;
+    private static volatile java.lang.reflect.Constructor<?> peerCtor;
+    private static volatile java.lang.reflect.Field peerQuad, peerToggle;
+    private static volatile boolean mirrorTried;
+
+    /** T8：解析游戏侧副本的 FR_INFO 登记面（bindLoader 调用，幂等；失败只记账不崩）。 */
+    static synchronized void mirrorLoader(ClassLoader l) {
+        if (mirrorTried) return;
+        mirrorTried = true;
+        try {
+            Class<?> ft = Class.forName("com.legacymc.l10n.FrTransformer", true, l);
+            if (ft == FrTransformer.class) return; // 桌面链同副本：无交棒面
+            java.lang.reflect.Field fm = ft.getDeclaredField("FR_INFO");
+            fm.setAccessible(true);
+            @SuppressWarnings("unchecked")
+            Map<String, Object> map = (Map<String, Object>) fm.get(null);
+            Class<?> fic = Class.forName("com.legacymc.l10n.FrTransformer$FrInfo", true, l);
+            java.lang.reflect.Constructor<?> ctor = fic.getDeclaredConstructor(
+                    String.class, String.class, String.class, String.class, String.class,
+                    String.class, String.class, String.class, String.class, boolean.class);
+            ctor.setAccessible(true);
+            java.lang.reflect.Field q = fic.getDeclaredField("quad");
+            q.setAccessible(true);
+            java.lang.reflect.Field tg = fic.getDeclaredField("texToggle");
+            tg.setAccessible(true);
+            peerMap = map; peerCtor = ctor; peerQuad = q; peerToggle = tg;
+            backfill(); // 兜底：bind 前已有登记项（异常时序）一并同步
+            L10n.banner("T8|mirror|loader=" + l);
+        } catch (Throwable t) {
+            L10n.banner("T8|mirror-fail|" + t);
+        }
+    }
+
+    /** T8：单条镜像（失败=游戏侧缺该条，记账；本侧织入照常）。 */
+    static void mirrorPut(String name, FrInfo fi) {
+        Map<String, Object> m = peerMap;
+        if (m == null) return;
+        try {
+            Object pf = peerCtor.newInstance(fi.tex, fi.buf, fi.base, fi.widths, fi.charsetOwner,
+                    fi.charsetName, fi.charsetInline, fi.uploaderOwner, fi.uploaderName, fi.amp);
+            peerQuad.setBoolean(pf, fi.quad);
+            peerToggle.setBoolean(pf, fi.texToggle);
+            m.put(name, pf);
+        } catch (Throwable t) {
+            L10n.banner("T8|mirror-put-fail|" + name + "|" + t);
+        }
+    }
+
+    private static void backfill() {
+        for (Map.Entry<String, FrInfo> e : FR_INFO.entrySet()) mirrorPut(e.getKey(), e.getValue());
+    }
+
     static final class FrInfo {
         final String tex, buf, base, widths, charsetOwner, charsetName, charsetInline,
                 uploaderOwner, uploaderName;
@@ -140,7 +199,11 @@ public final class FrTransformer implements ClassFileTransformer {
             ClassWriter cw = new ClassWriter(null, ClassWriter.COMPUTE_MAXS);
             HookWeaver hw = new HookWeaver(cw, name, shape, glyph);
             new ClassReader(buf).accept(hw, 0);
-            if (glyph) FR_INFO.put(name, shape.frInfo());
+            if (glyph) {
+                FrInfo fi = shape.frInfo();
+                FR_INFO.put(name, fi);
+                mirrorPut(name, fi); // T8（案卷㉞ 发现C）：镜像进游戏侧副本注册表
+            }
             L10n.recordFr(name, hw.drawA, hw.drawB, hw.width, hw.split, glyph, shape, profile);
             return cw.toByteArray();
         } catch (Throwable t) {

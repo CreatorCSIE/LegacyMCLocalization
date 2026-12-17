@@ -314,9 +314,36 @@ public final class L10n {
             peerBanner = mBanner; peerQclCompat = mQc; peerFatal = mFatal;
             peer = c;
             logSuppressed = true; // 本份文件腿下线（同一 log= 归游戏侧 flusher，防双写竞争）
+            // T8（案卷㉞ 发现C）：字形腿双副本交棒——FR_INFO 镜像登记 + GlyphEngine
+            // 态（enabled/agentJar）交接。缺此腿=游戏侧 GlyphEngine 读空表抛 "no FrInfo"
+            // → fatal 永久停用+渲染核已换 = 全屏文字消失（QCL b1.7.3/a1.2.0_02 实锤）。
+            FrTransformer.mirrorLoader(l);
+            glyphHandoff(l);
             banner("T6|bound|loader=" + l);
         } catch (Throwable t) {
             banner("T6|bind-fail|" + t + "|fallback=premain-copy");
+        }
+    }
+
+    /** T8（案卷㉞ 发现C）：GlyphEngine 游戏侧副本态交接——premain 的
+     *  setEnabled/setAgentJar 只落系统侧；游戏侧 openRes 靠 agentJar 走内嵌 unifont
+     *  页优先查找序，enabled 一并交接保一致（现游戏侧无运行时读面，防漂移）。
+     *  boolean/JarFile=boot 类，跨界传递安全。 */
+    private static void glyphHandoff(ClassLoader l) {
+        try {
+            Class<?> ge = Class.forName("com.legacymc.l10n.GlyphEngine", true, l);
+            if (ge == GlyphEngine.class) return; // 桌面链同副本：no-op
+            java.lang.reflect.Method se = ge.getDeclaredMethod("setEnabled", boolean.class);
+            se.setAccessible(true);
+            se.invoke(null, GlyphEngine.isEnabled());
+            java.util.jar.JarFile aj = GlyphEngine.agentJar();
+            if (aj != null) {
+                java.lang.reflect.Method sa = ge.getDeclaredMethod("setAgentJar", java.util.jar.JarFile.class);
+                sa.setAccessible(true);
+                sa.invoke(null, aj);
+            }
+        } catch (Throwable t) {
+            banner("T8|glyph-handoff-fail|" + t);
         }
     }
 

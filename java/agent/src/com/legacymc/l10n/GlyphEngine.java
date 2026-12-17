@@ -53,6 +53,8 @@ public final class GlyphEngine {
      *  ——boot 侧看不见 app CL 的 org.lwjgl（GlyphEngine 引 GL11=NoClassDefFoundError）。 */
     private static volatile java.util.jar.JarFile agentJar;
     static void setAgentJar(java.util.jar.JarFile jf) { agentJar = jf; }
+    /** T8（案卷㉞ 发现C）：bindLoader 交棒读侧——游戏侧副本需同一 JarFile 引用续供页资源。 */
+    static java.util.jar.JarFile agentJar() { return agentJar; }
 
     /** abs="/font/xxx"：内嵌优先的资源读取。缺=null（调用侧静默，plan §7.3 同律）。 */
     static InputStream openRes(String abs) {
