@@ -70,10 +70,43 @@ fd=47294e5329bb / ji=614c692f0b5d）。**主链零回归。**
 **AVD 双带复验（待用户上机）**：验收=同型 b1.7.3+a1.2.0_02 复跑见 `glyph-bind=` + 中文上屏 +
 `VERIFIED` + `calls>0` + 字形无错位；通过前 Seashore 批 6 集成仍不开闸。
 
+**版本归属（用户裁定 2026-12-17）**：T8 批（commit 9ced83c）= **v0.2.7** 内容；
+FCL 完整实测（双带复验）通过即发版。
+
+## AVD 双带复验实录（2026-12-17 22:3x，T8 件实机 PASS）
+
+**构件**：`out/agent/l10n-agent.jar` 1227207B，md5=6df9e733cfda75a009ea7ae89d18c0e7，
+推送覆盖 `/storage/emulated/0/FCL/l10n-agent.jar`（旧 T6 件 1225512B 退役）。注入旗标/台架同卷首。
+取证现场：Seashore 仓 `build/fcl-avd/t8-*.png` + `t8-b173-miss.tsv`/`t8-a120-miss.tsv`（scratch）。
+
+**b1.7.3 带**：`T8|mirror|loader=LaunchClassLoader@2a33fae0` + `T6|bound` 同 loader +
+`glyph-bind=sj uploader=a`（上卷 `glyph-bind-skip(no FrInfo)` 消失）+
+`STAT|calls=327312|hits=163656|misses=81828` + **glyph-page 上传流 15 页**（含 CJK 页
+139/141/144/152——上卷此流为零）+ 无 DISABLED。截图：菜单「单人游戏/多人游戏/材质包/
+选项…/退出游戏」+ 版权行「© Mojang AB 请勿二次分发！」全部中文上屏、字形无错位。
+HIT 6 条全对，MISS 仅 splash「Scientific!」与版本名（词典覆盖外，非字形问题）。
+md5 三点基线对榫：sj=2fa7a450f8b2 / fd=47294e5329bb / ji=614c692f0b5d。
+
+**a1.2.0_02 带**：`T8|mirror` + `T6|bound`（loader=…@123772c4）+ `glyph-bind=lg uploader=a`
+（alpha 带 lg 形状照常命中）+ `STAT|calls=157738|hits=83020` + 页上传 16 页 + 无 DISABLED。
+截图：「单人游戏/多人游戏/游玩教学世界/选项…」+「© Mojang Specifications 请勿二次分发！」
+中文全上屏。HIT 5 条含 alpha 特有 `Play tutorial level`；MISS 仅 splash「Inspirational!」。
+
+**判据改判**：验收五项中 `VERIFIED` 行**不适用 FCL 宿主**——`QCL|VERIFIED` 只在 QCL
+Compatible 路径（`qclPendingVerify`，L10n.java L487）打，FCL 局 LMC 全量自织字形腿
+（glyph=on），结构上不走该判决；FCL 等价证据=`glyph-bind=` + 页上传流 + hits>0，两带全绿。
+**T8 AVD 复验=PASS。Seashore 批 6 集成开闸条件满足（字形腿在干净宿主已修通）。**
+
+**a1.2.0_02 复局（用户复核后追加，同日晚）**：force-stop 清场重跑——`T8|mirror`+`T6|bound`
+（loader 同址 @123772c4）+ `glyph-bind=lg uploader=a` + `STAT|calls=115368|hits=60720` +
+页上传 16 页 + 无 DISABLED；截图中文全上屏（splash 随机换「Hampsterdance!」仍 MISS，词典
+覆盖外正常）；**DIAG md5 全行与首跑逐字节对榫**（lg=c21b9d74516f 等，织入输入确定性成立）。
+复局 PASS，本卷收局。取证：`build/fcl-avd/t8r-*`。
+
 ## 工单
 
 | # | 内容 | 状态 |
 |---|---|---|
-| T8 | 字形腿 FR_INFO 交棒镜像（本卷发现 C） | **已实施**（代码+case6+桌面哨兵，见上实录）；AVD 双带复验待用户上机 |
+| T8 | 字形腿 FR_INFO 交棒镜像（本卷发现 C） | **PASS 销案**（代码+case6+桌面哨兵+AVD 双带复验全绿，见实录） |
 | T9 | 桌面纯 LW 链副本复核（发现 A 推论 ②：AtticCLI 为何 no-op） | **本卷 T9 同局销案**（直跑链无 LW=单副本正常） |
 | — | 案卷㉝案③「查明 agent jar 为何进 LW URLs」 | **本卷发现 A 销案** |
