@@ -1,7 +1,7 @@
-# 🎉 LegacyMCLocalization v0.2.7 发布！
+# 🎉 LegacyMCLocalization v0.2.8 发布！
 
 > [!NOTE]
-> 本版主题：**Android 宿主（LW 系）字形腿断链修复（T8）+ FCL 实机双带全通**。v0.2.6 打通了 QCL 上的词典腿，本版把**中文渲染（字形腿）**在 launchwrapper 系宿主（QCL / FCL）上修通并实机验收：**FCL 1.3.4.4 / AVD Beta 1.7.3 与 Alpha 1.2.0_02 两带中文全量上屏、字形无错位**。历史版本变更请看各 Release 页面（本文件只含本版增量）。
+> 本版主题：**Alpha 1.2.2-1617 独有 skin 屏四串补典（纯数据批，零行为变更）**。取证批实证 a1.2.2-1617 的选项屏有一版早期措辞的「skin 屏」（`Skins` / `Select Skin` / `Open skin folder` / `(Place skin zip files here)`，硬编码字节码，a1.2.2-1624 起官方改口 texture pack 形）——该屏即材质包界面的最初表述，**沿用各语言面内既有材质包词族值补齐，21 面 × 4 键 = 84 行，零新增翻译**。历史版本变更请看各 Release 页面（本文件只含本版增量）。
 
 ---
 
@@ -17,13 +17,11 @@
 
 ### 🛠️ 修复与更新内容 (Changelog)
 
-* **[修复·高]** **字形腿双副本交棒（T8）**：新案卷实证 launchwrapper 1.5 的 `Launch` 构造器把系统 classloader 的 URL 列表**整体继承**给 `LaunchClassLoader`——任何 `-javaagent` jar 在 LW 系宿主上必然产生第二运行副本，与宿主是谁无关。v0.2.6 只把词典腿交棒到该副本，**字形腿状态（FR_INFO 注册表 / GlyphEngine 开关与资源句柄）仍留在启动侧副本**：被替换的渲染核读空注册表 → 永久停用 + 字形页从未上传 → **全屏文字消失**（FCL 干净宿主实测首发，b1.7.3 与 a1.2.0_02 两带同爆）。本版在交棒时把 FR_INFO 镜像到游戏侧副本（纯 String 形状记录反射重建）并交接 GlyphEngine 态；桌面单副本链行为逐位不变（no-op 哨兵）。
+* **[补典]** **a1.2.2-1617 skin 屏四串入典（21 面全量）**：该版本选项钮与子屏的四个硬编码串此前不在词典，实屏露英文。本版按「同屏同词族」口径补齐——每面直接取该面已有的 texture 形四键现值作值桥（`Skins`←`Mods and Texture Packs` 面内值、`Select Skin`←`Select Texture Pack` 面内值、`Open skin folder`←`Open texture pack folder` 面内值、`(Place skin zip files here)`←`(Place texture pack files here)` 面内值），**零新译名**；zh_CN 落值=材质包 / 选择材质包 / 打开材质包文件夹 / (在此放置材质包文件)。zh_TW、文言（lzh）及 18 个外语面同批入行。
 
-* **[验证]** **FCL 1.3.4.4 / AVD 实机两带复验 PASS**：`T8|mirror` + `T6|bound` + `glyph-bind=` 全链就位，CJK 字形页上传流在场（15~16 页），b1.7.3 局 `calls=327,312 / hits=163,656`、a1.2.0_02 局 `calls=157,738 / hits=83,020`，截图中文全量上屏、字形无错位；alpha 带复局织入输入字节 md5 与首跑逐字节对榫（确定性成立）。
+* **[验证]** 词典行数对榫：zh_CN class=OK 956→960；21 面 git diff 各 +4 行、无整文件重写。烟雾全绿（QCL 组含双副本交棒 case6 + 文言组），注入 banner `entries=960`。
 
-* **[验证]** 七组合成烟雾全绿（SmokeQCL 新增 case6：整包复制形双副本 + 真实 b1.7.3 字形腿织入的镜像对榫断言）；桌面 b1.7.3 活跑哨兵零回归（字节 md5 三点对榫、`glyph-bind=sj` 照常、STAT 腿满负荷）。
-
-* **[结论]** 桌面直跑链（不经 launchwrapper）单副本是结构正常，双副本交棒仅命中 LW 系宿主——「桌面为何静默」悬案同局销案。
+* **[说明]** 本版为**纯数据批**：agent 代码路径零改动，jar 仅词典资源更新；上版（v0.2.7）的 T8 字形腿交棒修复与 FCL/QCL 实机结论全部沿用。
 
 ---
 
@@ -36,7 +34,7 @@
    -javaagent:<目录>\l10n-agent.jar=lang=zh_CN,mode=zh,log=<misslog输出路径>
    ```
 
-   `lang=` 支持 **21 面**（entries 928~967，class=OK 口径）。本版**无新增参数键**，`dict=`/`uni=`/`diag=`/`qclfix=`/`config=` 与上版一致。
+   `lang=` 支持 **21 面**（entries 930~971，class=OK 口径）。本版**无新增参数键**，`dict=`/`uni=`/`diag=`/`qclfix=`/`config=` 与上版一致。
 3. 校验：对照附件 **`pin-table.md`** 的 sha256/size（CI 构建产出）；启动后 banner 出现 `glyph=on`、`entries=<对应面行数>` 与 `FR|<类名>|<profile>|glyph=tex:…` 即注入成功；LW 系壳（QCL/FCL）上另见 `T6|bound|loader=…` + `T8|mirror|loader=…` + `glyph-bind=<类名> uploader=…` 三行=双副本交棒全链生效、中文渲染就位。
 4. 卸载：删除该启动参数即恢复原状（游戏文件全程未被修改）。
 
@@ -44,6 +42,6 @@
 
 ### 💡 小提示
 
-* 本版主要受益面：**FCL / QCL 等 Android 壳玩家**——Beta 与 Alpha 带的中文字形渲染（原版本地化壳常缺的半角/方块问题由内嵌 Unifont 页直补）在 LW 系宿主上首次全通。
-* **已知局限（外部成因，沿上版）**：QCL 壳上 Alpha 及以下版本带词典腿无效——该带汉化由 QCL 的 **LegacyChinesePack** 以类覆盖方式把中文烘焙进重编译类，非本项目缺陷；字形腿修复对其无涉（本版改动不影响该面）。
-* 已知挂账（后续版处理）：QCL 字形通道合并（LMC 译词超 QCL 字表覆盖面的错字形治理）、QCL 局 distinct-miss 串进词典扩充、十面+文言 Z2 自译面母语者复核（长期账）、in-world demo 计时串断行、附魔屏罗马数字绘制腿交互、classic 带 & 色串实屏低风险验、ru/ja 材质包页实屏。
+* 本版主要受益面：**Alpha 1.2.2-1617 单版玩家**——该版 skin 屏四串中文就位；其余版本行为与 v0.2.7 完全一致。
+* **已知局限（外部成因，沿上版）**：QCL 壳上 Alpha 及以下版本带词典腿无效——该带汉化由 QCL 的 **LegacyChinesePack** 以类覆盖方式把中文烘焙进重编译类，非本项目缺陷。
+* 已知挂账（后续版处理）：a1.2.2-1617 局活跑实屏复测（本批为 jar 扫描+烟雾通路证据）、QCL 字形通道合并（LMC 译词超 QCL 字表覆盖面的错字形治理）、QCL 局 distinct-miss 串进词典扩充、十面+文言 Z2 自译面母语者复核（长期账）、in-world demo 计时串断行、附魔屏罗马数字绘制腿交互、classic 带 & 色串实屏低风险验、ru/ja 材质包页实屏。
