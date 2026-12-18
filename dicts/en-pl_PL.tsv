@@ -662,6 +662,7 @@ Deal eight hearts of damage in a single hit	Zadaj osiem serc obrażeń pojedyncz
 Librarian	Bibliotekarz	achievement.bookcase	OK
 Build some bookshelves to improve your enchantment table	Zbuduj kilka biblioteczek, by ulepszyć stół do zaklęć	achievement.bookcase.desc	OK
 Mods and Texture Packs	Zestawy tekstur	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Saving as %s	Zapisywanie jako %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
 Copyright Mojang AB. Do not distribute!	Prawa autorskie Mojang AB. Nie rozpowszechniać!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Copyright Mojang AB. Do not distribute.	Prawa autorskie Mojang AB. Nie rozpowszechniać!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Delete world...	Usuń świat	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
@@ -942,4 +943,7 @@ open this. You can pick one up at the	skrzyni zaopatrzenia Steve Co. Znajdziesz 
 Minecraft store.	sklepie Minecraft.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Not now	Nie teraz	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Go to store	Przejdź do sklepu	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
-Saving as %s	Zapisywanie jako %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
+Skins	Zestawy tekstur	menu.mods[curated:skinface,a1.2.2-1617选项钮=材质包屏,值桥=面内Mods and Texture Packs,案卷㉞附批]	OK
+Select Skin	Wybierz zestaw tekstur	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
+Open skin folder	Otwórz folder z zestawami tekstur	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
+(Place skin zip files here)	(Tutaj umieszczaj pliki zawierające zestawy tekstur)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK

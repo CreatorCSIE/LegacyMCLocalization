@@ -647,6 +647,7 @@ Deal eight hearts of damage in a single hit	Dien in één klap negen hartjes aan
 Librarian	Bibliothecaris	achievement.bookcase	OK
 Build some bookshelves to improve your enchantment table	Bouw wat boekenkasten om je magische tafel te verbeteren	achievement.bookcase.desc	OK
 Mods and Texture Packs	Thema's	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Saving as %s	Opslaan als %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
 Copyright Mojang AB. Do not distribute!	© Mojang AB. Alle rechten voorbehouden.	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Copyright Mojang AB. Do not distribute.	© Mojang AB. Alle rechten voorbehouden.	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Delete world...	Wereld verwijderen	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
@@ -927,4 +928,7 @@ open this. You can pick one up at the	Steve Co. nodig om dit te openen. Koop er	
 Minecraft store.	een bij de Minecraft-winkel.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Not now	Niet nu	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Go to store	Naar de winkel	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
-Saving as %s	Opslaan als %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
+Skins	Thema's	menu.mods[curated:skinface,a1.2.2-1617选项钮=材质包屏,值桥=面内Mods and Texture Packs,案卷㉞附批]	OK
+Select Skin	Thema selecteren	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
+Open skin folder	Themamap openen	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
+(Place skin zip files here)	(Plaats hier je themabestanden)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK

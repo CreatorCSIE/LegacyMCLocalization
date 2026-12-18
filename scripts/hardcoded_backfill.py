@@ -26,7 +26,7 @@ REPO = zdm.REPO
 LANGS = zdm.LANGS5  # 七语
 MARKS = ('curated:hardcoded-backfill', 'curated:hardcoded-z2', 'curated:era-backfill',
          'curated:demo-z2', 'curated:gapface-vb', 'curated:gapface-ph', 'curated:gapface-z2',
-         'curated:b14-static')
+         'curated:b14-static', 'curated:skinface')
 
 KEY_RE = re.compile(r'[a-z][A-Za-z0-9]*(?:\.[a-zA-Z][A-Za-z0-9]*)+')
 
@@ -748,6 +748,76 @@ def build_gap_rows(ladders, gap_report):
     return out
 
 
+# 案卷㉞附批：a1.2.2-1617 skin 屏四串（dh/di 硬编码字节码）。用户定案：该屏=材质包屏
+# 早期措辞（a1.2.2-1624 起改 texture 形），zh 落值沿用材质包词族，全 21 面走**面内值桥**
+# （源=该面 texture 形四键现值），零新译名。texture 形四键 21 面已在典（矩阵实测）。
+SKINFACE_MAP = [
+    ('Skins', 'Mods and Texture Packs', 'menu.mods', 'a1.2.2-1617选项钮=材质包屏'),
+    ('Select Skin', 'Select Texture Pack', 'texturePack.title', 'a1.2.2-1617屏题'),
+    ('Open skin folder', 'Open texture pack folder', 'texturePack.openFolder', 'a1.2.2-1617按钮'),
+    ('(Place skin zip files here)', '(Place texture pack files here)', 'texturePack.folderInfo',
+     'a1.2.2-1617提示行'),
+]
+
+
+def build_skinface_rows(skin_report):
+    """21 面×4 行面内值桥；源值取剥 MARKS 后视图（幂等门同 build_gap_rows）。"""
+    faces = list(LANGS) + ['zh_CN', 'zh_TW', 'lzh']
+    out = {lang: [] for lang in faces}
+    for lang in faces:
+        p = os.path.join(REPO, 'dicts', 'en-%s.tsv' % lang)
+        d = {}
+        with io.open(p, encoding='utf-8') as f:
+            next(f)
+            for line in f:
+                parts = line.rstrip('\n').split('\t')
+                if len(parts) >= 4 and not any(m in parts[2] for m in MARKS):
+                    d[parts[0]] = parts
+        n = 0
+        for en, src_en, key, desc in SKINFACE_MAP:
+            if en in d:
+                skin_report.append('- %s | `%s` | 面内已有非本批行，跳' % (lang, en))
+                continue
+            src = d.get(src_en)
+            if not src:
+                skin_report.append('- %s | `%s` | 源 `%s` 不在面 → 挂账' % (lang, en, src_en))
+                continue
+            tv = src[1]
+            if tv == en:
+                skin_report.append('- %s | `%s` | 面值==en 同词透传，跳' % (lang, en))
+                continue
+            out[lang].append((en, tv, '%s[curated:skinface,%s,值桥=面内%s,案卷㉞附批]'
+                              % (key, desc, src_en), 'OK'))
+            n += 1
+        skin_report.append('## %s：入行 %d' % (lang, n))
+    return out
+
+
+def face_append_rows(p, rows):
+    """zh_TW/lzh 专用：逐行保原行尾剥 MARKS 旧行 + 追写（lzh=CRLF 史形，禁整文件换行重写）。"""
+    with io.open(p, 'rb') as f:
+        raw = f.read()
+    chunks = raw.splitlines(True)
+    kept, dom = [], 0
+    for chunk in chunks:
+        body = chunk.rstrip(b'\r\n')
+        term = chunk[len(body):]
+        if term == b'\r\n':
+            dom += 1
+        if any(m.encode('utf-8') in body for m in MARKS):
+            continue
+        kept.append((body, term))
+    eol = b'\r\n' if dom * 2 > len(chunks) else b'\n'
+    if kept and not kept[-1][1]:
+        kept[-1] = (kept[-1][0], eol)  # 末行无行尾时补齐再追
+    buf = b''.join(body + (term or eol) for body, term in kept)
+    for ev, tv, keys, cls in rows:
+        buf += (ev.replace('\t', ' ') + '\t' + tv.replace('\t', ' ') + '\t'
+                + keys + '\t' + cls).encode('utf-8') + eol
+    with io.open(p, 'wb') as f:
+        f.write(buf)
+
+
 # 人工钉锚（probe 误配/注记无键但同族同键的 era 变体）
 MANUAL_ANCHOR = {
     'NORMAL': 'options.renderDistance.normal',  # 能见度值面，非 mapType
@@ -944,7 +1014,14 @@ def main():
                  encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(gap_report))
 
-    # 写盘：剥旧 MARKS 行 + 追加新行（含 era、demo、gapface）
+    # 案卷㉞附批：a1.2.2-1617 skin 屏四串×21 面（全为面内值桥，零新译名）
+    skin_report = ['# 案卷㉞附批 skinface 补典账（a1.2.2-1617 四串×21 面，面内值桥）', '']
+    skin = build_skinface_rows(skin_report)
+    with io.open(os.path.join(REPO, 'out', 'tmp', 'skinface.md'), 'w',
+                 encoding='utf-8', newline='\n') as f:
+        f.write('\n'.join(skin_report))
+
+    # 写盘：剥旧 MARKS 行 + 追加新行（含 era、demo、gapface、skinface）
     for lang in LANGS:
         p = os.path.join(REPO, 'dicts', 'en-%s.tsv' % lang)
         with io.open(p, encoding='utf-8') as f:
@@ -953,23 +1030,23 @@ def main():
                                   if not any(m in l for m in MARKS)]
         # 同 en 值旧行去重（backfill 行覆盖派生/回填同键面）
         new_ens = {r[0] for r in new_rows[lang] + era_rows[lang] + demo_rows[lang] + gap[lang]
-                   + b14_rows[lang]}
+                   + b14_rows[lang] + skin[lang]}
         keep = [l for l in keep if l.split('\t')[0] not in new_ens]
         with io.open(p, 'w', encoding='utf-8', newline='\n') as f:
             f.write(header + '\n')
             for l in keep:
                 f.write(l + '\n')
             for ev, tv, keys, cls in (new_rows[lang] + era_rows[lang] + demo_rows[lang]
-                                       + gap[lang] + b14_rows[lang]):
+                                       + gap[lang] + b14_rows[lang] + skin[lang]):
                 f.write('%s\t%s\t%s\t%s\n' % (
                     ev.replace('\t', ' '), tv.replace('\t', ' '), keys, cls))
-        print('写出 en-%s.tsv: +%d 行（保留 %d，gap %d，b14 %d）' % (
+        print('写出 en-%s.tsv: +%d 行（保留 %d，gap %d，b14 %d，skin %d）' % (
             lang, len(new_rows[lang]) + len(era_rows[lang]) + len(demo_rows[lang])
-            + len(gap[lang]) + len(b14_rows[lang]), len(keep), len(gap[lang]),
-            len(b14_rows[lang])))
+            + len(gap[lang]) + len(b14_rows[lang]) + len(skin[lang]), len(keep),
+            len(gap[lang]), len(b14_rows[lang]), len(skin[lang])))
 
     # zh era+demo 行追加（era=Gasp! 类+demo=㉙ 批，其余不动）
-    zh_extra = era_rows['zh_CN'] + demo_rows['zh_CN'] + b14_rows['zh_CN']
+    zh_extra = era_rows['zh_CN'] + demo_rows['zh_CN'] + b14_rows['zh_CN'] + skin['zh_CN']
     if zh_extra:
         p = os.path.join(REPO, 'dicts', 'en-zh_CN.tsv')
         with io.open(p, encoding='utf-8') as f:
@@ -981,7 +1058,13 @@ def main():
                 f.write(l + '\n')
             for ev, tv, keys, cls in zh_extra:
                 f.write('%s\t%s\t%s\t%s\n' % (ev, tv, keys, cls))
-        print('zh_CN: +%d era+demo 行' % len(zh_extra))
+        print('zh_CN: +%d era+demo+skin 行' % len(zh_extra))
+
+    # zh_TW/lzh：本批仅 skinface 行（逐行保行尾追写，lzh=CRLF 史形禁整文件重写）
+    for lang in ('zh_TW', 'lzh'):
+        p = os.path.join(REPO, 'dicts', 'en-%s.tsv' % lang)
+        face_append_rows(p, skin[lang])
+        print('%s: +%d skinface 行' % (lang, len(skin[lang])))
 
     # Z2 待译清单
     with io.open(os.path.join(REPO, 'out', 'tmp', 'hc-z2.md'), 'w',

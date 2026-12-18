@@ -651,6 +651,7 @@ Deal eight hearts of damage in a single hit	Verursache neun Herzen Schaden mit e
 Librarian	Bibliothekar	achievement.bookcase	OK
 Build some bookshelves to improve your enchantment table	Baue Bücherregale, um deinen Zaubertisch zu verbessern	achievement.bookcase.desc	OK
 Mods and Texture Packs	Texturpakete	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Saving as %s	Speichern unter %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
 Copyright Mojang AB. Do not distribute!	Copyright Mojang AB. Nicht verbreiten!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Copyright Mojang AB. Do not distribute.	Copyright Mojang AB. Nicht verbreiten!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Delete world...	Welt löschen	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
@@ -925,4 +926,7 @@ open this. You can pick one up at the	schlüssel von Steve Co., um dies zu öffn
 Minecraft store.	Du kannst einen im Minecraft-Shop bekommen.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Not now	Nicht jetzt	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Go to store	Zum Shop gehen	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
-Saving as %s	Speichern unter %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
+Skins	Texturpakete	menu.mods[curated:skinface,a1.2.2-1617选项钮=材质包屏,值桥=面内Mods and Texture Packs,案卷㉞附批]	OK
+Select Skin	Texturenpaket auswählen	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
+Open skin folder	Texturenpaketordner öffnen	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
+(Place skin zip files here)	(Texturpakete hier einfügen)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK

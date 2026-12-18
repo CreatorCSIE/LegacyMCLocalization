@@ -899,6 +899,7 @@ FAST	流畅	hardcoded:alpha图像值大写形[curated:⑰复验局;L149 Fast 同
 Save location:	保存位置:	hardcoded:Infdev存读屏[curated:⑱活跑MISS;Z2自译,era=Save level 保存系;SEG规则1前缀标签,键名提示RETURN透传]	OK
 Load location:	加载位置:	hardcoded:Infdev存读屏[curated:⑱活跑MISS;Z2自译,era=Load level 加载系同词;SEG规则1前缀标签,键名字母透传]	OK
 Loading chunks	加载区块中	hardcoded:Infdev加载屏[curated:⑱之补 用户点名0327形态(save chunks 前形态);镜像L784 Saving chunks=保存区块中 同族,Load level 加载系同词]	OK
+Saving as %s	正在保存为 %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
 Gasp!	喘口气！	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
 Play demo world	进入试玩世界	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
 Reset demo world	重置试玩世界	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
@@ -962,4 +963,7 @@ open this. You can pick one up at the	钥匙。你可以前往	hardcoded:sv弹�
 Minecraft store.	Minecraft商店获取。	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Not now	暂不	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Go to store	前往商店	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
-Saving as %s	正在保存为 %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
+Skins	材质包	menu.mods[curated:skinface,a1.2.2-1617选项钮=材质包屏,值桥=面内Mods and Texture Packs,案卷㉞附批]	OK
+Select Skin	选择材质包	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
+Open skin folder	打开材质包文件夹	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
+(Place skin zip files here)	(在此放置材质包文件)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK

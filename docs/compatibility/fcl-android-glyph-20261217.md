@@ -110,3 +110,40 @@ Compatible 路径（`qclPendingVerify`，L10n.java L487）打，FCL 局 LMC 全�
 | T8 | 字形腿 FR_INFO 交棒镜像（本卷发现 C） | **PASS 销案**（代码+case6+桌面哨兵+AVD 双带复验全绿，见实录） |
 | T9 | 桌面纯 LW 链副本复核（发现 A 推论 ②：AtticCLI 为何 no-op） | **本卷 T9 同局销案**（直跑链无 LW=单副本正常） |
 | — | 案卷㉝案③「查明 agent jar 为何进 LW URLs」 | **本卷发现 A 销案** |
+
+## 附批 · a1.2.2-1617 skin 屏缺键补典（skinface，2026-12-18）
+
+**背景**：a1.2.2-1617 独有 skin 屏四串（硬编码字节码轨，实 jar 一级扫描取证）：
+`Skins`（选项钮类）、`Select Skin`（屏题类）、`Open skin folder`、`(Place skin zip files here)`。
+a1.2.2-1624 起官方措辞改 texture pack 形；a1.2.0/a1.2.1 无 skin 屏（同扫描带对照）。
+
+**用户裁定（本批口径）**：该屏即材质包界面的早期措辞（最初表述与后续表述不一致而已），
+**不需要额外翻译**——zh 落值沿用材质包词族（材质包/选择材质包/打开材质包文件夹/
+(在此放置材质包文件)，与 1.5.2 texturePack.* 梯对齐）。
+
+**覆盖矩阵（21 面全扫，非抽样；证据=逐面剥 MARKS 视图键检）**：
+
+| 判定 | 结果 |
+|---|---|
+| texture 形四键（`Mods and Texture Packs`/`Open texture pack folder`/`Select Texture Pack`/`(Place texture pack files here)`） | **21/21 面已在典**（z1 派生 texturePack.title/openFolder/folderInfo + menu.mods，b1.7.3 lang 同值）→ beta 带无缺口 |
+| skin 形四键 | **21/21 面全缺**，且各面 4 源值桥键均在位 → 零源缺挂账、零同词透传 |
+
+**入行账**：4 键×21 面=**84 行，全为面内值桥，零新译名**。值桥映射（每面取该面现值）：
+`Skins`←`Mods and Texture Packs`（锚 menu.mods）、`Select Skin`←`Select Texture Pack`
+（texturePack.title）、`Open skin folder`←`Open texture pack folder`（texturePack.openFolder）、
+`(Place skin zip files here)`←`(Place texture pack files here)`（texturePack.folderInfo）。
+注记标记=`curated:skinface`。
+
+**通路**：`scripts/hardcoded_backfill.py` 扩 `build_skinface_rows()`（幂等门同 gapface：
+剥 MARKS 后视图取源值）；zh_TW/lzh 走逐行保行尾追写（lzh=CRLF 史形，禁整文件换行重写）。
+账目=`out/tmp/skinface.md`（21 面入行统计，零异常明细行）。
+
+**验证**：git diff 21 面各 +4 行（18 语面 5/1=`Saving as %s` 行幂等重排位，前后逐字节同文，
+非本批内容差）；zh_CN class=OK 956→960 对榫；jar 重打 BUILD-OK；SmokeQCL（含 case6 全形）
++SmokeLZH exit=0 双绿，premain `entries=960`。
+
+**输出侧自查（§5）**：本批为纯数据面内值桥，落值=各面已实屏验证过的材质包词族现值，
+无新译风险敞口；挂账=a1.2.2-1617 局活跑实屏未复测（硬编码串走词典全等腿，通路证据=
+jar 扫描+烟雾；实屏覆盖排期到下一次 alpha 带活测批）。
+
+**版本归属**：随下一版（v0.2.8）；提交/发版等用户点名。

@@ -661,6 +661,7 @@ Use a book, obsidian and diamonds to construct an enchantment table	ใช้ห
 Deal eight hearts of damage in a single hit	สร้างความเสียหายระดับ 9 หัวใจ จากการโจมตีครั้งเดียว	achievement.overkill.desc	OK
 Build some bookshelves to improve your enchantment table	สร้างชั้นวางหนังสือเพื่อเพิ่มประสิทธภาพของโต๊ะลงมนต์	achievement.bookcase.desc	OK
 Mods and Texture Packs	เทคเจอร์แพค	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Saving as %s	กำลังบันทึกเป็น %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
 Copyright Mojang AB. Do not distribute!	ลิขสิทธิ์ Mojang AB. ห้ามแจกจ่าย!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Copyright Mojang AB. Do not distribute.	ลิขสิทธิ์ Mojang AB. ห้ามแจกจ่าย!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Delete world...	ลบโลก	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
@@ -941,4 +942,7 @@ open this. You can pick one up at the	เปิดสิ่งนี้ คุ�
 Minecraft store.	ที่ร้านค้า Minecraft	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Not now	ทีหลัง	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
 Go to store	ไปร้านค้า	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
-Saving as %s	กำลังบันทึกเป็น %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
+Skins	เทคเจอร์แพค	menu.mods[curated:skinface,a1.2.2-1617选项钮=材质包屏,值桥=面内Mods and Texture Packs,案卷㉞附批]	OK
+Select Skin	เลือก เทคเจอร์แพค	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
+Open skin folder	เปิดโฟลเดอร์ เทคเจอร์แพค	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
+(Place skin zip files here)	(วางไฟล์เทคเจอร์แพคไว้ที่นี่)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK
