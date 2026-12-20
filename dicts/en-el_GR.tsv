@@ -686,6 +686,7 @@ Librarian	Βιβλιοθηκάριος	achievement.bookcase	OK
 Build some bookshelves to improve your enchantment table	Κατασκευάστε μερικές βιβλιοθήκες για να βελτιώσετε το τραπέζι μαγέματος	achievement.bookcase.desc	OK
 Mods and Texture Packs	Πακέτα γραφικών	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
 Saving as %s	Αποθήκευση ως %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
+Premium only!	Μόνο για premium χρήστες!	hardcoded:Classic存屏未付费题头[c0.26~c0.30实jar;drawCenteredString可达;Z2自译,v0.3.0批]	OK
 Copyright Mojang AB. Do not distribute!	Πνευματικά δικαιώματα Mojang AB. Απαγορεύεται η διανομή!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Copyright Mojang AB. Do not distribute.	Πνευματικά δικαιώματα Mojang AB. Απαγορεύεται η διανομή!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Delete world...	Διαγραφή κόσμου	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
@@ -970,3 +971,5 @@ Skins	Πακέτα γραφικών	menu.mods[curated:skinface,a1.2.2-1617选项
 Select Skin	Επιλέξτε πακέτο γραφικών	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
 Open skin folder	Άνοιγμα φακέλου με πακέτα γραφικών	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
 (Place skin zip files here)	(Τοποθέτησε τα πακέτα γραφικών εδώ)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK
+Preparing chunks	Προετοιμασία chunk	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK
+Preparing lights	Προετοιμασία φωτισμού	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK

@@ -1287,8 +1287,28 @@ GAPZ2 = {
   'try to connect, enter "%1$s" below:': 'να συνδεθείτε, εισάγετε "%1$s" παρακάτω:'},
 }
 
+# ── v0.3.0 五语批（用户拍板 2026-12-20）：pt_PT/id_ID/hu_HU/fi_FI/bg_BG ──
+# 列表单源=scripts/lang5_<lang>.py（同 ㉜ 制式：复跑改译走列文件，禁手改 tsv）。
+LANGS5NEW = ['pt_PT', 'id_ID', 'hu_HU', 'fi_FI', 'bg_BG']
+HBZ2 = {}      # 119 键全列（LABEL×VALUE 复合钮+STAGE+Z2，列文件内程序化派生）
+PREFIX_SEP = {}
+for _l5 in LANGS5NEW:
+    _m = __import__('lang5_' + _l5)
+    LABEL[_l5] = _m.LABEL
+    VALUE[_l5] = _m.VALUE
+    STAGE[_l5] = _m.STAGE
+    Z2[_l5] = _m.Z2
+    ERA[_l5] = _m.ERA
+    DELW[_l5] = _m.DELW
+    DEMO[_l5] = _m.DEMO
+    B14[_l5] = _m.B14
+    GAPZ2[_l5] = _m.GAPZ2
+    HBZ2[_l5] = _m.HBZ2
+    PREFIX_SEP[_l5] = _m.PREFIX_SEP
+LANGS10 = LANGS10 + LANGS5NEW
 
-def apply(z2_table, era_table, demo_table, b14_table, gap_z2, gap_delw):
+
+def apply(z2_table, era_table, demo_table, b14_table, gap_z2, gap_delw, prefix_sep=None):
     """注册入 hardcoded_backfill 各表（幂等：纯覆写同键）。"""
     for lang in LANGS10:
         for lbl, lv in LABEL[lang].items():
@@ -1298,6 +1318,8 @@ def apply(z2_table, era_table, demo_table, b14_table, gap_z2, gap_delw):
             z2_table.setdefault(k, {})[lang] = v
         for k, v in Z2[lang].items():
             z2_table.setdefault(k, {})[lang] = v
+        for k, v in HBZ2.get(lang, {}).items():
+            z2_table.setdefault(k, {})[lang] = v
         era_table['Gasp!'][lang] = ERA[lang]
         for k, v in DEMO[lang].items():
             demo_table[k][lang] = v
@@ -1306,3 +1328,5 @@ def apply(z2_table, era_table, demo_table, b14_table, gap_z2, gap_delw):
         for k, v in GAPZ2[lang].items():
             gap_z2[k][lang] = v
         gap_delw[lang] = DELW[lang]
+        if prefix_sep is not None and lang in PREFIX_SEP:
+            prefix_sep[lang] = PREFIX_SEP[lang]

@@ -955,7 +955,10 @@ Minecraft store.	Minecraft商店取之。	hardcoded:sv弹窗[curated:z2-lzh,b1.4
 Not now	暫不	hardcoded:sv弹窗[curated:z2-lzh,案卷㉛]	OK
 Go to store	往商店	hardcoded:sv弹窗[curated:z2-lzh,案卷㉛]	OK
 Saving as %s	方存為 %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
+Premium only!	唯賈者得為！	hardcoded:Classic存屏未付费题头[c0.26~c0.30实jar;drawCenteredString可达;Z2自译,v0.3.0批]	OK
 Skins	器物資囊	menu.mods[curated:skinface,a1.2.2-1617选项钮=材质包屏,值桥=面内Mods and Texture Packs,案卷㉞附批]	OK
 Select Skin	擇資囊	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
 Open skin folder	啟資囊目錄	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
 (Place skin zip files here)	（置資囊於此）	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK
+Preparing chunks	區塊方治	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK
+Preparing lights	光曜方治	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK

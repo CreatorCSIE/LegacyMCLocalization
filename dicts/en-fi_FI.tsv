@@ -1,0 +1,965 @@
+en_value	target	src_keys	class
+English	Suomi	language.name	OK
+US	Suomi	language.region	OK
+en_US	fin_FI	language.code	OK
+Done	Valmis	gui.done;addServer.add	OK
+Cancel	Peruuta	gui.cancel	OK
+Back to title screen	Takaisin palvelinlistaan	gui.toMenu	OK
+Up	Ylös	gui.up	OK
+Down	Alas	gui.down	OK
+Yes	Kyllä	gui.yes	OK
+No	Ei	gui.no	OK
+Singleplayer	Yksinpeli	menu.singleplayer	OK
+Multiplayer	Moninpeli	menu.multiplayer	OK
+Texture Packs	Tekstuurit	menu.mods	OK
+Options...	Asetukset...	menu.options	OK
+Quit Game	Poistu pelistä	menu.quit	OK
+Save and Quit to Title	Tallenna ja poistu päävalikkoon	menu.returnToMenu	OK
+Disconnect	Katkaise yhteys	menu.disconnect	OK
+Back to Game	Takaisin peliin	menu.returnToGame	OK
+Switching level	Vaihdetaan maailmaa	menu.switchingLevel	OK
+Generating level	Luodaan maailmaa	menu.generatingLevel	OK
+Loading level	Ladataan maailmaa	menu.loadingLevel	OK
+Building terrain	Muovataan maastoa	menu.generatingTerrain	OK
+Simulating the world for a bit	Annetaan maailman muhia hetken	menu.simulating	OK
+Respawning	Uudelleensynnytään	menu.respawning	OK
+Select World	Valitse maailma	selectWorld.title	OK
+empty	tyhjä	selectWorld.empty;selectServer.empty	OK
+World	Maailma	selectWorld.world	OK
+Play Selected World	Pelaa valittua maailmaa	selectWorld.select	OK
+Create New World	Luo uusi maailma	selectWorld.create	OK
+Play New Demo World	Aloita uusi kokeilumaailma	selectWorld.createDemo	OK
+Delete	Poista	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Nimeä uudelleen	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Haluatko varmasti poistaa tämän maailman?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	poistetaan lopullisesti! (Pitkä aika!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	Vaihda maailman nimeä	selectWorld.renameTitle	OK
+Must be converted!	Pitää muuntaa!	selectWorld.conversion	OK
+World Name	Maailman nimi	selectWorld.enterName	OK
+Will be saved in:	Tallennuskohde:	selectWorld.resultFolder	OK
+Seed for the World Generator	Lähtöarvo maailman luomista varten	selectWorld.enterSeed	OK
+Leave blank for a random seed	Jätä tyhjäksi käyttääksesi satunnaista lähtöarvoa	selectWorld.seedInfo	OK
+Survival Mode	Selviytymistila	gameMode.survival	OK
+Creative Mode	Luovuustila	gameMode.creative	OK
+Hardcore Mode!	Kovanaamatila	gameMode.hardcore	OK
+Your game mode has been changed	Pelitilasi muutettiin	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	Pelitila	selectWorld.gameMode	OK
+Survival	Selviytyminen	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Etsi resursseja, luo esineitä, kerää	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	tasoja, terveyttä ja nälkää	selectWorld.gameMode.survival.line2	OK
+Creative	Luova	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Loputtomasti resursseja, lennä vapaasti ja	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	tuhoa kuutioita välittömästi	selectWorld.gameMode.creative.line2	OK
+Hardcore	Kovanaama	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	Sama kuin selviytyminen, lukittu vaikeimmalle	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	vaikeusasteelle, ja sinulla on vain yksi elämä	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Maailman lisäasetukset...	selectWorld.moreWorldOptions	OK
+Generate Structures:	Luo rakennelmia	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Kyliä, hylkyjä, jne.	selectWorld.mapFeatures.info	OK
+World Type:	Maailman tyyppi	selectWorld.mapType	OK
+Normal	Normaali	options.difficulty.normal[curated:z1-ambig-pick,案卷㉘]	OK
+Hardcore:	Kovanaama:	selectWorld.hardcoreMode	OK
+World is deleted upon death	Maailma poistetaan kuolessasi	selectWorld.hardcoreMode.info	OK
+Default	Oletus	generator.default	OK
+Superflat	Tasamaailma	generator.flat	OK
+Select Server	Valitse palvelin	selectServer.title	OK
+Join Server	Liity palvelimelle	selectServer.select	OK
+Direct Connect	Yhdistä suoraan	selectServer.direct	OK
+Edit	Muokkaa	selectServer.edit	OK
+Add server	Lisää palvelin	selectServer.add	OK
+Minecraft Server	Minecraft-palvelin	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Haluatko varmasti poistaa tämän palvelimen?	selectServer.deleteQuestion	OK
+Refresh	Päivitä	selectServer.refresh	OK
+Edit Server Info	Muokkaa palvelimen tietoja	addServer.title	OK
+Server Name	Palvelimen nimi	addServer.enterName	OK
+Server Address	Palvelimen osoite	addServer.enterIp	OK
+Play Multiplayer	Pelaa moninpeliä	multiplayer.title	OK
+Connect	Yhdistä	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Minecraftin moninpeli on yhä kesken, mutta	multiplayer.info1	OK
+is some buggy early testing going on.	meneillään on aikaista bugista testausta.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Syötä palvelimen IP-osoite, johon haluat yhdistää:	multiplayer.ipinfo	OK
+Downloading terrain	Ladataan maastoa...	multiplayer.downloadingTerrain	OK
+Leave Bed	Nouse sängystä	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Tämä kokeiluversio kestää viisi Minecraft-päivää. Tee parhaasi!	demo.day.1	OK
+Day Two	Toinen päivä	demo.day.2	OK
+Day Three	Kolmas päivä	demo.day.3	OK
+Day Four	Neljäs päivä	demo.day.4	OK
+This is your last day!	Tämä on viimeinen päiväsi!	demo.day.5	OK
+Your time is almost up!	Aikasi on melkein lopussa!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Viides päivä on kulunut. Paina F2 tallentaaksesi kuvankaappauksen luomuksestasi.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	Kokeiluaika on päättynyt. Osta peli jatkaaksesi tai aloita uusi maailma!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Käytä %1$s, %2$s, %3$s, %4$s ja hiirtä liikkuaksesi	demo.help.movement	OK
+Jump by pressing %1$s	Hyppää painamalla %1$s	demo.help.jump	OK
+Use %1$s to open your inventory	Paina %1$s avataksesi tavaraluettelon	demo.help.inventory	OK
+Connecting to the server...	Yhdistetään palvelimeen...	connect.connecting	OK
+Logging in...	Kirjaudutaan sisään...	connect.authorizing	OK
+Failed to connect to the server	Palvelimeen yhdistäminen epäonnistui	connect.failed	OK
+Disconnected by Server	Palvelin katkaisi yhteyden	disconnect.disconnected	OK
+Connection Lost	Yhteys katkesi	disconnect.lost	OK
+Was kicked from the game	Potkittiin pelistä	disconnect.kicked	OK
+Timed out	Aikakatkaistu	disconnect.timeout	OK
+Connection closed	Yhteys suljettu	disconnect.closed	OK
+Failed to login	Kirjautuminen epäonnistui	disconnect.loginFailed	OK
+Failed to login: %s	Sisäänkirjautuminen epäonnistui: %s	disconnect.loginFailedInfo	OK
+Quitting	Poistutaan	disconnect.quitting	OK
+End of stream	Tietovirran loppu	disconnect.endOfStream	OK
+Buffer overflow	Puskurin ylivuoto	disconnect.overflow	OK
+OFF	Pois	options.off	OK
+ON	Päällä	options.on	OK
+Options	Asetukset	options.title	OK
+Controls...	Näppäimet...	options.controls	OK
+Video Settings...	Videoasetukset...	options.video	OK
+Language...	Kieli...	options.language	OK
+Language translations may not be 100% accurate	Käännökset eivät välttämättä ole 100%% tarkkoja.	options.languageWarning	OK
+Video Settings	Videoasetukset	options.videoTitle	OK
+Music	Musiikki	options.music	OK
+Sound	Äänet	options.sound	OK
+Invert Mouse	Käänteinen hiiri	options.invertMouse	OK
+FOV	Näkökenttä	options.fov	OK
+Quake Pro	Quake-mestari	options.fov.max	OK
+Brightness	Kirkkaus	options.gamma	OK
+Moody	Tunnelmallinen	options.gamma.min	OK
+Bright	Kirkas	options.gamma.max	OK
+Sensitivity	Herkkyys	options.sensitivity	OK
+*yawn*	*huoh*	options.sensitivity.min	OK
+HYPERSPEED!!!	HYPERNOPEUS!!!	options.sensitivity.max	OK
+Render Distance	Näköetäisyys	options.renderDistance	OK
+Tiny	Hyvin lyhyt	options.renderDistance.tiny	OK
+Short	Lyhyt	options.renderDistance.short	OK
+Far	Pitkä	options.renderDistance.far	OK
+View Bobbing	Kuvan keikkuminen	options.viewBobbing	OK
+Smooth Lighting	Pehmeä valaistus	options.ao	OK
+3D Anaglyph	Stereoskooppinen 3D	options.anaglyph	OK
+Performance	Maksimikuvataajuus	options.framerateLimit	OK
+Difficulty	Vaikeustaso	options.difficulty	OK
+Peaceful	Rauhallinen	options.difficulty.peaceful	OK
+Easy	Helppo	options.difficulty.easy	OK
+Hard	Vaikea	options.difficulty.hard	OK
+Graphics	Grafiikat	options.graphics	OK
+Fancy	Hieno	options.graphics.fancy;potion.prefix.fancy	OK
+Fast	Nopea	options.graphics.fast	OK
+GUI Scale	Valikon koko	options.guiScale	OK
+Auto	Automaattinen	options.guiScale.auto	OK
+Small	Pieni	options.guiScale.small	OK
+Large	Suuri	options.guiScale.large	OK
+Advanced OpenGL	Edistynyt OpenGL	options.advancedOpengl	OK
+Clouds	Pilvet	options.renderClouds	OK
+A 64 bit Java installation is recommended	64-bittistä Java-asennusta suositellaan	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	pitkää näköetäisyyttä käytettäessä. (Javasi on 32-bittinen)	options.farWarning2	OK
+Particles	Partikkelit	options.particles	OK
+All	Kaikki	options.particles.all	OK
+Decreased	Vähennetty	options.particles.decreased	OK
+Minimal	Minimaalinen	options.particles.minimal	OK
+Max FPS	Suurin FPS	performance.max	OK
+Balanced	Tasapainoitettu	performance.balanced	OK
+Power saver	Virransäästö	performance.powersaver	OK
+Controls	Näppäimet	controls.title	OK
+Forward	Kävele eteenpäin	key.forward	OK
+Left	Kävele vasemmalle	key.left	OK
+Back	Kävele taaksepäin	key.back	OK
+Right	Kävele oikealle	key.right	OK
+Jump	Hyppää	key.jump	OK
+Inventory	Avaa/sulje tavaraluettelo	key.inventory	OK
+Drop	Pudota valittu esine	key.drop	OK
+Chat	Avaa keskustelu	key.chat	OK
+Toggle Fog	Säädä sumua	key.fog	OK
+Sneak	Hiivi	key.sneak	OK
+List Players	Pelaajaluettelo	key.playerlist	OK
+Attack	Hyökkää/tuhoa	key.attack	OK
+Use Item	Käytä esinettä/sijoita kuutio	key.use	OK
+Pick Block	Valitse kuutio	key.pickItem	OK
+Button %1$s	Nappi %1$s	key.mouseButton	OK
+Open texture pack folder	Avaa tekstuuripakkauskansio	texturePack.openFolder	OK
+Select Texture Pack	Valitse tekstuuripaketti	texturePack.title	OK
+(Place texture pack files here)	(Aseta tekstuuripaketit tänne)	texturePack.folderInfo	OK
+Stone	Kivi	tile.stone.name	OK
+Grass Block	Ruohokuutio	tile.grass.name	OK
+Dirt	Multa	tile.dirt.name	OK
+Cobblestone	Mukulakivi	tile.stonebrick.name	OK
+Wooden Planks	Lautoja	tile.wood.name	OK
+Sapling	Taimi	tile.sapling.name	OK
+Dead Bush	Kuollut pensas	tile.deadbush.name	OK
+Bedrock	Peruskallio	tile.bedrock.name	OK
+Water	Vesi	tile.water.name	OK
+Lava	Laava	tile.lava.name	OK
+Sand	Hiekka	tile.sand.name	OK
+Sandstone	Hiekkakivi	tile.sandStone.name	OK
+Gravel	Sora	tile.gravel.name	OK
+Gold Ore	Kultamalmi	tile.oreGold.name	OK
+Iron Ore	Rautamalmi	tile.oreIron.name	OK
+Coal Ore	Hiilimalmi	tile.oreCoal.name	OK
+Wood	Puu	tile.log.name	OK
+Leaves	Lehtiä	tile.leaves.name;item.leaves.name	OK
+Grass	Ruoho	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Pensas	tile.tallgrass.shrub.name	OK
+Fern	Saniainen	tile.tallgrass.fern.name	OK
+Sponge	Pesusieni	tile.sponge.name	OK
+Glass	Lasi	tile.glass.name	OK
+Glass Pane	Lasiruutu	tile.thinGlass.name	OK
+Wool	Villa	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	Kukka	tile.flower.name	OK
+Rose	Ruusu	tile.rose.name	OK
+Mushroom	Sieni	tile.mushroom.name	OK
+Block of Gold	Kultakuutio	tile.blockGold.name	OK
+Block of Iron	Rautakuutio	tile.blockIron.name	OK
+Stone Slab	Kivilaatta	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Hiekkakivilaatta	tile.stoneSlab.sand.name	OK
+Wooden Slab	Puulaatta	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Mukulakivilaatta	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Tiililaatta	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Kivitiililaatta	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Tiiliä	tile.brick.name	OK
+Bookshelf	Kirjahylly	tile.bookshelf.name	OK
+Moss Stone	Sammaloitunut kivi	tile.stoneMoss.name	OK
+Obsidian	Obsidiaania	tile.obsidian.name	OK
+Torch	Soihtu	tile.torch.name	OK
+Fire	Tuli	tile.fire.name	OK
+Monster Spawner	Hirviönluoja	tile.mobSpawner.name	OK
+Wooden Stairs	Tammiportaat	tile.stairsWood.name	OK
+Chest	Arkku	tile.chest.name	OK
+Redstone Dust	Punakivijauhe	tile.redstoneDust.name	OK
+Diamond Ore	Timanttimalmi	tile.oreDiamond.name	OK
+Block of Diamond	Timanttikuutio	tile.blockDiamond.name	OK
+Crafting Table	Työpöytä	tile.workbench.name	OK
+Crops	Viljaa	tile.crops.name	OK
+Farmland	Viljelysmaa	tile.farmland.name	OK
+Furnace	Uuni	tile.furnace.name	OK
+Sign	Kyltti	tile.sign.name;item.sign.name	OK
+Wooden Door	Puuovi	tile.doorWood.name;item.doorWood.name	OK
+Ladder	Tikkaat	tile.ladder.name	OK
+Rail	Raide	tile.rail.name	OK
+Powered Rail	Kiihdytinraide	tile.goldenRail.name	OK
+Detector Rail	Tunnistinraide	tile.detectorRail.name	OK
+Stone Stairs	Kiviportaat	tile.stairsStone.name	OK
+Lever	Vipu	tile.lever.name	OK
+Pressure Plate	Painelaatta	tile.pressurePlate.name	OK
+Iron Door	Rautaovi	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Punakivimalmi	tile.oreRedstone.name	OK
+Redstone Torch	Punakivisoihtu	tile.notGate.name	OK
+Button	Nappi	tile.button.name	OK
+Snow	Lunta	tile.snow.name	OK
+Ice	Jää	tile.ice.name	OK
+Cactus	Kaktus	tile.cactus.name	OK
+Clay	Savi	tile.clay.name;item.clay.name	OK
+Sugar cane	Sokeriruoko	tile.reeds.name	OK
+Jukebox	Levysoitin	tile.jukebox.name	OK
+Fence	Aita	tile.fence.name	OK
+Fence Gate	Tammiportti	tile.fenceGate.name	OK
+Pumpkin	Kurpitsa	tile.pumpkin.name	OK
+Jack 'o' Lantern	Kurpitsalyhty	tile.litpumpkin.name	OK
+Soul Sand	Sieluhiekkaa	tile.hellsand.name	OK
+Glowstone	Hehkukivi	tile.lightgem.name	OK
+Portal	Portaali	tile.portal.name	OK
+Black Wool	Musta villa	tile.cloth.black.name	OK
+Red Wool	Punainen villa	tile.cloth.red.name	OK
+Green Wool	Vihreä villa	tile.cloth.green.name	OK
+Brown Wool	Ruskea villa	tile.cloth.brown.name	OK
+Blue Wool	Sininen villa	tile.cloth.blue.name	OK
+Purple Wool	Violetti villa	tile.cloth.purple.name	OK
+Cyan Wool	Syaani villa	tile.cloth.cyan.name	OK
+Light Gray Wool	Vaaleanharmaa villa	tile.cloth.silver.name	OK
+Gray Wool	Harmaa villa	tile.cloth.gray.name	OK
+Pink Wool	Vaaleanpunainen villa	tile.cloth.pink.name	OK
+Lime Wool	Limetinvihreä villa	tile.cloth.lime.name	OK
+Yellow Wool	Keltainen villa	tile.cloth.yellow.name	OK
+Light Blue Wool	Vaaleansininen villa	tile.cloth.lightBlue.name	OK
+Magenta Wool	Purppura villa	tile.cloth.magenta.name	OK
+Orange Wool	Oranssi villa	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Lasuriittimalmi	tile.oreLapis.name	OK
+Lapis Lazuli Block	Lasuriittikuutio	tile.blockLapis.name	OK
+Dispenser	Jakelulaite	tile.dispenser.name	OK
+Note Block	Sointukuutio	tile.musicBlock.name	OK
+Cake	Kakku	tile.cake.name;item.cake.name	OK
+Bed	Sänky	tile.bed.name;item.bed.name	OK
+This bed is occupied	Tämä sänky on varattu	tile.bed.occupied	OK
+You can only sleep at night	Voit nukkua vain öisin	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Et voi levätä juuri nyt, lähistöllä on hirviöitä	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Kotisänkysi puuttuu tai sen edessä on este	tile.bed.notValid	OK
+Locked chest	Lukittu arkku	tile.lockedchest.name	OK
+Trapdoor	Lattialuukku	tile.trapdoor.name	OK
+Cobweb	Hämähäkinseitti	tile.web.name	OK
+Stone Bricks	Kivitiili	tile.stonebricksmooth.name	OK
+Piston	Mäntä	tile.pistonBase.name	OK
+Sticky Piston	Tarttumamäntä	tile.pistonStickyBase.name	OK
+Iron Bars	Kalterit	tile.fenceIron.name	OK
+Melon	Meloni	tile.melon.name[curated:z1-ambig-pick,案卷㉘]	OK
+Brick Stairs	Tiiliportaat	tile.stairsBrick.name	OK
+Stone Brick Stairs	Kivitiiliportaat	tile.stairsStoneBrickSmooth.name	OK
+Vines	Köynnös	tile.vine.name	OK
+Nether Brick	Netherintiili	tile.netherBrick.name	OK
+Nether Brick Fence	Netherintiiliaita	tile.netherFence.name	OK
+Nether Brick Stairs	Netherintiiliportaat	tile.stairsNetherBrick.name	OK
+Nether Wart	Netherinpahka | Netherpahka	tile.netherStalk.name;item.netherStalkSeeds.name	AMBIGUOUS
+Cauldron	Pata	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Lumouspöytä	tile.enchantmentTable.name	OK
+End Stone	Äärikivi	tile.whiteStone.name	OK
+Mycelium	Sienirihmasto	tile.mycel.name	OK
+Lily Pad	Lumpeenlehti	tile.waterlily.name	OK
+Dragon Egg	Lohikäärmeen muna	tile.dragonEgg.name	OK
+Iron Shovel	Rautalapio	item.shovelIron.name	OK
+Iron Pickaxe	Rautahakku	item.pickaxeIron.name	OK
+Iron Axe	Rautakirves	item.hatchetIron.name	OK
+Flint and Steel	Tulukset	item.flintAndSteel.name	OK
+Apple	Omena	item.apple.name	OK
+Cookie	Keksi	item.cookie.name	OK
+Bow	Jousi	item.bow.name	OK
+Arrow	Nuoli	item.arrow.name	OK
+Coal	Hiili	item.coal.name	OK
+Charcoal	Puuhiili	item.charcoal.name	OK
+Diamond	Smaragdi	item.emerald.name	OK
+Iron Ingot	Rautaharkko	item.ingotIron.name	OK
+Gold Ingot	Kultaharkko	item.ingotGold.name	OK
+Iron Sword	Rautamiekka	item.swordIron.name	OK
+Wooden Sword	Puumiekka	item.swordWood.name	OK
+Wooden Shovel	Puulapio	item.shovelWood.name	OK
+Wooden Pickaxe	Puuhakku	item.pickaxeWood.name	OK
+Wooden Axe	Puukirves	item.hatchetWood.name	OK
+Stone Sword	Kivimiekka	item.swordStone.name	OK
+Stone Shovel	Kivilapio	item.shovelStone.name	OK
+Stone Pickaxe	Kivihakku	item.pickaxeStone.name	OK
+Stone Axe	Kivikirves	item.hatchetStone.name	OK
+Diamond Sword	Timanttimiekka	item.swordDiamond.name	OK
+Diamond Shovel	Timanttilapio	item.shovelDiamond.name	OK
+Diamond Pickaxe	Timanttihakku	item.pickaxeDiamond.name	OK
+Diamond Axe	Timanttikirves	item.hatchetDiamond.name	OK
+Stick	Keppi	item.stick.name	OK
+Bowl	Kulho	item.bowl.name	OK
+Mushroom Stew	Sienimuhennos	item.mushroomStew.name	OK
+Golden Sword	Kultamiekka	item.swordGold.name	OK
+Golden Shovel	Kultalapio	item.shovelGold.name	OK
+Golden Pickaxe	Kultahakku	item.pickaxeGold.name	OK
+Golden Axe	Kultakirves	item.hatchetGold.name	OK
+String	Lanka	item.string.name	OK
+Feather	Höyhen	item.feather.name	OK
+Gunpowder	Ruutia	item.sulphur.name	OK
+Wooden Hoe	Puukuokka	item.hoeWood.name	OK
+Stone Hoe	Kivikuokka	item.hoeStone.name	OK
+Iron Hoe	Rautakuokka	item.hoeIron.name	OK
+Diamond Hoe	Timanttikuokka	item.hoeDiamond.name	OK
+Golden Hoe	Kultakuokka	item.hoeGold.name	OK
+Seeds	Siemeniä	item.seeds.name	OK
+Pumpkin Seeds	Kurpitsansiemeniä	item.seeds_pumpkin.name	OK
+Melon Seeds	Meloninsiemeniä	item.seeds_melon.name	OK
+Wheat	Vehnää	item.wheat.name	OK
+Bread	Leipä	item.bread.name	OK
+Leather Cap	Nahkalakki	item.helmetCloth.name	OK
+Leather Tunic	Nahkatakki	item.chestplateCloth.name	OK
+Leather Pants	Nahkahousut	item.leggingsCloth.name	OK
+Leather Boots	Nahkasaappaat	item.bootsCloth.name	OK
+Chain Helmet	Rengashaarniskan kypärä	item.helmetChain.name	OK
+Chain Chestplate	Rengashaarniskan rintapanssari	item.chestplateChain.name	OK
+Chain Leggings	Rengashaarniskan housut	item.leggingsChain.name	OK
+Chain Boots	Rengashaarniskan kengät	item.bootsChain.name	OK
+Iron Helmet	Rautakypärä	item.helmetIron.name	OK
+Iron Chestplate	Rautainen rintapanssari	item.chestplateIron.name	OK
+Iron Leggings	Rautahousut	item.leggingsIron.name	OK
+Iron Boots	Rautasaappaat	item.bootsIron.name	OK
+Diamond Helmet	Timanttinen kypärä	item.helmetDiamond.name	OK
+Diamond Chestplate	Timanttinen rintapanssari	item.chestplateDiamond.name	OK
+Diamond Leggings	Timanttihousut	item.leggingsDiamond.name	OK
+Diamond Boots	Timanttiset kengät	item.bootsDiamond.name	OK
+Golden Helmet	Kultainen kypärä	item.helmetGold.name	OK
+Golden Chestplate	Kultainen rintapanssari	item.chestplateGold.name	OK
+Golden Leggings	Kultaiset housut	item.leggingsGold.name	OK
+Golden boots	Kultaiset saappaat	item.bootsGold.name	OK
+Flint	Piikivi	item.flint.name	OK
+Raw Porkchop	Raaka porsaankyljys	item.porkchopRaw.name	OK
+Cooked Porkchop	Paistettu porsaankyljys	item.porkchopCooked.name	OK
+Raw Chicken	Raaka kana	item.chickenRaw.name	OK
+Cooked Chicken	Paistettu kana	item.chickenCooked.name	OK
+Raw Beef	Raaka pihvi	item.beefRaw.name	OK
+Steak	Paisti	item.beefCooked.name	OK
+Painting	Maalaus	item.painting.name;entity.Painting.name	OK
+Golden Apple	Kultainen omena	item.appleGold.name	OK
+Bucket	Ämpäri	item.bucket.name	OK
+Water Bucket	Vesiämpäri	item.bucketWater.name	OK
+Lava bucket	Laavaämpäri	item.bucketLava.name	OK
+Minecart	Kaivosvaunu	item.minecart.name;entity.Minecart.name	OK
+Saddle	Satula	item.saddle.name	OK
+Redstone	Punakivi	item.redstone.name	OK
+Snowball	Lumipallo	item.snowball.name;entity.Snowball.name	OK
+Boat	Vene	item.boat.name;entity.Boat.name	OK
+Leather	Nahka	item.leather.name	OK
+Milk	Maito	item.milk.name	OK
+Brick	Tiili	item.brick.name	OK
+Sugar Canes	Sokeriruoko	item.reeds.name	OK
+Paper	Paperia	item.paper.name	OK
+Book	Kirja	item.book.name	OK
+Slimeball	Limapallo	item.slimeball.name	OK
+Minecart with Chest	Arkullinen kaivosvaunu	item.minecartChest.name	OK
+Minecart with Furnace	Moottoroitu kaivosvaunu	item.minecartFurnace.name	OK
+Egg	Kananmuna	item.egg.name	OK
+Compass	Kompassi	item.compass.name	OK
+Fishing Rod	Onkivapa	item.fishingRod.name	OK
+Clock	Kello	item.clock.name	OK
+Glowstone Dust	Hehkukivijauhe	item.yellowDust.name	OK
+Raw Fish	Raaka kala	item.fishRaw.name	OK
+Cooked Fish	Paistettu kala	item.fishCooked.name	OK
+Music Disc	Musiikkilevy	item.record.name	OK
+Bone	Luu	item.bone.name	OK
+Ink Sac	Mustepussi	item.dyePowder.black.name	OK
+Rose Red	Ruusunpunainen väriaine	item.dyePowder.red.name	OK
+Cactus Green	Kaktuksenvihreä väriaine	item.dyePowder.green.name	OK
+Cocoa Beans	Kaakaopavut	item.dyePowder.brown.name	OK
+Lapis Lazuli	Lasuriitti	item.dyePowder.blue.name	OK
+Purple Dye	Violetti väriaine	item.dyePowder.purple.name	OK
+Cyan Dye	Syaani väriaine	item.dyePowder.cyan.name	OK
+Light Gray Dye	Vaaleanharmaa väriaine	item.dyePowder.silver.name	OK
+Gray Dye	Harmaa väriaine	item.dyePowder.gray.name	OK
+Pink Dye	Vaaleanpunainen väriaine	item.dyePowder.pink.name	OK
+Lime Dye	Limetinvihreä väriaine	item.dyePowder.lime.name	OK
+Dandelion Yellow	Voikukankeltainen väriaine	item.dyePowder.yellow.name	OK
+Light Blue Dye	Vaaleansininen väriaine	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Purppura väriaine	item.dyePowder.magenta.name	OK
+Orange Dye	Oranssi väriaine	item.dyePowder.orange.name	OK
+Bone Meal	Luujauho	item.dyePowder.white.name	OK
+Sugar	Sokeri	item.sugar.name	OK
+Redstone Repeater	Punakivitoistin	item.diode.name	OK
+Map	Kartta	item.map.name	OK
+Shears	Keritsimet	item.shears.name	OK
+Rotten Flesh	Mädäntynyt liha	item.rottenFlesh.name	OK
+Ender Pearl	Äärenhelmi	item.enderPearl.name	OK
+Blaze Rod	Roihusauva	item.blazeRod.name	OK
+Ghast Tear	Hornanhengen kyynel	item.ghastTear.name	OK
+Potion	Taikajuoma	item.potion.name	OK
+Water Bottle	Vesipullo	item.emptyPotion.name	OK
+Gold Nugget	Kultakimpale	item.goldNugget.name	OK
+Glass Bottle	Lasipullo	item.glassBottle.name	OK
+Spider Eye	Hämähäkinsilmä	item.spiderEye.name	OK
+Fermented Spider Eye	Käynyt hämähäkinsilmä	item.fermentedSpiderEye.name	OK
+Blaze Powder	Roihujauhe	item.blazePowder.name	OK
+Magma Cream	Magmavoide	item.magmaCream.name	OK
+Brewing Stand	Hautumateline	item.brewingStand.name	OK
+Eye of Ender	Äären silmä	item.eyeOfEnder.name	OK
+Glistering Melon	Kimalteleva meloni	item.speckledMelon.name	OK
+Spawn	Luo	item.monsterPlacer.name	OK
+Item	Esine	entity.Item.name	OK
+Experience Orb	Kokemuspallo	entity.XPOrb.name	OK
+arrow	Nuoli	entity.Arrow.name	OK
+Mob	Olento	entity.Mob.name	OK
+Monster	Hirviö	entity.Monster.name	OK
+Skeleton	Luuranko	entity.Skeleton.name	OK
+Spider	Hämähäkki	entity.Spider.name	OK
+Giant	Jättiläinen	entity.Giant.name	OK
+Zombie	Zombi	entity.Zombie.name	OK
+Slime	Limakuutio	entity.Slime.name	OK
+Ghast	Hornanhenki	entity.Ghast.name	OK
+Pig Zombie	Zombisikamies	entity.PigZombie.name	OK
+Enderman	Ääreläinen	entity.Enderman.name	OK
+Silverfish	Sokeritoukka	entity.Silverfish.name	OK
+Cave Spider	Luolahämähäkki	entity.CaveSpider.name	OK
+Blaze	Roihu	entity.Blaze.name	OK
+Magma Cube	Magmakuutio	entity.LavaSlime.name	OK
+Mooshroom	Sienilehmä	entity.MushroomCow.name	OK
+Villager	Kyläläinen	entity.Villager.name	OK
+Ender Dragon	Äärilisko	entity.EnderDragon.name	OK
+Pig	Sika	entity.Pig.name	OK
+Sheep	Lammas	entity.Sheep.name	OK
+Cow	Lehmä	entity.Cow.name	OK
+Chicken	Kana	entity.Chicken.name	OK
+Squid	Kalmari	entity.Squid.name	OK
+Wolf	Susi	entity.Wolf.name	OK
+Block of TNT	TNT-kuutio	entity.PrimedTnt.name	OK
+Falling Block	Putoava kuutio	entity.FallingSand.name	OK
+unknown	tuntematon	entity.generic.name	OK
+%1$s went up in flames	%1$s paloi kuoliaaksi	death.inFire	OK
+%1$s burned to death	%1$s paloi kuoliaaksi	death.onFire	OK
+%1$s tried to swim in lava	%1$s yritti uida laavassa	death.lava	OK
+%1$s suffocated in a wall	%1$s tukehtui kuution sisään	death.inWall	OK
+%1$s drowned	%1$s hukkui	death.drown	OK
+%1$s starved to death	%1$s nääntyi nälkään	death.starve	OK
+%1$s was pricked to death	%1$s piikitettiin kuoliaaksi	death.cactus	OK
+%1$s hit the ground too hard	%1$s osui maahan liian kovaa	death.fall	OK
+%1$s fell out of the world	%1$s putosi maailmasta	death.outOfWorld	OK
+%1$s died	%1$s kuoli	death.generic	OK
+%1$s blew up	%1$s räjähti	death.explosion	OK
+%1$s was killed by magic	%1$s loitsittiin kuoliaaksi	death.magic	OK
+%1$s was slain by %2$s	%2$s surmasi pelaajan %1$s	death.mob;death.player	OK
+%1$s was shot by %2$s	%2$s ampui pelaajan %1$s	death.arrow	OK
+%1$s was fireballed by %2$s	%2$s surmasi pelaajan %1$s tulipallolla	death.fireball	OK
+%1$s was pummeled by %2$s	%2$s hakkasi pelaajan %1$s	death.thrown	OK
+%1$s was killed by %2$s	%2$s surmasi pelaajan %1$s	death.indirectMagic	OK
+Respawn	Synny uudelleen	deathScreen.respawn	OK
+Delete world	Poista maailma	deathScreen.deleteWorld	OK
+Title screen	Päävalikko	deathScreen.titleScreen	OK
+Score	Pisteesi	deathScreen.score	OK
+Game over!	Peli päättyi!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	Et voi palata henkiin kovanaamatilassa!	deathScreen.hardcoreInfo	OK
+You died!	Kuolit!	deathScreen.title	OK
+No Effects	Ei vaikutusta	potion.empty	OK
+Speed	Nopeus	potion.moveSpeed	OK
+Slowness	Hitaus	potion.moveSlowdown	OK
+Haste	Kiire	potion.digSpeed	OK
+Mining Fatigue	Louhintauupumus	potion.digSlowDown	OK
+Strength	Voima	potion.damageBoost	OK
+Weakness	Heikkous	potion.weakness	OK
+Instant Health	Välitön elinvoima	potion.heal	OK
+Instant Damage	Välitön vahinko	potion.harm	OK
+Jump Boost	Tehostettu hyppy	potion.jump	OK
+Nausea	Pahoinvointi	potion.confusion	OK
+Regeneration	Elpyminen	potion.regeneration	OK
+Resistance	Vastustus	potion.resistance	OK
+Fire Resistance	Tulenkestävyys	potion.fireResistance	OK
+Water Breathing	Hengenpidätys	potion.waterBreathing	OK
+Invisibility	Näkymättömyys	potion.invisibility	OK
+Blindness	Sokeus	potion.blindness	OK
+Night Vision	Hämäränäkö	potion.nightVision	OK
+Hunger	Nälkä	potion.hunger	OK
+Poison	Myrkky	potion.poison	OK
+Potion of Swiftness	Nopeuden taikajuoma	potion.moveSpeed.postfix	OK
+Potion of Slowness	Hitauden taikajuoma	potion.moveSlowdown.postfix	OK
+Potion of Haste	Kiireen taikajuoma	potion.digSpeed.postfix	OK
+Potion of Dullness	Ikävyyden taikajuoma	potion.digSlowDown.postfix	OK
+Potion of Strength	Vahvuuden taikajuoma	potion.damageBoost.postfix	OK
+Potion of Weakness	Heikkouden taikajuoma	potion.weakness.postfix	OK
+Potion of Healing	Parantava taikajuoma	potion.heal.postfix	OK
+Potion of Harming	Vahingoittava taikajuoma	potion.harm.postfix	OK
+Potion of Leaping	Loikkaamisen taikajuoma	potion.jump.postfix	OK
+Potion of Nausea	Pahoinvoinnin taikajuoma	potion.confusion.postfix	OK
+Potion of Regeneration	Elpymisen taikajuoma	potion.regeneration.postfix	OK
+Potion of Resistance	Kestävyyden taikajuoma	potion.resistance.postfix	OK
+Potion of Fire Resistance	Tulenkestävyyden taikajuoma	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Hengenpidättämisen taikajuoma	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Näkymättömyyden taikajuoma	potion.invisibility.postfix	OK
+Potion of Blindness	Sokeuden taikajuoma	potion.blindness.postfix	OK
+Potion of Night Vision	Hämäränäön taikajuoma	potion.nightVision.postfix	OK
+Potion of Hunger	Nälän taikajuoma	potion.hunger.postfix	OK
+Potion of Poison	Myrkyllinen taikajuoma	potion.poison.postfix	OK
+Splash	Räjähtävä	potion.prefix.grenade	OK
+Mundane	Tavallinen	potion.prefix.mundane	OK
+Uninteresting	Tylsä	potion.prefix.uninteresting	OK
+Bland	Mauton	potion.prefix.bland	OK
+Clear	Kirkas	potion.prefix.clear	OK
+Milky	Maitoinen	potion.prefix.milky	OK
+Diffuse	Hajaantunut	potion.prefix.diffuse	OK
+Artless	Koruton	potion.prefix.artless	OK
+Thin	Laimea	potion.prefix.thin	OK
+Awkward	Kiusallinen	potion.prefix.awkward	OK
+Flat	Väljähtänyt	potion.prefix.flat	OK
+Bulky	Kömpelö	potion.prefix.bulky	OK
+Bungling	Törppö	potion.prefix.bungling	OK
+Buttered	Lipevä	potion.prefix.buttered	OK
+Smooth	Pehmeä taikajuoma	potion.prefix.smooth	OK
+Suave	Sulava	potion.prefix.suave	OK
+Debonair	Tyylikäs	potion.prefix.debonair	OK
+Thick	Sakea	potion.prefix.thick	OK
+Elegant	Aistikas	potion.prefix.elegant	OK
+Charming	Hurmaava	potion.prefix.charming	OK
+Dashing	Upea	potion.prefix.dashing	OK
+Refined	Hienostunut	potion.prefix.refined	OK
+Cordial	Harras	potion.prefix.cordial	OK
+Sparkling	Helmeilevä	potion.prefix.sparkling	OK
+Potent	Väkevä	potion.prefix.potent	OK
+Foul	Häijy	potion.prefix.foul	OK
+Odorless	Hajuton	potion.prefix.odorless	OK
+Rank	Löyhkäävä	potion.prefix.rank	OK
+Harsh	Karski	potion.prefix.harsh	OK
+Acrid	Karvas	potion.prefix.acrid	OK
+Gross	Inha	potion.prefix.gross	OK
+Stinky	Haiseva	potion.prefix.stinky	OK
+Sharpness	Terävyys	enchantment.damage.all	OK
+Smite	Sivallus	enchantment.damage.undead	OK
+Bane of Arthropods	Niveljalkaisten kirous	enchantment.damage.arthropods	OK
+Knockback	Raskas	enchantment.knockback	OK
+Fire Aspect	Liekehtivä	enchantment.fire	OK
+Protection	Suojaus	enchantment.protect.all	OK
+Fire Protection	Tulisuojaus	enchantment.protect.fire	OK
+Feather Falling	Höyhenkevyt	enchantment.protect.fall	OK
+Blast Protection	Räjähdyssuojaus	enchantment.protect.explosion	OK
+Projectile Protection	Ammussuojaus	enchantment.protect.projectile	OK
+Respiration	Hengitys	enchantment.oxygen	OK
+Aqua Affinity	Vesimieltymys	enchantment.waterWorker	OK
+Efficiency	Tehokkuus	enchantment.digging	OK
+Silk Touch	Silkkinen kosketus	enchantment.untouching	OK
+Unbreaking	Hajoamaton	enchantment.durability	OK
+Looting	Ryöstely	enchantment.lootBonus	OK
+Fortune	Onni	enchantment.lootBonusDigger	OK
+Power	Voima	enchantment.arrowDamage	OK
+Flame	Liekki	enchantment.arrowFire	OK
+Punch	Isku	enchantment.arrowKnockback	OK
+Infinity	Loputtomuus	enchantment.arrowInfinite	OK
+Achievements	Saavutukset	gui.achievements	OK
+Statistics	Tilastot	gui.stats	OK
+General	Yleinen	stat.generalButton	OK
+Blocks	Kuutiot	stat.blocksButton	OK
+Items	Esineet	stat.itemsButton	OK
+Times Used	Käytetty	stat.used	OK
+Times Mined	Louhittu	stat.mined	OK
+Times Depleted	Loppuunkulutettu	stat.depleted	OK
+Times Crafted	Valmistettu	stat.crafted	OK
+Times played	Kerrat Pelattu	stat.startGame	OK
+Worlds played	Luodut maailmat	stat.createWorld	OK
+Saves loaded	Tallennuksia ladattu	stat.loadWorld	OK
+Multiplayer joins	Liittymisiä moninpeliin	stat.joinMultiplayer	OK
+Games quit	Pelejä lopetettu	stat.leaveGame	OK
+Minutes Played	Minuutteja pelattu	stat.playOneMinute	OK
+Distance Walked	Kävelty matka	stat.walkOneCm	OK
+Distance Fallen	Pudottu matka	stat.fallOneCm	OK
+Distance Swum	Uitu matka	stat.swimOneCm	OK
+Distance Flown	Lennetty matka	stat.flyOneCm	OK
+Distance Climbed	Kiivetty matka	stat.climbOneCm	OK
+Distance Dove	Sukellettu matka	stat.diveOneCm	OK
+Distance by Minecart	Kaivosvaunulla kuljettu matka	stat.minecartOneCm	OK
+Distance by Boat	Veneellä kuljettu matka	stat.boatOneCm	OK
+Distance by Pig	Matka sialla	stat.pigOneCm	OK
+Jumps	Hyppyjä	stat.jump	OK
+Items Dropped	Tavaroita pudotettu	stat.drop	OK
+Damage Dealt	Vahinkoa aiheutettu	stat.damageDealt	OK
+Damage Taken	Vahinkoa kärsitty	stat.damageTaken	OK
+Number of Deaths	Kuolemien määrä	stat.deaths	OK
+Mob Kills	Olentoja tapettu	stat.mobKills	OK
+Player Kills	Pelaajia surmattu	stat.playerKills	OK
+Fish Caught	Pyydystettyjä kaloja	stat.fishCaught	OK
+%1$s Mined	%1$s louhittu	stat.mineBlock	OK
+%1$s Crafted	%1$s valmistettu	stat.craftItem	OK
+%1$s Used	%1$s käytetty	stat.useItem	OK
+%1$s Depleted	%1$s kulutettu	stat.breakItem	OK
+Achievement get!	Uusi saavutus!	achievement.get	OK
+Taken!	Saavutettu!	achievement.taken	OK
+Requires '%1$s'	Vaatii saavutuksen '%1$s'	achievement.requires	OK
+Taking Inventory	Kurkista reppuun	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Avaa tavaraluettelo painamalla '%1$s'	achievement.openInventory.desc	OK
+Getting Wood	Metsuri	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Hakkaa puuta kunnes siitä pulpahtaa ulos puukuutio	achievement.mineWood.desc	OK
+Benchmarking	Valmistuksen salat	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Valmista työpöytä neljästä lautakuutiosta	achievement.buildWorkBench.desc	OK
+Time to Mine!	Aika louhia!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Tee puuhakku kepeistä ja laudoista	achievement.buildPickaxe.desc	OK
+Hot Topic	Kuumaa kamaa	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Rakenna uuni kahdeksasta kivikuutiosta	achievement.buildFurnace.desc	OK
+Acquire Hardware	Hanki rautatavaraa	achievement.acquireIron	OK
+Smelt an iron ingot	Sulata rautaharkko	achievement.acquireIron.desc	OK
+Time to Farm!	Aika viljellä!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Tee puukuokka kepeistä ja laudoista	achievement.buildHoe.desc	OK
+Bake Bread	Leivo leipää	achievement.makeBread	OK
+Turn wheat into bread	Tee vehnästä leipää	achievement.makeBread.desc	OK
+The Lie	Valhe	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Vehnää, sokeria, maitoa ja kananmunia!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Askel parempaan päin	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Valmista parempi hakku	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Herkullista kalaa	achievement.cookFish	OK
+Catch and cook fish!	Pyydystä ja paista kala!	achievement.cookFish.desc	OK
+On A Rail	Raiteilla	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Matkusta kaivosvaunulla vähintään kilometri aloituspaikastasi	achievement.onARail.desc	OK
+Time to Strike!	Aika iskeä!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Tee puumiekka kepeistä ja laudoista	achievement.buildSword.desc	OK
+Monster Hunter	Hirviönmetsästäjä	achievement.killEnemy	OK
+Attack and destroy a monster	Hyökkää ja surmaa hirviö	achievement.killEnemy.desc	OK
+Cow Tipper	Nahkuri	achievement.killCow	OK
+Harvest some leather	Kerää nahkaa	achievement.killCow.desc	OK
+When Pigs Fly	Kun possut lentävät	achievement.flyPig	OK
+Fly a pig off a cliff	Ratsasta possulla alas jyrkänteeltä	achievement.flyPig.desc	OK
+Sniper Duel	Tarkka-ammuntaa	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Surmaa luuranko nuolella yli 50 metrin päästä	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	TIMANTTEJA!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Hanki timantteja rautatyökaluilla	achievement.diamonds.desc	OK
+We Need to Go Deeper	Meidän on mentävä syvemmälle	achievement.portal	OK
+Build a portal to the Nether	Rakenna portaali Netheriin	achievement.portal.desc	OK
+Return to Sender	Pikapalautus	achievement.ghast	OK
+Destroy a Ghast with a fireball	Tuhoa Hornanhenki tulipallolla	achievement.ghast.desc	OK
+Into Fire	Läpi tulen	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Vapauta Roihu sauvastaan	achievement.blazeRod.desc	OK
+Local Brewery	Kotipanimo	achievement.potion	OK
+Brew a potion	Valmista taikajuoma	achievement.potion.desc	OK
+The End?	Loppu?	achievement.theEnd	OK
+Locate the End	Löydä End	achievement.theEnd.desc	OK
+The End.	Loppu.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Kukista Äärilisko	achievement.theEnd2.desc	OK
+Enchanter	Lumoaja	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Rakenna lumouspöytä laavakivestä, timanteista ja kirjasta	achievement.enchantments.desc	OK
+Overkill	Ylilyönti	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	Aiheuta yhdeksän sydämen vahinko yhdellä iskulla	achievement.overkill.desc	OK
+Librarian	Kirjastonhoitaja	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Rakenna kirjahyllyjä tehostamaan lumouspöytääsi	achievement.bookcase.desc	OK
+Mods and Texture Packs	Tekstuurit	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Copyright Mojang AB. Do not distribute!	Tekijänoikeudet omistaa Mojang AB. Älä levitä!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Copyright Mojang AB. Do not distribute.	Tekijänoikeudet omistaa Mojang AB. Älä levitä!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Delete world...	Poista maailma	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	Palvelimeen yhdistäminen epäonnistui	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	Työstäminen	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	Päävalikko	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	Esineiden valitseminen	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	Minecraftin oletustekstuuri	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	Tallennetaan chunkkeja	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	Annetaan maailman muhia hetken	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	Takaisin peliin	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	Tallenna ja poistu päävalikkoon	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	Tallenna ja poistu päävalikkoon	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	Pelin valikko	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	Tallennetaan maailmaa..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	Nyt soi	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	Lumoa	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	Muisti loppu!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	Minecraftista muisti loppui.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	Syynä voi olla pelin virhe tai se, että	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	Java Virtual Machine -ympäristölle ei ole varattu	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	riittävästi muistia. Jos pelaat selaimessa,	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	lataa peli ja pelaa sitä offline-tilassa.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	Käynnistä peli uudelleen.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	Maailman tallennusristiriita	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	Minecraft havaitsi ristiriidan maailman tallennustiedoissa.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	Syynä voi olla kaksi saman pelin kopiota,	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	jotka käyttävät samaa maailmaa.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	Maailman vioittumisen estämiseksi nykyinen peli on suljettu.	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	Osta peli, jotta voit	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	tallentaa maailmasi verkossa.	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	Osta osoitteesta minecraft.net	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	Kyltti	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	Poista maailma	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	Virheellinen viesti	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	Yksinpeli	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	Moninpeli	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	Poistu pelistä	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	Anna maailman nimi:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	Luodaan maailmaa	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	Luo uusi maailma...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	Tallenna maailma	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	Tallennetaan maailmaa..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	Ladataan maailmaa	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	Ladataan maailmaa..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	Luo uusi maailma	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	Koko: Normaali	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	Koko: Pieni	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	Koko: Valtava	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	Teema: Normaali	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	Teema: Helvetti	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	Teema: Paratiisi	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	Teema: Metsät	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	Muoto: Neliö	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	Muoto: Pitkä	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	Muoto: Syvä	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	Tyyppi: Saari	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	Tyyppi: Alkuperäinen	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	Valtava	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	Luetaan..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	Peli tallennettu	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	Kirjoitetaan..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	Valmistellaan maailman luontia...	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	Valmistellaan olentoja..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	Asiakasvirhe	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	Peli meni rikki!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	Tyyppi: Sisämaa	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	Tyyppi: Kelluva	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	Tyyppi: Laakea	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	Multaa lisätään..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	Valaistaan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	Kaivetaan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	Kohotetaan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	Kulutetaan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	Kasvatetaan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	Istutetaan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	Kastellaan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	Sulataan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	Luodaan olentoja..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Grabbing large screenshot	Otetaan isometrista kuvakaappausta	hardcoded:Indev F7大截图腿串[curated:hardcoded-z2,案卷㉗]	OK
+Rendering	Renderöidään	hardcoded:Indev F7副行串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	Rakennetaan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	Kootaan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	Jälkikäsitellään..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	Lasketaan valaistusta..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	Yksinpeli!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	Lataa tiedosto...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	Tallenna tiedosto...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	Valitse kuutio	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- tyhjä -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	Haetaan maailmalistaa..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	Valitaan tiedostoa..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	Maailmojen lataaminen epäonnistui	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	Vaihda maailmaa...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	Pelaa opetusmaailmaa	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	Tallenna	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	Yhdistetään palvelimeen...	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	Valitse maailma	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	Käänteinen hiiri	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	Näköetäisyys	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	Kuvan keikkuminen	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	Stereoskooppinen 3D	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	Rajoita kuvataajuutta	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	Säädä sumua	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	Suurin FPS	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	Pitkä	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	Hieno	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	Hyvin lyhyt	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	Lyhyt	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	Tavallinen	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	Nopea	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(tai kirjautunut toisesta sijainnista)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	Tallennuspaikka:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	Latauspaikka:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	Ladataan chunkkeja	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	Tekijänoikeudet omistaa Mojang Specifications. Älä levitä!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
+Gasp!	Ai je!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Pelaa kokeilumaailmaa	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Nollaa kokeilumaailma	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	Ensimmäinen päivä koittaa!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	Toinen päivä koittaa!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	Kolmas päivä koittaa!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	Neljäs päivä koittaa!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	Viides päivä koittaa!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	Kokeilu on ohi (päivä 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	jäljellä on enää kaksi päivää!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	Viimeinen päivä on koittanut, ja kokeilu	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	on umpeutumassa!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Osta Minecraftin täysversio jatkaaksesi	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	pelaamista tässä maailmassa!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Osta nyt!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Jatka pelaamista!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Liiku näppäimillä W, A, S, D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Katsele ympäriinsä hiirellä	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Paina E avataksesi tavaraluettelon	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	Paina F1 vaihtaaksesi käyttöliittymän näkyvyyden	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	Paina F2 ottaaksesi kuvakaappauksen	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	Louhiaksesi kiveä tai malmeja sinun	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	täytyy valmistaa hakku. Sitä varten sinun	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	täytyy valmistaa työpöytä.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	Valmistaaksesi jotain, yritä "piirtää"	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	esine valmistusalueelle tavaraluettelossa tai	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	työpöydällä käyttäen oikeita raaka-aineita.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Työpöytä on neljä puukuutiota)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	ps. Oikeaklikkaa	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	avataksesi!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Tässä vähän tavaraa!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Tässä vähän tavaraa!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	ps. Oikeaklikkaa	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Suuri arkku	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	Pelin täysversiossa voit:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Pelaa yli viisi päivää	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Pelaa moninpeliä ystävien kanssa	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Luo oma pelaajatekstuuri	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Useita tallennuksia, ja jokainen uusi maailma	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  luodaan satunnaisesti ja on ainutlaatuinen.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Joten kiirehdi ja rakenna paras tukikohtasi,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Tämä kokeilu kestää viisi pelipäivää, eli	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	noin 1 tunnin ja 40 minuuttia oikeaa aikaa.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Kun aika on umpeutunut, voit yhä	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	jatkaa tämän maailman parissa säilyttäen kaiken	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	rakentamasi ja kaikki tavarasi.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	Kun ostat pelin, voit kävellä	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	ympäriinsä ja ihailla maailmaa, mutta et	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	voi vuorovaikuttaa maailman kanssa.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Voit käynnistää kokeilun uudelleen milloin tahansa	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	päävalikosta, mutta sinulla voi olla vain yksi	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	maailma kerrallaan, joten se nollaa	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	edistymisesi.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Katso, mitä muut pelaajat ovat rakentaneet:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Lue Minecraftista osoitteessa PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	Lisää vinkkejä ja juonipaljastuksia:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Aikaa jäljellä:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	poistetaan lopullisesti!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	meneillään on vain kutsuttujen testausta.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Julkinen (ja buginen) testaus alkaa parin viikon päästä.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Jos olet saanut kutsukoodin, syötä se alle:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	meneillään on erittäin bugista varhaista testausta.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	Palvelin on lähes aina pois päältä, mutta jos haluat	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	yrittää yhteyttä, syötä "%1$s" alle:	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Palvelimeen yhdistäminen epäonnistui	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Rajoita kuvataajuutta	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Pelaajaluettelo	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Avaa tavaraluettelo painamalla 'E'	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Avaa tavaraluettelo painamalla 'I'	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Karvas Taikajuoma	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Koruton Taikajuoma	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Kiusallinen Taikajuoma	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Mauton Taikajuoma	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Kömpelö Taikajuoma	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Törppö Taikajuoma	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Lipevä Taikajuoma	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Hurmaava Taikajuoma	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Kirkas Taikajuoma	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Harras Taikajuoma	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Upea Taikajuoma	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Tyylikäs Taikajuoma	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Hajaantunut Taikajuoma	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Aistikas Taikajuoma	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Hieno Taikajuoma	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Väljähtänyt Taikajuoma	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Häijy Taikajuoma	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Inha Taikajuoma	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Karski Taikajuoma	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Maitoinen Taikajuoma	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Tavallinen Taikajuoma	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Hajuton Taikajuoma	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Väkevä Taikajuoma	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Löyhkäävä Taikajuoma	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Hienostunut Taikajuoma	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Pehmeä taikajuoma Taikajuoma	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Helmeilevä Taikajuoma	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Haiseva Taikajuoma	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Sulava Taikajuoma	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Sakea Taikajuoma	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Laimea Taikajuoma	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Tylsä Taikajuoma	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Sokeus II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Sokeus III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Sokeus IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Pahoinvointi II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Pahoinvointi III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Pahoinvointi IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Voima II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Voima III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Voima IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Louhintauupumus II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Louhintauupumus III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Louhintauupumus IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Kiire II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Kiire III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Kiire IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Tulenkestävyys II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Tulenkestävyys III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Tulenkestävyys IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Välitön vahinko II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Välitön vahinko III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Välitön vahinko IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Välitön elinvoima II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Välitön elinvoima III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Välitön elinvoima IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Nälkä II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Nälkä III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Nälkä IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Näkymättömyys II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Näkymättömyys III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Näkymättömyys IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Tehostettu hyppy II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Tehostettu hyppy III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Tehostettu hyppy IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Hitaus II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Hitaus III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Hitaus IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Nopeus II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Nopeus III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Nopeus IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Hämäränäkö II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Hämäränäkö III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Hämäränäkö IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Myrkky II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Myrkky III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Myrkky IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Elpyminen II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Elpyminen III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Elpyminen IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Vastustus II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Vastustus III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Vastustus IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Hengenpidätys II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Hengenpidätys III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Hengenpidätys IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Heikkous II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Heikkous III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Heikkous IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Steve Co. -tarvikearkku	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	Tarvitset Steve Co. -tarvikearkun avaimen	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	avataksesi tämän. Sellaisen saat	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	Minecraft-kaupasta.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	Ei nyt	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	Siirry kauppaan	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Skins	Tekstuurit	menu.mods[curated:skinface,a1.2.2-1617选项钮=材质包屏,值桥=面内Mods and Texture Packs,案卷㉞附批]	OK
+Select Skin	Valitse tekstuuripaketti	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
+Open skin folder	Avaa tekstuuripakkauskansio	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
+(Place skin zip files here)	(Aseta tekstuuripaketit tänne)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK
+Creeper	Creeper	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Netherrack	Netherrack	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Premium only!	Vain premium-pelaajille!	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Saving as %s	Tallennetaan nimellä %s	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+TNT	TNT	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Preparing chunks	Valmistellaan chunkkeja	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK
+Preparing lights	Valmistellaan valaistusta	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK

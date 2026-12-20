@@ -1,0 +1,965 @@
+en_value	target	src_keys	class
+English	Bahasa Indonesia	language.name	OK
+US	Indonesia	language.region	OK
+en_US	ind_ID	language.code	OK
+Done	Selesai	gui.done;addServer.add	OK
+Cancel	Batal	gui.cancel	OK
+Back to title screen	Kembali ke Daftar Server	gui.toMenu	OK
+Up	Atas	gui.up	OK
+Down	Bawah	gui.down	OK
+Yes	Ya	gui.yes	OK
+No	Tidak	gui.no	OK
+Singleplayer	Ekapemain	menu.singleplayer	OK
+Multiplayer	Multipemain	menu.multiplayer	OK
+Options...	Opsi...	menu.options	OK
+Quit Game	Keluar Permainan	menu.quit	OK
+Save and Quit to Title	Simpan dan Keluar ke Menu	menu.returnToMenu	OK
+Disconnect	Putus	menu.disconnect	OK
+Back to Game	Kembali ke Permainan	menu.returnToGame	OK
+Switching level	Beralih dunia	menu.switchingLevel	OK
+Generating level	Membangkitkan dunia	menu.generatingLevel	OK
+Loading level	Memuat Dunia	menu.loadingLevel	OK
+Building terrain	Membangun medan	menu.generatingTerrain	OK
+Simulating the world for a bit	Mensimulasikan Dunia beberapa saat	menu.simulating	OK
+Respawning	Membangkitkan Kembali	menu.respawning	OK
+Select World	Pilih Dunia	selectWorld.title	OK
+empty	Kosong	selectWorld.empty[curated:z1-ambig-pick,案卷㉘]	OK
+World	Dunia	selectWorld.world	OK
+Play Selected World	Mainkan Dunia Terpilih	selectWorld.select	OK
+Create New World	Buat Dunia Baru	selectWorld.create	OK
+Play New Demo World	Mainkan Dunia Demo Baru	selectWorld.createDemo	OK
+Delete	Hapus	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Ganti Nama	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Apakah Anda yakin ingin menghapus dunia ini?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	akan hilang selamanya! (Permanen!)	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	Ubah Nama Dunia	selectWorld.renameTitle	OK
+Must be converted!	Harus dikonversi!	selectWorld.conversion	OK
+World Name	Nama Dunia	selectWorld.enterName	OK
+Will be saved in:	Akan disimpan di:	selectWorld.resultFolder	OK
+Seed for the World Generator	Benih untuk penghasil dunia	selectWorld.enterSeed	OK
+Leave blank for a random seed	Biarkan kosong untuk benih acak	selectWorld.seedInfo	OK
+Survival Mode	Mode Sintas	gameMode.survival	OK
+Creative Mode	Mode Kreatif	gameMode.creative	OK
+Hardcore Mode!	Mode Menantang	gameMode.hardcore	OK
+Your game mode has been changed	Mode permainanmu telah diubah	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	Mode Permainan	selectWorld.gameMode	OK
+Survival	Sintas	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Cari sumber daya, buat kerajinan, raih	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	tingkatan, kesehatan, dan makanan	selectWorld.gameMode.survival.line2	OK
+Creative	Kreatif	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Sumber daya tak terbatas, bebas terbang, dan	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	balok dapat dihancurkan seketika	selectWorld.gameMode.creative.line2	OK
+Hardcore	Menantang	selectWorld.gameMode.hardcore;options.difficulty.hardcore	OK
+Same as survival mode, locked at hardest 	Sama seperti Mode Sintas, terkunci di kesulitan	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	tertinggi, dan hanya satu nyawa	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	Opsi Dunia Lainnya...	selectWorld.moreWorldOptions	OK
+Generate Structures:	Hasilkan Struktur	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Desa, Kapal Karam, dll.	selectWorld.mapFeatures.info	OK
+World Type:	Jenis Dunia	selectWorld.mapType	OK
+Hardcore:	Menantang:	selectWorld.hardcoreMode	OK
+World is deleted upon death	Dunia dihapus saat mati	selectWorld.hardcoreMode.info	OK
+Default	Asali	generator.default	OK
+Superflat	Super Rata	generator.flat	OK
+Select Server	Pilih Peladen	selectServer.title	OK
+Join Server	Gabung	selectServer.select	OK
+Direct Connect	Langsung Sambung	selectServer.direct	OK
+Edit	Sunting	selectServer.edit	OK
+Add server	Tambah Server	selectServer.add	OK
+Minecraft Server	Server Minecraft	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Apakah Anda yakin ingin menghapus server ini?	selectServer.deleteQuestion	OK
+Refresh	Segarkan	selectServer.refresh	OK
+Edit Server Info	Ubah Info Server	addServer.title	OK
+Server Name	Nama Server	addServer.enterName	OK
+Server Address	Alamat Server	addServer.enterIp	OK
+Play Multiplayer	Multipemain	multiplayer.title	OK
+Connect	Sambungkan	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	Minecraft Multiplayer saat ini belum selesai, tapi ada	multiplayer.info1	OK
+is some buggy early testing going on.	beberapa kerusakan di versi test	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Masukkan IP Peladen untuk menghubungkan:	multiplayer.ipinfo	OK
+Downloading terrain	Memuat medan...	multiplayer.downloadingTerrain	OK
+Leave Bed	Bangun	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Demo ini akan berlangsung selama lima hari permainan. Lakukan yang terbaik!	demo.day.1	OK
+Day Two	Hari Kedua	demo.day.2	OK
+Day Three	Hari Ketiga	demo.day.3	OK
+Day Four	Hari Keempat	demo.day.4	OK
+This is your last day!	Ini adalah hari terakhir Anda!	demo.day.5	OK
+Your time is almost up!	Waktu Anda hampir habis!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Anda telah melewati hari kelima. Tekan F2 untuk menyimpan tangkapan layar dari karya Anda.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	Demo telah berakhir. Beli permainan untuk melanjutkan atau membuat dunia baru!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Gunakan tombol %1$s, %2$s, %3$s, %4$s, dan tetikus untuk bergerak	demo.help.movement	OK
+Jump by pressing %1$s	Lompat dengan menekan %1$s	demo.help.jump	OK
+Use %1$s to open your inventory	Tekan %1$s untuk membuka persediaan Anda	demo.help.inventory	OK
+Connecting to the server...	Menyambungkan ke server...	connect.connecting	OK
+Logging in...	Sedang masuk...	connect.authorizing	OK
+Failed to connect to the server	Gagal tersambung ke server	connect.failed	OK
+Disconnected by Server	Diputus oleh Peladen	disconnect.disconnected	OK
+Connection Lost	Sambungan Hilang	disconnect.lost	OK
+Was kicked from the game	Dikeluarkan dari permainan	disconnect.kicked	OK
+Timed out	Waktu habis	disconnect.timeout	OK
+Connection closed	Sambungan Ditutup	disconnect.closed	OK
+Failed to login	Gagal Masuk	disconnect.loginFailed	OK
+Failed to login: %s	Gagal masuk: %s	disconnect.loginFailedInfo	OK
+Quitting	Keluar	disconnect.quitting	OK
+End of stream	Akhir aliran	disconnect.endOfStream	OK
+Buffer overflow	Penyangga meluap	disconnect.overflow	OK
+OFF	Mati	options.off	OK
+ON	Hidup	options.on	OK
+Options	Opsi	options.title	OK
+Controls...	Kendali...	options.controls	OK
+Video Settings...	Pengaturan Video...	options.video	OK
+Language...	Bahasa...	options.language	OK
+Language translations may not be 100% accurate	Penerjemahan mungkin tidak 100%% akurat.	options.languageWarning	OK
+Video Settings	Pengaturan Video	options.videoTitle	OK
+Music	Musik	options.music	OK
+Sound	Suara	options.sound	OK
+Invert Mouse	Balik Tetikus	options.invertMouse	OK
+FOV	Ruang Pandang	options.fov	OK
+Quake Pro	Luas	options.fov.max	OK
+Brightness	Kecerahan	options.gamma	OK
+Moody	Gelap	options.gamma.min	OK
+Bright	Terang	options.gamma.max	OK
+Sensitivity	Sensitivitas	options.sensitivity	OK
+*yawn*	*kuap*	options.sensitivity.min	OK
+HYPERSPEED!!!	SUPERCEPAT!!!	options.sensitivity.max	OK
+Render Distance	Jarak Pandang	options.renderDistance	OK
+Tiny	Pendek Sekali	options.renderDistance.tiny	OK
+Short	Pendek	options.renderDistance.short	OK
+Far	Jauh	options.renderDistance.far	OK
+View Bobbing	Jalan Realistis	options.viewBobbing	OK
+Smooth Lighting	Pencahayaan Halus	options.ao	OK
+3D Anaglyph	Gambar 3 Dimensi	options.anaglyph	OK
+Performance	Laju Bingkai Maks.	options.framerateLimit	OK
+Difficulty	Kesulitan	options.difficulty	OK
+Peaceful	Damai	options.difficulty.peaceful	OK
+Easy	Mudah	options.difficulty.easy	OK
+Hard	Sulit	options.difficulty.hard	OK
+Graphics	Grafika	options.graphics	OK
+Fancy	Mewah	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
+Fast	Cepat	options.graphics.fast	OK
+GUI Scale	Skala GUI	options.guiScale	OK
+Auto	Otomatis	options.guiScale.auto	OK
+Small	Kecil	options.guiScale.small	OK
+Large	Besar	options.guiScale.large	OK
+Clouds	Awan	options.renderClouds	OK
+A 64 bit Java installation is recommended	Pemasangan Java 64 bit dianjurkan	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	untuk Jarak Pandang 'Jauh' (milik Anda 32 bit)	options.farWarning2	OK
+Particles	Partikel	options.particles	OK
+All	Semua	options.particles.all	OK
+Decreased	Dikurangi	options.particles.decreased	OK
+Minimal	Sedikit	options.particles.minimal	OK
+Max FPS	FPS Maximal	performance.max	OK
+Balanced	Seimbang	performance.balanced	OK
+Power saver	Penghemat listrik	performance.powersaver	OK
+Controls	Kendali	controls.title	OK
+Forward	Maju	key.forward	OK
+Left	Belok Kiri	key.left	OK
+Back	Mundur	key.back	OK
+Right	Belok Kanan	key.right	OK
+Jump	Lompat	key.jump	OK
+Inventory	Buka/Tutup Persediaan	key.inventory	OK
+Drop	Jatuhkan Benda Terpilih	key.drop	OK
+Chat	Buka Obrolan	key.chat	OK
+Toggle Fog	Ubah Kabut	key.fog	OK
+Sneak	Jongkok	key.sneak	OK
+List Players	Daftar Pemain	key.playerlist	OK
+Attack	Serang/Hancurkan	key.attack	OK
+Use Item	Gunakan Benda/Letakkan Balok	key.use	OK
+Pick Block	Ambil Balok	key.pickItem	OK
+Button %1$s	Tombol %1$s	key.mouseButton	OK
+Open texture pack folder	Buka Folder Paket Tekstur	texturePack.openFolder	OK
+Select Texture Pack	Pilih Texture Pack	texturePack.title	OK
+(Place texture pack files here)	(Taruh file Texture Pack disini)	texturePack.folderInfo	OK
+Stone	Batu	tile.stone.name	OK
+Grass Block	Balok Rumput	tile.grass.name	OK
+Dirt	Tanah	tile.dirt.name	OK
+Cobblestone	Batu Kasar	tile.stonebrick.name	OK
+Wooden Planks	Papan Kayu	tile.wood.name	OK
+Dead Bush	Semak Mati	tile.deadbush.name	OK
+Bedrock	Batu Dasar	tile.bedrock.name	OK
+Water	Air	tile.water.name	OK
+Sand	Pasir	tile.sand.name	OK
+Sandstone	Batu Pasir	tile.sandStone.name	OK
+Gravel	Kerikil	tile.gravel.name	OK
+Gold Ore	Bijih Emas	tile.oreGold.name	OK
+Iron Ore	Bijih Besi	tile.oreIron.name	OK
+Coal Ore	Bijih Batu Bara	tile.oreCoal.name	OK
+Wood	Kayu	tile.log.name	OK
+Leaves	Dedaunan	tile.leaves.name;item.leaves.name	OK
+Grass	Rumput	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Semak	tile.tallgrass.shrub.name	OK
+Fern	Pakis	tile.tallgrass.fern.name	OK
+Sponge	Busa	tile.sponge.name	OK
+Glass	Kaca	tile.glass.name	OK
+Glass Pane	Panel Kaca	tile.thinGlass.name	OK
+Wool	Wol	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	Bunga	tile.flower.name	OK
+Rose	Mawar	tile.rose.name	OK
+Mushroom	Jamur	tile.mushroom.name	OK
+Block of Gold	Balok Emas	tile.blockGold.name	OK
+Block of Iron	Balok Besi	tile.blockIron.name	OK
+Stone Slab	Lempeng Batu	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Lempeng Batu Pasir	tile.stoneSlab.sand.name	OK
+Wooden Slab	Lempeng Kayu	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Lempeng Batu Kasar	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Lempeng Bata	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Lempeng Batu Bata	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Bata	tile.brick.name	OK
+Bookshelf	Rak Buku	tile.bookshelf.name	OK
+Moss Stone	Batu Berlumut	tile.stoneMoss.name	OK
+Torch	Obor	tile.torch.name	OK
+Fire	Api	tile.fire.name	OK
+Monster Spawner	Pembangkit Monster	tile.mobSpawner.name	OK
+Wooden Stairs	Tangga Kayu Ek	tile.stairsWood.name	OK
+Chest	Peti	tile.chest.name	OK
+Redstone Dust	Serbuk Batu Merah	tile.redstoneDust.name	OK
+Diamond Ore	Bijih Berlian	tile.oreDiamond.name	OK
+Block of Diamond	Blok Berlian	tile.blockDiamond.name	OK
+Crafting Table	Meja Kerajinan	tile.workbench.name	OK
+Crops	Tanaman	tile.crops.name	OK
+Farmland	Tanah Garapan	tile.farmland.name	OK
+Furnace	Tungku	tile.furnace.name	OK
+Sign	Penanda	tile.sign.name;item.sign.name	OK
+Wooden Door	Pintu Kayu	tile.doorWood.name;item.doorWood.name	OK
+Ladder	Tangga	tile.ladder.name	OK
+Rail	Rel	tile.rail.name	OK
+Powered Rail	Rel Listrik	tile.goldenRail.name	OK
+Detector Rail	Rel Detektor	tile.detectorRail.name	OK
+Stone Stairs	Tangga Batu Kasar	tile.stairsStone.name	OK
+Lever	Tuas	tile.lever.name	OK
+Pressure Plate	Papan Tekan	tile.pressurePlate.name	OK
+Iron Door	Pintu Besi	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Bijih Batu Merah	tile.oreRedstone.name	OK
+Redstone Torch	Obor Batu Merah	tile.notGate.name	OK
+Button	Tombol	tile.button.name	OK
+Snow	Salju	tile.snow.name	OK
+Ice	Es	tile.ice.name	OK
+Cactus	Kaktus	tile.cactus.name	OK
+Clay	Tanah Liat	tile.clay.name;item.clay.name	OK
+Sugar cane	Tebu	tile.reeds.name	OK
+Jukebox	Pemutar Musik	tile.jukebox.name	OK
+Fence	Pagar Kayu Ek	tile.fence.name	OK
+Fence Gate	Pintu Pagar Kayu Ek	tile.fenceGate.name	OK
+Pumpkin	Labu	tile.pumpkin.name	OK
+Jack 'o' Lantern	Lentera Jack	tile.litpumpkin.name	OK
+Netherrack	Batu Neraka	tile.hellrock.name	OK
+Soul Sand	Pasir Jiwa	tile.hellsand.name	OK
+Glowstone	Batu Bersinar	tile.lightgem.name	OK
+Portal	Gerbang	tile.portal.name	OK
+Black Wool	Wol Hitam	tile.cloth.black.name	OK
+Red Wool	Wol Merah	tile.cloth.red.name	OK
+Green Wool	Wol Hijau	tile.cloth.green.name	OK
+Brown Wool	Wol Cokelat	tile.cloth.brown.name	OK
+Blue Wool	Wol Biru	tile.cloth.blue.name	OK
+Purple Wool	Wol Ungu	tile.cloth.purple.name	OK
+Cyan Wool	Wol Sian	tile.cloth.cyan.name	OK
+Light Gray Wool	Wol Kelabu Muda	tile.cloth.silver.name	OK
+Gray Wool	Wol Kelabu	tile.cloth.gray.name	OK
+Pink Wool	Wol Merah Jambu	tile.cloth.pink.name	OK
+Lime Wool	Wol Limau	tile.cloth.lime.name	OK
+Yellow Wool	Wol Kuning	tile.cloth.yellow.name	OK
+Light Blue Wool	Wol Biru Muda	tile.cloth.lightBlue.name	OK
+Magenta Wool	Wol Magenta	tile.cloth.magenta.name	OK
+Orange Wool	Wol Jingga	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Bijih Lapis Lazuli	tile.oreLapis.name	OK
+Lapis Lazuli Block	Blok Lapis Lazuli	tile.blockLapis.name	OK
+Dispenser	Pelempar	tile.dispenser.name	OK
+Note Block	Kotak Nada	tile.musicBlock.name	OK
+Cake	Kue	tile.cake.name;item.cake.name	OK
+Bed	Tempat Tidur	tile.bed.name;item.bed.name	OK
+This bed is occupied	Tempat Tidur Ini sudah ditempati	tile.bed.occupied	OK
+You can only sleep at night	Anda hanya dapat tidur pada malam hari	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Anda tak dapat tidur sekarang, banyak monster dekat sini	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Tempat Tidur Anda hilang atau terhalang	tile.bed.notValid	OK
+Locked chest	Peti Terkunci	tile.lockedchest.name	OK
+Trapdoor	Pintu Jebakan Kayu	tile.trapdoor.name	OK
+Cobweb	Benang Laba-laba	tile.web.name	OK
+Stone Bricks	Batu Bata	tile.stonebricksmooth.name	OK
+Sticky Piston	Piston Lengket	tile.pistonStickyBase.name	OK
+Iron Bars	Jeruji Besi	tile.fenceIron.name	OK
+Melon	Semangka	tile.melon.name;item.melon.name	OK
+Brick Stairs	Tangga Bata	tile.stairsBrick.name	OK
+Stone Brick Stairs	Tangga Batu Bata	tile.stairsStoneBrickSmooth.name	OK
+Vines	Tumbuhan Merambat	tile.vine.name	OK
+Nether Brick	Bata Neraka	tile.netherBrick.name	OK
+Nether Brick Fence	Pagar Batu Neraka	tile.netherFence.name	OK
+Nether Brick Stairs	Tangga Batu Neraka	tile.stairsNetherBrick.name	OK
+Nether Wart	Tumbuhan Neraka	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Kuali	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Meja Pesona	tile.enchantmentTable.name	OK
+End Stone	Batu Tempat Akhir	tile.whiteStone.name	OK
+Mycelium	Miselum	tile.mycel.name	OK
+Lily Pad	Daun Teratai	tile.waterlily.name	OK
+Dragon Egg	Telur Naga	tile.dragonEgg.name	OK
+Iron Shovel	Sekop Besi	item.shovelIron.name	OK
+Iron Pickaxe	Beliung Besi	item.pickaxeIron.name	OK
+Iron Axe	Kapak Besi	item.hatchetIron.name	OK
+Flint and Steel	Pemantik Api	item.flintAndSteel.name	OK
+Apple	Apel	item.apple.name	OK
+Cookie	Biskuit	item.cookie.name	OK
+Bow	Busur	item.bow.name	OK
+Arrow	Panah	item.arrow.name	OK
+Coal	Batu Bara	item.coal.name	OK
+Charcoal	Arang	item.charcoal.name	OK
+Diamond	Zamrud	item.emerald.name	OK
+Iron Ingot	Batangan Besi	item.ingotIron.name	OK
+Gold Ingot	Batangan Emas	item.ingotGold.name	OK
+Iron Sword	Pedang Besi	item.swordIron.name	OK
+Wooden Sword	Pedang Kayu	item.swordWood.name	OK
+Wooden Shovel	Sekop Kayu	item.shovelWood.name	OK
+Wooden Pickaxe	Beliung Kayu	item.pickaxeWood.name	OK
+Wooden Axe	Kapak Kayu	item.hatchetWood.name	OK
+Stone Sword	Pedang Batu	item.swordStone.name	OK
+Stone Shovel	Sekop Batu	item.shovelStone.name	OK
+Stone Pickaxe	Beliung Batu	item.pickaxeStone.name	OK
+Stone Axe	Kapak Batu	item.hatchetStone.name	OK
+Diamond Sword	Pedang Berlian	item.swordDiamond.name	OK
+Diamond Shovel	Sekop Berlian	item.shovelDiamond.name	OK
+Diamond Pickaxe	Beliung Berlian	item.pickaxeDiamond.name	OK
+Diamond Axe	Kapak Berlian	item.hatchetDiamond.name	OK
+Stick	Batang Kayu	item.stick.name	OK
+Bowl	Mangkuk	item.bowl.name	OK
+Mushroom Stew	Sup Jamur	item.mushroomStew.name	OK
+Golden Sword	Pedang Emas	item.swordGold.name	OK
+Golden Shovel	Sekop Emas	item.shovelGold.name	OK
+Golden Pickaxe	Beliung Emas	item.pickaxeGold.name	OK
+Golden Axe	Kapak Emas	item.hatchetGold.name	OK
+String	Benang	item.string.name	OK
+Feather	Bulu	item.feather.name	OK
+Gunpowder	Bubuk mesiu	item.sulphur.name	OK
+Wooden Hoe	Cangkul Kayu	item.hoeWood.name	OK
+Stone Hoe	Cangkul Batu	item.hoeStone.name	OK
+Iron Hoe	Cangkul Besi	item.hoeIron.name	OK
+Diamond Hoe	Cangkul Berlian	item.hoeDiamond.name	OK
+Golden Hoe	Cangkul Emas	item.hoeGold.name	OK
+Seeds	Biji	item.seeds.name	OK
+Pumpkin Seeds	Biji Labu	item.seeds_pumpkin.name	OK
+Melon Seeds	Biji Semangka	item.seeds_melon.name	OK
+Wheat	Gandum	item.wheat.name	OK
+Bread	Roti	item.bread.name	OK
+Leather Cap	Topi Kulit	item.helmetCloth.name	OK
+Leather Tunic	Jubah Kulit	item.chestplateCloth.name	OK
+Leather Pants	Celana Kulit	item.leggingsCloth.name	OK
+Leather Boots	Sepatu Kulit	item.bootsCloth.name	OK
+Chain Helmet	Helm Rantai	item.helmetChain.name	OK
+Chain Chestplate	Baju Rantai	item.chestplateChain.name	OK
+Chain Leggings	Celana Rantai	item.leggingsChain.name	OK
+Chain Boots	Sepatu Rantai	item.bootsChain.name	OK
+Iron Helmet	Helm Besi	item.helmetIron.name	OK
+Iron Chestplate	Baju Besi	item.chestplateIron.name	OK
+Iron Leggings	Celana Besi	item.leggingsIron.name	OK
+Iron Boots	Sepatu Besi	item.bootsIron.name	OK
+Diamond Helmet	Helm Berlian	item.helmetDiamond.name	OK
+Diamond Chestplate	Baju Berlian	item.chestplateDiamond.name	OK
+Diamond Leggings	Celana Berlian	item.leggingsDiamond.name	OK
+Diamond Boots	Sepatu Berlian	item.bootsDiamond.name	OK
+Golden Helmet	Helm Emas	item.helmetGold.name	OK
+Golden Chestplate	Baju Emas	item.chestplateGold.name	OK
+Golden Leggings	Celana Emas	item.leggingsGold.name	OK
+Golden boots	Sepatu Emas	item.bootsGold.name	OK
+Flint	Batu Api	item.flint.name	OK
+Raw Porkchop	Daging Babi Mentah	item.porkchopRaw.name	OK
+Cooked Porkchop	Daging Babi Matang	item.porkchopCooked.name	OK
+Raw Chicken	Daging Ayam Mentah	item.chickenRaw.name	OK
+Cooked Chicken	Daging Ayam Bakar	item.chickenCooked.name	OK
+Raw Beef	Daging Sapi Mentah	item.beefRaw.name	OK
+Steak	Daging Panggang	item.beefCooked.name	OK
+Painting	Lukisan	item.painting.name;entity.Painting.name	OK
+Golden Apple	Apel Emas	item.appleGold.name	OK
+Bucket	Ember	item.bucket.name	OK
+Water Bucket	Ember Air	item.bucketWater.name	OK
+Lava bucket	Ember Lava	item.bucketLava.name	OK
+Minecart	Kereta Tambang | Kereta tambang	item.minecart.name;entity.Minecart.name	AMBIGUOUS
+Saddle	Pelana	item.saddle.name	OK
+Redstone	Batu Merah	item.redstone.name	OK
+Snowball	Bola Salju	item.snowball.name;entity.Snowball.name	OK
+Boat	Perahu	item.boat.name;entity.Boat.name	OK
+Leather	Kulit	item.leather.name	OK
+Milk	Susu	item.milk.name	OK
+Brick	Bata	item.brick.name	OK
+Sugar Canes	Tebu	item.reeds.name	OK
+Paper	Kertas	item.paper.name	OK
+Book	Buku	item.book.name	OK
+Slimeball	Bola Geladir	item.slimeball.name	OK
+Minecart with Chest	Kereta Tambang dengan Peti	item.minecartChest.name	OK
+Minecart with Furnace	Kereta Tambang Bertungku	item.minecartFurnace.name	OK
+Egg	Telur	item.egg.name	OK
+Compass	Kompas	item.compass.name	OK
+Fishing Rod	Pancingan	item.fishingRod.name	OK
+Clock	Jam	item.clock.name	OK
+Glowstone Dust	Debu Batu Bersinar	item.yellowDust.name	OK
+Raw Fish	Ikan Mentah	item.fishRaw.name	OK
+Cooked Fish	Ikan Bakar	item.fishCooked.name	OK
+Music Disc	Cakram Musik	item.record.name	OK
+Bone	Tulang	item.bone.name	OK
+Ink Sac	Kantong Tinta	item.dyePowder.black.name	OK
+Rose Red	Merah Mawar	item.dyePowder.red.name	OK
+Cactus Green	Hijau Kaktus	item.dyePowder.green.name	OK
+Cocoa Beans	Biji Kakao	item.dyePowder.brown.name	OK
+Purple Dye	Pewarna Ungu	item.dyePowder.purple.name	OK
+Cyan Dye	Pewarna Sian	item.dyePowder.cyan.name	OK
+Light Gray Dye	Pewarna Kelabu Muda	item.dyePowder.silver.name	OK
+Gray Dye	Pewarna Kelabu	item.dyePowder.gray.name	OK
+Pink Dye	Pewarna Merah Jambu	item.dyePowder.pink.name	OK
+Lime Dye	Pewarna Limau	item.dyePowder.lime.name	OK
+Dandelion Yellow	Kuning Randa Tapak	item.dyePowder.yellow.name	OK
+Light Blue Dye	Pewarna Biru Muda	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Pewarna Magenta	item.dyePowder.magenta.name	OK
+Orange Dye	Pewarna Jingga	item.dyePowder.orange.name	OK
+Bone Meal	Tepung Tulang	item.dyePowder.white.name	OK
+Sugar	Gula	item.sugar.name	OK
+Redstone Repeater	Pengulang Batu Merah	item.diode.name	OK
+Map	Peta	item.map.name	OK
+Shears	Gunting	item.shears.name	OK
+Rotten Flesh	Daging Busuk	item.rottenFlesh.name	OK
+Ender Pearl	Permata Ender	item.enderPearl.name	OK
+Blaze Rod	Tongkat Kemamang	item.blazeRod.name	OK
+Ghast Tear	Air Mata Hantu Neraka	item.ghastTear.name	OK
+Potion	Ramuan	item.potion.name	OK
+Water Bottle	Botol air	item.emptyPotion.name	OK
+Gold Nugget	Bongkahan Emas	item.goldNugget.name	OK
+Glass Bottle	Botol kaca	item.glassBottle.name	OK
+Spider Eye	Mata Laba-Laba	item.spiderEye.name	OK
+Fermented Spider Eye	Mata Laba-Laba Beragi	item.fermentedSpiderEye.name	OK
+Blaze Powder	Bubuk Kemamang	item.blazePowder.name	OK
+Magma Cream	Krim Magma	item.magmaCream.name	OK
+Brewing Stand	Alat Peramu	item.brewingStand.name	OK
+Eye of Ender	Mata Ender	item.eyeOfEnder.name	OK
+Glistering Melon	Semangka Emas	item.speckledMelon.name	OK
+Spawn	Bangkitkan	item.monsterPlacer.name	OK
+Item	Benda	entity.Item.name	OK
+Experience Orb	Bola Pengalaman	entity.XPOrb.name	OK
+arrow	Panah	entity.Arrow.name	OK
+Mob	Makhluk	entity.Mob.name	OK
+Skeleton	Bengkarak	entity.Skeleton.name	OK
+Spider	Laba-Laba	entity.Spider.name	OK
+Giant	Raksasa	entity.Giant.name	OK
+Zombie	Zombi	entity.Zombie.name	OK
+Slime	Geladir	entity.Slime.name	OK
+Ghast	Hantu Neraka	entity.Ghast.name	OK
+Pig Zombie	Zombi Manusia-Babi	entity.PigZombie.name	OK
+Silverfish	Gegat	entity.Silverfish.name	OK
+Cave Spider	Laba-Laba Gua	entity.CaveSpider.name	OK
+Blaze	Kemamang	entity.Blaze.name	OK
+Magma Cube	Kubus Magma	entity.LavaSlime.name	OK
+Mooshroom	Sapi Jamur	entity.MushroomCow.name	OK
+Villager	Penduduk	entity.Villager.name	OK
+Ender Dragon	Naga Ender	entity.EnderDragon.name	OK
+Pig	Babi	entity.Pig.name	OK
+Sheep	Domba	entity.Sheep.name	OK
+Cow	Sapi	entity.Cow.name	OK
+Chicken	Ayam	entity.Chicken.name	OK
+Squid	Cumi-cumi	entity.Squid.name	OK
+Wolf	Serigala	entity.Wolf.name	OK
+Block of TNT	Blok TNT	entity.PrimedTnt.name	OK
+Falling Block	Blok Jatuh	entity.FallingSand.name	OK
+unknown	'tak dikenal	entity.generic.name	OK
+Respawn	Bangkit Kembali	deathScreen.respawn	OK
+Delete world	Menghapus dunia	deathScreen.deleteWorld	OK
+Title screen	Menu Utama	deathScreen.titleScreen	OK
+Score	Nilai	deathScreen.score	OK
+Game over!	Permainan Selesai!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	Kamu tidak dapat respawn dalam mode Hardcore!	deathScreen.hardcoreInfo	OK
+You died!	Anda Mati!	deathScreen.title	OK
+No Effects	Tidak Ada Efek	potion.empty	OK
+Speed	Kecepatan	potion.moveSpeed	OK
+Slowness	Kelambatan	potion.moveSlowdown	OK
+Haste	Tergesa-gesa	potion.digSpeed	OK
+Mining Fatigue	Pertambangan kelelahan	potion.digSlowDown	OK
+Strength	Kekuatan	potion.damageBoost	OK
+Weakness	Kelemahan	potion.weakness	OK
+Instant Health	Hati Instan	potion.heal	OK
+Instant Damage	Damage instan	potion.harm	OK
+Jump Boost	Dorongan Lompatan	potion.jump	OK
+Nausea	Mual	potion.confusion	OK
+Regeneration	Regenerasi	potion.regeneration	OK
+Resistance	Ketahanan	potion.resistance	OK
+Fire Resistance	Tahan Api	potion.fireResistance	OK
+Water Breathing	Pernapasan dalam Air	potion.waterBreathing	OK
+Invisibility	Tembus Pandang	potion.invisibility	OK
+Blindness	Kebutaan	potion.blindness	OK
+Night Vision	Pengelihatan Malam Hari	potion.nightVision	OK
+Hunger	Kelaparan	potion.hunger	OK
+Poison	Racun	potion.poison	OK
+Potion of Swiftness	Ramuan Kecepatan	potion.moveSpeed.postfix	OK
+Potion of Slowness	Ramuan Kelambatan	potion.moveSlowdown.postfix	OK
+Potion of Haste	Ramuan Terburu-buru	potion.digSpeed.postfix	OK
+Potion of Dullness	Ramuan Ketumpulan	potion.digSlowDown.postfix	OK
+Potion of Strength	Ramuan Kekuatan	potion.damageBoost.postfix	OK
+Potion of Weakness	Ramuan Kelemahan	potion.weakness.postfix	OK
+Potion of Healing	Ramuan Penyembuhan	potion.heal.postfix	OK
+Potion of Harming	Ramuan Menyakitkan	potion.harm.postfix	OK
+Potion of Leaping	Ramuan Lompat	potion.jump.postfix	OK
+Potion of Nausea	Ramuan Mual	potion.confusion.postfix	OK
+Potion of Regeneration	Ramuan Regenerasi	potion.regeneration.postfix	OK
+Potion of Resistance	Ramuan Generasi	potion.resistance.postfix	OK
+Potion of Fire Resistance	Ramuan Tahan Api	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Ramuan Pernapasan	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Ramuan Tembus Pandang	potion.invisibility.postfix	OK
+Potion of Blindness	Ramuan Kebutaan	potion.blindness.postfix	OK
+Potion of Night Vision	Ramuan Pengelihatan Malam Hari	potion.nightVision.postfix	OK
+Potion of Hunger	Ramuan Makanan	potion.hunger.postfix	OK
+Potion of Poison	Ramuan Racun	potion.poison.postfix	OK
+Mundane	Biasa	potion.prefix.mundane	OK
+Uninteresting	Tidak Menarik	potion.prefix.uninteresting	OK
+Clear	Jelas	potion.prefix.clear	OK
+Milky	Susu	potion.prefix.milky	OK
+Diffuse	Meredakan	potion.prefix.diffuse	OK
+Artless	Polos	potion.prefix.artless	OK
+Thin	Tipis	potion.prefix.thin	OK
+Awkward	Canggung	potion.prefix.awkward	OK
+Flat	Rata	potion.prefix.flat	OK
+Bulky	Besar	potion.prefix.bulky	OK
+Bungling	Ceroboh	potion.prefix.bungling	OK
+Smooth	Halus	potion.prefix.smooth	OK
+Suave	Lembut	potion.prefix.suave	OK
+Debonair	Memukau	potion.prefix.debonair	OK
+Thick	Tebal	potion.prefix.thick	OK
+Elegant	Elegan	potion.prefix.elegant	OK
+Charming	Menarik	potion.prefix.charming	OK
+Dashing	Bergegas	potion.prefix.dashing	OK
+Refined	Halus	potion.prefix.refined	OK
+Cordial	Ramah	potion.prefix.cordial	OK
+Sparkling	Berkilau	potion.prefix.sparkling	OK
+Potent	Ampuh	potion.prefix.potent	OK
+Foul	Busuk	potion.prefix.foul	OK
+Odorless	Tidak berbau	potion.prefix.odorless	OK
+Rank	Peringkat	potion.prefix.rank	OK
+Harsh	Kasar	potion.prefix.harsh	OK
+Gross	Kotor	potion.prefix.gross	OK
+Stinky	Bau	potion.prefix.stinky	OK
+Sharpness	Ketajaman	enchantment.damage.all	OK
+Smite	Pukul Keras	enchantment.damage.undead	OK
+Bane of Arthropods	Kutukan Artropoda	enchantment.damage.arthropods	OK
+Knockback	Pukul Mundur	enchantment.knockback	OK
+Fire Aspect	Rupa Api	enchantment.fire	OK
+Protection	Perlindungan	enchantment.protect.all	OK
+Fire Protection	Tahan Api	enchantment.protect.fire	OK
+Feather Falling	Bulu Jatuh	enchantment.protect.fall	OK
+Blast Protection	Tahan Ledakan	enchantment.protect.explosion	OK
+Projectile Protection	Tahan Tembak	enchantment.protect.projectile	OK
+Respiration	Pernapasan	enchantment.oxygen	OK
+Aqua Affinity	Suka Air	enchantment.waterWorker	OK
+Efficiency	Daya Guna	enchantment.digging	OK
+Silk Touch	Sentuhan Sutera	enchantment.untouching	OK
+Unbreaking	Tak Hancur	enchantment.durability	OK
+Looting	Pengumpulan	enchantment.lootBonus	OK
+Fortune	Keberuntungan	enchantment.lootBonusDigger	OK
+Power	Kekuatan	enchantment.arrowDamage	OK
+Flame	Api	enchantment.arrowFire	OK
+Punch	Pukul	enchantment.arrowKnockback	OK
+Infinity	Tak Terbatas	enchantment.arrowInfinite	OK
+Achievements	Penghargaan	gui.achievements	OK
+Statistics	Statistik	gui.stats	OK
+General	Umum	stat.generalButton	OK
+Blocks	Blok	stat.blocksButton	OK
+Items	Benda	stat.itemsButton	OK
+Times Used	Waktu Bermain	stat.used	OK
+Times Mined	Waktu Menambang	stat.mined	OK
+Times Depleted	Kali Konsumsi	stat.depleted	OK
+Times Crafted	Kali dibuat	stat.crafted	OK
+Times played	Kali Bermain	stat.startGame	OK
+Worlds played	Dunia Dibuat	stat.createWorld	OK
+Saves loaded	Simpanan Dimuat	stat.loadWorld	OK
+Multiplayer joins	Bergabung Bermain Bersama	stat.joinMultiplayer	OK
+Games quit	Meninggalkan Permainan	stat.leaveGame	OK
+Minutes Played	Menit Bermain	stat.playOneMinute	OK
+Distance Walked	Jarak Berjalan	stat.walkOneCm	OK
+Distance Fallen	Jarak Jatuh	stat.fallOneCm	OK
+Distance Swum	Jarak Berenang	stat.swimOneCm	OK
+Distance Flown	Jarak Terbang	stat.flyOneCm	OK
+Distance Climbed	Jarak Pendakian	stat.climbOneCm	OK
+Distance Dove	Jarak Selam	stat.diveOneCm	OK
+Distance by Minecart	Jarak tempuh dalam Kereta Tambang	stat.minecartOneCm	OK
+Distance by Boat	Jarak Berperahu	stat.boatOneCm	OK
+Distance by Pig	Jarak Naik Babi	stat.pigOneCm	OK
+Jumps	Melompat	stat.jump	OK
+Items Dropped	Benda Dijatuhkan	stat.drop	OK
+Damage Dealt	Kerusakan Dilakukan	stat.damageDealt	OK
+Damage Taken	Kerusakan Diterima	stat.damageTaken	OK
+Number of Deaths	Cacah Kematian	stat.deaths	OK
+Mob Kills	Makhluk Tewas	stat.mobKills	OK
+Player Kills	Pemain Dibunuh	stat.playerKills	OK
+Fish Caught	Ikan Ditangkap	stat.fishCaught	OK
+%1$s Mined	%1$s Telah Digali	stat.mineBlock	OK
+%1$s Crafted	%1$s dibuat	stat.craftItem	OK
+%1$s Used	%1$s digunakan	stat.useItem	OK
+%1$s Depleted	%1$s dihabiskan	stat.breakItem	OK
+Achievement get!	Penghargaan diraih!	achievement.get	OK
+Taken!	Sudah Diambil!	achievement.taken	OK
+Requires '%1$s'	Memerlukan '%1$s'	achievement.requires	OK
+Taking Inventory	Mengambil Persediaan	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Tekan '%1$s' untuk membuka Persediaan Anda	achievement.openInventory.desc	OK
+Getting Wood	Mendapatkan Kayu	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Pukul Pohon hingga Blok Kayu muncul	achievement.mineWood.desc	OK
+Benchmarking	Membuat Meja Kerajinan	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Membuat Meja Kerajinan dengan 4 papan kayu	achievement.buildWorkBench.desc	OK
+Time to Mine!	Waktunya Menambang!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Menggunakan papan dan tongkat untuk membuat Beliung	achievement.buildPickaxe.desc	OK
+Hot Topic	Tajuk Hangat	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Membangun Tungku dari delapan balok Batu Kasar	achievement.buildFurnace.desc	OK
+Acquire Hardware	Mendapat Perangkat Keras	achievement.acquireIron	OK
+Smelt an iron ingot	Melebur Batangan Besi	achievement.acquireIron.desc	OK
+Time to Farm!	Saatnya Bertani!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Menggunakan papan dan tongkat untuk membuat cangkul	achievement.buildHoe.desc	OK
+Bake Bread	Panggang Roti	achievement.makeBread	OK
+Turn wheat into bread	Gandum jadi roti	achievement.makeBread.desc	OK
+The Lie	Kebohongan	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Tepung, gula, susu, dan telur!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Mendapatkan Peningkatan	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Membuat Beliung yang lebih kuat	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	Ikan Lezat	achievement.cookFish	OK
+Catch and cook fish!	Menangkap dan memasak ikan!	achievement.cookFish.desc	OK
+On A Rail	Di Atas Rel	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Bepergian dengan Kereta Tambang sekurangnya 1 km dari tempat Anda memulai	achievement.onARail.desc	OK
+Time to Strike!	Saatnya Menyerang!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Menggunakan papan dan tongkat untuk membuat pedang	achievement.buildSword.desc	OK
+Monster Hunter	Pemburu Monster	achievement.killEnemy	OK
+Attack and destroy a monster	Menyerang dan menghabisi satu monster	achievement.killEnemy.desc	OK
+Cow Tipper	Pembantai Sapi	achievement.killCow	OK
+Harvest some leather	Memanen Kulit	achievement.killCow.desc	OK
+When Pigs Fly	Ketika Babi Terbang	achievement.flyPig	OK
+Fly a pig off a cliff	Menerbangkan babi dari tepi jurang	achievement.flyPig.desc	OK
+Sniper Duel	Tanding Pemanah	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Memanah-mati Bengkarak lebih dari 50 Meter	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	BERLIAN!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Memperoleh Berlian menggunakan peralatan besi	achievement.diamonds.desc	OK
+We Need to Go Deeper	Bertualang Lebih Jauh	achievement.portal	OK
+Build a portal to the Nether	Bangun Gerbang menuju Neraka	achievement.portal.desc	OK
+Return to Sender	Senjata Makan Tuan	achievement.ghast	OK
+Destroy a Ghast with a fireball	Bunuh Hantu Neraka menggunakan Bola Api	achievement.ghast.desc	OK
+Into Fire	Terbakar	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Merampas Tongkat Kemamang	achievement.blazeRod.desc	OK
+Local Brewery	Pembuatan Ramuan	achievement.potion	OK
+Brew a potion	Membuat ramuan	achievement.potion.desc	OK
+The End?	Akhir?	achievement.theEnd	OK
+Locate the End	Menemukan Tempat Akhir	achievement.theEnd.desc	OK
+The End.	Akhir.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Mengalahkan Naga Ender	achievement.theEnd2.desc	OK
+Enchanter	Pesona	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Gunakan Buku, Obsidian, dan Berlian untuk membuat Meja Pesona	achievement.enchantments.desc	OK
+Overkill	Berdarah Dingin	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	Memberikan kerusakan sebesar sembilan jantung dalam sekali pukul	achievement.overkill.desc	OK
+Librarian	Pustakawan	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Buat beberapa rak buku untuk meningkatkan Meja Pesona Anda	achievement.bookcase.desc	OK
+Mods and Texture Packs	Mods dan Texture Pack	hardcoded:menu.mods漂移回填[id面自译;梯无值(1.5.2 id文件缺键,1.7+键删),案卷㉞五语批]	OK
+Copyright Mojang AB. Do not distribute!	Hak cipta Mojang AB. Jangan didistribusikan!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Copyright Mojang AB. Do not distribute.	Hak cipta Mojang AB. Jangan didistribusikan!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Delete world...	Menghapus dunia	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	Gagal tersambung ke server	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	Kerajinan	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	Menu Utama	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	Pemilihan Barang	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	Tampilan bawaan Minecraft	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	Menyimpan chunk	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	Mensimulasikan Dunia beberapa saat	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	Kembali ke Permainan	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	Simpan dan Keluar ke Menu	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	Simpan dan Keluar ke Menu	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	Menu permainan	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	Menyimpan dunia..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	Sedang diputar	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	Pesonakan	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	Kehabisan memori!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	Minecraft kehabisan memori.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	Ini bisa disebabkan oleh bug dalam permainan, atau	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	karena Java Virtual Machine tidak mendapat alokasi	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	memori yang cukup. Jika bermain di peramban web,	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	coba unduh permainan dan mainkan secara luring.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	Silakan mulai ulang permainan.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	Konflik simpanan dunia	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	Minecraft mendeteksi konflik pada data simpanan dunia.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	Hal ini bisa disebabkan dua salinan permainan	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	mengakses dunia yang sama.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	Untuk mencegah kerusakan dunia, permainan saat ini telah dihentikan.	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	Beli permainan untuk dapat	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	menyimpan dunia Anda secara daring.	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	Beli di minecraft.net	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	Penanda	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	Menghapus dunia	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	Pesan tidak valid	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	Ekapemain	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	Multipemain	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	Keluar Permainan	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	Masukkan nama dunia:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	Membangkitkan dunia	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	Buat dunia baru...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	Simpan dunia	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	Menyimpan dunia..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	Memuat Dunia	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	Memuat dunia..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	Buat Dunia Baru	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	Ukuran: Normal	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	Ukuran: Kecil	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	Ukuran: Raksasa	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	Tema: Normal	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	Tema: Neraka	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	Tema: Surga	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	Tema: Hutan	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	Bentuk: Persegi	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	Bentuk: Panjang	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	Bentuk: Dalam	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	Jenis: Pulau	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	Jenis: Asli	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	Raksasa	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	Membaca..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	Permainan tersimpan	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	Menulis..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	Menyiapkan penciptaan dunia...	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	Menyiapkan entitas..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	Kesalahan klien	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	Permainan rusak!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	Jenis: Pedalaman	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	Jenis: Melayang	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	Jenis: Rata	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	Menyebarkan tanah..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	Penerangan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	Pengukiran..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	Peninggian..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	Pengikisan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	Pertumbuhan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	Penanaman..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	Penyiraman..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	Pelelehan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	Pemunculan makhluk..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Grabbing large screenshot	Mengambil tangkapan layar isometrik	hardcoded:Indev F7大截图腿串[curated:hardcoded-z2,案卷㉗]	OK
+Rendering	Merender	hardcoded:Indev F7副行串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	Pembangunan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	Perakitan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	Pengolahan lanjutan..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	Menghitung cahaya..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	Ekapemain!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	Muat file...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	Simpan file...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	Pilih blok	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- kosong -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	Mengambil daftar dunia..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	Memilih file..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	Gagal memuat dunia	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	Ganti dunia...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	Mainkan dunia tutorial	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	Simpan	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	Menyambungkan ke server...	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	Pilih Dunia	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	Balik Arah Mouse	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	Jarak Rendering	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	Jalan Realistik	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	Gambar 3 Dimensi	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	Batasi FPS	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	Ubah Kabut	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	FPS Maximal	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	Jauh	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	Bagus	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	Pendek Sekali	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	Pendek	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	Normal	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	Cepat	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(atau masuk dari lokasi lain)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	Lokasi simpan:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	Lokasi muat:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	Memuat chunk	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	Hak cipta Mojang Specifications. Jangan didistribusikan!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
+Gasp!	Wah!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Mainkan dunia demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Setel ulang dunia demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	Hari pertama menyingsing!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	Hari kedua menyingsing!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	Hari ketiga menyingsing!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	Hari keempat menyingsing!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	Hari kelima menyingsing!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	Demo telah berakhir (hari 6)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	hanya tersisa dua hari lagi!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	Hari terakhir telah menyingsing, dan demo	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	hampir berakhir!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Beli versi lengkap Minecraft untuk terus	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	memainkan dunia ini!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Beli sekarang!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Terus bermain!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Bergerak dengan menekan W, A, S, D	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Lihat sekeliling menggunakan tetikus	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Tekan E untuk membuka persediaan	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	Tekan F1 untuk menampilkan/sembunyikan GUI	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	Tekan F2 untuk mengambil tangkapan layar	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	Untuk menambang batu atau mineral, Anda perlu	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	membuat beliung. Untuk itu, Anda perlu	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	membuat meja kerajinan.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	Untuk membuat barang, coba "gambar" barang itu	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	di area pembuatan di persediaan Anda atau di	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	meja kerajinan dengan bahan yang tepat.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(Meja kerajinan adalah empat balok kayu)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	p.s. Klik kanan	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	untuk membuka!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Ini beberapa barang!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Ini beberapa barang!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	p.s. Klik kanan	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Peti besar	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	Di versi lengkap permainan, Anda dapat:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Bermain lebih dari lima hari	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Bermain multipemain bersama teman	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Membuat tekstur pemain Anda sendiri	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Memiliki banyak simpanan, dan setiap dunia baru	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  dibuat secara acak dan unik.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Jadi segera bangun basis terbaik yang Anda mampu,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Demo ini akan bertahan lima hari permainan, atau	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	sekitar 1 jam 40 menit waktu nyata.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Saat waktu habis, Anda tetap dapat	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	melanjutkan bermain di dunia ini, menyimpan semua	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	yang Anda bangun dan seluruh barang Anda.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	Saat membeli permainan, Anda akan dapat	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	berjalan-jalan dan memandang dunia, tetapi Anda	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	tidak dapat berinteraksi dengan dunia.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	Anda dapat memulai ulang demo kapan saja dari	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	menu utama, tetapi hanya satu dunia yang	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	aktif pada satu waktu, jadi melakukannya akan mengatur	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	ulang progres Anda.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Inilah yang dibuat pemain lain:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Baca tentang Minecraft di PCGamer.com:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	Untuk tip dan bocoran selengkapnya:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Sisa waktu:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	akan hilang selamanya!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	pengujian khusus undangan yang sedang berlangsung.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Pengujian publik (dan penuh bug) akan datang dalam beberapa minggu lagi.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Jika Anda menerima kode undangan, masukkan kodenya di bawah:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	pengujian tahap awal yang masih sangat penuh bug.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	Server hampir tidak pernah aktif, tetapi jika Anda ingin	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	mencoba tersambung, masukkan "%1$s" di bawah:	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	Gagal tersambung ke server	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Batasi FPS	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Daftar Pemain	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Tekan 'E' untuk membuka Persediaan Anda	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Tekan 'I' untuk membuka Persediaan Anda	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Acrid Ramuan	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Polos Ramuan	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Canggung Ramuan	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Bland Ramuan	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Besar Ramuan	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Ceroboh Ramuan	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Buttered Ramuan	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Menarik Ramuan	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Jelas Ramuan	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Ramah Ramuan	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Bergegas Ramuan	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Memukau Ramuan	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Meredakan Ramuan	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Elegan Ramuan	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Bagus Ramuan	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Rata Ramuan	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Busuk Ramuan	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Kotor Ramuan	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Kasar Ramuan	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Susu Ramuan	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Biasa Ramuan	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Tidak berbau Ramuan	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Ampuh Ramuan	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Peringkat Ramuan	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Halus Ramuan	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Halus Ramuan	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Berkilau Ramuan	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Bau Ramuan	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Lembut Ramuan	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Tebal Ramuan	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Tipis Ramuan	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Tidak Menarik Ramuan	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Kebutaan II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Kebutaan III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Kebutaan IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Mual II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Mual III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Mual IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Kekuatan II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Kekuatan III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Kekuatan IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Pertambangan kelelahan II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Pertambangan kelelahan III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Pertambangan kelelahan IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Tergesa-gesa II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Tergesa-gesa III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Tergesa-gesa IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Tahan Api II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Tahan Api III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Tahan Api IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Damage instan II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Damage instan III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Damage instan IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Hati Instan II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Hati Instan III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Hati Instan IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Kelaparan II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Kelaparan III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Kelaparan IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Tembus Pandang II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Tembus Pandang III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Tembus Pandang IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Dorongan Lompatan II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Dorongan Lompatan III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Dorongan Lompatan IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Kelambatan II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Kelambatan III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Kelambatan IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Kecepatan II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Kecepatan III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Kecepatan IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Pengelihatan Malam Hari II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Pengelihatan Malam Hari III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Pengelihatan Malam Hari IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Racun II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Racun III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Racun IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Regenerasi II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Regenerasi III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Regenerasi IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Ketahanan II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Ketahanan III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Ketahanan IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Pernapasan dalam Air II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Pernapasan dalam Air III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Pernapasan dalam Air IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Kelemahan II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Kelemahan III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Kelemahan IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Peti Perbekalan Steve Co.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	Anda butuh Kunci Peti Perbekalan Steve Co. untuk	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	membuka ini. Anda bisa mendapatkannya di	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	toko Minecraft.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	Nanti saja	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	Pergi ke toko	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Skins	Mods dan Texture Pack	menu.mods[curated:skinface,a1.2.2-1617选项钮=材质包屏,值桥=面内Mods and Texture Packs,案卷㉞附批]	OK
+Select Skin	Pilih Texture Pack	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
+Open skin folder	Buka Folder Paket Tekstur	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
+(Place skin zip files here)	(Taruh file Texture Pack disini)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK
+%1$s blew up	%1$s meledak	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s burned to death	%1$s terbakar sampai mati	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s died	%1$s meninggal	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s drowned	%1$s tenggelam	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s fell out of the world	%1$s jatuh keluar dari dunia	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s hit the ground too hard	%1$s mendarat terlalu keras	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s starved to death	%1$s mati kelaparan	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s suffocated in a wall	%1$s mati tercekik di dalam dinding	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s tried to swim in lava	%1$s mencoba berenang di dalam lava	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s was fireballed by %2$s	%1$s terkena bola api dari %2$s	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s was killed by %2$s	%1$s dibunuh oleh %2$s	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s was killed by magic	%1$s dibunuh oleh sihir	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s was pricked to death	%1$s tertusuk sampai mati	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s was pummeled by %2$s	%1$s dihantam oleh %2$s	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s was shot by %2$s	%1$s ditembak oleh %2$s	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s was slain by %2$s	%1$s dibunuh oleh %2$s	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+%1$s went up in flames	%1$s hangus terbakar	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Acrid	Menyengat	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Advanced OpenGL	OpenGL Tingkat Lanjut	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Buttered	Berminyak	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Creeper	Creeper	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Enderman	Enderman	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Lapis Lazuli	Lapis Lazuli	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Lava	Lava	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Monster	Monster	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Normal	Normal	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Obsidian	Obsidian	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Piston	Piston	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Premium only!	Hanya untuk pemain premium!	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Sapling	Bibit Pohon	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Saving as %s	Menyimpan sebagai %s	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Splash	Percik	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+TNT	TNT	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Texture Packs	Texture Pack	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Bland	Hambar	hardcoded:五语批对齐补行[std=fr∪ru键集,potion.prefix.bland,v0.3.0]	OK
+Preparing chunks	Menyiapkan chunk	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK
+Preparing lights	Menyiapkan pencahayaan	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK

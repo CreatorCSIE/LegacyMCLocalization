@@ -1,0 +1,965 @@
+en_value	target	src_keys	class
+English	Magyar	language.name	OK
+US	Magyarország	language.region	OK
+en_US	hun_HU	language.code	OK
+Done	Kész	gui.done;addServer.add	OK
+Cancel	Mégse	gui.cancel	OK
+Back to title screen	Vissza a szerverlistához	gui.toMenu	OK
+Up	Fel	gui.up	OK
+Down	Le	gui.down	OK
+Yes	Igen	gui.yes	OK
+No	Nem	gui.no	OK
+Singleplayer	Egyjátékos mód	menu.singleplayer	OK
+Multiplayer	Többjátékos mód	menu.multiplayer	OK
+Texture Packs	Textúracsomagok	menu.mods	OK
+Options...	Beállítások...	menu.options	OK
+Quit Game	Kilépés a játékból	menu.quit	OK
+Save and Quit to Title	Mentés és kilépés a főmenübe	menu.returnToMenu	OK
+Disconnect	Kapcsolat bontása	menu.disconnect	OK
+Back to Game	Vissza a játékba	menu.returnToGame	OK
+Switching level	Váltás a világok között	menu.switchingLevel	OK
+Generating level	Világ generálása	menu.generatingLevel	OK
+Loading level	Világ betöltése	menu.loadingLevel	OK
+Building terrain	Domborzat felépítése	menu.generatingTerrain	OK
+Simulating the world for a bit	Világ szimulálása egy kis ideig	menu.simulating	OK
+Respawning	Újraéledés	menu.respawning	OK
+Select World	Világ kiválasztása	selectWorld.title	OK
+empty	üres	selectWorld.empty;selectServer.empty	OK
+World	Világ	selectWorld.world	OK
+Play Selected World	Játék a kiválasztott világgal	selectWorld.select	OK
+Create New World	Új világ létrehozása	selectWorld.create	OK
+Play New Demo World	Játék új demóvilággal	selectWorld.createDemo	OK
+Delete	Törlés	selectWorld.delete;selectWorld.deleteButton;selectServer.delete;selectServer.deleteButton	OK
+Rename	Átnevezés	selectWorld.rename;selectWorld.renameButton	OK
+Are you sure you want to delete this world?	Biztos, hogy törölni akarod ezt a világot?	selectWorld.deleteQuestion	OK
+will be lost forever! (A long time!)	örökre el fog veszni (ami hosszú idő)!	selectWorld.deleteWarning[curated:z1-ph-fix,案卷㉘]	OK
+Rename World	Világ átnevezése	selectWorld.renameTitle	OK
+Must be converted!	Konvertálás szükséges!	selectWorld.conversion	OK
+World Name	Világ neve	selectWorld.enterName	OK
+Will be saved in:	Mentés helye:	selectWorld.resultFolder	OK
+Seed for the World Generator	Kezdőérték a világgenerátornak	selectWorld.enterSeed	OK
+Leave blank for a random seed	Véletlenszerű kezdőértékhez hagyd üresen	selectWorld.seedInfo	OK
+Survival Mode	Túlélő mód	gameMode.survival	OK
+Creative Mode	Kreatív mód	gameMode.creative	OK
+Hardcore Mode!	Hardcore mód!	gameMode.hardcore	OK
+Your game mode has been changed	A játékmodo megváltozott	gameMode.changed[curated:z1-ph-fix,案卷㉘]	OK
+Game Mode:	Játékmód	selectWorld.gameMode	OK
+Survival	Túlélő	selectWorld.gameMode.survival	OK
+Search for resources, crafting, gain	Erőforrások felkutatása, barkácsolás,	selectWorld.gameMode.survival.line1	OK
+levels, health and hunger	tapasztalati szintek, életerő és éhség	selectWorld.gameMode.survival.line2	OK
+Creative	Kreatív	selectWorld.gameMode.creative	OK
+Unlimited resources, free flying and 	Korlátlan erőforrások, szabad repülés és	selectWorld.gameMode.creative.line1	OK
+destroy blocks instantly	blokkok azonnali megsemmisítése	selectWorld.gameMode.creative.line2	OK
+Same as survival mode, locked at hardest 	Ugyanaz, mint a túlélő mód, de a legnehezebb	selectWorld.gameMode.hardcore.line1	OK
+difficulty, and one life only	nehézségi szinten, egyetlen élettel	selectWorld.gameMode.hardcore.line2	OK
+More World Options...	További világbeállítások...	selectWorld.moreWorldOptions	OK
+Generate Structures:	Struktúrák generálása	selectWorld.mapFeatures	OK
+Villages, dungeons etc	Falvak, hajóroncsok stb.	selectWorld.mapFeatures.info	OK
+World Type:	Világ típusa	selectWorld.mapType	OK
+Normal	Normál	selectWorld.mapType.normal;options.fov.min;options.renderDistance.normal;options.difficulty.normal;options.guiScale.normal	OK
+World is deleted upon death	Ha meghalsz, a világ törlődik	selectWorld.hardcoreMode.info	OK
+Default	Alapértelmezett	generator.default	OK
+Superflat	Teljesen lapos	generator.flat	OK
+Select Server	Szerver kiválasztása	selectServer.title	OK
+Join Server	Csatlakozás	selectServer.select	OK
+Direct Connect	Csatlakozás címhez	selectServer.direct	OK
+Edit	Szerkesztés	selectServer.edit	OK
+Add server	Szerver felvétele	selectServer.add	OK
+Minecraft Server	Minecraft-szerver	selectServer.defaultName	OK
+Are you sure you want to remove this server?	Biztos, hogy eltávolítod ezt a szervert?	selectServer.deleteQuestion	OK
+Refresh	Frissítés	selectServer.refresh	OK
+Edit Server Info	Szerver adatainak szerkesztése	addServer.title	OK
+Server Name	Szerver neve	addServer.enterName	OK
+Server Address	Szerver címe	addServer.enterIp	OK
+Play Multiplayer	Többjátékos mód	multiplayer.title	OK
+Connect	Csatlakozás	multiplayer.connect	OK
+Minecraft Multiplayer is currently not finished, but there	A többjátékos mód még nincs készen, de	multiplayer.info1	OK
+is some buggy early testing going on.	a hibákat már tesztelik és javítják.	multiplayer.info2	OK
+Enter the IP of a server to connect to it:	Írd be annak a szervernek az IP címét, amelyhez csatlakozni szeretnél:	multiplayer.ipinfo	OK
+Downloading terrain	Domborzat betöltése...	multiplayer.downloadingTerrain	OK
+Leave Bed	Ágy elhagyása	multiplayer.stopSleeping	OK
+This demo will last five game days, do your best!	Ebben a demóban csak öt játékbeli napig van lehetőséged játszani. Hozd a legjobb formád!	demo.day.1	OK
+Day Two	Második nap	demo.day.2	OK
+Day Three	Harmadik nap	demo.day.3	OK
+Day Four	Negyedik nap	demo.day.4	OK
+This is your last day!	Ez az utolsó napod!	demo.day.5	OK
+Your time is almost up!	Mindjárt letelik az időd!	demo.day.warning	OK
+You have passed your fifth day, use F2 to save a screenshot of your creation	Eltelt az ötödik nap, a(z) F2 billentyűvel készíthetsz képernyőképet az alkotásodról.	demo.day.6[curated:z1-ph-fix,案卷㉘]	OK
+The demo time has expired, buy the game to continue or start a new world!	A próbaidő letelt. Vedd meg a játékot a folytatáshoz, vagy kezdj egy új világot!	demo.reminder	OK
+Use %1$s, %2$s, %3$s, %4$s and the mouse to move around	Használd a(z) %1$s, %2$s, %3$s, %4$s gombokat és az egeret a mozgáshoz!	demo.help.movement	OK
+Jump by pressing %1$s	A(z) %1$s gomb megnyomásával ugorhatsz	demo.help.jump	OK
+Use %1$s to open your inventory	Használd a(z) %1$s gombot a felszerelésed megnyitásához!	demo.help.inventory	OK
+Connecting to the server...	Csatlakozás a szerverhez...	connect.connecting	OK
+Logging in...	Bejelentkezés...	connect.authorizing	OK
+Failed to connect to the server	A szerverhez való csatlakozás sikertelen	connect.failed	OK
+Disconnected by Server	A szerver szétkapcsolt	disconnect.disconnected	OK
+Connection Lost	A kapcsolat megszűnt	disconnect.lost	OK
+Was kicked from the game	Kirúgtak a játékból	disconnect.kicked	OK
+Timed out	Időtúllépés	disconnect.timeout	OK
+Connection closed	Kapcsolat lezárva	disconnect.closed	OK
+Failed to login	A belépés sikertelen	disconnect.loginFailed	OK
+Failed to login: %s	A belépés sikertelen: %s	disconnect.loginFailedInfo	OK
+Quitting	Kilépés	disconnect.quitting	OK
+End of stream	Adatfolyam vége	disconnect.endOfStream	OK
+Buffer overflow	Puffer-túlcsordulás	disconnect.overflow	OK
+OFF	KI	options.off	OK
+ON	BE	options.on	OK
+Options	Beállítások	options.title	OK
+Controls...	Irányítás...	options.controls	OK
+Video Settings...	Videobeállítások...	options.video	OK
+Language...	Nyelv...	options.language	OK
+Language translations may not be 100% accurate	A fordításban előfordulhatnak hibák.	options.languageWarning	OK
+Video Settings	Videobeállítások	options.videoTitle	OK
+Music	Zene	options.music	OK
+Sound	Hang	options.sound	OK
+Invert Mouse	Fordított egérmozgás	options.invertMouse	OK
+FOV	Látószög	options.fov	OK
+Brightness	Fényerő	options.gamma	OK
+Moody	Borongós	options.gamma.min	OK
+Bright	Fényes	options.gamma.max	OK
+Sensitivity	Érzékenység	options.sensitivity	OK
+*yawn*	*ásít*	options.sensitivity.min	OK
+HYPERSPEED!!!	HIPERGYORS!!!	options.sensitivity.max	OK
+Render Distance	Látótávolság	options.renderDistance	OK
+Tiny	Nagyon rövid	options.renderDistance.tiny	OK
+Short	Rövid	options.renderDistance.short	OK
+Far	Távoli	options.renderDistance.far	OK
+View Bobbing	Kamera billegése	options.viewBobbing	OK
+Smooth Lighting	Simított megvilágítás	options.ao	OK
+3D Anaglyph	Sztereoszkopikus 3D	options.anaglyph	OK
+Performance	Maximális képráta	options.framerateLimit	OK
+Difficulty	Nehézség	options.difficulty	OK
+Peaceful	Békés	options.difficulty.peaceful	OK
+Easy	Könnyű	options.difficulty.easy	OK
+Hard	Nehéz	options.difficulty.hard	OK
+Graphics	Grafika	options.graphics	OK
+Fancy	Szép	options.graphics.fancy[curated:z1-ambig-pick,案卷㉘]	OK
+Fast	Gyors	options.graphics.fast	OK
+GUI Scale	GUI mérete	options.guiScale	OK
+Small	Kicsi	options.guiScale.small	OK
+Large	Nagy	options.guiScale.large	OK
+Advanced OpenGL	Fejlett OpenGL	options.advancedOpengl	OK
+Clouds	Felhők	options.renderClouds	OK
+A 64 bit Java installation is recommended	Ajánlott a 64 bites Java telepítése a	options.farWarning1	OK
+for 'Far' render distance (you have 32 bit)	„Távoli” látótávolsághoz (neked 32 bites van)	options.farWarning2	OK
+Particles	Részecskék	options.particles	OK
+All	Minden	options.particles.all	OK
+Decreased	Csökkentett	options.particles.decreased	OK
+Minimal	Minimális	options.particles.minimal	OK
+Balanced	Kiegyensúlyozott	performance.balanced	OK
+Power saver	Energiatakarékos	performance.powersaver	OK
+Controls	Irányítás	controls.title	OK
+Forward	Gyaloglás előre	key.forward	OK
+Left	Oldalazás balra	key.left	OK
+Back	Hátrálás	key.back	OK
+Right	Oldalazás jobbra	key.right	OK
+Jump	Ugrás	key.jump	OK
+Inventory	Eszköztár megnyitása/bezárása	key.inventory	OK
+Drop	Kiválasztott tárgy eldobása	key.drop	OK
+Chat	Chat megnyitása	key.chat	OK
+Toggle Fog	A köd ki- és bekapcsolása	key.fog	OK
+Sneak	Lopakodás	key.sneak	OK
+List Players	Játékoslista	key.playerlist	OK
+Attack	Támadás/Blokktörés	key.attack	OK
+Use Item	Tárgy használata/Blokk lerakása	key.use	OK
+Pick Block	Blokk kiválasztása	key.pickItem	OK
+Button %1$s	%1$s. egérgomb	key.mouseButton	OK
+Open texture pack folder	Textúracsomagok mappájának megnyitása	texturePack.openFolder	OK
+Select Texture Pack	Textúracsomag kiválasztása	texturePack.title	OK
+(Place texture pack files here)	(Textúracsomag-fájlok elhelyezése ide)	texturePack.folderInfo	OK
+Stone	Kő	tile.stone.name	OK
+Grass Block	Füves földblokk	tile.grass.name	OK
+Dirt	Föld	tile.dirt.name	OK
+Cobblestone	Zúzottkő	tile.stonebrick.name	OK
+Wooden Planks	Deszka	tile.wood.name	OK
+Sapling	Facsemete	tile.sapling.name	OK
+Dead Bush	Száraz kóró	tile.deadbush.name	OK
+Bedrock	Alapkő	tile.bedrock.name	OK
+Water	Víz	tile.water.name	OK
+Lava	Láva	tile.lava.name	OK
+Sand	Homok	tile.sand.name	OK
+Sandstone	Homokkő	tile.sandStone.name	OK
+Gravel	Sóder	tile.gravel.name	OK
+Gold Ore	Aranyérc	tile.oreGold.name	OK
+Iron Ore	Vasérc	tile.oreIron.name	OK
+Coal Ore	Szénérc	tile.oreCoal.name	OK
+Wood	Fa	tile.log.name	OK
+Leaves	Levelek	tile.leaves.name;item.leaves.name	OK
+Grass	Fű	tile.tallgrass.name;tile.tallgrass.grass.name	OK
+Shrub	Cserje	tile.tallgrass.shrub.name	OK
+Fern	Páfrány	tile.tallgrass.fern.name	OK
+Sponge	Szivacs	tile.sponge.name	OK
+Glass	Üveg	tile.glass.name	OK
+Glass Pane	Üveglap	tile.thinGlass.name	OK
+Wool	Gyapjú	tile.cloth.name[curated:z1-ambig-pick,案卷㉘]	OK
+Flower	Virág	tile.flower.name	OK
+Rose	Rózsa	tile.rose.name	OK
+Mushroom	Gomba	tile.mushroom.name	OK
+Block of Gold	Aranyblokk	tile.blockGold.name	OK
+Block of Iron	Vasblokk	tile.blockIron.name	OK
+Stone Slab	Kőlap	tile.stoneSlab.stone.name	OK
+Sandstone Slab	Homokkő lap	tile.stoneSlab.sand.name	OK
+Wooden Slab	Falap	tile.stoneSlab.wood.name	OK
+Cobblestone Slab	Zúzottkő lap	tile.stoneSlab.cobble.name	OK
+Bricks Slab	Tégla-lap	tile.stoneSlab.brick.name	OK
+Stone Bricks Slab	Kőtégla-lap	tile.stoneSlab.smoothStoneBrick.name	OK
+Bricks	Tégla	tile.brick.name	OK
+Bookshelf	Könyvespolc	tile.bookshelf.name	OK
+Moss Stone	Mohás kő	tile.stoneMoss.name	OK
+Obsidian	Obszidián	tile.obsidian.name	OK
+Torch	Fáklya	tile.torch.name	OK
+Fire	Tűz	tile.fire.name	OK
+Monster Spawner	Szörnyidéző	tile.mobSpawner.name	OK
+Wooden Stairs	Tölgyfa lépcső	tile.stairsWood.name	OK
+Chest	Láda	tile.chest.name	OK
+Redstone Dust	Redstone-por	tile.redstoneDust.name	OK
+Diamond Ore	Gyémántérc	tile.oreDiamond.name	OK
+Block of Diamond	Gyémántblokk	tile.blockDiamond.name	OK
+Crafting Table	Barkácsasztal	tile.workbench.name	OK
+Crops	Búza	tile.crops.name	OK
+Farmland	Termőföld	tile.farmland.name	OK
+Furnace	Kemence	tile.furnace.name	OK
+Sign	Tábla	tile.sign.name;item.sign.name	OK
+Wooden Door	Faajtó	tile.doorWood.name;item.doorWood.name	OK
+Ladder	Létra	tile.ladder.name	OK
+Rail	Sín	tile.rail.name	OK
+Powered Rail	Elektromos sín	tile.goldenRail.name	OK
+Detector Rail	Érzékelősín	tile.detectorRail.name	OK
+Stone Stairs	Zúzottkő lépcső	tile.stairsStone.name	OK
+Lever	Kar	tile.lever.name	OK
+Pressure Plate	Nyomólap	tile.pressurePlate.name	OK
+Iron Door	Vasajtó	tile.doorIron.name;item.doorIron.name	OK
+Redstone Ore	Redstone-érc	tile.oreRedstone.name	OK
+Redstone Torch	Redstone-fáklya	tile.notGate.name	OK
+Button	Gomb	tile.button.name	OK
+Snow	Hó	tile.snow.name	OK
+Ice	Jég	tile.ice.name	OK
+Cactus	Kaktusz	tile.cactus.name	OK
+Clay	Agyag	tile.clay.name;item.clay.name	OK
+Sugar cane	Cukornád	tile.reeds.name	OK
+Jukebox	Zenegép	tile.jukebox.name	OK
+Fence	Tölgyfa kerítés	tile.fence.name	OK
+Fence Gate	Tölgyfa kerítéskapu	tile.fenceGate.name	OK
+Pumpkin	Tök	tile.pumpkin.name	OK
+Jack 'o' Lantern	Töklámpás	tile.litpumpkin.name	OK
+Soul Sand	Lélekhomok	tile.hellsand.name	OK
+Glowstone	Izzókő	tile.lightgem.name	OK
+Portal	Portál	tile.portal.name	OK
+Black Wool	Fekete gyapjú	tile.cloth.black.name	OK
+Red Wool	Vörös gyapjú	tile.cloth.red.name	OK
+Green Wool	Zöld gyapjú	tile.cloth.green.name	OK
+Brown Wool	Barna gyapjú	tile.cloth.brown.name	OK
+Blue Wool	Kék gyapjú	tile.cloth.blue.name	OK
+Purple Wool	Lila gyapjú	tile.cloth.purple.name	OK
+Cyan Wool	Türkizkék gyapjú	tile.cloth.cyan.name	OK
+Light Gray Wool	Világosszürke gyapjú	tile.cloth.silver.name	OK
+Gray Wool	Szürke gyapjú	tile.cloth.gray.name	OK
+Pink Wool	Rózsaszín gyapjú	tile.cloth.pink.name	OK
+Lime Wool	Világoszöld gyapjú	tile.cloth.lime.name	OK
+Yellow Wool	Sárga gyapjú	tile.cloth.yellow.name	OK
+Light Blue Wool	Világoskék gyapjú	tile.cloth.lightBlue.name	OK
+Magenta Wool	Bíbor gyapjú	tile.cloth.magenta.name	OK
+Orange Wool	Narancssárga gyapjú	tile.cloth.orange.name	OK
+Lapis Lazuli Ore	Lazuritérc	tile.oreLapis.name	OK
+Lapis Lazuli Block	Lazuritblokk	tile.blockLapis.name	OK
+Dispenser	Adagoló	tile.dispenser.name	OK
+Note Block	Hangdoboz	tile.musicBlock.name	OK
+Cake	Torta	tile.cake.name;item.cake.name	OK
+Bed	Ágy	tile.bed.name;item.bed.name	OK
+This bed is occupied	Ez az ágy foglalt	tile.bed.occupied	OK
+You can only sleep at night	Csak éjjel aludhatsz	tile.bed.noSleep	OK
+You may not rest now, there are monsters nearby	Most nem pihenhetsz, szörnyek vannak a közelben	tile.bed.notSafe	OK
+Your home bed was missing or obstructed	Nincs meg az ágyad, vagy eltorlaszolták	tile.bed.notValid	OK
+Locked chest	Bezárt láda	tile.lockedchest.name	OK
+Trapdoor	Fa csapóajtó	tile.trapdoor.name	OK
+Cobweb	Pókháló	tile.web.name	OK
+Stone Bricks	Kőtégla	tile.stonebricksmooth.name	OK
+Piston	Dugattyú	tile.pistonBase.name	OK
+Sticky Piston	Ragacsos dugattyú	tile.pistonStickyBase.name	OK
+Iron Bars	Vasrács	tile.fenceIron.name	OK
+Melon	Dinnye	tile.melon.name[curated:z1-ambig-pick,案卷㉘]	OK
+Brick Stairs	Téglalépcső	tile.stairsBrick.name	OK
+Stone Brick Stairs	Kőtégla-lépcső	tile.stairsStoneBrickSmooth.name	OK
+Vines	Inda	tile.vine.name	OK
+Nether Brick	Nethertégla	tile.netherBrick.name	OK
+Nether Brick Fence	Nethertégla-kerítés	tile.netherFence.name	OK
+Nether Brick Stairs	Nethertégla-lépcső	tile.stairsNetherBrick.name	OK
+Nether Wart	Netherbibircsók	tile.netherStalk.name;item.netherStalkSeeds.name	OK
+Cauldron	Üst	tile.cauldron.name;item.cauldron.name	OK
+Enchantment Table	Varázslóasztal	tile.enchantmentTable.name	OK
+End Stone	Endkő	tile.whiteStone.name	OK
+Mycelium	Gombafonal	tile.mycel.name	OK
+Lily Pad	Tavirózsa	tile.waterlily.name	OK
+Dragon Egg	Sárkánytojás	tile.dragonEgg.name	OK
+Iron Shovel	Vasásó	item.shovelIron.name	OK
+Iron Pickaxe	Vascsákány	item.pickaxeIron.name	OK
+Iron Axe	Vasbalta	item.hatchetIron.name	OK
+Flint and Steel	Kovakő és acél	item.flintAndSteel.name	OK
+Apple	Alma	item.apple.name	OK
+Cookie	Csokis süti	item.cookie.name	OK
+Bow	Íj	item.bow.name	OK
+Arrow	Nyílvessző	item.arrow.name	OK
+Coal	Szén	item.coal.name	OK
+Charcoal	Faszén	item.charcoal.name	OK
+Diamond	Smaragd	item.emerald.name	OK
+Iron Ingot	Vasrúd	item.ingotIron.name	OK
+Gold Ingot	Aranyrúd	item.ingotGold.name	OK
+Iron Sword	Vaskard	item.swordIron.name	OK
+Wooden Sword	Fakard	item.swordWood.name	OK
+Wooden Shovel	Faásó	item.shovelWood.name	OK
+Wooden Pickaxe	Facsákány	item.pickaxeWood.name	OK
+Wooden Axe	Fabalta	item.hatchetWood.name	OK
+Stone Sword	Kőkard	item.swordStone.name	OK
+Stone Shovel	Kőásó	item.shovelStone.name	OK
+Stone Pickaxe	Kőcsákány	item.pickaxeStone.name	OK
+Stone Axe	Kőbalta	item.hatchetStone.name	OK
+Diamond Sword	Gyémántkard	item.swordDiamond.name	OK
+Diamond Shovel	Gyémántásó	item.shovelDiamond.name	OK
+Diamond Pickaxe	Gyémántcsákány	item.pickaxeDiamond.name	OK
+Diamond Axe	Gyémántbalta	item.hatchetDiamond.name	OK
+Stick	Bot	item.stick.name	OK
+Bowl	Tál	item.bowl.name	OK
+Mushroom Stew	Gombaragu	item.mushroomStew.name	OK
+Golden Sword	Aranykard	item.swordGold.name	OK
+Golden Shovel	Aranyásó	item.shovelGold.name	OK
+Golden Pickaxe	Aranycsákány	item.pickaxeGold.name	OK
+Golden Axe	Aranybalta	item.hatchetGold.name	OK
+String	Fonál	item.string.name	OK
+Feather	Toll	item.feather.name	OK
+Gunpowder	Puskapor	item.sulphur.name	OK
+Wooden Hoe	Fakapa	item.hoeWood.name	OK
+Stone Hoe	Kőkapa	item.hoeStone.name	OK
+Iron Hoe	Vaskapa	item.hoeIron.name	OK
+Diamond Hoe	Gyémántkapa	item.hoeDiamond.name	OK
+Golden Hoe	Aranykapa	item.hoeGold.name	OK
+Seeds	Vetőmag	item.seeds.name	OK
+Pumpkin Seeds	Tökmag	item.seeds_pumpkin.name	OK
+Melon Seeds	Dinnyemag	item.seeds_melon.name	OK
+Wheat	Búza	item.wheat.name	OK
+Bread	Kenyér	item.bread.name	OK
+Leather Cap	Bőrsisak	item.helmetCloth.name	OK
+Leather Tunic	Bőrzubbony	item.chestplateCloth.name	OK
+Leather Pants	Bőrnadrág	item.leggingsCloth.name	OK
+Leather Boots	Bőrcsizma	item.bootsCloth.name	OK
+Chain Helmet	Láncsisak	item.helmetChain.name	OK
+Chain Chestplate	Láncing	item.chestplateChain.name	OK
+Chain Leggings	Lánc lábszárvédő	item.leggingsChain.name	OK
+Chain Boots	Lánccsizma	item.bootsChain.name	OK
+Iron Helmet	Vassisak	item.helmetIron.name	OK
+Iron Chestplate	Vas mellvért	item.chestplateIron.name	OK
+Iron Leggings	Vas lábszárvédő	item.leggingsIron.name	OK
+Iron Boots	Vascsizma	item.bootsIron.name	OK
+Diamond Helmet	Gyémántsisak	item.helmetDiamond.name	OK
+Diamond Chestplate	Gyémánt mellvért	item.chestplateDiamond.name	OK
+Diamond Leggings	Gyémánt lábszárvédő	item.leggingsDiamond.name	OK
+Diamond Boots	Gyémántcsizma	item.bootsDiamond.name	OK
+Golden Helmet	Aranysisak	item.helmetGold.name	OK
+Golden Chestplate	Arany mellvért	item.chestplateGold.name	OK
+Golden Leggings	Arany lábszárvédő	item.leggingsGold.name	OK
+Golden boots	Aranycsizma	item.bootsGold.name	OK
+Flint	Kovakő	item.flint.name	OK
+Raw Porkchop	Nyers disznóhús	item.porkchopRaw.name	OK
+Cooked Porkchop	Sült sertésszelet	item.porkchopCooked.name	OK
+Raw Chicken	Nyers csirkehús	item.chickenRaw.name	OK
+Cooked Chicken	Sült csirke	item.chickenCooked.name	OK
+Raw Beef	Nyers marhahús	item.beefRaw.name	OK
+Steak	Sült marhahús	item.beefCooked.name	OK
+Painting	Festmény	item.painting.name;entity.Painting.name	OK
+Golden Apple	Aranyalma	item.appleGold.name	OK
+Bucket	Vödör	item.bucket.name	OK
+Water Bucket	Vizesvödör	item.bucketWater.name	OK
+Lava bucket	Lávásvödör	item.bucketLava.name	OK
+Minecart	Csille	item.minecart.name;entity.Minecart.name	OK
+Saddle	Nyereg	item.saddle.name	OK
+Snowball	Hógolyó	item.snowball.name;entity.Snowball.name	OK
+Boat	Csónak	item.boat.name;entity.Boat.name	OK
+Leather	Bőr	item.leather.name	OK
+Milk	Tej	item.milk.name	OK
+Brick	Tégla	item.brick.name	OK
+Sugar Canes	Cukornád	item.reeds.name	OK
+Paper	Papír	item.paper.name	OK
+Book	Könyv	item.book.name	OK
+Slimeball	Nyálkagolyó	item.slimeball.name	OK
+Minecart with Chest	Tárolócsille	item.minecartChest.name	OK
+Minecart with Furnace	Gőzmeghajtású csille	item.minecartFurnace.name	OK
+Egg	Tojás	item.egg.name	OK
+Compass	Iránytű	item.compass.name	OK
+Fishing Rod	Horgászbot	item.fishingRod.name	OK
+Clock	Óra	item.clock.name	OK
+Glowstone Dust	Izzókő-por	item.yellowDust.name	OK
+Raw Fish	Nyers hal	item.fishRaw.name	OK
+Cooked Fish	Sült hal	item.fishCooked.name	OK
+Music Disc	Hanglemez	item.record.name	OK
+Bone	Csont	item.bone.name	OK
+Ink Sac	Tintazsák	item.dyePowder.black.name	OK
+Rose Red	Rózsavörös	item.dyePowder.red.name	OK
+Cactus Green	Kaktuszzöld	item.dyePowder.green.name	OK
+Cocoa Beans	Kakaóbab	item.dyePowder.brown.name	OK
+Lapis Lazuli	Lazurit	item.dyePowder.blue.name	OK
+Purple Dye	Lila festék	item.dyePowder.purple.name	OK
+Cyan Dye	Türkizkék festék	item.dyePowder.cyan.name	OK
+Light Gray Dye	Világosszürke festék	item.dyePowder.silver.name	OK
+Gray Dye	Szürke festék	item.dyePowder.gray.name	OK
+Pink Dye	Rózsaszín festék	item.dyePowder.pink.name	OK
+Lime Dye	Világoszöld festék	item.dyePowder.lime.name	OK
+Dandelion Yellow	Pitypangsárga	item.dyePowder.yellow.name	OK
+Light Blue Dye	Világoskék festék	item.dyePowder.lightBlue.name	OK
+Magenta Dye	Bíbor festék	item.dyePowder.magenta.name	OK
+Orange Dye	Narancssárga festék	item.dyePowder.orange.name	OK
+Bone Meal	Csontliszt	item.dyePowder.white.name	OK
+Sugar	Cukor	item.sugar.name	OK
+Redstone Repeater	Redstone-jelismétlő	item.diode.name	OK
+Map	Térkép	item.map.name	OK
+Shears	Metszőolló	item.shears.name	OK
+Rotten Flesh	Rohadt hús	item.rottenFlesh.name	OK
+Ender Pearl	Endergyöngy	item.enderPearl.name	OK
+Blaze Rod	Lángrúd	item.blazeRod.name	OK
+Ghast Tear	Ghastkönny	item.ghastTear.name	OK
+Potion	Bájital	item.potion.name	OK
+Water Bottle	Vizespalack	item.emptyPotion.name	OK
+Gold Nugget	Aranyrög	item.goldNugget.name	OK
+Glass Bottle	Üvegpalack	item.glassBottle.name	OK
+Spider Eye	Pókszem	item.spiderEye.name	OK
+Fermented Spider Eye	Erjesztett pókszem	item.fermentedSpiderEye.name	OK
+Blaze Powder	Őrlángpor	item.blazePowder.name	OK
+Magma Cream	Magmakrém	item.magmaCream.name	OK
+Brewing Stand	Főzőállvány	item.brewingStand.name	OK
+Eye of Ender	Ender szeme	item.eyeOfEnder.name	OK
+Glistering Melon	Ragyogó dinnye	item.speckledMelon.name	OK
+Spawn	Idézés:	item.monsterPlacer.name	OK
+Item	Tárgy	entity.Item.name	OK
+Experience Orb	Tapasztalati gömb	entity.XPOrb.name	OK
+arrow	Nyílvessző	entity.Arrow.name	OK
+Monster	Szörny	entity.Monster.name	OK
+Skeleton	Csontváz	entity.Skeleton.name	OK
+Spider	Pók	entity.Spider.name	OK
+Giant	Óriás	entity.Giant.name	OK
+Zombie	Zombi	entity.Zombie.name	OK
+Slime	Nyálka	entity.Slime.name	OK
+Pig Zombie	Zombi-malacember	entity.PigZombie.name	OK
+Silverfish	Ezüstmoly	entity.Silverfish.name	OK
+Cave Spider	Bányapók	entity.CaveSpider.name	OK
+Blaze	Őrláng	entity.Blaze.name	OK
+Magma Cube	Magmakocka	entity.LavaSlime.name	OK
+Villager	Falusi	entity.Villager.name	OK
+Ender Dragon	Endersárkány	entity.EnderDragon.name	OK
+Pig	Malac	entity.Pig.name	OK
+Sheep	Birka	entity.Sheep.name	OK
+Cow	Tehén	entity.Cow.name	OK
+Chicken	Csirke	entity.Chicken.name	OK
+Squid	Tintahal	entity.Squid.name	OK
+Wolf	Farkas	entity.Wolf.name	OK
+Block of TNT	TNT-blokk	entity.PrimedTnt.name	OK
+Falling Block	Zuhanó blokk	entity.FallingSand.name	OK
+unknown	ismeretlen	entity.generic.name	OK
+%1$s went up in flames	%1$s szó szerint felsült	death.inFire	OK
+%1$s burned to death	%1$s halálra égett	death.onFire	OK
+%1$s tried to swim in lava	%1$s megpróbált lávában úszni	death.lava	OK
+%1$s suffocated in a wall	%1$s beleszorult a falba	death.inWall	OK
+%1$s drowned	%1$s megfulladt	death.drown	OK
+%1$s starved to death	%1$s éhen halt	death.starve	OK
+%1$s was pricked to death	%1$s halálos szúrást kapott	death.cactus	OK
+%1$s hit the ground too hard	%1$s túl erősen ért földet	death.fall	OK
+%1$s fell out of the world	%1$s kizuhant a világból	death.outOfWorld	OK
+%1$s died	%1$s meghalt	death.generic	OK
+%1$s blew up	%1$s felrobbant	death.explosion	OK
+%1$s was killed by magic	%1$s belehalt egy varázslatba	death.magic	OK
+%1$s was slain by %2$s	%1$s-t megölte egy %2$s	death.mob[curated:z1-ambig-pick,案卷㉘]	OK
+%1$s was shot by %2$s	%1$s-t lelőtte %2$s	death.arrow	OK
+%1$s was fireballed by %2$s	%1$s-t halálra tűzgolyózta %2$s	death.fireball	OK
+%1$s was pummeled by %2$s	%1$s -t agyoncsapta %2$s	death.thrown	OK
+%1$s was killed by %2$s	%1$s-t megölte %2$s	death.indirectMagic	OK
+Respawn	Újraéledés	deathScreen.respawn	OK
+Delete world	Világ törlése	deathScreen.deleteWorld	OK
+Title screen	Főmenü	deathScreen.titleScreen	OK
+Score	Pontszám	deathScreen.score	OK
+Game over!	Vége a játéknak!	deathScreen.title.hardcore	OK
+You cannot respawn in hardcore mode!	Nem éledhedsz újjá hardcore módban!	deathScreen.hardcoreInfo	OK
+You died!	Meghaltál!	deathScreen.title	OK
+No Effects	Nincs hatás	potion.empty	OK
+Speed	Gyorsaság	potion.moveSpeed	OK
+Slowness	Lassúság	potion.moveSlowdown	OK
+Haste	Sietség	potion.digSpeed	OK
+Mining Fatigue	Bányászfáradtság	potion.digSlowDown	OK
+Strength	Erő	potion.damageBoost	OK
+Weakness	Gyengeség	potion.weakness	OK
+Instant Health	Azonnali gyógyulás	potion.heal	OK
+Instant Damage	Azonnali sebzés	potion.harm	OK
+Jump Boost	Magasugrás	potion.jump	OK
+Nausea	Émelygés	potion.confusion	OK
+Regeneration	Regeneráció	potion.regeneration	OK
+Resistance	Ellenállás	potion.resistance	OK
+Fire Resistance	Tűzállóság	potion.fireResistance	OK
+Water Breathing	Vízlégzés	potion.waterBreathing	OK
+Invisibility	Láthatatlanság	potion.invisibility	OK
+Blindness	Vakság	potion.blindness	OK
+Night Vision	Éjjellátás	potion.nightVision	OK
+Hunger	Éhség	potion.hunger	OK
+Poison	Méreg	potion.poison	OK
+Potion of Swiftness	Gyorsaság itala	potion.moveSpeed.postfix	OK
+Potion of Slowness	Lassúság itala	potion.moveSlowdown.postfix	OK
+Potion of Haste	Sietség itala	potion.digSpeed.postfix	OK
+Potion of Dullness	Tompító szérum	potion.digSlowDown.postfix	OK
+Potion of Strength	Erő itala	potion.damageBoost.postfix	OK
+Potion of Weakness	Gyengeség itala	potion.weakness.postfix	OK
+Potion of Healing	Gyógyítás itala	potion.heal.postfix	OK
+Potion of Harming	Sebzés itala	potion.harm.postfix	OK
+Potion of Leaping	Szökkenő szérum	potion.jump.postfix	OK
+Potion of Nausea	Émelygés széruma	potion.confusion.postfix	OK
+Potion of Regeneration	Regeneráció itala	potion.regeneration.postfix	OK
+Potion of Resistance	Ellenállóság széruma	potion.resistance.postfix	OK
+Potion of Fire Resistance	Tűzállóság itala	potion.fireResistance.postfix	OK
+Potion of Water Breathing	Vízalatti légzés itala	potion.waterBreathing.postfix	OK
+Potion of Invisibility	Láthatatlanság széruma	potion.invisibility.postfix	OK
+Potion of Blindness	Vakító méreg	potion.blindness.postfix	OK
+Potion of Night Vision	Éjjellátás itala	potion.nightVision.postfix	OK
+Potion of Hunger	Éhség itala	potion.hunger.postfix	OK
+Potion of Poison	Méreg	potion.poison.postfix	OK
+Splash	Robbanó	potion.prefix.grenade	OK
+Mundane	Átlagos	potion.prefix.mundane	OK
+Uninteresting	Érdektelen	potion.prefix.uninteresting	OK
+Bland	Enyhe	potion.prefix.bland	OK
+Clear	Tiszta	potion.prefix.clear	OK
+Milky	Tejszerű	potion.prefix.milky	OK
+Diffuse	Terjengős	potion.prefix.diffuse	OK
+Artless	Egyszerű	potion.prefix.artless	OK
+Thin	Híg	potion.prefix.thin	OK
+Awkward	Ügyetlen	potion.prefix.awkward	OK
+Flat	Állott	potion.prefix.flat	OK
+Bulky	Terjedelmes	potion.prefix.bulky	OK
+Bungling	Elrontott	potion.prefix.bungling	OK
+Buttered	Zsíros	potion.prefix.buttered	OK
+Smooth	Sima	potion.prefix.smooth	OK
+Suave	Lágy	potion.prefix.suave	OK
+Debonair	Kellemes	potion.prefix.debonair	OK
+Thick	Sűrű	potion.prefix.thick	OK
+Elegant	Elegáns	potion.prefix.elegant	OK
+Charming	Bájos	potion.prefix.charming	OK
+Dashing	Lendületes	potion.prefix.dashing	OK
+Refined	Finomított	potion.prefix.refined	OK
+Cordial	Szívélyes	potion.prefix.cordial	OK
+Sparkling	Ragyogó	potion.prefix.sparkling	OK
+Potent	Erős	potion.prefix.potent	OK
+Foul	Koszos	potion.prefix.foul	OK
+Odorless	Szagtalan	potion.prefix.odorless	OK
+Rank	Avas	potion.prefix.rank	OK
+Harsh	Nyers	potion.prefix.harsh	OK
+Acrid	Fanyar	potion.prefix.acrid	OK
+Gross	Undorító	potion.prefix.gross	OK
+Stinky	Büdös	potion.prefix.stinky	OK
+Sharpness	Élesség	enchantment.damage.all	OK
+Smite	Sújtás	enchantment.damage.undead	OK
+Bane of Arthropods	Ízeltlábúak veszedelme	enchantment.damage.arthropods	OK
+Knockback	Hátralökés	enchantment.knockback	OK
+Fire Aspect	Lángpallos	enchantment.fire	OK
+Protection	Védelem	enchantment.protect.all	OK
+Fire Protection	Tűzállóság	enchantment.protect.fire	OK
+Feather Falling	Könnyű esés	enchantment.protect.fall	OK
+Blast Protection	Robbanásvédelem	enchantment.protect.explosion	OK
+Projectile Protection	Lövedékvédelem	enchantment.protect.projectile	OK
+Respiration	Légzés	enchantment.oxygen	OK
+Aqua Affinity	Vízaffinitás	enchantment.waterWorker	OK
+Efficiency	Hatékonyság	enchantment.digging	OK
+Silk Touch	Gyengéd érintés	enchantment.untouching	OK
+Unbreaking	Törhetetlenség	enchantment.durability	OK
+Looting	Zsákmányolás	enchantment.lootBonus	OK
+Fortune	Szerencse	enchantment.lootBonusDigger	OK
+Power	Erő	enchantment.arrowDamage	OK
+Flame	Láng	enchantment.arrowFire	OK
+Punch	Ütés	enchantment.arrowKnockback	OK
+Infinity	Végtelen	enchantment.arrowInfinite	OK
+Achievements	Mérföldkövek	gui.achievements	OK
+Statistics	Statisztikák	gui.stats	OK
+General	Általános	stat.generalButton	OK
+Blocks	Blokkok	stat.blocksButton	OK
+Items	Tárgyak	stat.itemsButton	OK
+Times Used	Használva	stat.used	OK
+Times Mined	Bányászva	stat.mined	OK
+Times Depleted	Elhasználva	stat.depleted	OK
+Times Crafted	Elkészítve	stat.crafted	OK
+Times played	Játékok száma	stat.startGame	OK
+Worlds played	Létrehozott világok	stat.createWorld	OK
+Saves loaded	Betöltött mentések	stat.loadWorld	OK
+Multiplayer joins	Többjátékos csatlakozások	stat.joinMultiplayer	OK
+Games quit	Kilépések száma	stat.leaveGame	OK
+Minutes Played	Játékidő	stat.playOneMinute	OK
+Distance Walked	Távolság sétálva	stat.walkOneCm	OK
+Distance Fallen	Távolság zuhanva	stat.fallOneCm	OK
+Distance Swum	Távolság úszva	stat.swimOneCm	OK
+Distance Flown	Távolság repülve	stat.flyOneCm	OK
+Distance Climbed	Távolság mászva	stat.climbOneCm	OK
+Distance Dove	Távolság víz alatt	stat.diveOneCm	OK
+Distance by Minecart	Távolság csillével	stat.minecartOneCm	OK
+Distance by Boat	Távolság csónakkal	stat.boatOneCm	OK
+Distance by Pig	Távolság malacháton	stat.pigOneCm	OK
+Jumps	Ugrások	stat.jump	OK
+Items Dropped	Eldobott tárgyak	stat.drop	OK
+Damage Dealt	Okozott sebzés	stat.damageDealt	OK
+Damage Taken	Elszenvedett sérülés	stat.damageTaken	OK
+Number of Deaths	Halálok száma	stat.deaths	OK
+Mob Kills	Megölt lények	stat.mobKills	OK
+Player Kills	Megölt játékosok	stat.playerKills	OK
+Fish Caught	Kifogott halak	stat.fishCaught	OK
+%1$s Mined	%1$s bányászott	stat.mineBlock	OK
+%1$s Crafted	%1$s készített	stat.craftItem	OK
+%1$s Used	%1$s használva	stat.useItem	OK
+%1$s Depleted	%1$s elhasznált	stat.breakItem	OK
+Achievement get!	Új mérföldkő!	achievement.get	OK
+Taken!	Teljesítve!	achievement.taken	OK
+Requires '%1$s'	Szükséges: '%1$s'	achievement.requires	OK
+Taking Inventory	Felszerelés	achievement.openInventory	OK
+Press '%1$s' to open your inventory.	Nyomd meg a(z) '%1$s' gombot az eszköztárad megnyitásához	achievement.openInventory.desc	OK
+Getting Wood	Fanyűvő	achievement.mineWood	OK
+Attack a tree until a block of wood pops out	Kezdj el ütni egy fát addig, míg egy fa blokk nem esik ki belőle!	achievement.mineWood.desc	OK
+Benchmarking	Barkácsolj!	achievement.buildWorkBench	OK
+Craft a workbench with four blocks of planks	Készíts egy barkácsasztalt négy deszkából	achievement.buildWorkBench.desc	OK
+Time to Mine!	Vár a bánya!	achievement.buildPickaxe	OK
+Use planks and sticks to make a pickaxe	Készíts egy csákányt deszkából és botokból	achievement.buildPickaxe.desc	OK
+Hot Topic	Kemencében sült...	achievement.buildFurnace	OK
+Construct a furnace out of eight stone blocks	Készíts egy kemencét nyolc darab zúzottkő-blokkból	achievement.buildFurnace.desc	OK
+Acquire Hardware	Önts vasat!	achievement.acquireIron	OK
+Smelt an iron ingot	Önts egy vasrudat a nyers vasércből!	achievement.acquireIron.desc	OK
+Time to Farm!	Ideje földet művelni!	achievement.buildHoe	OK
+Use planks and sticks to make a hoe	Készíts egy kapát deszkából és botokból	achievement.buildHoe.desc	OK
+Bake Bread	Süss kenyeret!	achievement.makeBread	OK
+Turn wheat into bread	Készíts kenyeret a búzából!	achievement.makeBread.desc	OK
+The Lie	A hazugság	achievement.bakeCake	OK
+Wheat, sugar, milk and eggs!	Búza, cukor, tej és tojás!	achievement.bakeCake.desc	OK
+Getting an Upgrade	Jól jön a fejlesztés	achievement.buildBetterPickaxe	OK
+Construct a better pickaxe	Készíts egy jobb csákányt	achievement.buildBetterPickaxe.desc	OK
+Delicious Fish	A tenger gyümölcse	achievement.cookFish	OK
+Catch and cook fish!	Fogj ki és süss meg egy halat!	achievement.cookFish.desc	OK
+On A Rail	Sínen vagy	achievement.onARail	OK
+Travel by minecart at least 1 km from where you started 	Utazz csillével a kiindulóponttól legalább 1 km-re	achievement.onARail.desc	OK
+Time to Strike!	Harcra fel!	achievement.buildSword	OK
+Use planks and sticks to make a sword	Készíts kardot deszkából és botokból	achievement.buildSword.desc	OK
+Monster Hunter	Szörnyvadász	achievement.killEnemy	OK
+Attack and destroy a monster	Támadj meg és pusztíts el egy szörnyet	achievement.killEnemy.desc	OK
+Cow Tipper	Vágóhíd	achievement.killCow	OK
+Harvest some leather	Szerezz némi bőrt	achievement.killCow.desc	OK
+When Pigs Fly	Majd ha malacok potyognak az égből!	achievement.flyPig	OK
+Fly a pig off a cliff	Nyergelj meg egy malacot, s vágtass le vele egy magaslati pontról!	achievement.flyPig.desc	OK
+Sniper Duel	Lövészpárbaj	achievement.snipeSkeleton	OK
+Kill a skeleton with an arrow from more than 50 meters	Ölj meg egy csontvázat nyíllal legalább 50 méterről	achievement.snipeSkeleton.desc	OK
+DIAMONDS!	GYÉMÁNTOK!	achievement.diamonds	OK
+Acquire diamonds with your iron tools	Szerezz gyémántot a vaseszközeiddel	achievement.diamonds.desc	OK
+We Need to Go Deeper	Hívogató mélység	achievement.portal	OK
+Build a portal to the Nether	Építs egy portált a Netherbe	achievement.portal.desc	OK
+Return to Sender	Vissza a feladónak	achievement.ghast	OK
+Destroy a Ghast with a fireball	Pusztíts el egy Ghastot egy tűzgolyóval	achievement.ghast.desc	OK
+Into Fire	A tűz lelke	achievement.blazeRod	OK
+Relieve a Blaze of its rod	Szabadíts meg egy Őrlángot a lángrúdjától	achievement.blazeRod.desc	OK
+Local Brewery	Helyi kémikus	achievement.potion	OK
+Brew a potion	Főzz egy bájitalt	achievement.potion.desc	OK
+The End?	A Vég?	achievement.theEnd	OK
+Locate the End	Juss el az Endbe	achievement.theEnd.desc	OK
+The End.	A Vég.	achievement.theEnd2	OK
+Defeat the Ender Dragon	Győzd le az Endersárkányt	achievement.theEnd2.desc	OK
+Enchanter	Bűvölő	achievement.enchantments	OK
+Use a book, obsidian and diamonds to construct an enchantment table	Használj könyvet, obszidiánt és gyémántot egy varázslóasztal készítéséhez	achievement.enchantments.desc	OK
+Overkill	Halálos túlzás	achievement.overkill	OK
+Deal eight hearts of damage in a single hit	Okozz kilenc szívnyi sebzést egyetlen támadással	achievement.overkill.desc	OK
+Librarian	Könyvmoly	achievement.bookcase	OK
+Build some bookshelves to improve your enchantment table	Építs néhány könyvespolcot, hogy emeld a varázslóasztalod hatékonyságát	achievement.bookcase.desc	OK
+Mods and Texture Packs	Textúracsomagok	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
+Copyright Mojang AB. Do not distribute.	Copyright Mojang AB. Do not distribute!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
+Delete world...	Világ törlése	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Connection timed out: connect	A szerverhez való csatlakozás sikertelen	hardcoded:mp[curated:hardcoded-backfill,connect.failed@26.4,案卷㉗]	OK
+Crafting	Barkácsolás	hardcoded:b1.5物品栏合成网格标签[curated:hardcoded-backfill,container.crafting@26.4,案卷㉗]	OK
+Title menu	Főmenü	hardcoded:b1.8死亡屏按钮[curated:hardcoded-backfill,deathScreen.titleScreen@26.4,案卷㉗]	OK
+Item selection	Tárgyválasztás	hardcoded:rd.<init>[curated:hardcoded-backfill,container.creative@1.5.2,案卷㉗]	OK
+The default look of Minecraft	A Minecraft alapértelmezett megjelenése	hardcoded:texturePack-default[curated:hardcoded-z2,案卷㉗]	OK
+Saving chunks	Chunkok mentése	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Simulating world for a bit	Világ szimulálása egy kis ideig	hardcoded:loading[curated:hardcoded-backfill,menu.simulating@1.9.4,案卷㉗]	OK
+Back to game	Vissza a játékba	hardcoded:kb[curated:hardcoded-backfill,menu.returnToGame@26.4,案卷㉗]	OK
+Save and quit to title	Mentés és kilépés a főmenübe	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Save and quit to title..	Mentés és kilépés a főmenübe	hardcoded:kb[curated:hardcoded-backfill,menu.returnToMenu@26.4,案卷㉗]	OK
+Game menu	Játékmenü	hardcoded:kb[curated:hardcoded-z2,案卷㉗]	OK
+Saving level..	Világ mentése..	hardcoded:loading[curated:hardcoded-z2,案卷㉗]	OK
+Now playing	Most szól	hardcoded:afn[curated:hardcoded-z2,案卷㉗]	OK
+Enchant	Varázslás	hardcoded:enchantGuiTitle[curated:hardcoded-backfill,container.enchant@26.4,案卷㉗]	OK
+Out of memory!	Elfogyott a memória!	hardcoded:OOM弹窗[curated:hardcoded-backfill,outOfMemory.title@26.4,案卷㉗]	OK
+Minecraft has run out of memory.	A Minecraftból elfogyott a memória.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by a bug in the game or by the	Ennek oka lehet a játék egyik hibája, vagy az,	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Java Virtual Machine not being allocated enough	hogy a Java Virtual Machine nem kapott elég	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+memory. If you are playing in a web browser, try	memóriát. Ha webböngészőben játszol, töltsd	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+downloading the game and playing it offline.	le a játékot, és játssz offline.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Please restart the game.	Indítsd újra a játékot.	hardcoded:OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Level save conflict	Világmentési ütközés	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Minecraft detected a conflict in the level save data.	A Minecraft ütközést észlelt a világ mentési adataiban.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+This could be caused by two copies of the game	Ennek oka lehet, hogy a játék két példánya	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+accessing the same level.	ugyanahhoz a világhoz fér hozzá.	hardcoded:存档冲突弹窗[curated:hardcoded-z2,案卷㉗]	OK
+To prevent level corruption, the current game has quit.	A világ sérülésének megakadályozása érdekében a játék kilépett.	hardcoded:存档冲突/OOM弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase the game to be able	Vásárold meg a játékot, hogy	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+to save your levels online.	online elmenthesd a világaidat.	hardcoded:未授权弹窗[curated:hardcoded-z2,案卷㉗]	OK
+Purchase at minecraft.net	Vásárlás a minecraft.net-en	hardcoded:未授权水印[curated:hardcoded-z2,案卷㉗]	OK
+Edit sign message:	Tábla	hardcoded:告示牌编辑屏[curated:hardcoded-backfill,tile.sign.name@1.11.2,案卷㉗]	OK
+Deleting world	Világ törlése	hardcoded:删世界loading[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
+Bad message	Érvénytelen üzenet	hardcoded:聊天坏包面[curated:hardcoded-z2,案卷㉗]	OK
+Single player	Egyjátékos mód	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.singleplayer@26.4,案卷㉗]	OK
+Multi player	Többjátékos mód	hardcoded:标题菜单era变体[curated:hardcoded-backfill,menu.multiplayer@26.4,案卷㉗]	OK
+Quit game	Kilépés a játékból	hardcoded:菜单按钮era变体[curated:hardcoded-backfill,menu.quit@26.4,案卷㉗]	OK
+Enter level name:	Add meg a világ nevét:	hardcoded:建世界屏[curated:hardcoded-z2,案卷㉗]	OK
+Generate new level	Világ generálása	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.generatingLevel@1.11.2,案卷㉗]	OK
+Generate new level...	Új világ generálása...	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level	Világ mentése	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Save level..	Világ mentése..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Load level	Világ betöltése	hardcoded:Classic/Infdev菜单[curated:hardcoded-backfill,menu.loadingLevel@1.11.2,案卷㉗]	OK
+Load level..	Világ betöltése..	hardcoded:Classic/Infdev菜单[curated:hardcoded-z2,案卷㉗]	OK
+Create	Új világ létrehozása	hardcoded:Indev新建屏[curated:hardcoded-backfill,selectWorld.create@26.4,案卷㉗]	OK
+Size: Normal	Méret: Normál	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Small	Méret: Kicsi	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Size: Huge	Méret: Hatalmas	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Normal	Téma: Normál	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Hell	Téma: Pokol	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Paradise	Téma: Paradicsom	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Theme: Woods	Téma: Erdő	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Square	Alak: Négyzet	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Long	Alak: Hosszú	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Shape: Deep	Alak: Mély	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Island	Típus: Sziget	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Original	Típus: Eredeti	hardcoded:0.31-dev选关Type首值[curated:hardcoded-z2,案卷㉗]	OK
+Huge	Hatalmas	hardcoded:Classic 0.28_01活跑MISS实面[curated:hardcoded-z2,案卷㉗]	OK
+Reading..	Olvasás..	hardcoded:Classic存读屏阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Saving level	Játék elmentve	hardcoded:Indev保存腿串[curated:hardcoded-backfill,commands.save.success@26.4,案卷㉗]	OK
+Writing..	Írás..	hardcoded:Indev保存阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Preparing level..	Világ létrehozásának előkészítése...	hardcoded:Indev生成阶段串[curated:hardcoded-backfill,createWorld.preparing@26.4,案卷㉗]	OK
+Preparing entities..	Entitások előkészítése..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Client error	Klienshiba	hardcoded:崩溃对话框标题[curated:hardcoded-z2,案卷㉗]	OK
+The game broke!	A játék elromlott!	hardcoded:崩溃对话框正文[curated:hardcoded-z2,案卷㉗]	OK
+Type: Inland	Típus: Szárazföldi	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Floating	Típus: Lebegő	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Type: Flat	Típus: Lapos	hardcoded:Indev选关循环钮[curated:hardcoded-z2,案卷㉗]	OK
+Soiling..	Talaj lerakása..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Lighting..	Megvilágítás..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Carving..	Faragás..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Raising..	Emelés..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Eroding..	Erozió..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Growing..	Növekedés..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Planting..	Beültetés..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Watering..	Öntözés..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Melting..	Olvasztás..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Spawning..	Lények idézése..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Grabbing large screenshot	Izometrikus képernyőkép készítése	hardcoded:Indev F7大截图腿串[curated:hardcoded-z2,案卷㉗]	OK
+Rendering	Renderelés	hardcoded:Indev F7副行串[curated:hardcoded-z2,案卷㉗]	OK
+Building..	Építés..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Assembling..	Összeállítás..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Post-processing..	Utófeldolgozás..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Calculating light..	Fény számítása..	hardcoded:Indev生成阶段串[curated:hardcoded-z2,案卷㉗]	OK
+Singleplayer!	Egyjátékos!	hardcoded:Indev主菜单钮[curated:hardcoded-z2,案卷㉗]	OK
+Load file...	Fájl betöltése...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Save file...	Fájl mentése...	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Select block	Blokk kiválasztása	hardcoded:Classic选块屏[curated:hardcoded-z2,案卷㉗]	OK
+- empty -	- üres -	hardcoded:Classic列表占位[curated:hardcoded-z2,案卷㉗]	OK
+Getting level list..	Világlista lekérése..	hardcoded:Classic存档加载[curated:hardcoded-z2,案卷㉗]	OK
+Selecting file..	Fájl kiválasztása..	hardcoded:文件对话框[curated:hardcoded-z2,案卷㉗]	OK
+Failed to load levels	Nem sikerült betölteni a világokat	hardcoded:存档列表失败面[curated:hardcoded-z2,案卷㉗]	OK
+Change world...	Világ váltása...	hardcoded:alpha菜单[curated:hardcoded-z2,案卷㉗]	OK
+Play tutorial level	Oktatóvilág lejátszása	hardcoded:pre6暂停屏[curated:hardcoded-z2,案卷㉗]	OK
+Save	Mentés	hardcoded:文件对话框按钮[curated:hardcoded-z2,案卷㉗]	OK
+Connecting to	Csatlakozás a szerverhez...	hardcoded:连接屏[curated:hardcoded-backfill,connect.connecting@26.4,案卷㉗]	OK
+Select world	Világ kiválasztása	hardcoded:世界列表屏标题[curated:hardcoded-backfill,selectWorld.title@1.5.2,案卷㉗]	OK
+Invert mouse	Fordított egér	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.invertMouse@1.5.2,案卷㉗]	OK
+Render distance	Látótávolság	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.renderDistance@1.5.2,案卷㉗]	OK
+View bobbing	Kamera billegése	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.viewBobbing@1.5.2,案卷㉗]	OK
+3d anaglyph	Sztereoszkopikus 3D	hardcoded:alpha选项屏[curated:hardcoded-backfill,options.anaglyph@1.5.2,案卷㉗]	OK
+Limit framerate	Képfrekvencia korlátozása	hardcoded:alpha选项屏[curated:hardcoded-z2,案卷㉗]	OK
+Toggle fog	A köd ki- és bekapcsolása	hardcoded:alpha键位屏[curated:hardcoded-backfill,key.fog@1.5.2,案卷㉗]	OK
+Show FPS	Max FPS	hardcoded:alpha选项屏独有行[curated:hardcoded-backfill,performance.max@1.5.2,案卷㉗]	OK
+FAR	Távoli	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.far@1.5.2,案卷㉗]	OK
+FANCY	Szép	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.graphics.fancy@1.5.2,案卷㉗]	OK
+TINY	Nagyon rövid	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.tiny@1.5.2,案卷㉗]	OK
+SHORT	Rövid	hardcoded:alpha选项值大写形[curated:hardcoded-backfill,options.renderDistance.short@1.5.2,案卷㉗]	OK
+NORMAL	Normál	hardcoded:alpha能见度值大写形[curated:hardcoded-backfill,options.renderDistance.normal@1.9.4,案卷㉗]	OK
+FAST	Gyors	hardcoded:alpha图像值大写形[curated:hardcoded-backfill,options.graphics.fast@1.5.2,案卷㉗]	OK
+(Or logged in from another location)	(vagy másik helyről bejelentkezve)	hardcoded:未授权弹窗副行[curated:hardcoded-z2,案卷㉗]	OK
+Save location:	Mentés helye:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Load location:	Betöltés helye:	hardcoded:Infdev存读屏[curated:hardcoded-z2,案卷㉗]	OK
+Loading chunks	Chunkok betöltése	hardcoded:Infdev加载屏[curated:hardcoded-z2,案卷㉗]	OK
+Copyright Mojang Specifications. Do not distribute.	Copyright Mojang Specifications. Do not distribute!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4+AB-swap,案卷㉗]	OK
+Gasp!	Húha!	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
+Play demo world	Demóvilág lejátszása	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Reset demo world	Demóvilág visszaállítása	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The first day dawns!	Megvirradt az első nap!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The second day dawns!	Megvirradt a második nap!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The third day dawns!	Megvirradt a harmadik nap!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fourth day dawns!	Megvirradt a negyedik nap!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The fifth day dawns!	Megvirradt az ötödik nap!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The demo is over (day 6)	A demó véget ért (6. nap)	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.demoExpired,案卷㉙]	OK
+there are only two more days remaining!	már csak két nap van hátra!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+The final day has dawned, and the demo is	Eljött az utolsó nap, és a demó	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about to expire!	lejáróban van!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Buy the full version of Minecraft to continue	Vedd meg a Minecraft teljes változatát, hogy	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+playing this world!	folytatni tudd a játékot ebben a világban!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Purchase now!	Vásárold meg most!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.buy,案卷㉙]	OK
+Continue playing!	Játék folytatása!	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.later,案卷㉙]	OK
+Move by pressing W, A, S, D	Mozogj a W, A, S, D billentyűkkel	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementShort,案卷㉙]	OK
+Look around using the mouse	Nézelődj az egérrel	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.movementMouse,案卷㉙]	OK
+Open the inventory by pressing E	Nyomd meg az E-t a leltár megnyitásához	hardcoded:PCG演示[curated:demo-z2,语义桥=demo.help.inventory,案卷㉙]	OK
+Press F1 to toggle the GUI	Nyomd meg az F1-et a GUI váltásához	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Press F2 to take a screenshot	Nyomd meg az F2-t képernyőképhez	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To be able to mine rock or minerals, you need	A kő vagy ércek bányászásához szükséged van	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to craft a pickaxe. To do that, you need to	egy csákányra. Ehhez először egy	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+craft a workbench.	barkácsasztalt kell készítened.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+To craft something, try to "draw" the item	Valami készítéséhez próbáld meg "lerajzolni" a	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+in the crafting area in your inventory or on	tárgyat a leltárad barkácsmezőjében, vagy a	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+a workbench using the correct resources.	barkácsasztalon a megfelelő alapanyagokból.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+(A workbench is four blocks of wood)	(A barkácsasztal négy fablokk)	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right click	U.I.: jobb kattintás	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to open!	a megnyitáshoz!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff!	Itt egy kis holmi!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Have some stuff	Itt egy kis holmi!	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+p.s. Right clic	U.I.: jobb kattintás	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Large chest	Nagy láda	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+In the full version of the game, you can:	A játék teljes változatában:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play for more than five days	* Öt napnál tovább játszani	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Play multiplayer with your friends	* Többjátékosan játszani a barátaiddal	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Create your own custom player texture	* Egyedi játékos-textúrát készíteni	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+* Have multiple saves, and each new world	* Több mentéssel rendelkezni, és minden új világ	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+  is randomly generated and unique.	  véletlenszerűen generált és egyedi.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+So hurry up and build the best base you can,	Szóval siess, és építsd meg a legjobb bázist,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+This demo will last for five in-game days, or	Ez a demó öt játékbéli napig tart, azaz	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+about 1 hour and 40 minutes of real time.	kb. 1 óra 40 perc valós időben.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When the time has run out, you will still be able	Ha lejár az idő, akkor is folytathatod	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to keep playing this world, keeping everything	a játékot ebben a világban, megőrizve mindent,	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+you've built and all your items.	amit építettél, és az összes tárgyadat.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+When you purchase the game, you will be able	Ha megveszed a játékot, már járkálhatsz és	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+to walk around and look at the world, but you	szemlélődhetsz a világban, de nem léphetsz	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+won't be able to interact with the world.	interakcióba a világgal.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+You can restart the demo at any time from the	A demót bármikor újraindíthatod a	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+main menu, but you can only have one world	főmenüből, de csak egy világ lehet	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+active at a time, so doing so will reset your	aktív egyszerre, így ez törli a	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+progress.	haladásodat.	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Here's what other players have made:	Íme, mit építettek más játékosok:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Read about Minecraft on PCGamer.com:	Olvass a Minecraftról a PCGamer.com-on:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+For further hints and spoilers:	További tippek és spoilerek:	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
+Time remaining:	Hátralévő idő:	hardcoded:PCG演示计时[curated:demo-z2,SEG规则1前缀标签(Game Mode:先例),一行覆盖全计时变体,语义桥=demo.remainingTime,案卷㉙]	OK
+will be lost forever!	örökre el fog veszni!	selectWorld.deleteWarning[curated:gapface-ph,全值剥尾括碎片,案卷㉚]	OK
+is some invite-only testing going on.	folyik némi tesztelés kizárólag meghívottaknak.	multiplayer.info2-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+Public (and buggy) testing is coming in a few weeks or so.	Pár héten belül jön a nyilvános (és bugos) tesztelés.	multiplayer.info3-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+If you've received an invite code, enter the code below:	Ha kaptál meghívózkodot, írd be alul:	multiplayer.inviteCode-alpha[curated:gapface-z2,连读拆行,案卷㉚]	OK
+is some very buggy early testing going on.	folyik egy nagyon bugos, korai tesztelés.	multiplayer.info2-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+The server is almost never running, but if you want to	A szerver szinte sosem fut, de ha szeretnél	multiplayer.serverNote-a1014[curated:gapface-z2,连读拆行,案卷㉚]	OK
+try to connect, enter "%1$s" below:	csatlakozni, írd be alul "%1$s":	multiplayer.serverNote2-a1014[TPL:随机组合服名(Dr+Boom类fs词表)禁钉死,捕获miss=透传,curated:gapface-z2,连读拆行,案卷㉚]	OK
+Failed to connect	A szerverhez való csatlakozás sikertelen	connect.failed[curated:gapface-vb,26.4,案卷㉚]	OK
+Limit Framerate	Képfrekvencia korlátozása	options.limitFramerate[curated:gapface-z2,连读拆行,案卷㉚]	OK
+List players	Játékoslista	key.playerlist[curated:gapface-vb,b1.7.3大小写漂移同值,案卷㉚]	OK
+Press 'E' to open your inventory.	Nyomd meg a(z) 'E' gombot az eszköztárad megnyitásához	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Press 'I' to open your inventory.	Nyomd meg a(z) 'I' gombot az eszköztárad megnyitásához	achievement.openInventory.desc[curated:gapface-ph,1.11.2占位回填,案卷㉚]	OK
+Acrid Potion	Fanyar Bájital	potion.prefix.acrid[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Artless Potion	Egyszerű Bájital	potion.prefix.artless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Awkward Potion	Ügyetlen Bájital	potion.prefix.awkward[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bland Potion	Enyhe Bájital	potion.prefix.bland[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bulky Potion	Terjedelmes Bájital	potion.prefix.bulky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Bungling Potion	Elrontott Bájital	potion.prefix.bungling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Buttered Potion	Zsíros Bájital	potion.prefix.buttered[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Charming Potion	Bájos Bájital	potion.prefix.charming[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Clear Potion	Tiszta Bájital	potion.prefix.clear[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Cordial Potion	Szívélyes Bájital	potion.prefix.cordial[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Dashing Potion	Lendületes Bájital	potion.prefix.dashing[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Debonair Potion	Kellemes Bájital	potion.prefix.debonair[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Diffuse Potion	Terjengős Bájital	potion.prefix.diffuse[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Elegant Potion	Elegáns Bájital	potion.prefix.elegant[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Fancy Potion	Tarka Bájital	potion.prefix.fancy[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Flat Potion	Állott Bájital	potion.prefix.flat[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Foul Potion	Koszos Bájital	potion.prefix.foul[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Gross Potion	Undorító Bájital	potion.prefix.gross[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Harsh Potion	Nyers Bájital	potion.prefix.harsh[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Milky Potion	Tejszerű Bájital	potion.prefix.milky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Mundane Potion	Átlagos Bájital	potion.prefix.mundane[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Odorless Potion	Szagtalan Bájital	potion.prefix.odorless[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Potent Potion	Erős Bájital	potion.prefix.potent[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Rank Potion	Avas Bájital	potion.prefix.rank[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Refined Potion	Finomított Bájital	potion.prefix.refined[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Smooth Potion	Sima Bájital	potion.prefix.smooth[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Sparkling Potion	Ragyogó Bájital	potion.prefix.sparkling[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Stinky Potion	Büdös Bájital	potion.prefix.stinky[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Suave Potion	Lágy Bájital	potion.prefix.suave[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thick Potion	Sűrű Bájital	potion.prefix.thick[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Thin Potion	Híg Bájital	potion.prefix.thin[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Uninteresting Potion	Érdektelen Bájital	potion.prefix.uninteresting[curated:gapface-vb,前缀@1.7.10+面名词定形,案卷㉚]	OK
+Blindness II	Vakság II	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness III	Vakság III	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Blindness IV	Vakság IV	potion.blindness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea II	Émelygés II	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea III	Émelygés III	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Nausea IV	Émelygés IV	potion.confusion[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength II	Erő II	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength III	Erő III	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Strength IV	Erő IV	potion.damageBoost[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue II	Bányászfáradtság II	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue III	Bányászfáradtság III	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Mining Fatigue IV	Bányászfáradtság IV	potion.digSlowDown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste II	Sietség II	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste III	Sietség III	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Haste IV	Sietség IV	potion.digSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance II	Tűzállóság II	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance III	Tűzállóság III	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Fire Resistance IV	Tűzállóság IV	potion.fireResistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage II	Azonnali sebzés II	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage III	Azonnali sebzés III	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Damage IV	Azonnali sebzés IV	potion.harm[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health II	Azonnali gyógyulás II	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health III	Azonnali gyógyulás III	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Instant Health IV	Azonnali gyógyulás IV	potion.heal[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger II	Éhség II	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger III	Éhség III	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Hunger IV	Éhség IV	potion.hunger[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility II	Láthatatlanság II	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility III	Láthatatlanság III	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Invisibility IV	Láthatatlanság IV	potion.invisibility[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost II	Magasugrás II	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost III	Magasugrás III	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Jump Boost IV	Magasugrás IV	potion.jump[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness II	Lassúság II	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness III	Lassúság III	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Slowness IV	Lassúság IV	potion.moveSlowdown[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed II	Gyorsaság II	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed III	Gyorsaság III	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Speed IV	Gyorsaság IV	potion.moveSpeed[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision II	Éjjellátás II	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision III	Éjjellátás III	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Night Vision IV	Éjjellátás IV	potion.nightVision[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison II	Méreg II	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison III	Méreg III	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Poison IV	Méreg IV	potion.poison[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration II	Regeneráció II	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration III	Regeneráció III	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Regeneration IV	Regeneráció IV	potion.regeneration[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance II	Ellenállás II	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance III	Ellenállás III	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Resistance IV	Ellenállás IV	potion.resistance[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing II	Vízlégzés II	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing III	Vízlégzés III	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Water Breathing IV	Vízlégzés IV	potion.waterBreathing[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness II	Gyengeség II	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness III	Gyengeség III	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Weakness IV	Gyengeség IV	potion.weakness[curated:gapface-vb,梯值+罗马数字,1.7.10,案卷㉚]	OK
+Steve Co. Supply Crate	Steve Co. ellátmányos láda	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+You need a Steve Co. Supply Crate Key to	Ezt csak egy Steve Co. ellátmányos láda	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+open this. You can pick one up at the	kulcsával nyithatod ki. Szerezz egyet a	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Minecraft store.	Minecraft boltban.	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Not now	Később	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Go to store	Ugrás a boltba	hardcoded:sv弹窗[curated:b14-static,b1.4 crate弹窗,案卷㉛]	OK
+Skins	Textúracsomagok	menu.mods[curated:skinface,a1.2.2-1617选项钮=材质包屏,值桥=面内Mods and Texture Packs,案卷㉞附批]	OK
+Select Skin	Textúracsomag kiválasztása	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
+Open skin folder	Textúracsomagok mappájának megnyitása	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
+(Place skin zip files here)	(Textúracsomag-fájlok elhelyezése ide)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK
+Auto	Automatikus	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Copyright Mojang AB. Do not distribute!	Copyright Mojang AB. Do not distribute!	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Creeper	Creeper	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Enderman	Enderman	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Ghast	Ghast	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Hardcore	Hardcore	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Hardcore:	Hardcore:	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Max FPS	Maximális FPS	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Mob	Lény	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Mooshroom	Gombatehén	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Netherrack	Netherrack	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Premium only!	Csak premium játékosoknak!	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Quake Pro	Quake-profi	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Redstone	Redstone	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Saving as %s	Mentés másként %s	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+TNT	TNT	hardcoded:五语批对齐补行[std=fr∪ru键集,自译/面孔词族,v0.3.0]	OK
+Preparing chunks	Chunkok előkészítése	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK
+Preparing lights	Fények előkészítése	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK

@@ -641,7 +641,7 @@ B14_TABLE = {
 
 # 案卷㉜：三批十面人工译表（单源=scripts/lang10_tables.py，复跑改译一律走该表）
 import lang10_tables
-lang10_tables.apply(Z2_TABLE, ERA_TABLE, DEMO_TABLE, B14_TABLE, GAP_Z2, GAP_DELW)
+lang10_tables.apply(Z2_TABLE, ERA_TABLE, DEMO_TABLE, B14_TABLE, GAP_Z2, GAP_DELW, GAP_PREFIX_SEP)
 
 
 def zh_all_rows():

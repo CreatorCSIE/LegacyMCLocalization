@@ -675,6 +675,7 @@ Librarian	Бібліотекар	achievement.bookcase	OK
 Build some bookshelves to improve your enchantment table	Розташуйте декілька книжкових полиць біля стола зачаровування, щоб покращити його	achievement.bookcase.desc	OK
 Mods and Texture Packs	Пакети Текстур	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
 Saving as %s	Збереження як %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
+Premium only!	Лише для преміум-користувачів!	hardcoded:Classic存屏未付费题头[c0.26~c0.30实jar;drawCenteredString可达;Z2自译,v0.3.0批]	OK
 Copyright Mojang AB. Do not distribute!	© Mojang AB. Не поширювати!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,Studios→AB,案卷㉜]	OK
 Copyright Mojang AB. Do not distribute.	© Mojang AB. Не поширювати!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,Studios→AB,案卷㉜]	OK
 Delete world...	Видалити світ	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
@@ -959,3 +960,5 @@ Skins	Пакети Текстур	menu.mods[curated:skinface,a1.2.2-1617选项�
 Select Skin	Обрати Пакет Текстур	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
 Open skin folder	Відкрити теку з пакетами текстур	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
 (Place skin zip files here)	(Розташуйте файли пакетів текстур тут)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK
+Preparing chunks	Підготовка чанків	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK
+Preparing lights	Підготовка освітлення	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK

@@ -900,6 +900,7 @@ Save location:	保存位置:	hardcoded:Infdev存读屏[curated:⑱活跑MISS;Z2�
 Load location:	加载位置:	hardcoded:Infdev存读屏[curated:⑱活跑MISS;Z2自译,era=Load level 加载系同词;SEG规则1前缀标签,键名字母透传]	OK
 Loading chunks	加载区块中	hardcoded:Infdev加载屏[curated:⑱之补 用户点名0327形态(save chunks 前形态);镜像L784 Saving chunks=保存区块中 同族,Load level 加载系同词]	OK
 Saving as %s	正在保存为 %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
+Premium only!	仅限付费用户！	hardcoded:Classic存屏未付费题头[c0.26~c0.30实jar;drawCenteredString可达;Z2自译,v0.3.0批]	OK
 Gasp!	喘口气！	hardcoded:成就钮题[curated:era-backfill,achievement.openInventory 时代形,案卷㉗]	OK
 Play demo world	进入试玩世界	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
 Reset demo world	重置试玩世界	hardcoded:PCG演示[curated:demo-z2,案卷㉙]	OK
@@ -967,3 +968,5 @@ Skins	材质包	menu.mods[curated:skinface,a1.2.2-1617选项钮=材质包屏,值
 Select Skin	选择材质包	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
 Open skin folder	打开材质包文件夹	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
 (Place skin zip files here)	(在此放置材质包文件)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK
+Preparing chunks	准备区块中	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK
+Preparing lights	准备光照中	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK

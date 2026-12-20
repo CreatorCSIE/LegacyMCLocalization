@@ -35,7 +35,7 @@ DNT_KEYS = {
 
 LANGS5 = ['fr_FR', 'de_DE', 'es_ES', 'pt_BR', 'ru_RU', 'ja_JP', 'ko_KR', 'th_TH',
           'it_IT', 'pl_PL', 'nl_NL', 'tr_TR', 'vi_VN', 'cs_CZ', 'sv_SE', 'da_DK',
-          'uk_UA', 'el_GR']
+          'uk_UA', 'el_GR', 'pt_PT', 'id_ID', 'hu_HU', 'fi_FI', 'bg_BG']
 
 # 裁决表（案卷㉘，2026-12-11）：AMBIG=zh ⑫ 先例键级镜像（首选键定上屏值）；
 # es empty=Vacío 用户点名定案。PH=占位符修正行（zh 先例形：deleteWarning=碎片尾行、
@@ -85,6 +85,11 @@ GM_SHORT = {
     'da_DK': 'Din spilletilstand er ændret',
     'uk_UA': 'Ваш режим гри змінено',
     'el_GR': 'Η λειτουργία παιχνιδιού σας άλλαξε',
+    'pt_PT': 'O teu modo de jogo foi alterado',
+    'id_ID': 'Mode permainanmu telah diubah',
+    'hu_HU': 'A játékmodo megváltozott',
+    'fi_FI': 'Pelitilasi muutettiin',
+    'bg_BG': 'Режимът на игра е променен',
 }
 TAIL_STRIP_RE = re.compile(r'^["\'«「”„]?\s*%s\s*["\'»」”„]?\s*')
 
@@ -314,7 +319,11 @@ def main():
     all_stats = []
     per_lang_pages = OrderedDict()
     samples = []
-    for lang in LANGS5:
+    # 子集模式（v0.3.0 五语批）：argv 给 lang 清单时只派生+写这些面。
+    # 全量重写=雷：既有面的非 MARKS curated 行（直填先例行）会被派生重写吞掉。
+    only = set(a for a in sys.argv[1:] if a in LANGS5)
+    langs = [l for l in LANGS5 if l in only] if only else list(LANGS5)
+    for lang in langs:
         ladder_dicts = []
         for lv_name, kind, args in LADDER:
             if kind == 'index':
@@ -370,8 +379,22 @@ def main():
     # 码点带并集（五语 + zh 两典 target 列）
     zh_pages = OrderedDict()
     union_pages = set()
+    for lang, pages in per_lang_pages.items():
+        union_pages.update(pages)
+    # 子集模式：未在内存的面从盘上读 target 列并入并集（只读，禁重写）
     for lang in LANGS5:
-        union_pages.update(per_lang_pages[lang])
+        if lang in per_lang_pages:
+            continue
+        p = os.path.join(out_dicts, 'en-%s.tsv' % lang)
+        chars = set()
+        if os.path.exists(p):
+            with open(p, encoding='utf-8') as f:
+                next(f, None)
+                for line in f:
+                    parts = line.rstrip('\n').split('\t')
+                    if len(parts) >= 2:
+                        chars.update(parts[1])
+        union_pages.update(codepoint_pages(chars))
     for zh in ('zh_CN', 'zh_TW'):
         p = os.path.join(out_dicts, 'en-%s.tsv' % zh)
         chars = set()
@@ -420,6 +443,8 @@ def main():
     md += ['']
     md += ['## 码点带清单（target 值去重字符，页=ch>>8 hex）', '']
     for lang in LANGS5:
+        if lang not in per_lang_pages:
+            continue
         md += ['- %s: %d 页 → %s' % (lang, len(per_lang_pages[lang]),
                                       ' '.join('%02x' % p for p in per_lang_pages[lang]))]
     for zh in ('zh_CN', 'zh_TW'):

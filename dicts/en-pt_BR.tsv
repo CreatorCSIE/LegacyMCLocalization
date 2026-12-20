@@ -661,6 +661,7 @@ Librarian	Bibliotecário	achievement.bookcase	OK
 Build some bookshelves to improve your enchantment table	Construa algumas estantes para melhorar seu altar de encantamentos	achievement.bookcase.desc	OK
 Mods and Texture Packs	Pacotes de Textura	menu.mods[curated:drift-backfill,b1.6~b1.7 literal,案卷㈖]	OK
 Saving as %s	Salvando como %s	hardcoded:Indev F7三串[0223源EntityRenderer L325;TPL前缀腿,路径捕获透传,v0.2.5]	OK
+Premium only!	Somente para usuários premium!	hardcoded:Classic存屏未付费题头[c0.26~c0.30实jar;drawCenteredString可达;Z2自译,v0.3.0批]	OK
 Copyright Mojang AB. Do not distribute!	Direitos autorais da Mojang AB. Não distribua!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Copyright Mojang AB. Do not distribute.	Direitos autorais da Mojang AB. Não distribua!	hardcoded:标题屏版权行[curated:hardcoded-backfill,title.credits@26.4,案卷㉗]	OK
 Delete world...	Apagar o mundo	hardcoded:删世界确认屏标题[curated:hardcoded-backfill,deathScreen.deleteWorld@1.11.2,案卷㉗]	OK
@@ -945,3 +946,5 @@ Skins	Pacotes de Textura	menu.mods[curated:skinface,a1.2.2-1617选项钮=材质�
 Select Skin	Escolher Pacote de Texturas	texturePack.title[curated:skinface,a1.2.2-1617屏题,值桥=面内Select Texture Pack,案卷㉞附批]	OK
 Open skin folder	Abrir pasta	texturePack.openFolder[curated:skinface,a1.2.2-1617按钮,值桥=面内Open texture pack folder,案卷㉞附批]	OK
 (Place skin zip files here)	(Coloque arquivos dos pacotes de texturas aqui)	texturePack.folderInfo[curated:skinface,a1.2.2-1617提示行,值桥=面内(Place texture pack files here),案卷㉞附批]	OK
+Preparing chunks	Preparando chunks	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK
+Preparing lights	Preparando a iluminação	hardcoded:Indev载入题[inf-20100413~0618实jar;Z2自译,v0.3.0批]	OK
